@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-28T21:11:42Z",
+  "ts": "2026-11-29T08:00:45Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.345511121508994,
+      "latest": -6.460486849154092,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-11-28T21:05:00Z",
-          "v": -9.000000012282687
+          "t": "2026-11-29T07:54:00Z",
+          "v": -7.882082328852897
         },
         {
-          "t": "2026-11-28T21:05:00Z",
-          "v": -6.333131136699569
+          "t": "2026-11-29T07:54:00Z",
+          "v": -6.463206343123519
         },
         {
-          "t": "2026-11-28T21:06:00Z",
-          "v": -9.000000012282687
+          "t": "2026-11-29T07:55:00Z",
+          "v": -7.84041711749018
         },
         {
-          "t": "2026-11-28T21:06:00Z",
-          "v": -6.338216810221002
+          "t": "2026-11-29T07:55:00Z",
+          "v": -6.460582264325205
         },
         {
-          "t": "2026-11-28T21:07:00Z",
-          "v": -9.000000012282687
+          "t": "2026-11-29T07:56:00Z",
+          "v": -7.824025057051147
         },
         {
-          "t": "2026-11-28T21:07:00Z",
-          "v": -6.342779307920607
+          "t": "2026-11-29T07:56:00Z",
+          "v": -6.459062074350931
         },
         {
-          "t": "2026-11-28T21:08:00Z",
-          "v": -9.000000012282687
+          "t": "2026-11-29T07:57:00Z",
+          "v": -7.813650889513094
         },
         {
-          "t": "2026-11-28T21:08:00Z",
-          "v": -6.345511121508994
+          "t": "2026-11-29T07:57:00Z",
+          "v": -6.460486849154092
         }
       ],
       "live": true,
-      "ts": "2026-11-28T21:11:42Z"
+      "ts": "2026-11-29T08:00:45Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 7.0,
+      "latest": 7.6,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -61,101 +61,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-11-27T00:00",
-          "v": 8.2
+          "t": "2026-11-28T00:00",
+          "v": 8.0
         },
         {
-          "t": "2026-11-27T01:00",
-          "v": 9.2
+          "t": "2026-11-28T01:00",
+          "v": 7.7
         },
         {
-          "t": "2026-11-27T02:00",
-          "v": 9.9
+          "t": "2026-11-28T02:00",
+          "v": 7.8
         },
         {
-          "t": "2026-11-27T03:00",
-          "v": 10.5
+          "t": "2026-11-28T03:00",
+          "v": 7.0
         },
         {
-          "t": "2026-11-27T04:00",
-          "v": 11.0
+          "t": "2026-11-28T04:00",
+          "v": 6.5
         },
         {
-          "t": "2026-11-27T05:00",
-          "v": 11.3
+          "t": "2026-11-28T05:00",
+          "v": 6.2
         },
         {
-          "t": "2026-11-27T06:00",
-          "v": 11.7
+          "t": "2026-11-28T06:00",
+          "v": 6.8
         },
         {
-          "t": "2026-11-27T07:00",
-          "v": 11.7
+          "t": "2026-11-28T07:00",
+          "v": 6.0
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-11-28T21:11:42Z"
+      "ts": "2026-11-29T08:00:45Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 2.7,
+      "latest": 3.5,
       "items": [
         {
-          "mag": 2.7,
-          "place": "51 km NE of Pedro Bay, Alaska",
-          "time": 1795823950487,
+          "mag": 3.5,
+          "place": "6 km WSW of Manhattan Beach, CA",
+          "time": 1795909346410,
           "source": "usgs"
         },
         {
-          "mag": 2.58,
-          "place": "6 km NW of Pinnacles, CA",
-          "time": 1795823394580,
+          "mag": 4.8,
+          "place": "204 km E of Sola, Vanuatu",
+          "time": 1795908696279,
           "source": "usgs"
         },
         {
-          "mag": 4.0,
-          "place": "51 km SW of Gorontalo, Indonesia",
-          "time": 1795822913872,
+          "mag": 2.51,
+          "place": "7 km WSW of Hermosa Beach, CA",
+          "time": 1795908582720,
           "source": "usgs"
         },
         {
-          "mag": 3.3,
-          "place": "19 km SSW of Pinehill, New Mexico",
-          "time": 1795820493029,
+          "mag": 2.6,
+          "place": "7 km WSW of Hermosa Beach, CA",
+          "time": 1795907758190,
           "source": "usgs"
         },
         {
-          "mag": 2.9,
-          "place": "23 km N of Fishhook, Alaska",
-          "time": 1795820146923,
+          "mag": 4.2,
+          "place": "53 km E of Khorugh, Tajikistan",
+          "time": 1795906900538,
           "source": "usgs"
         },
         {
-          "mag": 3.51,
-          "place": "21 km SSW of Silver Peak, Nevada",
-          "time": 1795818475801,
+          "mag": 2.6,
+          "place": "74 km WNW of Petersville, Alaska",
+          "time": 1795906762750,
           "source": "usgs"
         },
         {
-          "mag": 2.5,
-          "place": "5 km WNW of Laconia, New Hampshire",
-          "time": 1795816479854,
+          "mag": 4.4,
+          "place": "19 km ENE of Kuji, Japan",
+          "time": 1795906001214,
           "source": "usgs"
         },
         {
-          "mag": 4.5,
-          "place": "Izu Islands, Japan region",
-          "time": 1795816048211,
+          "mag": 3.93,
+          "place": "8 km WSW of Manhattan Beach, CA",
+          "time": 1795904876350,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-21&endtime=2026-11-28&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-11-28T21:11:42Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-22&endtime=2026-11-29&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-11-29T08:00:45Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.7421875,
-          "disk_free_percent": 58.61361599811756,
+          "load1": 0.7255859375,
+          "disk_free_percent": 58.61302403588644,
           "process_count": 162,
-          "uptime_hours": 0.256375,
+          "uptime_hours": 0.26650555555555555,
           "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
           "node": "runnervm3lb7s",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.7421875,
+      "latest_load1": 0.7255859375,
       "live": true,
-      "ts": "2026-11-28T21:11:42Z"
+      "ts": "2026-11-29T08:00:45Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 1.96716900006777,
-      "mean_ms": 2.0890012500274224,
+      "latest_ms": 5.396592000010969,
+      "mean_ms": 5.626147750007249,
       "items": [
         {
           "probe": 0,
-          "ms": 1.8884319999870058
+          "ms": 5.706119000024046
         },
         {
           "probe": 1,
-          "ms": 2.4857060000158526
+          "ms": 5.989938999960032
         },
         {
           "probe": 2,
-          "ms": 2.0146980000390613
+          "ms": 5.4119410000339485
         },
         {
           "probe": 3,
-          "ms": 1.96716900006777
+          "ms": 5.396592000010969
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-11-28T21:11:42Z"
+      "ts": "2026-11-29T08:00:45Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.7421875 tcp_probe mean_ms=2.0890012500274224 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.7255859375 tcp_probe mean_ms=5.626147750007249 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.7421875,
-        "probe_ms": 2.0890012500274224,
+        "load1": 0.7255859375,
+        "probe_ms": 5.626147750007249,
         "probe_ok": true
       },
       "domains": [

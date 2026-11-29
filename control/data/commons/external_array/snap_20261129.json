@@ -1,0 +1,399 @@
+{
+  "ts": "2026-11-29T08:00:45Z",
+  "version": 2,
+  "mile": "spark3-port",
+  "feeds": {
+    "arxiv": {
+      "feed": "arxiv",
+      "ok": true,
+      "note": "ok_text",
+      "count": 2,
+      "items": [
+        {
+          "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+          "id": "http://arxiv.org/abs/2611.34942v1",
+          "published": "2026-11-25T18:59:57Z",
+          "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantif",
+          "source": "arxiv"
+        },
+        {
+          "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+          "id": "http://arxiv.org/abs/2611.34934v1",
+          "published": "",
+          "summary": "",
+          "source": "arxiv"
+        }
+      ],
+      "ts": "2026-11-29T08:00:28Z"
+    },
+    "nasa_donki_solar": {
+      "feed": "nasa_donki_solar",
+      "ok": false,
+      "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "count": 0,
+      "items": [],
+      "ts": "2026-11-29T08:00:40Z"
+    },
+    "noaa_space_weather": {
+      "feed": "noaa_space_weather",
+      "ok": false,
+      "deprecated": true,
+      "quarantined": true,
+      "note": "quarantined: NOAA Kp feed soft-skipped; use GOES X-ray proxy",
+      "count": 0,
+      "latest_kp": null,
+      "items": [],
+      "ts": "2026-11-29T08:00:40Z"
+    },
+    "global_weather": {
+      "feed": "global_weather",
+      "ok": true,
+      "note": "NYC:ok; London:ok; Tokyo:ok; Sydney:ok",
+      "count": 4,
+      "items": [
+        {
+          "city": "NYC",
+          "lat": 40.71,
+          "lon": -74.01,
+          "temperature_2m": 5.1,
+          "wind_speed_10m": 11.4,
+          "weather_code": 0,
+          "time": "2026-11-29T08:00",
+          "source": "open_meteo"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "temperature_2m": 8.6,
+          "wind_speed_10m": 8.3,
+          "weather_code": 1,
+          "time": "2026-11-29T08:00",
+          "source": "open_meteo"
+        },
+        {
+          "city": "Tokyo",
+          "lat": 35.68,
+          "lon": 139.76,
+          "temperature_2m": 10.0,
+          "wind_speed_10m": 10.6,
+          "weather_code": 0,
+          "time": "2026-11-29T08:00",
+          "source": "open_meteo"
+        },
+        {
+          "city": "Sydney",
+          "lat": -33.87,
+          "lon": 151.21,
+          "temperature_2m": 21.4,
+          "wind_speed_10m": 8.5,
+          "weather_code": 0,
+          "time": "2026-11-29T08:00",
+          "source": "open_meteo"
+        }
+      ],
+      "live": true,
+      "cached": false,
+      "ts": "2026-11-29T08:00:45Z"
+    },
+    "pulsemesh_goes_xray": {
+      "feed": "pulsemesh_goes_xray",
+      "ok": true,
+      "note": "ok",
+      "count": 64,
+      "latest": -6.460486849154092,
+      "unit": "log10 W/m^2",
+      "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
+      "items": [
+        {
+          "t": "2026-11-29T07:54:00Z",
+          "v": -7.882082328852897
+        },
+        {
+          "t": "2026-11-29T07:54:00Z",
+          "v": -6.463206343123519
+        },
+        {
+          "t": "2026-11-29T07:55:00Z",
+          "v": -7.84041711749018
+        },
+        {
+          "t": "2026-11-29T07:55:00Z",
+          "v": -6.460582264325205
+        },
+        {
+          "t": "2026-11-29T07:56:00Z",
+          "v": -7.824025057051147
+        },
+        {
+          "t": "2026-11-29T07:56:00Z",
+          "v": -6.459062074350931
+        },
+        {
+          "t": "2026-11-29T07:57:00Z",
+          "v": -7.813650889513094
+        },
+        {
+          "t": "2026-11-29T07:57:00Z",
+          "v": -6.460486849154092
+        }
+      ],
+      "live": true,
+      "ts": "2026-11-29T08:00:45Z"
+    },
+    "pulsemesh_openmeteo": {
+      "feed": "pulsemesh_openmeteo",
+      "ok": true,
+      "note": "mem_ttl:ok",
+      "count": 48,
+      "latest": 7.6,
+      "unit": "°C",
+      "variable": "temperature_2m",
+      "lat": 40.71,
+      "lon": -74.01,
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
+      "items": [
+        {
+          "t": "2026-11-28T00:00",
+          "v": 8.0
+        },
+        {
+          "t": "2026-11-28T01:00",
+          "v": 7.7
+        },
+        {
+          "t": "2026-11-28T02:00",
+          "v": 7.8
+        },
+        {
+          "t": "2026-11-28T03:00",
+          "v": 7.0
+        },
+        {
+          "t": "2026-11-28T04:00",
+          "v": 6.5
+        },
+        {
+          "t": "2026-11-28T05:00",
+          "v": 6.2
+        },
+        {
+          "t": "2026-11-28T06:00",
+          "v": 6.8
+        },
+        {
+          "t": "2026-11-28T07:00",
+          "v": 6.0
+        }
+      ],
+      "live": false,
+      "cached": true,
+      "ts": "2026-11-29T08:00:45Z"
+    },
+    "pulsemesh_usgs_quakes": {
+      "feed": "pulsemesh_usgs_quakes",
+      "ok": true,
+      "note": "ok",
+      "count": 100,
+      "latest": 3.5,
+      "items": [
+        {
+          "mag": 3.5,
+          "place": "6 km WSW of Manhattan Beach, CA",
+          "time": 1795909346410,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.8,
+          "place": "204 km E of Sola, Vanuatu",
+          "time": 1795908696279,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.51,
+          "place": "7 km WSW of Hermosa Beach, CA",
+          "time": 1795908582720,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.6,
+          "place": "7 km WSW of Hermosa Beach, CA",
+          "time": 1795907758190,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.2,
+          "place": "53 km E of Khorugh, Tajikistan",
+          "time": 1795906900538,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.6,
+          "place": "74 km WNW of Petersville, Alaska",
+          "time": 1795906762750,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.4,
+          "place": "19 km ENE of Kuji, Japan",
+          "time": 1795906001214,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.93,
+          "place": "8 km WSW of Manhattan Beach, CA",
+          "time": 1795904876350,
+          "source": "usgs"
+        }
+      ],
+      "live": true,
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-22&endtime=2026-11-29&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-11-29T08:00:45Z"
+    },
+    "pulsemesh_system_stat": {
+      "feed": "pulsemesh_system_stat",
+      "ok": true,
+      "note": "ok",
+      "count": 4,
+      "items": [
+        {
+          "load1": 0.7255859375,
+          "disk_free_percent": 58.61302403588644,
+          "process_count": 162,
+          "uptime_hours": 0.26647499999999996,
+          "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "node": "runnervm3lb7s",
+          "source": "system_stat"
+        }
+      ],
+      "latest_load1": 0.7255859375,
+      "live": true,
+      "ts": "2026-11-29T08:00:45Z"
+    },
+    "pulsemesh_tcp_probe": {
+      "feed": "pulsemesh_tcp_probe",
+      "ok": true,
+      "note": "ok=4/4 host=1.1.1.1:443",
+      "count": 4,
+      "latest_ms": 6.03352099994936,
+      "mean_ms": 5.773510499949452,
+      "items": [
+        {
+          "probe": 0,
+          "ms": 5.842493999921317
+        },
+        {
+          "probe": 1,
+          "ms": 5.417019999981676
+        },
+        {
+          "probe": 2,
+          "ms": 5.801006999945457
+        },
+        {
+          "probe": 3,
+          "ms": 6.03352099994936
+        }
+      ],
+      "live": true,
+      "host": "1.1.1.1",
+      "port": 443,
+      "ts": "2026-11-29T08:00:45Z"
+    }
+  },
+  "pulsemesh_health": {
+    "pulsemesh_goes_xray": {
+      "ok": true,
+      "note": "ok",
+      "count": 64
+    },
+    "pulsemesh_openmeteo": {
+      "ok": true,
+      "note": "mem_ttl:ok",
+      "count": 48
+    },
+    "pulsemesh_usgs_quakes": {
+      "ok": true,
+      "note": "ok",
+      "count": 100
+    },
+    "pulsemesh_system_stat": {
+      "ok": true,
+      "note": "ok",
+      "count": 4
+    },
+    "pulsemesh_tcp_probe": {
+      "ok": true,
+      "note": "ok=4/4 host=1.1.1.1:443",
+      "count": 4
+    }
+  },
+  "cross_domain_patterns": [
+    {
+      "kind": "global_weather_spread",
+      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 5.1), ('London', 8.6), ('Tokyo', 10.0), ('Sydney', 21.4)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
+      "signals": {
+        "cities": [
+          [
+            "NYC",
+            5.1
+          ],
+          [
+            "London",
+            8.6
+          ],
+          [
+            "Tokyo",
+            10.0
+          ],
+          [
+            "Sydney",
+            21.4
+          ]
+        ],
+        "kp": null
+      },
+      "domains": [
+        "nature",
+        "commons",
+        "government"
+      ],
+      "not_discovery": true,
+      "not_novel_physics": true
+    },
+    {
+      "kind": "pulsemesh_goes_live",
+      "summary": "PulseMesh GOES X-ray live latest=-6.460486849154092. Space-weather debate input — not novel physics.",
+      "signals": {
+        "goes_latest": -6.460486849154092
+      },
+      "domains": [
+        "cosmos",
+        "gather"
+      ],
+      "not_discovery": true,
+      "not_novel_physics": true
+    },
+    {
+      "kind": "pulsemesh_ops_health",
+      "summary": "PulseMesh system_stat/tcp_probe: load1=0.7255859375 probe_ms=5.773510499949452. Ops health for actuation — not consciousness.",
+      "signals": {
+        "load1": 0.7255859375,
+        "probe_ms": 5.773510499949452
+      },
+      "domains": [
+        "government",
+        "commons",
+        "oracle"
+      ],
+      "not_discovery": true,
+      "not_novel_physics": true
+    }
+  ],
+  "note": "EXTERNAL ARRAY + PulseMesh collectors for agent query during debate. Graceful degrade. Correlations are debate input — not discovery.",
+  "non_claims": [
+    "not_AGI",
+    "not_novel_physics",
+    "not_Millennium"
+  ]
+}

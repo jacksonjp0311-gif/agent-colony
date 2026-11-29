@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T21:11:02Z",
-  "updated_cycle": "20261128T210822Z_59b120",
+  "updated_at": "2026-11-29T07:59:53Z",
+  "updated_cycle": "20261129T075703Z_2854ce",
   "n_claims": 1,
   "n_proposed": 0,
   "recent_claims": [
@@ -20,7 +20,7 @@
       "status": "rejected_raw",
       "hard_ok": false,
       "note": "lemma score=0.8675 hard_pass=187/187 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-11-28T21:11:02Z",
+      "ts": "2026-11-29T07:59:53Z",
       "not_discovery": true
     }
   ],
