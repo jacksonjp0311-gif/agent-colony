@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-30T09:38:10Z",
+  "ts": "2026-12-01T02:58:12Z",
   "view_only": true,
   "n_considered": 147,
   "n_meet_bar": 32,
@@ -70,8 +70,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_divides_x318ee14a",
         "siblings_passed": 1,
         "expected": 0.9015,
@@ -112,8 +112,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.5,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_le_x10223e69",
         "siblings_passed": 1,
         "expected": 0.9015,
@@ -153,8 +153,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_cong_xa8371e31",
         "siblings_passed": 2,
         "expected": 0.9482,
@@ -195,8 +195,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_divides_x0c5f5f5b",
         "siblings_passed": 1,
         "expected": 0.9015,
@@ -236,8 +236,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_cong_x41b05781",
         "siblings_passed": 2,
         "expected": 0.9482,
@@ -320,8 +320,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_cong_x29d14f44",
         "siblings_passed": 0,
         "expected": 0.0,
@@ -361,8 +361,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_cong_x2f9c7891",
         "siblings_passed": 0,
         "expected": 0.0,
@@ -402,8 +402,8 @@
       "hunt": {
         "unknown": true,
         "in_oeis": false,
-        "oeis_reuse": 0.3333,
-        "oeis_checked": true,
+        "oeis_reuse": null,
+        "oeis_checked": false,
         "family": "authored_frontier_divides_xc90ee275",
         "siblings_passed": 1,
         "expected": 0.9015,
@@ -425,8 +425,8 @@
   ],
   "building_blocks_enabled": [],
   "hunt_shadow": {
-    "ts": "2026-11-30T09:38:10Z",
-    "cycle_id": "20261130T093349Z_ba3ce5",
+    "ts": "2026-12-01T02:58:12Z",
+    "cycle_id": "20261201T025340Z_011d76",
     "mode": "report_only",
     "guidance": {
       "mode": "live",
@@ -458,7 +458,7 @@
       "authored_frontier_divides_xba575886_w2",
       "authored_frontier_divides_xc90ee275_w1"
     ],
-    "n_unknown_oeis_unchecked": 0,
+    "n_unknown_oeis_unchecked": 31,
     "drop_out_of_bar": [
       "imp_a201b5_50",
       "imp_6a3c68_50",
@@ -643,5 +643,5 @@
     "building_blocks": "novelty=0 for ranking; listed separately"
   },
   "note": "View only. Does not authorize or change anything. Only James authorizes.",
-  "cycle_id": "20261130T093349Z_ba3ce5"
+  "cycle_id": "20261201T025340Z_011d76"
 }

@@ -2,8 +2,8 @@
 
 > Accepted math/compute/RSI findings change gather/debate/build choices via skill_router, genomes, topic_priority, and persona mandates. **Not museum metrics. Not AGI.**
 
-**Updated:** 2026-11-30T09:37:20Z  
-**Cycle:** `20261130T093349Z_ba3ce5`  
+**Updated:** 2026-12-01T02:57:19Z  
+**Cycle:** `20261201T025340Z_011d76`  
 **Strength:** 0.4  
 **Accepted math / compute / RSI:** 0 / 123 / 0  
 

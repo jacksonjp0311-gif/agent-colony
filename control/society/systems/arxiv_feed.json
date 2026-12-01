@@ -1,20 +1,20 @@
 {
-  "last_attempt_at": "2026-11-30T09:25:25Z",
+  "last_attempt_at": "2026-12-01T02:45:03Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-11-30T09:25:25Z",
+  "last_ok_at": "2026-12-01T02:45:03Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-      "abstract_snippet": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) me",
-      "url": "https://arxiv.org/abs/2611.37953",
-      "arxiv_id": "2611.37953",
+      "title": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
+      "abstract_snippet": "When a hierarchical neural network adapts to a new item, which levels change and what interference cost follows? We analyse this in deep linear networks and test selected predictions in nonlinear predictive-coding, convolutional, and residual networks. Onset gradients lie on the contiguous plasticity window reached by both bottom-up activity and top-down error. In balanced networks, pure novelty c",
+      "url": "https://arxiv.org/abs/2611.38623",
+      "arxiv_id": "2611.38623",
       "doi": "",
       "authors": [
-        "Manush Sanchela",
-        "Pritam Anand"
+        "Jasmeet Singh Bindra",
+        "Siddharth Panwar"
       ],
       "year": 2026,
       "tags": [
@@ -24,17 +24,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-11-30T09:25:25Z"
+      "fetched_at": "2026-12-01T02:45:04Z"
     },
     {
       "source": "arxiv",
-      "title": "Discrepancy and numerical integration for the worst measure",
-      "abstract_snippet": "For $d\\ge3$ and every large $n$, there is a probability measure on $[0,1)^d$, supported on $O(n\\log n)$ points, such that every set of $n$ points has star discrepancy at least $(\\log n)^{d-1-o(1)}/n$ with respect to it. In fact, we prove a lower bound for quadrature rules with arbitrary weights, that is, for the worst-case error of numerical integration with respect to this measure on functions of",
-      "url": "https://arxiv.org/abs/2611.37951",
-      "arxiv_id": "2611.37951",
+      "title": "Auditing Current-Vector Selectivity in Cross-Model Residual Transfer",
+      "abstract_snippet": "Cross-model residual interventions can change a receiver's output without showing that the transferred vector is specific to the current instance. We develop matched other-instance substitution, an oracle-oriented receiver-side diagnostic that compares the current vector with an equal-norm donor while keeping answer orientation and the receiver interface fixed. The current-minus-donor contrast mea",
+      "url": "https://arxiv.org/abs/2611.38621",
+      "arxiv_id": "2611.38621",
       "doi": "",
       "authors": [
-        "Mario Ullrich"
+        "Jiawei Xie",
+        "Gongce Cao",
+        "Enmeng Lu",
+        "Yu Chen",
+        "Yuxuan Peng",
+        "Mingyang Lyu"
       ],
       "year": 2026,
       "tags": [
@@ -44,22 +49,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-11-30T09:25:25Z"
+      "fetched_at": "2026-12-01T02:45:04Z"
     },
     {
       "source": "arxiv",
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "abstract_snippet": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present C",
-      "url": "https://arxiv.org/abs/2611.37948",
-      "arxiv_id": "2611.37948",
+      "title": "Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning",
+      "abstract_snippet": "Benign fine-tuning can weaken an aligned chat model's refusals of harmful requests. A weaker refusal can mean two things: the model's internal states no longer separate harmful from harmless requests, or they still do and the model refuses less. Refusal rates cannot tell the two apart. We fit linear harmfulness probes on each aligned model, freeze them, and apply them unchanged to 138 fine-tuned v",
+      "url": "https://arxiv.org/abs/2611.38620",
+      "arxiv_id": "2611.38620",
       "doi": "",
       "authors": [
-        "Yaobo Liang",
-        "Lin Luo",
-        "Chengtang Yao",
-        "Zhenhua Liu",
-        "Xi Chen",
-        "Sicheng Xu"
+        "Gongce Cao",
+        "Mingyang Lyu",
+        "Enmeng Lu",
+        "Feifei Zhao",
+        "Yu Chen",
+        "Zhengqi Wang"
       ],
       "year": 2026,
       "tags": [
@@ -69,17 +74,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-11-30T09:25:25Z"
+      "fetched_at": "2026-12-01T02:45:04Z"
     },
     {
       "source": "arxiv",
-      "title": "Agnostic Online Learning with Reliable Abstention",
-      "abstract_snippet": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abst",
-      "url": "https://arxiv.org/abs/2611.37947",
-      "arxiv_id": "2611.37947",
+      "title": "Degree deficiency, rigidity and a spectral obstruction for induced embeddings into abelian Cayley graphs",
+      "abstract_snippet": "Let $η(G)$ be the least order of a finite abelian group whose Cayley graph contains the connected graph $G$ as an induced subgraph. Generator classes give a weighted edge decomposition, whose minimum cost we characterize for arbitrary graphs. Commutativity gives stronger restrictions. If $G$ contains an induced copy of $K_4$ with one edge subdivided, then no host has degree four once $G$ has eight",
+      "url": "https://arxiv.org/abs/2611.38617",
+      "arxiv_id": "2611.38617",
       "doi": "",
       "authors": [
-        "Omar Montasser"
+        "Rigobert Fokam Souop",
+        "Laurent Bitjoka"
       ],
       "year": 2026,
       "tags": [
@@ -89,18 +95,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-11-30T09:25:25Z"
+      "fetched_at": "2026-12-01T02:45:04Z"
     },
     {
       "source": "arxiv",
-      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-      "abstract_snippet": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, witho",
-      "url": "https://arxiv.org/abs/2611.37942",
-      "arxiv_id": "2611.37942",
+      "title": "Exact Completion of Locally Few-Distance Sets in Odd Regular Polygons",
+      "abstract_snippet": "Let $A$ be an $n$-point subset of an odd regular polygon, let $k$ be its maximum pinned distance count, and put $t = 2k - n + 1$. If $n &gt; \\max\\{6t, (t + 1)(t + 2)/2\\}$, then the smallest regular subpolygon containing $A$ has exactly $n + t = 2k + 1$ vertices, and $A$ determines exactly $k$ distances globally. We prove the underlying completion theorem in every finite abelian group of odd order.",
+      "url": "https://arxiv.org/abs/2611.38615",
+      "arxiv_id": "2611.38615",
       "doi": "",
       "authors": [
-        "Stephen Chung",
-        "Wenyu Du"
+        "Jeonghwan Lee"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +115,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-11-30T09:25:25Z"
+      "fetched_at": "2026-12-01T02:45:04Z"
     }
   ]
 }
