@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.015,
-   "cycle_id": "20261127T093102Z_8f1afb",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.015,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-27T09:34:17Z"
-  },
-  {
-   "cpu_s": 0.015,
-   "cycle_id": "20261127T093450Z_094cda",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.015,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-27T09:38:12Z"
-  },
-  {
-   "cpu_s": 0.045,
-   "cycle_id": "20261127T213122Z_844e9d",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-27T21:35:55Z"
-  },
-  {
    "cpu_s": 0.029,
    "cycle_id": "20261127T213635Z_438f26",
    "discovered": [],
@@ -772,33 +718,99 @@
     ]
    },
    "ts": "2026-12-01T02:57:42Z"
+  },
+  {
+   "cpu_s": 3.435,
+   "cycle_id": "20261201T031813Z_0b3b5f",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 468,
+    "cpu_s": 3.42,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more Goldbach @0",
+     "keyword:more Goldbach @10",
+     "keyword:more Goldbach @20"
+    ]
+   },
+   "ts": "2026-12-01T03:22:46Z"
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20261201T032324Z_0e85f4",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 468,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"sum of two primes\" @0",
+     "keyword:more Lemoine @0",
+     "keyword:more \"twin primes\" @0"
+    ]
+   },
+   "ts": "2026-12-01T03:27:24Z"
+  },
+  {
+   "cpu_s": 0.014,
+   "cycle_id": "20261201T032803Z_725aec",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 468,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"twin primes\" @10",
+     "keyword:more \"twin primes\" @20",
+     "keyword:more \"cousin primes\" @0"
+    ]
+   },
+   "ts": "2026-12-01T03:32:05Z"
   }
  ],
  "last": {
-  "cpu_s": 0.013,
-  "cycle_id": "20261201T025340Z_011d76",
+  "cpu_s": 0.014,
+  "cycle_id": "20261201T032803Z_725aec",
   "discovered": [],
   "mode": "live",
   "net_requests": 3,
   "oeis_index": "absent",
   "pushed": [],
   "sparse": {
-   "candidates_seen": 466,
-   "cpu_s": 0.012,
+   "candidates_seen": 468,
+   "cpu_s": 0.013,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": [
-    "keyword:more 3x+1 @10",
-    "keyword:more 3x+1 @20",
-    "keyword:hard Collatz @0"
+    "keyword:more \"twin primes\" @10",
+    "keyword:more \"twin primes\" @20",
+    "keyword:more \"cousin primes\" @0"
    ]
   },
-  "ts": "2026-12-01T02:57:42Z"
+  "ts": "2026-12-01T03:32:05Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 7,
+  "cursor": 22,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
@@ -3611,6 +3623,18 @@
     "name": "Number of positive integers k < 2^n that take the same number of Collatz steps to reach 1 as k-1 or ",
     "query": "keyword:more Collatz",
     "status": "no family item reproduces all published terms"
+   },
+   "A402203": {
+    "n_pub": 29,
+    "name": "Smallest prime whose tree of most central Goldbach partitions has height n.",
+    "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
+   },
+   "A402204": {
+    "n_pub": 28,
+    "name": "Largest prime whose tree of most central Goldbach partitions has height n.",
+    "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
    }
   }
  },
