@@ -25,60 +25,6 @@
  "history": [
   {
    "cpu_s": 0.029,
-   "cycle_id": "20261127T221150Z_9fc9f9",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.028,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-27T22:15:55Z"
-  },
-  {
-   "cpu_s": 0.029,
-   "cycle_id": "20261127T221633Z_73e94a",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.028,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-27T22:20:38Z"
-  },
-  {
-   "cpu_s": 0.047,
-   "cycle_id": "20261128T080924Z_dee1c5",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-28T08:14:17Z"
-  },
-  {
-   "cpu_s": 0.029,
    "cycle_id": "20261128T081502Z_55efd5",
    "discovered": [],
    "mode": "live",
@@ -796,33 +742,99 @@
     ]
    },
    "ts": "2026-12-02T03:23:12Z"
+  },
+  {
+   "cpu_s": 0.457,
+   "cycle_id": "20261202T034210Z_09fc1e",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 469,
+    "cpu_s": 0.442,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"number of divisors\" records @0",
+     "keyword:more \"number of divisors\" records @10",
+     "keyword:more \"number of divisors\" records @20"
+    ]
+   },
+   "ts": "2026-12-02T03:46:52Z"
+  },
+  {
+   "cpu_s": 0.015,
+   "cycle_id": "20261202T034730Z_cef8f2",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 469,
+    "cpu_s": 0.014,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more sigma records @0",
+     "keyword:more sigma records @10",
+     "keyword:more sigma records @20"
+    ]
+   },
+   "ts": "2026-12-02T03:51:29Z"
+  },
+  {
+   "cpu_s": 0.014,
+   "cycle_id": "20261202T035207Z_913d50",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 469,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"d(k)\" @0",
+     "keyword:more \"d(k)\" @10",
+     "keyword:more \"d(k)\" @20"
+    ]
+   },
+   "ts": "2026-12-02T03:56:08Z"
   }
  ],
  "last": {
-  "cpu_s": 0.012,
-  "cycle_id": "20261202T031951Z_a4a003",
+  "cpu_s": 0.014,
+  "cycle_id": "20261202T035207Z_913d50",
   "discovered": [],
   "mode": "live",
   "net_requests": 3,
   "oeis_index": "absent",
   "pushed": [],
   "sparse": {
-   "candidates_seen": 468,
-   "cpu_s": 0.011,
+   "candidates_seen": 469,
+   "cpu_s": 0.013,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": [
-    "keyword:more \"number of divisors\" @0",
-    "keyword:more \"number of divisors\" @10",
-    "keyword:more \"number of divisors\" @20"
+    "keyword:more \"d(k)\" @0",
+    "keyword:more \"d(k)\" @10",
+    "keyword:more \"d(k)\" @20"
    ]
   },
-  "ts": "2026-12-02T03:23:12Z"
+  "ts": "2026-12-02T03:56:08Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 39,
+  "cursor": 48,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
@@ -3635,6 +3647,12 @@
     "name": "Number of positive integers k < 2^n that take the same number of Collatz steps to reach 1 as k-1 or ",
     "query": "keyword:more Collatz",
     "status": "no family item reproduces all published terms"
+   },
+   "A401990": {
+    "n_pub": 18,
+    "name": "Position of records in A401489: integers m whose number of divisors d that are brilliant sets a new ",
+    "query": "keyword:more \"number of divisors\" records",
+    "status": "beyond engine reach to verify"
    },
    "A402203": {
     "n_pub": 29,
