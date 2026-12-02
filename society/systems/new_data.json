@@ -4225,6 +4225,30 @@
     "name": "Number of positive integers k < 2^n that take the same number of Collatz steps to reach 1 as k-1 or ",
     "query": "keyword:more Collatz",
     "status": "no family item reproduces all published terms"
+   },
+   "A401990": {
+    "n_pub": 18,
+    "name": "Position of records in A401489: integers m whose number of divisors d that are brilliant sets a new ",
+    "query": "keyword:more \"number of divisors\" records",
+    "status": "beyond engine reach to verify"
+   },
+   "A402203": {
+    "n_pub": 29,
+    "name": "Smallest prime whose tree of most central Goldbach partitions has height n.",
+    "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
+   },
+   "A402204": {
+    "n_pub": 28,
+    "name": "Largest prime whose tree of most central Goldbach partitions has height n.",
+    "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
+   },
+   "A402406": {
+    "n_pub": 6,
+    "name": "Smallest possible largest element of a set of 2^n distinct primes forming an n-dimensional Hilbert c",
+    "query": "keyword:more subsets sum prime",
+    "status": "beyond engine reach to verify"
    }
   }
  },
