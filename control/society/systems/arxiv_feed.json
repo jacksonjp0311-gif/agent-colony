@@ -1,8 +1,8 @@
 {
-  "last_attempt_at": "2026-12-01T03:19:05Z",
-  "last_status": 200,
+  "last_attempt_at": "2026-12-02T03:12:36Z",
+  "last_status": 403,
   "retry_after_until": null,
-  "last_error": "",
+  "last_error": "HTTP 403",
   "last_ok_at": "2026-12-01T03:19:05Z",
   "hits": [
     {
