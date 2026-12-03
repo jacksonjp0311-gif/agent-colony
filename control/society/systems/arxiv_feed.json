@@ -1,20 +1,23 @@
 {
-  "last_attempt_at": "2026-12-02T03:43:13Z",
-  "last_status": 403,
+  "last_attempt_at": "2026-12-03T07:56:30Z",
+  "last_status": 200,
   "retry_after_until": null,
-  "last_error": "HTTP 403",
-  "last_ok_at": "2026-12-01T03:19:05Z",
+  "last_error": "",
+  "last_ok_at": "2026-12-03T07:56:30Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
-      "abstract_snippet": "When a hierarchical neural network adapts to a new item, which levels change and what interference cost follows? We analyse this in deep linear networks and test selected predictions in nonlinear predictive-coding, convolutional, and residual networks. Onset gradients lie on the contiguous plasticity window reached by both bottom-up activity and top-down error. In balanced networks, pure novelty c",
-      "url": "https://arxiv.org/abs/2611.38623",
-      "arxiv_id": "2611.38623",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "abstract_snippet": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot comm",
+      "url": "https://arxiv.org/abs/2612.04361",
+      "arxiv_id": "2612.04361",
       "doi": "",
       "authors": [
-        "Jasmeet Singh Bindra",
-        "Siddharth Panwar"
+        "Qixin Xiao",
+        "Zhengjie Xu",
+        "Ye Li",
+        "Haochen Liu",
+        "Stella X. Yu"
       ],
       "year": 2026,
       "tags": [
@@ -24,22 +27,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-01T03:19:05Z"
+      "fetched_at": "2026-12-03T07:56:30Z"
     },
     {
       "source": "arxiv",
-      "title": "Auditing Current-Vector Selectivity in Cross-Model Residual Transfer",
-      "abstract_snippet": "Cross-model residual interventions can change a receiver's output without showing that the transferred vector is specific to the current instance. We develop matched other-instance substitution, an oracle-oriented receiver-side diagnostic that compares the current vector with an equal-norm donor while keeping answer orientation and the receiver interface fixed. The current-minus-donor contrast mea",
-      "url": "https://arxiv.org/abs/2611.38621",
-      "arxiv_id": "2611.38621",
+      "title": "Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation",
+      "abstract_snippet": "Societal and economic decisions are often derived from users' preferences for a set of items. In today's interconnected world, the social connections between users naturally influence the formation of these preferences. In this paper, we explore the problem of effectively promoting a specific product among a set of competing alternatives, using a group of predefined influencers who communicate ite",
+      "url": "https://arxiv.org/abs/2612.04355",
+      "arxiv_id": "2612.04355",
       "doi": "",
       "authors": [
-        "Jiawei Xie",
-        "Gongce Cao",
-        "Enmeng Lu",
-        "Yu Chen",
-        "Yuxuan Peng",
-        "Mingyang Lyu"
+        "Shahrzad Haddadan",
+        "Cheng Xin",
+        "Jie Gao"
       ],
       "year": 2026,
       "tags": [
@@ -49,22 +49,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-01T03:19:05Z"
+      "fetched_at": "2026-12-03T07:56:30Z"
     },
     {
       "source": "arxiv",
-      "title": "Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning",
-      "abstract_snippet": "Benign fine-tuning can weaken an aligned chat model's refusals of harmful requests. A weaker refusal can mean two things: the model's internal states no longer separate harmful from harmless requests, or they still do and the model refuses less. Refusal rates cannot tell the two apart. We fit linear harmfulness probes on each aligned model, freeze them, and apply them unchanged to 138 fine-tuned v",
-      "url": "https://arxiv.org/abs/2611.38620",
-      "arxiv_id": "2611.38620",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "abstract_snippet": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the wel",
+      "url": "https://arxiv.org/abs/2612.04353",
+      "arxiv_id": "2612.04353",
       "doi": "",
       "authors": [
-        "Gongce Cao",
-        "Mingyang Lyu",
-        "Enmeng Lu",
-        "Feifei Zhao",
-        "Yu Chen",
-        "Zhengqi Wang"
+        "Hongbo Chen",
+        "Zihao Ren"
       ],
       "year": 2026,
       "tags": [
@@ -74,18 +70,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-01T03:19:05Z"
+      "fetched_at": "2026-12-03T07:56:30Z"
     },
     {
       "source": "arxiv",
-      "title": "Degree deficiency, rigidity and a spectral obstruction for induced embeddings into abelian Cayley graphs",
-      "abstract_snippet": "Let $η(G)$ be the least order of a finite abelian group whose Cayley graph contains the connected graph $G$ as an induced subgraph. Generator classes give a weighted edge decomposition, whose minimum cost we characterize for arbitrary graphs. Commutativity gives stronger restrictions. If $G$ contains an induced copy of $K_4$ with one edge subdivided, then no host has degree four once $G$ has eight",
-      "url": "https://arxiv.org/abs/2611.38617",
-      "arxiv_id": "2611.38617",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "abstract_snippet": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an extern",
+      "url": "https://arxiv.org/abs/2612.04348",
+      "arxiv_id": "2612.04348",
       "doi": "",
       "authors": [
-        "Rigobert Fokam Souop",
-        "Laurent Bitjoka"
+        "Adolfo Gonzalez",
+        "Victor Parada"
       ],
       "year": 2026,
       "tags": [
@@ -95,17 +91,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-01T03:19:05Z"
+      "fetched_at": "2026-12-03T07:56:30Z"
     },
     {
       "source": "arxiv",
-      "title": "Exact Completion of Locally Few-Distance Sets in Odd Regular Polygons",
-      "abstract_snippet": "Let $A$ be an $n$-point subset of an odd regular polygon, let $k$ be its maximum pinned distance count, and put $t = 2k - n + 1$. If $n &gt; \\max\\{6t, (t + 1)(t + 2)/2\\}$, then the smallest regular subpolygon containing $A$ has exactly $n + t = 2k + 1$ vertices, and $A$ determines exactly $k$ distances globally. We prove the underlying completion theorem in every finite abelian group of odd order.",
-      "url": "https://arxiv.org/abs/2611.38615",
-      "arxiv_id": "2611.38615",
+      "title": "The class number of $\\mathbb{Q}(ζ_{512})^+$",
+      "abstract_snippet": "We prove unconditionally that the field $\\mathbb{Q}(ζ_{512})^+$ has class number $1$. We do this by introducing a new technique to compute the class number of totally real fields. We use an identity due to Friedman to obtain a lower bound on the regulator, and thus an upper bound on the class number. We use a result of Fukuda and Komatsu to exclude all primes less than this bound from dividing the",
+      "url": "https://arxiv.org/abs/2612.04342",
+      "arxiv_id": "2612.04342",
       "doi": "",
       "authors": [
-        "Jeonghwan Lee"
+        "Jon Grantham",
+        "Michael J. Smith"
       ],
       "year": 2026,
       "tags": [
@@ -115,7 +112,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-01T03:19:05Z"
+      "fetched_at": "2026-12-03T07:56:30Z"
     }
   ]
 }

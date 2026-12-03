@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.029,
-   "cycle_id": "20261128T081502Z_55efd5",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.028,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-28T08:19:29Z"
-  },
-  {
-   "cpu_s": 0.029,
-   "cycle_id": "20261128T082014Z_6629c4",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.028,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-28T08:24:52Z"
-  },
-  {
-   "cpu_s": 0.045,
-   "cycle_id": "20261128T084429Z_8f4997",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 466,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-11-28T08:50:04Z"
-  },
-  {
    "cpu_s": 0.03,
    "cycle_id": "20261128T085045Z_d36c30",
    "discovered": [],
@@ -808,33 +754,99 @@
     ]
    },
    "ts": "2026-12-02T03:56:08Z"
+  },
+  {
+   "cpu_s": 0.028,
+   "cycle_id": "20261203T075541Z_ce18d5",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.014,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more subsets sum prime @0",
+     "keyword:more subsets sum prime @10",
+     "keyword:more subsets sum prime @20"
+    ]
+   },
+   "ts": "2026-12-03T08:00:02Z"
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20261203T080039Z_05cb59",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.012,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more subsets sum square @0",
+     "keyword:hard \"number of divisors\" @0",
+     "keyword:hard \"number of divisors\" @10"
+    ]
+   },
+   "ts": "2026-12-03T08:04:30Z"
+  },
+  {
+   "cpu_s": 0.015,
+   "cycle_id": "20261203T080506Z_151004",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "absent",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.014,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:hard \"number of divisors\" @20",
+     "keyword:hard Goldbach @0",
+     "keyword:more \"no twin primes\" @0"
+    ]
+   },
+   "ts": "2026-12-03T08:09:05Z"
   }
  ],
  "last": {
-  "cpu_s": 0.014,
-  "cycle_id": "20261202T035207Z_913d50",
+  "cpu_s": 0.015,
+  "cycle_id": "20261203T080506Z_151004",
   "discovered": [],
   "mode": "live",
   "net_requests": 3,
   "oeis_index": "absent",
   "pushed": [],
   "sparse": {
-   "candidates_seen": 469,
-   "cpu_s": 0.013,
+   "candidates_seen": 470,
+   "cpu_s": 0.014,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": [
-    "keyword:more \"d(k)\" @0",
-    "keyword:more \"d(k)\" @10",
-    "keyword:more \"d(k)\" @20"
+    "keyword:hard \"number of divisors\" @20",
+    "keyword:hard Goldbach @0",
+    "keyword:more \"no twin primes\" @0"
    ]
   },
-  "ts": "2026-12-02T03:56:08Z"
+  "ts": "2026-12-03T08:09:05Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 48,
+  "cursor": 61,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
@@ -3664,6 +3676,12 @@
     "n_pub": 28,
     "name": "Largest prime whose tree of most central Goldbach partitions has height n.",
     "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
+   },
+   "A402406": {
+    "n_pub": 6,
+    "name": "Smallest possible largest element of a set of 2^n distinct primes forming an n-dimensional Hilbert c",
+    "query": "keyword:more subsets sum prime",
     "status": "beyond engine reach to verify"
    }
   }
