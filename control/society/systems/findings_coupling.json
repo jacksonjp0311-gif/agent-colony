@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T21:51:25Z",
-  "updated_cycle": "20261204T214733Z_ab0c6b",
+  "updated_at": "2026-12-05T08:21:28Z",
+  "updated_cycle": "20261205T081750Z_8bca84",
   "signal": {
-    "ts": "2026-12-04T21:51:25Z",
+    "ts": "2026-12-05T08:21:28Z",
     "strength": 0.4,
     "accepted_math": 0,
     "accepted_compute": 123,
