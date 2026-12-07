@@ -70,6 +70,8 @@ def test_every_knob_has_hard_bounds():
     for name, spec in SH.KNOB_SPECS.items():
         assert spec.lo < spec.hi, name
         assert spec.lo <= spec.default <= spec.hi, name
+        if SH.is_pinned_knob(name):
+            assert SH.in_bounds(name, SH.PINNED_KNOBS[name])
         assert spec.kind in ("int", "float")
         assert SH.in_bounds(name, spec.default)
         assert SH.in_bounds(name, spec.lo)
@@ -284,11 +286,11 @@ def test_no_trial_until_baseline_window_is_full(tmp_path, monkeypatch):
     out = SH.run_cycle("c1", metrics=_metric("c1", delta=1), findings=findings)
     assert out["trial_started"] is False
     assert out["trial"] is None
-    # Five more (total 6) — the 6th can start a trial (baseline is those 6).
-    for i in range(2, 6):
+    # Six more (total 7) — the 7th can start a trial (baseline is those 7).
+    for i in range(2, 7):
         out = SH.run_cycle(f"c{i}", metrics=_metric(f"c{i}", delta=1 if i % 2 else -1), findings=findings)
         assert out["trial_started"] is False
-    out = SH.run_cycle("c6", metrics=_metric("c6", delta=-1), findings=findings)
+    out = SH.run_cycle("c7b", metrics=_metric("c7b", delta=-1), findings=findings)
     assert out["trial_started"] is True
     assert out["trial"]["knob"] in (
         "perturb_epsilon", "unused_menu_cycles", "perturb_max_cycles",
@@ -361,6 +363,11 @@ def test_step_size_and_evaluation_window_are_bounded_knobs(tmp_path, monkeypatch
     assert "evaluation_window" in SH.KNOB_SPECS
     assert SH.KNOB_SPECS["step_size"].group == "meta"
     assert SH.KNOB_SPECS["evaluation_window"].group == "meta"
+    assert SH.is_pinned_knob("evaluation_window")
+    assert SH.PINNED_KNOBS["evaluation_window"] == 7
+    assert SH.KNOB_SPECS["evaluation_window"].default == 6
+    assert SH.KNOB_SPECS["evaluation_window"].lo == 3
+    assert SH.KNOB_SPECS["evaluation_window"].hi == 12
     # Repeated "up" steps cannot escape the max.
     v = SH.KNOB_SPECS["step_size"].default
     for _ in range(40):
@@ -369,14 +376,11 @@ def test_step_size_and_evaluation_window_are_bounded_knobs(tmp_path, monkeypatch
             break
         v = nxt
     assert v == SH.KNOB_SPECS["step_size"].hi
-    w = SH.KNOB_SPECS["evaluation_window"].default
-    for _ in range(40):
-        nxt = SH.stepped_value("evaluation_window", "up", current=w, step_size=0.4)
-        if nxt is None:
-            break
-        w = nxt
-    assert w == SH.KNOB_SPECS["evaluation_window"].hi
-    # Same for down.
+    # The window is pinned: it cannot be stepped.
+    assert SH.stepped_value("evaluation_window", "up") is None
+    assert SH.stepped_value("evaluation_window", "down") is None
+    assert SH.current_knob("evaluation_window") == 7
+    # Same for down on step_size.
     v = SH.KNOB_SPECS["step_size"].default
     for _ in range(40):
         nxt = SH.stepped_value("step_size", "down", current=v, step_size=0.4)
@@ -386,17 +390,70 @@ def test_step_size_and_evaluation_window_are_bounded_knobs(tmp_path, monkeypatch
     assert v == SH.KNOB_SPECS["step_size"].lo
 
 
+def test_evaluation_window_repin_is_logged_not_rewritten(tmp_path, monkeypatch):
+    _isolate(tmp_path, monkeypatch)
+    st = SH.load_state()
+    SH.save_state(st)
+    raw = json.loads(SH.STATE_PATH.read_text(encoding="utf-8"))
+    # Simulate a pre-pin state still holding 9, plus an older evidence row.
+    raw["knobs"]["evaluation_window"] = 9
+    raw["evidence"] = [{"id": "old1", "event": "adopt", "knob": "step_size"}]
+    SH.STATE_PATH.write_text(json.dumps(raw), encoding="utf-8")
+    SH.EVENT_LOG.write_text(json.dumps(raw["evidence"][0]) + "\n", encoding="utf-8")
+    st = SH.load_state()
+    assert st["knobs"]["evaluation_window"] == 7
+    assert st["_pending_repin"]["evaluation_window"] == 9
+    st = SH.apply_pending_repin(st, cycle_id="pin1")
+    events = [e for e in st["evidence"] if e.get("event") == "knob_repinned"]
+    assert len(events) == 1
+    assert events[0]["from"] == 9 and events[0]["to"] == 7
+    assert events[0]["reason"] == "james_pin"
+    assert any(e.get("id") == "old1" for e in st["evidence"])
+    log = SH.EVENT_LOG.read_text(encoding="utf-8")
+    assert "knob_repinned" in log
+    assert "old1" in log
+    assert SH.set_knob("evaluation_window", 8)["ok"] is False
+    assert SH.set_knob("evaluation_window", 7)["ok"] is True
+    st2 = SH.load_state()
+    assert "_pending_repin" not in st2
+    assert st2["knobs"]["evaluation_window"] == 7
+
+
+def test_control_arm_does_not_repin_or_rewrite_window(tmp_path, monkeypatch):
+    """Control stays frozen at the code default of 6. No re-pin event, no rewrite."""
+    monkeypatch.setenv("COLONY_ARM", "control")
+    _isolate(tmp_path, monkeypatch)
+    st = SH.load_state()
+    SH.save_state(st)
+    raw = json.loads(SH.STATE_PATH.read_text(encoding="utf-8"))
+    raw["knobs"]["evaluation_window"] = 6
+    raw["evidence"] = [{"id": "oldc", "event": "adopt", "knob": "step_size"}]
+    SH.STATE_PATH.write_text(json.dumps(raw), encoding="utf-8")
+    SH.EVENT_LOG.write_text(json.dumps(raw["evidence"][0]) + "\n", encoding="utf-8")
+    st = SH.load_state()
+    assert st["knobs"]["evaluation_window"] == 6
+    assert "_pending_repin" not in st
+    assert SH.current_knob("evaluation_window") == 6
+    SH.save_state(st)
+    raw2 = json.loads(SH.STATE_PATH.read_text(encoding="utf-8"))
+    assert raw2["knobs"]["evaluation_window"] == 6
+    log = SH.EVENT_LOG.read_text(encoding="utf-8")
+    assert "knob_repinned" not in log
+    assert "oldc" in log
+
+
 def test_meta_knob_follows_the_same_evidence_rule(tmp_path, monkeypatch):
     _isolate(tmp_path, monkeypatch)
-    _prime_baseline(6, score_targets=0)
+    _prime_baseline(7, score_targets=0)
     findings = [{"kind": "high_revert_rate", "evidence": {"recent_trials": 4, "reverts": 3}}]
     out = SH.run_cycle("c7", metrics=_metric("c7"), findings=findings)
     assert out["trial_started"] is True
-    assert out["trial"]["knob"] in ("step_size", "evaluation_window")
+    assert out["trial"]["knob"] == "step_size"
+    assert out["trial"]["knob"] != "evaluation_window"
     # A helpful trial adopts it.
     knob = out["trial"]["knob"]
     target = out["trial"]["to"]
-    for i in range(6):
+    for i in range(7):
         SH.run_cycle(f"u{i}", metrics=_metric(f"u{i}", targets=1), findings=[])
     vis = SH.visibility()
     assert vis["self_changes_adopted"] == 1
@@ -933,21 +990,22 @@ def test_fresh_baseline_required_after_void(tmp_path, monkeypatch):
     """
     _isolate(tmp_path, monkeypatch)
     findings = [{"kind": "no_progress_perturb", "evidence": {"timeout_count": 1}}]
-    # Six unfingerprinted (legacy) metrics — not a clean baseline.
+    # Seven unfingerprinted (legacy) metrics — not a clean baseline.
     st = SH.load_state()
-    st["metrics"] = [_metric(f"old{i}", depth=2 if i == 0 else 0) for i in range(6)]
+    st["metrics"] = [_metric(f"old{i}", depth=2 if i == 0 else 0) for i in range(7)]
     # First is the confounded cap-driven gain.
     SH.save_state(st)
     # Item 58: the baseline needs signal; +1/-1 pairs keep the score at 0.
     out = SH.run_cycle("n1", metrics=_metric("n1", delta=1), findings=findings)
     assert out["trial_started"] is False
     assert out["trial"] is None
-    # n2–n5: last-6 window still contains at least one unfingerprinted row.
-    for i in range(2, 6):
+    # n2–n6: last-7 window still contains at least one unfingerprinted row.
+    for i in range(2, 7):
         out = SH.run_cycle(f"n{i}", metrics=_metric(f"n{i}", delta=1 if i % 2 else -1), findings=findings)
         assert out["trial_started"] is False, i
-    # n6: last 6 are all new, same-fingerprint cycles.
-    out = SH.run_cycle("n6", metrics=_metric("n6", delta=-1), findings=findings)
+    # n7: last 7 are all new, same-fingerprint cycles.
+    # Odd-length window: leave the last row's delta at 0 so pairs still score 0.
+    out = SH.run_cycle("n7", metrics=_metric("n7", delta=0), findings=findings)
     started = out["trial_started"]
     assert started is True
     # The new baseline does not include the confounded new_depth=2.

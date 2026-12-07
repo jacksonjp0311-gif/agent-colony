@@ -74,7 +74,7 @@ _ROLE_FOCUS: dict[str, dict[str, Any]] = {
         "ops": ("set_knob", "add_family_rotation", "reorder_desk"),
         "preferred_knobs": (
             "perturb_epsilon", "unused_menu_cycles", "perturb_cooldown_cycles",
-            "step_size", "evaluation_window", "park_cycles",
+            "step_size", "park_cycles",
             "desk_budget", "curriculum_pace", "retry_policy_cycles",
             "routing_explore_weight",
         ),

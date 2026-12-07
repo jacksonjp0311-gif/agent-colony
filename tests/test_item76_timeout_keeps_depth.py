@@ -158,7 +158,7 @@ def test_single_term_raise_becomes_coupled(tmp_path, monkeypatch):
     assert prop["coupled"]["to"] > 12.4 and prop["coupled"]["to"] <= SH.KNOB_SPECS["deep_seconds"].hi
     assert prop["predicted_targets"] == [T] and prop["exploratory"] is True
     assert prop["coupled_time_risk"]["target"] == T
-    assert prop["window"] == 6 and prop["authorized"] is False
+    assert prop["window"] == 7 and prop["authorized"] is False
     st = SH.start_trial(prop, state=st, cycle_id="c")
     assert st["knobs"]["deep_seconds"] == prop["coupled"]["to"]
     assert st["knobs"]["gf_term_cap"] == prop["to"]

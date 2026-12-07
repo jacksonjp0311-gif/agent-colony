@@ -115,6 +115,10 @@ def test_seed_patterns_are_deterministic_and_validate(tmp_path, monkeypatch):
     assert len(negatives) == 4
     for p in positives:
         v = FA.validate(p["action"])
+        # evaluation_window is pinned at 7; historical window-raise seeds no longer validate.
+        if (p.get("action") or {}).get("name") == "evaluation_window":
+            assert v.ok is False, p["id"]
+            continue
         assert v.ok is True, (p["id"], v.reason)
     for p in invariant_neg:
         v = FA.validate(p["action"])

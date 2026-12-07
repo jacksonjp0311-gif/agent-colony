@@ -24,7 +24,7 @@ def _metric(cid, targets=0, depth=0, delta=0):
             "score": SH.score_metrics(targets, depth, delta)}
 
 
-def _prime_zero(n=6):
+def _prime_zero(n=7):
     st = SH.load_state()
     st["metrics"] = [_metric(f"b{i}") for i in range(n)]
     st["cycle_index"] = n - 1
@@ -142,7 +142,7 @@ def test_no_signal_baseline_opens_only_predicted_cap_trial(tmp_path, monkeypatch
     assert prop["exploratory"] is True and prop["baseline_signal"] is False
     assert prop["predicted_targets"] == ["oc_FAST"]
     assert prop["baseline_score"] == 0.0
-    assert prop["window"] == 6
+    assert prop["window"] == 7
 
 
 def test_no_signal_without_prediction_still_skips(tmp_path, monkeypatch):
@@ -207,7 +207,7 @@ def _finish(monkeypatch, rows, attributed):
 
 def test_exploratory_adopts_on_attributed_strict_gain(tmp_path, monkeypatch):
     _open_exploratory(tmp_path, monkeypatch)
-    rows = [_metric("t0", depth=1)] + [_metric(f"t{i}") for i in range(1, 6)]
+    rows = [_metric("t0", depth=1)] + [_metric(f"t{i}") for i in range(1, 7)]
     st = _finish(monkeypatch, rows, ["oc_FAST"])
     ev = st["evidence"][-1]
     assert ev["event"] == "adopt" and ev["exploratory"] is True
@@ -217,7 +217,7 @@ def test_exploratory_adopts_on_attributed_strict_gain(tmp_path, monkeypatch):
 
 def test_exploratory_gain_elsewhere_is_inconclusive(tmp_path, monkeypatch):
     _open_exploratory(tmp_path, monkeypatch)
-    rows = [_metric("t0", targets=1)] + [_metric(f"t{i}") for i in range(1, 6)]
+    rows = [_metric("t0", targets=1)] + [_metric(f"t{i}") for i in range(1, 7)]
     st = _finish(monkeypatch, rows, [])
     ev = st["evidence"][-1]
     assert ev["event"] == "trial_inconclusive" and ev["reason"] == "signal_not_attributable"
@@ -227,14 +227,14 @@ def test_exploratory_gain_elsewhere_is_inconclusive(tmp_path, monkeypatch):
 
 def test_exploratory_zero_is_inconclusive(tmp_path, monkeypatch):
     _open_exploratory(tmp_path, monkeypatch)
-    st = _finish(monkeypatch, [_metric(f"t{i}") for i in range(6)], [])
+    st = _finish(monkeypatch, [_metric(f"t{i}") for i in range(7)], [])
     assert st["evidence"][-1]["event"] == "trial_inconclusive"
     assert st["evidence"][-1]["reason"] == "no_signal"
 
 
 def test_exploratory_pass_drop_reverts(tmp_path, monkeypatch):
     _open_exploratory(tmp_path, monkeypatch)
-    rows = [_metric("t0", delta=-1)] + [_metric(f"t{i}") for i in range(1, 6)]
+    rows = [_metric("t0", delta=-1)] + [_metric(f"t{i}") for i in range(1, 7)]
     st = _finish(monkeypatch, rows, [])
     assert st["evidence"][-1]["event"] == "revert"
     assert st["knobs"]["fast_term_cap"] == 8000
@@ -288,7 +288,7 @@ def test_signal_trial_close_is_plain_strictly_better(tmp_path, monkeypatch):
     _fake_eligibility(monkeypatch)
     st = _signal_state()
     st = SH.start_trial(SH.propose_trial(CAP_FINDINGS, state=st, cycle_id="b5"), state=st, cycle_id="b5")
-    st["trial"]["trial_metrics"] = [_metric("t0", targets=1)] + [_metric(f"t{i}") for i in range(1, 6)]
+    st["trial"]["trial_metrics"] = [_metric("t0", targets=1)] + [_metric(f"t{i}") for i in range(1, 7)]
     st = SH.maybe_close_trial(st, "t6")
     ev = st["evidence"][-1]
     # Item 65: a 1.0-vs-1.0 tie driven only by new_oracle_targets
@@ -618,7 +618,7 @@ def test_no_bearing_signal_does_not_open_knob_without_predicted_target(tmp_path,
     # Eligibility empty: no cap has a predicted target.
     monkeypatch.setattr(SH, "eligible_target_ids", lambda stall_state=None: set())
     st = _prime_zero()
-    st["metrics"] = _six()  # 3.0 from supply only, no depth or pass delta
+    st["metrics"] = _six(pattern_targets=(1, 0, 1, 0, 1, 0, 0))  # supply only, no depth or pass delta
     SH.save_state(st)
     st = SH.load_state()
     prop = SH.propose_trial(
@@ -633,7 +633,7 @@ def test_predicted_cap_trial_still_opens_on_supply_only_baseline(tmp_path, monke
     _isolate(tmp_path, monkeypatch)
     _fake_eligibility(monkeypatch)
     st = _prime_zero()
-    st["metrics"] = _six()
+    st["metrics"] = _six(pattern_targets=(1, 0, 1, 0, 1, 0, 0))
     SH.save_state(st)
     st = SH.load_state()
     prop = SH.propose_trial(CAP_FINDINGS, state=st, cycle_id="c")

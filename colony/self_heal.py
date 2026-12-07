@@ -191,7 +191,6 @@ DIAGNOSIS_SUGGESTIONS: dict[str, list[tuple[str, str]]] = {
     ],
     "high_revert_rate": [
         ("step_size", "down"),
-        ("evaluation_window", "up"),
     ],
     "depth_at_physical_cap": [
         ("fast_term_cap", "up"),
@@ -249,7 +248,9 @@ KNOB_SPECS: dict[str, KnobSpec] = {
     "step_size": KnobSpec("step_size", 0.15, 0.05, 0.4, "float", "meta",
                           "Fraction of a knob's range used as one adjustment step."),
     "evaluation_window": KnobSpec("evaluation_window", 6, 3, 12, "int", "meta",
-                                  "Cycles of trial vs baseline compared before adopt or revert."),
+                                  "Cycles of trial vs baseline compared before adopt or revert. "
+                                  "Pinned at 7 on the treatment arm; the control arm keeps the "
+                                  "code default of 6."),
     # Evaluator caps. Raisable only where computation stays cheap and exact.
     # The Oracle, P-gate, 150 cap, and Athanor are not knobs.
     "gf_term_cap": KnobSpec("gf_term_cap", 1200, 600, 8000, "int", "caps",
@@ -273,6 +274,26 @@ KNOB_SPECS: dict[str, KnobSpec] = {
     "routing_explore_weight": KnobSpec("routing_explore_weight", 0.3, 0.05, 0.8, "float", "policy",
                                        "Bounded routing weight toward less-used desks."),
 }
+
+
+# James, 7 Dec 2026: evaluation_window stays at 7. It remains in KNOB_SPECS so
+# current_knob still works, but it is not trialable and cannot be stepped.
+PINNED_KNOBS: dict[str, int | float] = {
+    "evaluation_window": 7,
+}
+
+
+def is_pinned_knob(name: str) -> bool:
+    return str(name or "") in PINNED_KNOBS
+
+
+def _pinning_active() -> bool:
+    """Pinned values apply on the treatment arm only. Control stays frozen."""
+    try:
+        from colony.arm import self_mod_enabled
+        return bool(self_mod_enabled())
+    except Exception:
+        return False
 
 
 def _utc() -> str:
@@ -759,6 +780,10 @@ def _empty_state() -> dict[str, Any]:
 
 def load_state() -> dict[str, Any]:
     state = _empty_state()
+    if _pinning_active():
+        knobs = dict(state.get("knobs") or {})
+        knobs.update(PINNED_KNOBS)
+        state["knobs"] = knobs
     if not STATE_PATH.exists():
         return state
     try:
@@ -769,11 +794,22 @@ def load_state() -> dict[str, Any]:
         return state
     # Start from defaults, then take only in-bound knob values.
     knobs = dict(state["knobs"])
+    pending_repin: dict[str, int | float] = {}
+    pin = _pinning_active()
     for name, value in (raw.get("knobs") or {}).items():
+        if pin and name in PINNED_KNOBS:
+            if value != PINNED_KNOBS[name]:
+                pending_repin[name] = value
+            continue
         if name in KNOB_SPECS and not is_invariant_name(name) and in_bounds(name, value):
             knobs[name] = _cast(KNOB_SPECS[name], value)
+    if pin:
+        for name, val in PINNED_KNOBS.items():
+            knobs[name] = val
     knobs = _enforce_epsilon_pair(knobs)
     state["knobs"] = knobs
+    if pin and pending_repin:
+        state["_pending_repin"] = pending_repin
     for key in (
         "trial", "metrics", "quarantine", "failures", "evidence",
         "adopted_count", "reverted_count", "cycle_index", "cycles",
@@ -849,6 +885,10 @@ def save_state(state: dict[str, Any]) -> None:
             cleaned[name] = _cast(KNOB_SPECS[name], value)
     for name, spec in KNOB_SPECS.items():
         cleaned.setdefault(name, spec.default)
+    if _pinning_active():
+        for name, val in PINNED_KNOBS.items():
+            cleaned[name] = val
+        state.pop("_pending_repin", None)
     state["knobs"] = _enforce_epsilon_pair(cleaned)
     _atomic_write(STATE_PATH, json.dumps(state, indent=2, sort_keys=False) + "\n")
 
@@ -936,6 +976,8 @@ def current_knob(name: str) -> int | float:
     """The live value, falling back to the default. Raises on invariant names."""
     if is_invariant_name(name) or name not in KNOB_SPECS:
         raise ValueError(f"not a tunable knob: {name}")
+    if _pinning_active() and is_pinned_knob(name):
+        return PINNED_KNOBS[name]
     v = active_knob(name)
     if v is None:
         return KNOB_SPECS[name].default
@@ -946,6 +988,9 @@ def set_knob(name: str, value: Any, *, state: dict[str, Any] | None = None) -> d
     """Set a knob to a clamped value. Rejects invariant names. Does not save."""
     if is_invariant_name(name) or name not in KNOB_SPECS:
         return {"ok": False, "reason": f"not a tunable knob: {name}", "name": name}
+    if is_pinned_knob(name) and value != PINNED_KNOBS[name]:
+        return {"ok": False, "reason": "pinned", "name": name, "value": value,
+                "pinned": PINNED_KNOBS[name]}
     if not in_bounds(name, value):
         # Still clamp only after confirming it's a real knob; report reject
         # when the raw value is outside, so callers can test enforcement.
@@ -991,7 +1036,7 @@ def stepped_value(
     step_size: float | None = None,
 ) -> int | float | None:
     """One step up or down, clamped. None if the value would not change."""
-    if is_invariant_name(name) or name not in KNOB_SPECS:
+    if is_invariant_name(name) or name not in KNOB_SPECS or is_pinned_knob(name):
         return None
     spec = KNOB_SPECS[name]
     cur = current if current is not None else current_knob(name)
@@ -2880,6 +2925,10 @@ def start_trial(trial: dict[str, Any], *, state: dict[str, Any] | None = None, c
     st = state if state is not None else load_state()
     if st.get("trial"):
         return st
+    if is_pinned_knob(str(trial.get("knob") or "")):
+        st["trial_skip"] = {"cycle_id": cycle_id, "reason": "pinned", "knob": trial.get("knob"),
+                            "source": trial.get("source") or "self_heal"}
+        return st
     # Item 104: one exclusive experiment reservation (self-build / self-heal / Hive rule).
     # Hive hands knob winners straight here, so the check lives here too; unreadable fails closed.
     try:
@@ -3742,6 +3791,46 @@ def finalize_cycle_metrics(
     return st
 
 
+
+def apply_pending_repin(state: dict[str, Any], cycle_id: str = "") -> dict[str, Any]:
+    """Force pinned knobs to their fixed values and record one append-only event.
+
+    Existing evidence is never rewritten. A trial open on a pinned knob is voided
+    (no adopt, no credit). Treatment-only callers should invoke this; the control
+    arm leaves its file alone.
+    """
+    pending = dict(state.pop("_pending_repin", None) or {})
+    trial = state.get("trial") if isinstance(state.get("trial"), dict) else None
+    if trial and is_pinned_knob(str(trial.get("knob") or "")):
+        knob = str(trial.get("knob"))
+        pending.setdefault(knob, trial.get("to", trial.get("from")))
+        state = void_trial_for_confound(
+            state, cycle_id,
+            old_fingerprint=str(trial.get("environment_fingerprint") or ""),
+            new_fingerprint="knob_pinned",
+            reason="knob_pinned",
+        )
+    if not pending:
+        return state
+    for name, old in pending.items():
+        append_evidence(state, {
+            "event": "knob_repinned",
+            "cycle_id": cycle_id,
+            "knob": name,
+            "from": old,
+            "to": PINNED_KNOBS[name],
+            "reason": "james_pin",
+        })
+        knobs = dict(state.get("knobs") or {})
+        knobs[name] = PINNED_KNOBS[name]
+        state["knobs"] = knobs
+    try:
+        save_state(state)
+    except Exception:
+        pass
+    return state
+
+
 def on_cycle(
     cycle_id: str = "",
     *,
@@ -3771,6 +3860,12 @@ def run_cycle(
 ) -> dict[str, Any]:
     """Diagnose, record metrics, close or start a trial, expire quarantines."""
     st = load_state()
+    try:
+        from colony.arm import self_mod_enabled
+        if self_mod_enabled():
+            st = apply_pending_repin(st, cycle_id)
+    except Exception:
+        pass
     st = _remember_cycle(st, cycle_id)
     st = expire_quarantines(st)
     try:

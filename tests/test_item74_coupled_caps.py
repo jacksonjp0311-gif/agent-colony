@@ -128,7 +128,7 @@ def test_flip_opens_one_coupled_trial(tmp_path, monkeypatch):
     assert prop["coupled"] == {"knob": "deep_seconds", "from": 8.0, "to": 12.4,
                                "direction": "up", "cap_reason": "time_cap"}
     assert prop["predicted_targets"] == [T] and prop["exploratory"] is True
-    assert prop["window"] == 6 and prop["authorized"] is False
+    assert prop["window"] == 7 and prop["authorized"] is False
     st = SH.start_trial(prop, state=st, cycle_id="c")
     assert st["knobs"]["gf_term_cap"] == 2865 and st["knobs"]["deep_seconds"] == 12.4
     start = [e for e in st["evidence"] if e["event"] == "trial_start"][-1]
