@@ -373,8 +373,20 @@ def sense_held_out(mutation: str, kind: str = "", *, after_snapshot: dict[str, A
         if survives and kind in ("hard_enable", "hard_check") and name:
             # Spark S1: a real held-out — re-run the entry on a disjoint shifted window.
             from colony.trust.shifted_holdout import shifted_window_check
-            shift = shifted_window_check(ROOT / "society" / "benchmarks" / "artifacts" / "lemma_impl.py", name)
+            lemma_src = ROOT / "society" / "benchmarks" / "artifacts" / "lemma_impl.py"
+            shift = shifted_window_check(lemma_src, name)
             survives = shift.get("status") == "pass" and shift.get("applied") is True and shift.get("ok") is True
+            # Treatment-only second band for the harder higher-n families. Control skips.
+            if survives:
+                from colony.harder_holdout import harder_window_check
+                harder = harder_window_check(lemma_src, name)
+                if harder.get("applied"):
+                    survives = (harder.get("status") == "pass"
+                                and harder.get("ok") is True)
+                    shift = dict(shift)
+                    shift["harder_window"] = harder
+                    if not survives:
+                        shift["reason"] = harder.get("reason") or "harder_window_fail"
         return {
             "survives": survives,
             "ok_for_oracle": survives,

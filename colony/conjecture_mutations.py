@@ -134,6 +134,21 @@ MUTATION_SNIPPETS: list[tuple[str, str, str]] = [
     ("stem_thin_lens_matrix", "stem_enable", "enable:stem_thin_lens_matrix"),
     ("stem_velocity_addition", "stem_enable", "enable:stem_velocity_addition"),
     ("stem_wheatstone_balance", "stem_enable", "enable:stem_wheatstone_balance"),
+    # Harder higher-n band + wider STEM pack (2026-12-07). Disabled catalogs; Oracle decides.
+    ("touchard_congruence", "hard_enable", "enable:touchard_congruence"),
+    ("wolstenholme_binomial", "hard_enable", "enable:wolstenholme_binomial"),
+    ("menon_identity", "hard_enable", "enable:menon_identity"),
+    ("jordan_totient_j2", "hard_enable", "enable:jordan_totient_j2"),
+    ("postage_coprime_conductor", "hard_enable", "enable:postage_coprime_conductor"),
+    ("sophie_germain_identity", "hard_enable", "enable:sophie_germain_identity"),
+    ("chebyshev_t_recurrence", "hard_enable", "enable:chebyshev_t_recurrence"),
+    ("pick_theorem_lattice", "hard_enable", "enable:pick_theorem_lattice"),
+    ("stem_ideal_gas_isochoric", "stem_enable", "enable:stem_ideal_gas_isochoric"),
+    ("stem_malus_law", "stem_enable", "enable:stem_malus_law"),
+    ("stem_radioactive_decay", "stem_enable", "enable:stem_radioactive_decay"),
+    ("stem_bernoulli_pressure", "stem_enable", "enable:stem_bernoulli_pressure"),
+    ("stem_capacitance_series", "stem_enable", "enable:stem_capacitance_series"),
+    ("stem_doppler_stationary", "stem_enable", "enable:stem_doppler_stationary"),
     ("stem_easy_pad_units", "stem_easy_pad", "pad"),
     ("easy_pad_assoc_add", "easy_pad", _EASY_PAD_ASSOC),
     ("easy_pad_zero_identity", "easy_pad", _EASY_PAD_ZERO),
@@ -157,11 +172,12 @@ def already_has(src: str, name: str) -> bool:
 
 
 def enable_hard(src: str, name: str) -> str | None:
-    pat = re.compile(rf'(\("{re.escape(name)}",\s*.*?,\s*)False(\))', re.S)
+    """Flip a HARD_TIER_LEMMAS entry False→True for that name only (never a later family)."""
+    pat = re.compile(rf'(\("{re.escape(name)}",\s*.*?,\s*)(True|False)(\))', re.S)
     m = pat.search(src)
-    if not m:
+    if not m or m.group(2) != "False":
         return None
-    return src[: m.start()] + m.group(1) + "True" + m.group(2) + src[m.end() :]
+    return src[: m.start()] + m.group(1) + "True" + m.group(3) + src[m.end() :]
 
 
 def apply_easy_pad(src: str, name: str, snippet: str) -> str | None:

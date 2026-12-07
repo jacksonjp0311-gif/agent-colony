@@ -168,6 +168,105 @@ def check_wheatstone_balance(r1: float, r2: float, r3: float, r4: float, rg: flo
 
 
 # Mutable catalog — flourish desk may enable hard STEM checks.
+
+# Wider hard-tier STEM pack (2026-12-07). Classical relations, shipped DISABLED.
+# Independent numerical routes (finite differences, quadrature, linear solves,
+# kinematics cross-checks). Not novel physics. The Oracle may stem_enable them.
+
+
+def check_ideal_gas_isochoric(n: float, vol: float, t1: float, t2: float, r: float = 8.314) -> bool:
+    """Isochoric ideal gas: central-difference dP/dT equals nR/V, and P2/P1 = T2/T1."""
+    if n <= 0 or vol <= 0 or t1 <= 0 or t2 <= 0 or t1 == t2:
+        return True
+    p = lambda t: n * r * t / vol  # noqa: E731
+    h = 1e-4 * min(t1, t2)
+    dpdT = (p(t1 + h) - p(t1 - h)) / (2 * h)
+    slope_ok = abs(dpdT - n * r / vol) < 1e-6 * max(1.0, abs(n * r / vol))
+    ratio_ok = abs(p(t2) / p(t1) - t2 / t1) < 1e-12
+    return slope_ok and ratio_ok
+
+
+def check_malus_law(i0: float, theta_deg: float) -> bool:
+    """Malus: I = I0 cos^2 θ. Quadrature mean on [0, π] is I0/2, and I(θ)+I(θ+90°)=I0."""
+    if i0 < 0:
+        return True
+    inten = lambda th: i0 * math.cos(th) ** 2  # noqa: E731
+    th = math.radians(theta_deg)
+    # composite trapezoid over a half-turn (k even)
+    k, acc = 400, 0.0
+    dt = math.pi / k
+    for j in range(k + 1):
+        w = 0.5 if j in (0, k) else 1.0
+        acc += w * inten(j * dt)
+    mean = acc * dt / math.pi
+    mean_ok = abs(mean - i0 / 2) < 1e-6 * max(1.0, abs(i0))
+    complement = inten(th) + inten(th + math.pi / 2)
+    return mean_ok and abs(complement - i0) < 1e-12 * max(1.0, abs(i0))
+
+
+def check_radioactive_decay(n0: float, lam: float) -> bool:
+    """N(t)=N0 exp(-λt) satisfies dN/dt = -λN (central difference) and halves at ln2/λ."""
+    if n0 <= 0 or lam <= 0:
+        return True
+    nt = lambda t: n0 * math.exp(-lam * t)  # noqa: E731
+    for i in range(1, 30):
+        t, h = i / (7 * lam), 1e-5 / lam
+        dn = (nt(t + h) - nt(t - h)) / (2 * h)
+        if abs(dn + lam * nt(t)) > 1e-5 * max(1.0, abs(n0 * lam)):
+            return False
+    return abs(nt(math.log(2) / lam) - n0 / 2) < 1e-12 * max(1.0, abs(n0))
+
+
+def check_bernoulli_pressure(h: float, g: float = 9.8) -> bool:
+    """Torricelli efflux sqrt(2gh) equals impact speed from a discrete free-fall stepper."""
+    if h <= 0 or g <= 0:
+        return True
+    dt = min(1e-4, math.sqrt(h / g) / 8000)
+    v, s = 0.0, 0.0
+    for _ in range(400000):
+        if s >= h:
+            break
+        v_n = v + g * dt
+        s_n = s + v * dt + 0.5 * g * dt * dt
+        if s_n >= h:
+            frac = (h - s) / (s_n - s) if s_n != s else 1.0
+            v = v + frac * (v_n - v)
+            s = h
+            break
+        v, s = v_n, s_n
+    else:
+        return False
+    v_torr = math.sqrt(2 * g * h)
+    return abs(v - v_torr) < 1e-3 * max(1.0, abs(v_torr))
+
+
+def check_capacitance_series(c1: float, c2: float, v: float, r: float = 1000.0) -> bool:
+    """Series capacitors: a discrete RC charge-up settles at Q = Ceq V with voltages that add to V."""
+    if c1 <= 0 or c2 <= 0:
+        return True
+    ceq = 1.0 / (1.0 / c1 + 1.0 / c2)
+    tau = r * ceq
+    dt = tau / 400.0
+    q = 0.0
+    for _ in range(8000):  # ~20 tau
+        current = (v - q / c1 - q / c2) / r
+        q += current * dt
+    q_inf = v * ceq
+    v1, v2 = q / c1, q / c2
+    settled = abs(q - q_inf) < 1e-6 * max(1e-12, abs(q_inf))
+    return settled and abs(v1 + v2 - v) < 1e-6 * max(1.0, abs(v))
+
+
+def check_doppler_stationary(f: float, v_sound: float, v_source: float) -> bool:
+    """Stationary observer, approaching source: crest spacing (v-vs)/f yields the closed-form f'."""
+    if f <= 0 or v_sound <= 0 or v_source <= 0 or v_source >= v_sound:
+        return True
+    lam = (v_sound - v_source) / f
+    f_obs = v_sound / lam
+    f_closed = f * v_sound / (v_sound - v_source)
+    return abs(f_obs - f_closed) < 1e-12 * max(1.0, abs(f_closed)) and f_obs > f
+
+
 STEM_CHECKS: list[tuple[str, Callable[[], bool], bool]] = [
     ("suvat_identity", lambda: all(
         check_suvat_displacement(u, a, t)
@@ -221,6 +320,26 @@ STEM_CHECKS: list[tuple[str, Callable[[], bool], bool]] = [
         check_wheatstone_balance(r1, r2, r3, r4, rg)
         for r1, r2, r3, r4 in ((1, 2, 3, 6), (10, 10, 5, 5), (1, 2, 3, 7), (4, 1, 2, 3)) for rg in (1, 50)
     ), True),
+    # Wider STEM pack (2026-12-07). Disabled until the Oracle stem_enables.
+    ("stem_ideal_gas_isochoric", lambda: all(
+        check_ideal_gas_isochoric(n, vol, t1, t2)
+        for n in (1, 2) for vol in (0.5, 1, 2) for t1 in (200, 300, 400) for t2 in (200, 300, 400) if t1 != t2
+    ), False),
+    ("stem_malus_law", lambda: all(
+        check_malus_law(i0, th) for i0 in (1, 10) for th in (0, 30, 45, 60, 90)
+    ), False),
+    ("stem_radioactive_decay", lambda: all(
+        check_radioactive_decay(n0, lam) for n0 in (1, 1000) for lam in (0.1, 1, 2)
+    ), False),
+    ("stem_bernoulli_pressure", lambda: all(
+        check_bernoulli_pressure(h) for h in (0.5, 2, 10, 80)
+    ), False),
+    ("stem_capacitance_series", lambda: all(
+        check_capacitance_series(c1, c2, v) for c1 in (1e-6, 1e-3, 2) for c2 in (2e-6, 4e-3, 5) for v in (1, 12, 120)
+    ), False),
+    ("stem_doppler_stationary", lambda: all(
+        check_doppler_stationary(f, vs, u) for f in (100, 440, 1000) for vs in (340, 1500) for u in (5, 20, 80)
+    ), False),
 ]
 
 

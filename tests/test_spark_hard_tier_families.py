@@ -18,6 +18,10 @@ def _base_src() -> str:
     (in memory only), so pool tests do not depend on how many families were built."""
     import re
     src = LEMMA.read_text(encoding="utf-8")
+    # Strip catalog lines for every waiting hand-written family (the OEIS pool
+    # plus later disabled packs) so these tests do not depend on pack size.
+    for name in H.families_remaining(src):
+        src = re.sub(rf'^    \("{re.escape(name)}", lambda: .*\n', "", src, flags=re.M)
     for name, _w, fn_src in H.POOL:
         src = src.replace(fn_src.strip("\n") + "\n\n\n", "")
         src = re.sub(rf'^    \("{name}", lambda: .*\n', "", src, flags=re.M)

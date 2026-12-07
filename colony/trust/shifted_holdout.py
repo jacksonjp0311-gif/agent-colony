@@ -53,8 +53,9 @@ def _lit(node: ast.AST) -> tuple[int, int, int] | None:
 
 
 class _Shift(ast.NodeTransformer):
-    def __init__(self) -> None:
+    def __init__(self, shifts: int = 1) -> None:
         self.n = 0
+        self.shifts = max(1, int(shifts))
 
     def visit_Call(self, node: ast.Call) -> ast.AST:
         self.generic_visit(node)
@@ -63,7 +64,7 @@ class _Shift(ast.NodeTransformer):
             a, b, step = r
             count = max(0, (b - a + step - (1 if step > 0 else -1)) // step)
             if count:
-                start = a + count * step
+                start = a + self.shifts * count * step
                 self.n += 1
                 return ast.Call(func=ast.Name("_oracle_shifted_range", ast.Load()), args=[
                     ast.Constant(start), ast.Constant(start + count * step), ast.Constant(step)], keywords=[])
@@ -114,8 +115,9 @@ def _data_limit(call: ast.Call, want: int) -> int | None:
 class _ShiftWindows(ast.NodeTransformer):
     """Shift ``for a, b in [(lo, hi), ...]`` loops onto [hi+1, hi+span] within available data."""
 
-    def __init__(self) -> None:
+    def __init__(self, shifts: int = 1) -> None:
         self.n = 0
+        self.shifts = max(1, int(shifts))
         self.no_headroom: list[dict[str, Any]] = []
         self.shifted: list[dict[str, Any]] = []
 
@@ -137,16 +139,17 @@ class _ShiftWindows(ast.NodeTransformer):
             return node  # tuples are (point, value) pairs or similar, not window bounds
         lo, hi, k = wins[0][0], wins[-1][1], len(wins)
         span = hi - lo + 1
-        end = hi + span
+        band0 = hi + (self.shifts - 1) * span  # end of the previous band (hi for shifts=1)
+        end = band0 + span
         limits = [lim for lim in (_data_limit(c, end) for c in calls) if lim is not None]
         if limits:
             end = min([end] + limits)
-        room = end - hi
+        room = end - band0
         if room < k * MIN_WINDOW:
             self.no_headroom.append({"windows": wins, "data_end": end, "headroom": max(0, room)})
             return node
         step = room // k
-        new = [(hi + 1 + i * step, hi + (i + 1) * step if i < k - 1 else end) for i in range(k)]
+        new = [(band0 + 1 + i * step, band0 + (i + 1) * step if i < k - 1 else end) for i in range(k)]
         self.n += 1
         self.shifted.append({"from": wins, "to": new})
         gen.iter = ast.Call(func=ast.Name("_oracle_shifted_windows", ast.Load()),
@@ -176,7 +179,8 @@ def _entry_expr(tree: ast.Module, name: str) -> ast.AST | None:
     return None
 
 
-def shifted_window_check(src_path: Path, name: str, *, budget_s: float = BUDGET_S) -> dict[str, Any]:
+def shifted_window_check(src_path: Path, name: str, *, budget_s: float = BUDGET_S,
+                         shifts: int = 1) -> dict[str, Any]:
     try:
         src = src_path.read_text(encoding="utf-8")
         tree = ast.parse(src)
@@ -190,9 +194,9 @@ def shifted_window_check(src_path: Path, name: str, *, budget_s: float = BUDGET_
         # all(...) vacuously true without evaluating its predicate.
         return {"ok": False, "status": "not_tested",
                 "reason": "shift_not_applicable(filtered_comprehension)", "applied": False}
-    sh = _Shift()
+    sh = _Shift(shifts=shifts)
     new = sh.visit(ast.parse(ast.unparse(expr), mode="eval"))
-    sw = _ShiftWindows()
+    sw = _ShiftWindows(shifts=shifts)
     new = sw.visit(new)
     if sw.no_headroom:
         return {"ok": False, "status": "not_tested", "reason": "shift_not_applicable(no_data_headroom)",
