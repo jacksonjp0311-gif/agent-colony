@@ -4315,7 +4315,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261207T104811Z_78c575",
+  "last_cycle": "20261207T113706Z_8fa14e",
   "last_hive_deferral": {
     "action": {
       "cycles": 8,
@@ -4552,11 +4552,11 @@
   "shadow": {
     "accuracy_permille": 0,
     "correct": 0,
-    "incorrect": 2,
-    "pending": 198,
-    "resolved": 2,
+    "incorrect": 1,
+    "pending": 199,
+    "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-07T10:56:38Z",
+    "ts": "2026-12-07T11:43:57Z",
     "unlabeled": 0
   },
   "twin_pending": [],
