@@ -10,22 +10,22 @@
       "reads": 58
     },
     "cognitive_science": {
-      "cards_formed": 8,
+      "cards_formed": 9,
       "cards_kept": 1,
       "cards_tested": 1,
       "concepts": 9,
       "distinct_concepts": 3,
-      "papers": 17,
-      "reads": 58
+      "papers": 21,
+      "reads": 59
     },
     "consciousness_self_models": {
-      "cards_formed": 2,
+      "cards_formed": 3,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 12,
-      "distinct_concepts": 4,
-      "papers": 16,
-      "reads": 58
+      "concepts": 18,
+      "distinct_concepts": 6,
+      "papers": 24,
+      "reads": 59
     },
     "learning_theory": {
       "cards_formed": 2,
@@ -46,13 +46,13 @@
       "reads": 116
     },
     "meta_learning": {
-      "cards_formed": 4,
+      "cards_formed": 6,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 18,
+      "concepts": 23,
       "distinct_concepts": 3,
-      "papers": 27,
-      "reads": 59
+      "papers": 34,
+      "reads": 60
     },
     "multi_agent_systems": {
       "cards_formed": 2,
@@ -118,7 +118,7 @@
       "reads": 59
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 17,
+      "cards_formed": 18,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 21,
@@ -208,6 +208,7 @@
       ],
       "fields": [
         "automated_reasoning",
+        "consciousness_self_models",
         "multi_agent_systems",
         "neural_architecture",
         "open_endedness",
@@ -216,33 +217,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 26
-    },
-    {
-      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
-      "examples": [
-        {
-          "arxiv_id": "2611.15426",
-          "field": "self_learning_loops",
-          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
-        },
-        {
-          "arxiv_id": "2611.10841",
-          "field": "self_learning_loops",
-          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
-        },
-        {
-          "arxiv_id": "2611.08908",
-          "field": "self_learning_loops",
-          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
-        }
-      ],
-      "fields": [
-        "recursive_self_improvement",
-        "self_learning_loops"
-      ],
-      "idea": "self_play_challenger",
-      "n_papers": 18
+      "n_papers": 27
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -270,15 +245,41 @@
         "self_learning_loops"
       ],
       "idea": "meta_controller",
-      "n_papers": 15
+      "n_papers": 18
+    },
+    {
+      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
+      "examples": [
+        {
+          "arxiv_id": "2611.15426",
+          "field": "self_learning_loops",
+          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
+        },
+        {
+          "arxiv_id": "2611.10841",
+          "field": "self_learning_loops",
+          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
+        },
+        {
+          "arxiv_id": "2611.08908",
+          "field": "self_learning_loops",
+          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
+        }
+      ],
+      "fields": [
+        "recursive_self_improvement",
+        "self_learning_loops"
+      ],
+      "idea": "self_play_challenger",
+      "n_papers": 18
     }
   ],
   "totals": {
-    "cards_formed": 195,
+    "cards_formed": 200,
     "cards_kept": 1,
     "cards_tested": 2,
-    "concepts": 400,
-    "papers": 777,
-    "reads": 874
+    "concepts": 411,
+    "papers": 796,
+    "reads": 877
   }
 }

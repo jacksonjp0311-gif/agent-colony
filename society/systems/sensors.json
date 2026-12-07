@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-07T11:37:24Z",
-  "cycle_id": "20261207T113706Z_8fa14e",
+  "ts": "2026-12-07T12:31:09Z",
+  "cycle_id": "20261207T123043Z_3a08d8",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,9 +9,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8237,
-      "slope": 0.000156,
-      "min": 0.8211,
+      "last": 0.8217,
+      "slope": -3.8e-05,
+      "min": 0.8217,
       "max": 0.8245
     },
     "novelty": {
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.71,
+      "ratio": 1.25,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.701,
+      "ratio": 1.257,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.75,
+      "ratio": 1.201,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.753,
+      "ratio": 1.239,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.737,
+      "ratio": 1.119,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 852075715,
-      "collatz_descent": 959800000,
+      "collatz_descent": 963000000,
       "legendre_square_gap": 4860607,
       "lehmer_totient": 464600001,
-      "erdos_straus": 2091475,
-      "twin_primes_hl": 1198200000,
+      "erdos_straus": 2093975,
+      "twin_primes_hl": 1202200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -270,19 +270,19 @@
     "completed": 11,
     "last": [
       [
+        null,
+        "2026-12-07T12:02:09Z"
+      ],
+      [
         "success",
         "2026-12-07T10:16:54Z"
       ],
       [
-        null,
-        "2026-12-07T10:02:42Z"
-      ],
-      [
         "success",
-        "2026-12-07T10:01:27Z"
+        "2026-12-07T10:02:42Z"
       ]
     ],
-    "fetched_at": "2026-12-07T11:18:34Z"
+    "fetched_at": "2026-12-07T12:05:36Z"
   },
   "feeds": {
     "by_source": {
@@ -330,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-07T11:18:33Z"
+      "ts": "2026-12-07T12:05:35Z"
     },
     "health": {
       "arxiv": {

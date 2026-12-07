@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "classifier-free",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-07T11:40:08Z",
-  "updated_cycle": "20261207T113706Z_8fa14e",
+  "updated_at": "2026-12-07T12:34:44Z",
+  "updated_cycle": "20261207T123043Z_3a08d8",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

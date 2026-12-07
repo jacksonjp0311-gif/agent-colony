@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T11:39:48Z",
+  "updated_at": "2026-12-07T12:34:23Z",
   "label": "bounded evidence, not proof",
   "proof": false,
   "targets": {
     "goldbach_even": {
       "family": "goldbach",
       "status": "open",
-      "verified_hi": 852075715,
+      "verified_hi": 853675715,
       "literature": "Published computations report verification far beyond this range (e.g. Oliveira e Silva, Herzog & Pardi, to 4·10^18).",
       "window": 1600000,
       "result": null
@@ -15,7 +15,7 @@
     "collatz_descent": {
       "family": "collatz",
       "status": "open",
-      "verified_hi": 959800000,
+      "verified_hi": 963000000,
       "literature": "Published computations report verification far beyond this range (e.g. Barina, to 2^68).",
       "window": 3200000,
       "result": null
@@ -39,7 +39,7 @@
     "erdos_straus": {
       "family": "erdos_straus",
       "status": "open",
-      "verified_hi": 2091475,
+      "verified_hi": 2093975,
       "literature": "Published computer searches reach far beyond this range; open in general.",
       "window": 2500,
       "result": null
@@ -272,12 +272,12 @@
   },
   "reviews": [],
   "last": {
-    "target": "twin_primes_hl",
-    "lo": 1198200001,
-    "hi": 1202200000,
+    "target": "goldbach_even",
+    "lo": 852075716,
+    "hi": 853675715,
     "outcome": "extended",
-    "verified_hi": 1202200000,
-    "cycle_id": "20261207T113706Z_8fa14e"
+    "verified_hi": 853675715,
+    "cycle_id": "20261207T123043Z_3a08d8"
   },
   "note": "Frontier evidence is bounded evidence, not proof; it is never scored as a proof."
 }
