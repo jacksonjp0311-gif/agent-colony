@@ -1,14 +1,14 @@
 {
-  "ts": "2026-12-07T15:23:14Z",
+  "ts": "2026-12-07T16:37:22Z",
   "version": 1,
-  "latest_cycle_id": "20261207T152012Z_052e3c",
+  "latest_cycle_id": "20261207T163421Z_bd421e",
   "latest_revision_count": 0,
   "total_revisions": 4,
   "latest_revisions": [],
   "latest_inputs": {
     "pattern_kinds": [
-      "pulsemesh_goes_live",
       "global_weather_spread",
+      "pulsemesh_goes_live",
       "pulsemesh_ops_health"
     ],
     "n_residual_conflicts": 24,
