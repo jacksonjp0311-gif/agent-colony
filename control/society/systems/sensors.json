@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-07T11:29:21Z",
-  "cycle_id": "20261207T112849Z_3a7083",
+  "ts": "2026-12-07T12:16:50Z",
+  "cycle_id": "20261207T121615Z_a996c9",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -201,10 +201,10 @@
     "verified": {
       "goldbach_even": 973859523,
       "collatz_descent": 1135800000,
-      "legendre_square_gap": 5724607,
-      "lehmer_totient": 551000001,
+      "legendre_square_gap": 5740607,
+      "lehmer_totient": 552600001,
       "erdos_straus": 2250171,
-      "twin_primes_hl": 1418200000,
+      "twin_primes_hl": 1422200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
