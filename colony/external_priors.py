@@ -36,7 +36,7 @@ AUTHORED_BY = "external: James Jackson / his agent (One Mind, Locus, HYDRA commi
 COMPONENTS = (
     "hive_failure_penalty", "hive_ucb_bonus", "hive_kept_prior", "hive_agreed_prior",
     "hive_foreign_kept_prior", "hive_surgical_implants_scaling", "live_fetch_one_mind_exchange",
-    "live_fetch_locus_receipt", "hive_cycle_habit_genome", "hive_post_propose_telemetry",
+    "live_fetch_locus_receipt", "live_fetch_witness_ear", "hive_cycle_habit_genome", "hive_post_propose_telemetry",
 )
 
 
