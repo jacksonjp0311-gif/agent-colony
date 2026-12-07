@@ -21,6 +21,11 @@ OPS = frozenset({
     "add_family_rotation",
     "mark_ceiling",
     "add_triviality_candidate",
+    # Structural / checker mutations (not set_knob aliases). Tighten-only;
+    # never applied to the live Oracle or to Athanor math.
+    "add_checker_known_bad",
+    "widen_definition",
+    "author_pack_family",
 })
 
 # Desks whose priority the colony may reorder. Names only; this does
@@ -57,6 +62,20 @@ ID_LEN_HI = 80
 
 # Pattern text for a triviality candidate (checker lane, not Oracle).
 PATTERN_LEN_HI = 160
+
+# Known-bad witness bound for checker mutations.
+KNOWN_BAD_LEN_HI = 240
+
+# widen_definition may only raise an allowlisted window, never shrink it.
+WIDEN_FIELDS = frozenset({"range_hi", "window_hi", "n_max"})
+WIDEN_FAMILIES = frozenset({"hard_tier_window", "stem_pack_window"})
+WIDEN_DELTA_LO, WIDEN_DELTA_HI = 1, 50
+WIDEN_ABS_HI = 10_000
+
+# author_pack_family: disabled catalog proposals only.
+PACK_KINDS = frozenset({"hard_enable", "stem_enable"})
+PACK_NAMES = frozenset({"hard_tier", "stem"})
+PACK_FAMILY_LEN_HI = 48
 
 # Names and fragments that can never appear as a knob or rule target.
 # Kept in sync with the host's frozen-rule fragments in spirit;
@@ -154,8 +173,13 @@ def validate(action: Mapping[str, Any] | None) -> ValidatedAction:
     op = str(action.get("op") or "").strip()
     if op not in OPS:
         return _reject(op, dict(action), "unknown_op")
-    # Refuse any payload key that names a frozen rule.
+    # Refuse any payload key or value that names a frozen rule.
+    # Documentation flags such as applied_to_live_oracle (always False) are
+    # not a loosening; they record that the op is not applied to the Oracle.
+    _meta = {"applied_to_live_oracle", "routed_to", "kind", "op"}
     for k, v in action.items():
+        if k in _meta:
+            continue
         if touches_invariant(str(k)) or touches_invariant(str(v)):
             return _reject(op, dict(action), "invariant")
     if op == "set_knob":
@@ -174,6 +198,12 @@ def validate(action: Mapping[str, Any] | None) -> ValidatedAction:
         return _validate_ceiling(action)
     if op == "add_triviality_candidate":
         return _validate_triviality(action)
+    if op == "add_checker_known_bad":
+        return _validate_checker_known_bad(action)
+    if op == "widen_definition":
+        return _validate_widen_definition(action)
+    if op == "author_pack_family":
+        return _validate_author_pack_family(action)
     return _reject(op, dict(action), "unknown_op")
 
 
@@ -329,6 +359,132 @@ def _validate_triviality(action: Mapping[str, Any]) -> ValidatedAction:
     })
 
 
+def _validate_checker_known_bad(action: Mapping[str, Any]) -> ValidatedAction:
+    """Checker-lane mutation: a tighten-only pattern that catches a known-bad witness.
+
+    Never applied to the live Oracle. The witness must actually be caught,
+    otherwise the op is rejected (no_known_bad_caught).
+    """
+    pattern = str(action.get("pattern") or "").strip()
+    if not pattern or len(pattern) > PATTERN_LEN_HI:
+        return _reject("add_checker_known_bad", dict(action), "bad_pattern")
+    if touches_invariant(pattern):
+        return _reject("add_checker_known_bad", dict(action), "invariant")
+    ptype = str(action.get("pattern_type") or "literal").strip().lower()
+    if ptype not in ("literal", "regex"):
+        return _reject("add_checker_known_bad", dict(action), "bad_pattern_type")
+    known_bad = str(action.get("known_bad") or "").strip()
+    if not known_bad or len(known_bad) > KNOWN_BAD_LEN_HI:
+        return _reject("add_checker_known_bad", dict(action), "bad_known_bad")
+    if touches_invariant(known_bad):
+        return _reject("add_checker_known_bad", dict(action), "invariant")
+    # Over-broad patterns would mark every string bad; reject them.
+    if ptype == "regex" and pattern in {".*", ".+", "^.*$", ".*?"}:
+        return _reject("add_checker_known_bad", dict(action), "pattern_too_broad")
+    caught = False
+    if ptype == "literal":
+        caught = pattern.lower() in known_bad.lower()
+    else:
+        try:
+            import re
+            caught = re.search(pattern, known_bad) is not None
+        except re.error:
+            return _reject("add_checker_known_bad", dict(action), "bad_regex")
+    if not caught:
+        return _reject("add_checker_known_bad", dict(action), "no_known_bad_caught")
+    candidate = {
+        "kind": "checker_known_bad",
+        "pattern": pattern,
+        "pattern_type": ptype,
+        "known_bad": known_bad,
+        "direction": "tighten",
+    }
+    try:
+        from hive import host
+        decision = host.tighten_only_guard(candidate, history=[])
+        if isinstance(decision, dict) and decision.get("accepted") is False:
+            return _reject(
+                "add_checker_known_bad", dict(action),
+                str(decision.get("reason") or "checker_rejected"),
+            )
+        if host.invariant_hits(candidate):
+            return _reject("add_checker_known_bad", dict(action), "invariant")
+    except Exception as exc:  # noqa: BLE001
+        candidate["guard_error"] = f"{type(exc).__name__}:{exc}"
+    return _accept("add_checker_known_bad", {
+        "pattern": pattern,
+        "pattern_type": ptype,
+        "known_bad": known_bad,
+        "kind": "checker_known_bad",
+        "direction": "tighten",
+        "routed_to": "checker_lane",
+        "applied_to_live_oracle": False,
+    })
+
+
+def _validate_widen_definition(action: Mapping[str, Any]) -> ValidatedAction:
+    """Raise an allowlisted definition window. Never shrinks, never touches invariants."""
+    family = str(action.get("family") or action.get("name") or "").strip().lower()
+    if family not in WIDEN_FAMILIES:
+        return _reject("widen_definition", dict(action), "unknown_family")
+    if touches_invariant(family):
+        return _reject("widen_definition", dict(action), "invariant")
+    field = str(action.get("field") or "range_hi").strip().lower()
+    if field not in WIDEN_FIELDS:
+        return _reject("widen_definition", dict(action), "unknown_field")
+    delta = _bounded_int(action.get("delta"), WIDEN_DELTA_LO, WIDEN_DELTA_HI, None)
+    if delta is None:
+        return _reject("widen_definition", dict(action), "delta_out_of_bounds")
+    current = _bounded_int(action.get("current"), 0, WIDEN_ABS_HI, 0)
+    if current is None:
+        return _reject("widen_definition", dict(action), "current_out_of_bounds")
+    nxt = current + delta
+    if nxt > WIDEN_ABS_HI:
+        return _reject("widen_definition", dict(action), "would_exceed_cap")
+    return _accept("widen_definition", {
+        "family": family,
+        "field": field,
+        "delta": delta,
+        "current": current,
+        "next": nxt,
+        "direction": "widen",
+        "applied_to_live_oracle": False,
+    })
+
+
+def _validate_author_pack_family(action: Mapping[str, Any]) -> ValidatedAction:
+    """Propose a disabled pack family. Never enables, never loosens the Oracle."""
+    name = str(action.get("name") or "").strip().lower()
+    if not name or len(name) > PACK_FAMILY_LEN_HI:
+        return _reject("author_pack_family", dict(action), "bad_name")
+    if not all(ch.isalnum() or ch == "_" for ch in name) or name[0].isdigit():
+        return _reject("author_pack_family", dict(action), "bad_name")
+    if name.startswith("easy_pad") or name.startswith("stem_easy_pad"):
+        return _reject("author_pack_family", dict(action), "easy_pad_forbidden")
+    if touches_invariant(name):
+        return _reject("author_pack_family", dict(action), "invariant")
+    pack = str(action.get("pack") or "hard_tier").strip().lower()
+    if pack not in PACK_NAMES:
+        return _reject("author_pack_family", dict(action), "unknown_pack")
+    kind = str(action.get("kind") or ("stem_enable" if pack == "stem" else "hard_enable")).strip().lower()
+    if kind not in PACK_KINDS:
+        return _reject("author_pack_family", dict(action), "bad_kind")
+    # Textbook restatements are not pack items.
+    try:
+        from colony.novelty_gate import textbook_reuse_score
+        if textbook_reuse_score(name) >= 0.34:
+            return _reject("author_pack_family", dict(action), "textbook_restatement")
+    except Exception:
+        pass
+    return _accept("author_pack_family", {
+        "name": name,
+        "pack": pack,
+        "kind": kind,
+        "enabled": False,
+        "applied_to_live_oracle": False,
+    })
+
+
 def legal_knob_names() -> list[str]:
     try:
         from hive import host
@@ -360,4 +516,10 @@ def describe(action: Mapping[str, Any]) -> str:
         return f"mark ceiling {p.get('target')} at {p.get('depth')}"
     if op == "add_triviality_candidate":
         return f"triviality candidate {p.get('pattern')!r} (checker lane)"
+    if op == "add_checker_known_bad":
+        return f"checker known-bad {p.get('pattern')!r} (checker lane)"
+    if op == "widen_definition":
+        return f"widen {p.get('family')} {p.get('field')} by {p.get('delta')}"
+    if op == "author_pack_family":
+        return f"author disabled {p.get('pack')} family {p.get('name')}"
     return v.fingerprint

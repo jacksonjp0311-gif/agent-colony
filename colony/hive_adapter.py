@@ -150,6 +150,13 @@ def _before_hive() -> None:
         _install_method_ops()
     except Exception:  # noqa: BLE001
         pass
+    try:  # WeightCrack loop: one sparse structural/checker trial on a frozen holdout
+        import os
+        if not os.environ.get("PYTEST_CURRENT_TEST"):
+            from colony.sparse_trial import run_trial as _run_sparse_trial
+            _run_sparse_trial()
+    except Exception:  # noqa: BLE001
+        pass
 
 
 def _after_hive(result: Any) -> None:

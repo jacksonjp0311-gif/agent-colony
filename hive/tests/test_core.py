@@ -29,6 +29,7 @@ def test_every_op_is_in_the_closed_vocabulary():
     assert FA.OPS == frozenset({
         "set_knob", "add_skip_rule", "add_park_rule", "reorder_desk",
         "add_family_rotation", "mark_ceiling", "add_triviality_candidate",
+        "add_checker_known_bad", "widen_definition", "author_pack_family",
     })
 
 

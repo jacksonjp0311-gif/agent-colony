@@ -44,7 +44,15 @@ def test_live_cards_all_convert():
     if not cards:
         pytest.skip("no cards in this checkout")
     recs = M.method_op_records(cards)
-    assert recs and all(r["action"]["op"] == "set_knob" for r in recs)
+    assert recs
+    ops = {r["action"]["op"] for r in recs}
+    # Most cards stay set_knob; the short structural list must be present and legal.
+    assert "set_knob" in ops
+    assert {"add_checker_known_bad", "widen_definition", "author_pack_family"} <= ops
+    from hive.ops import validate
+    for r in recs:
+        v = validate(r["action"])
+        assert v.ok, (r["id"], v.reason)
 
 
 def test_install_is_append_only_idempotent_and_control_noop(tmp_path, monkeypatch):
