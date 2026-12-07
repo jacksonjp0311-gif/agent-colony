@@ -3246,6 +3246,22 @@
    ],
    "version": 1
   },
+  "oc_A132364_0": {
+   "anum": "A132364",
+   "definition": null,
+   "source_sha": "6aa9f7f9d134343c",
+   "terms_sha": "63a8c27bbf684652",
+   "tried": [
+    {
+     "kind": "holo",
+     "ok": false,
+     "provenance": "guessed",
+     "source": "",
+     "why": "skipped: the claim is itself a recurrence, so a recurrence fitted to the same data would test it circularly"
+    }
+   ],
+   "version": 2
+  },
   "oc_A132864_0": {
    "anum": "A132864",
    "definition": null,
@@ -3293,6 +3309,22 @@
     }
    ],
    "version": 1
+  },
+  "oc_A135582_0": {
+   "anum": "A135582",
+   "definition": null,
+   "source_sha": "64df25c49671adc8",
+   "terms_sha": "25b25f3600c032df",
+   "tried": [
+    {
+     "kind": "holo",
+     "ok": false,
+     "provenance": "guessed",
+     "source": "",
+     "why": "skipped: the claim is itself a recurrence, so a recurrence fitted to the same data would test it circularly"
+    }
+   ],
+   "version": 2
   },
   "oc_A136859_0": {
    "anum": "A136859",
@@ -8848,6 +8880,38 @@
    "terms_sha": "4ce4a91ce92b58d6",
    "tried": [],
    "version": 1
+  },
+  "oc_A276310_0": {
+   "anum": "A276310",
+   "definition": null,
+   "source_sha": "c8e0ecbdb81ebd13",
+   "terms_sha": "ae7878ae92ff78b7",
+   "tried": [
+    {
+     "kind": "holo",
+     "ok": false,
+     "provenance": "guessed",
+     "source": "",
+     "why": "skipped: the claim is itself a recurrence, so a recurrence fitted to the same data would test it circularly"
+    }
+   ],
+   "version": 2
+  },
+  "oc_A276314_0": {
+   "anum": "A276314",
+   "definition": null,
+   "source_sha": "2fbf58382a0bc60b",
+   "terms_sha": "5cb45f0d76144219",
+   "tried": [
+    {
+     "kind": "holo",
+     "ok": false,
+     "provenance": "guessed",
+     "source": "",
+     "why": "skipped: the claim is itself a recurrence, so a recurrence fitted to the same data would test it circularly"
+    }
+   ],
+   "version": 2
   },
   "oc_A277797_0": {
    "anum": "A277797",

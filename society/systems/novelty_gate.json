@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T16:50:38Z",
-  "hits": 9,
-  "kills": 21,
+  "updated_at": "2026-12-07T23:49:09Z",
+  "hits": 12,
+  "kills": 18,
   "rows": 30,
-  "kill_rows": 21,
+  "kill_rows": 18,
   "counting": "per_target_latest",
   "latest": {
-    "ts": "2026-12-07T16:50:38Z",
-    "cycle_id": "20261207T164754Z_e4f21f",
-    "mutation": "stem_ideal_gas_isochoric",
+    "ts": "2026-12-07T23:49:09Z",
+    "cycle_id": "20261207T234711Z_66af1f",
+    "mutation": "stem_bernoulli_pressure",
     "kind": "stem_enable",
     "novel_to_commons": true,
     "kills": [],
@@ -23,17 +23,17 @@
       "hard_pass": 195,
       "hard_n": 195,
       "stripped_fails_usefulness": true,
-      "score": 0.8697,
-      "impl_id": "lemma_impl_v2_basic10_hard188"
+      "score": 0.8722,
+      "impl_id": "lemma_impl_v2_basic10_hard195"
     },
     "held_out": {
       "survives": true,
       "test": "stem_held_out_v1",
       "hard_pass": 195,
-      "stem_n_pass": 6,
-      "n_held_out": 18,
-      "mutants": 28,
-      "mutants_killed": 15,
+      "stem_n_pass": 9,
+      "n_held_out": 6,
+      "mutants": 33,
+      "mutants_killed": 16,
       "reason": "stem_harder_instance_green"
     },
     "stem_triviality": {

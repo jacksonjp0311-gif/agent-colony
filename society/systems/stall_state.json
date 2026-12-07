@@ -1288,7 +1288,10 @@
     "20261207T154202Z_768655",
     "20261207T163042Z_09bd86",
     "20261207T164023Z_76bd3e",
-    "20261207T164754Z_e4f21f"
+    "20261207T164754Z_e4f21f",
+    "20261207T233209Z_52921f",
+    "20261207T234002Z_d88f5e",
+    "20261207T234711Z_66af1f"
   ],
   "proposal_parks": {
     "254f76bd3854": {
@@ -1324,18 +1327,6 @@
     }
   },
   "pass_history": [
-    {
-      "cycle_id": "20261125T212634Z_108a7d",
-      "pass_total": 626
-    },
-    {
-      "cycle_id": "20261125T213818Z_bd5f0d",
-      "pass_total": 626
-    },
-    {
-      "cycle_id": "20261125T221619Z_0c93db",
-      "pass_total": 626
-    },
     {
       "cycle_id": "20261125T222433Z_7d6bac",
       "pass_total": 626
@@ -1643,21 +1634,21 @@
     {
       "cycle_id": "20261207T164754Z_e4f21f",
       "pass_total": 636
+    },
+    {
+      "cycle_id": "20261207T233209Z_52921f",
+      "pass_total": 637
+    },
+    {
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "pass_total": 638
+    },
+    {
+      "cycle_id": "20261207T234711Z_66af1f",
+      "pass_total": 639
     }
   ],
   "kill_history": [
-    {
-      "cycle_id": "20261125T212634Z_108a7d",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261125T213818Z_bd5f0d",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261125T221619Z_0c93db",
-      "kills": []
-    },
     {
       "cycle_id": "20261125T222433Z_7d6bac",
       "kills": []
@@ -1965,51 +1956,21 @@
     {
       "cycle_id": "20261207T164754Z_e4f21f",
       "kills": []
+    },
+    {
+      "cycle_id": "20261207T233209Z_52921f",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261207T234711Z_66af1f",
+      "kills": []
     }
   ],
   "turns": [
-    {
-      "cycle_id": "20261124T145553Z_cf5374",
-      "kind": "oeis_idle",
-      "name": "oc_A126931_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261124T145553Z_cf5374",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261124T150830Z_129170",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261124T150830Z_129170",
-      "kind": "oeis_idle",
-      "name": "oc_A245088_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261124T150830Z_129170",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261124T151922Z_545619",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261124T151922Z_545619",
-      "kind": "oeis_idle",
-      "name": "oc_A245088_0",
-      "outcome": "attempt"
-    },
     {
       "cycle_id": "20261124T151922Z_545619",
       "kind": "claim_theme",
@@ -4367,6 +4328,48 @@
       "kind": "stem_enable",
       "name": "stem_ideal_gas_isochoric",
       "outcome": "pass"
+    },
+    {
+      "cycle_id": "ci_preflight",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261207T233209Z_52921f",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261207T233209Z_52921f",
+      "kind": "stem_enable",
+      "name": "stem_malus_law",
+      "outcome": "pass"
+    },
+    {
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "kind": "stem_enable",
+      "name": "stem_radioactive_decay",
+      "outcome": "pass"
+    },
+    {
+      "cycle_id": "20261207T234711Z_66af1f",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261207T234711Z_66af1f",
+      "kind": "stem_enable",
+      "name": "stem_bernoulli_pressure",
+      "outcome": "pass"
     }
   ],
   "targets_tried": [
@@ -5028,7 +5031,7 @@
       "kind": "depth"
     }
   ],
-  "last_new_pass_cycle": "20261207T164754Z_e4f21f",
+  "last_new_pass_cycle": "20261207T234711Z_66af1f",
   "last_depth_progress_cycle": "20261207T154202Z_768655",
   "depth_progress_history": [
     {

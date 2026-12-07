@@ -1,36 +1,15 @@
 {
-  "ts": "2026-12-07T16:51:19Z",
+  "ts": "2026-12-07T23:49:47Z",
   "fp": 0.5,
   "last_outcome": {
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261207T164754Z_e4f21f"
+    "cycle_id": "20261207T234711Z_66af1f"
   },
   "note": "actuation controlled experiment \u2014 bounded fp nudge",
-  "last_oracle_passes": 636,
+  "last_oracle_passes": 639,
   "spawn_retire_log": [
-    {
-      "ts": "2026-11-26T15:55:59Z",
-      "cycle_id": "20261126T155020Z_039883",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-11-26T16:30:37Z",
-      "cycle_id": "20261126T162612Z_11b23e",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-11-26T16:37:03Z",
-      "cycle_id": "20261126T163252Z_8be0e6",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
     {
       "ts": "2026-11-26T16:43:51Z",
       "cycle_id": "20261126T163937Z_86babe",
@@ -289,9 +268,30 @@
       "event": "credit",
       "delta_pass": 2.0,
       "oracle_pass_delta": 3
+    },
+    {
+      "ts": "2026-12-07T23:36:22Z",
+      "cycle_id": "20261207T233209Z_52921f",
+      "event": "credit",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 1
+    },
+    {
+      "ts": "2026-12-07T23:43:40Z",
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "event": "credit",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 1
+    },
+    {
+      "ts": "2026-12-07T23:50:56Z",
+      "cycle_id": "20261207T234711Z_66af1f",
+      "event": "credit",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 1
     }
   ],
-  "updated_at": "2026-12-07T16:52:35Z",
+  "updated_at": "2026-12-07T23:50:56Z",
   "mutate_distribution": {
     "vandermonde_conv": 0.001679,
     "hockey_stick": 0.001679,
@@ -350,8 +350,8 @@
     "faulhaber_power_sums": 0.002219,
     "lagrange_cyclic_orders": 0.001773,
     "burnside_necklaces": 0.001773,
-    "jacobi_two_squares": 0.005708,
-    "jacobi_four_squares": 0.005708,
+    "jacobi_two_squares": 0.005707,
+    "jacobi_four_squares": 0.005707,
     "legendre_factorial_valuation": 0.005072,
     "kummer_carries": 0.005072,
     "ramanujan_partition_congruences": 0.005072,
@@ -370,28 +370,28 @@
     "stem_thin_lens_matrix": 0.002341,
     "stem_velocity_addition": 0.002341,
     "stem_wheatstone_balance": 0.000712,
-    "touchard_congruence": 0.026141,
-    "wolstenholme_binomial": 0.024766,
-    "menon_identity": 0.024766,
-    "jordan_totient_j2": 0.022018,
-    "postage_coprime_conductor": 0.022018,
-    "sophie_germain_identity": 0.022018,
-    "chebyshev_t_recurrence": 0.022018,
-    "pick_theorem_lattice": 0.022018,
-    "stem_ideal_gas_isochoric": 0.022018,
-    "stem_malus_law": 0.022018,
-    "stem_radioactive_decay": 0.022018,
-    "stem_bernoulli_pressure": 0.022018,
-    "stem_capacitance_series": 0.022018,
-    "stem_doppler_stationary": 0.022018,
-    "workload_derived_chain": 0.064282,
-    "catalan_convolution": 0.064282,
-    "lagrange_identity": 0.064282,
-    "vandermonde_asymmetric": 0.064282,
-    "binomial_hockey_deep": 0.064282,
-    "fibonacci_cassini_ext": 0.064282,
-    "derived_chain_stress": 0.064282,
-    "energy_work": 0.064282
+    "touchard_congruence": 0.026138,
+    "wolstenholme_binomial": 0.024764,
+    "menon_identity": 0.024764,
+    "jordan_totient_j2": 0.022016,
+    "postage_coprime_conductor": 0.022016,
+    "sophie_germain_identity": 0.022016,
+    "chebyshev_t_recurrence": 0.022016,
+    "pick_theorem_lattice": 0.022016,
+    "stem_ideal_gas_isochoric": 0.022016,
+    "stem_malus_law": 0.022016,
+    "stem_radioactive_decay": 0.022016,
+    "stem_bernoulli_pressure": 0.022016,
+    "stem_capacitance_series": 0.022016,
+    "stem_doppler_stationary": 0.022016,
+    "workload_derived_chain": 0.064285,
+    "catalan_convolution": 0.064285,
+    "lagrange_identity": 0.064285,
+    "vandermonde_asymmetric": 0.064285,
+    "binomial_hockey_deep": 0.064285,
+    "fibonacci_cassini_ext": 0.064285,
+    "derived_chain_stress": 0.064285,
+    "energy_work": 0.064285
   },
   "revert_penalties": {
     "easy_pad_diff_squares": 3,
@@ -819,7 +819,10 @@
     "sophie_germain_identity": 1,
     "chebyshev_t_recurrence": 1,
     "pick_theorem_lattice": 1,
-    "stem_ideal_gas_isochoric": 1
+    "stem_ideal_gas_isochoric": 1,
+    "stem_malus_law": 1,
+    "stem_radioactive_decay": 1,
+    "stem_bernoulli_pressure": 1
   },
   "charter_inform": {
     "bias": {

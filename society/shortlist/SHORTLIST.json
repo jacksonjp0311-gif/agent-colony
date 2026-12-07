@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-07T16:55:09Z",
+  "ts": "2026-12-07T23:53:42Z",
   "view_only": true,
-  "n_considered": 226,
-  "n_meet_bar": 38,
-  "n_groups": 29,
+  "n_considered": 229,
+  "n_meet_bar": 41,
+  "n_groups": 32,
   "n_authored_groups": 23,
-  "n_building_block_groups": 6,
+  "n_building_block_groups": 9,
   "top": [
     {
       "id": "imp_630eed_49",
@@ -503,6 +503,123 @@
       "line": "Building block `jordan_totient_j2` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.8812."
     },
     {
+      "id": "imp_e4f21f_50",
+      "title": "Chain+seek `chebyshev_t_recurrence` from invariant priors",
+      "cycle_id": "20261207T164754Z_e4f21f",
+      "target": "chebyshev_t_recurrence",
+      "family": "chebyshev_t_recurrence",
+      "meets_bar": true,
+      "why_not": [],
+      "P": 0.8803,
+      "P_stored": 0.8803,
+      "novelty": 0.0,
+      "novelty_raw": 1.0,
+      "building_block": "catalog",
+      "builds_on": 0.0,
+      "building_blocks": [],
+      "athanor_verdict": "APPROVE",
+      "rank": 0.5282,
+      "hunt": {
+        "unknown": false,
+        "in_oeis": false,
+        "oeis_reuse": 0.1667,
+        "oeis_checked": true,
+        "family": "chebyshev_t_recurrence",
+        "siblings_passed": 0,
+        "expected": 0.0,
+        "novelty_shadow": 0.0,
+        "chained_by": 0,
+        "P_shadow": 0.6303,
+        "meets_bar_shadow": false,
+        "rank_shadow": 0.3782,
+        "shadow_pos": 31
+      },
+      "group_count": 1,
+      "group_ids": [
+        "imp_e4f21f_50"
+      ],
+      "position": 3,
+      "line": "Building block `chebyshev_t_recurrence` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.8803."
+    },
+    {
+      "id": "imp_52921f_50",
+      "title": "Chain+seek `stem_malus_law` from invariant priors",
+      "cycle_id": "20261207T233209Z_52921f",
+      "target": "stem_malus_law",
+      "family": "stem_malus_law",
+      "meets_bar": true,
+      "why_not": [],
+      "P": 0.879,
+      "P_stored": 0.879,
+      "novelty": 0.0,
+      "novelty_raw": 1.0,
+      "building_block": "catalog",
+      "builds_on": 0.0,
+      "building_blocks": [],
+      "athanor_verdict": "APPROVE",
+      "rank": 0.5274,
+      "hunt": {
+        "unknown": false,
+        "in_oeis": false,
+        "oeis_reuse": 0.0833,
+        "oeis_checked": true,
+        "family": "stem_malus_law",
+        "siblings_passed": 0,
+        "expected": 0.0,
+        "novelty_shadow": 0.0,
+        "chained_by": 0,
+        "P_shadow": 0.629,
+        "meets_bar_shadow": false,
+        "rank_shadow": 0.3774,
+        "shadow_pos": 32
+      },
+      "group_count": 1,
+      "group_ids": [
+        "imp_52921f_50"
+      ],
+      "position": 4,
+      "line": "Building block `stem_malus_law` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.879."
+    },
+    {
+      "id": "imp_d88f5e_50",
+      "title": "Chain+seek `stem_radioactive_decay` from invariant priors",
+      "cycle_id": "20261207T234002Z_d88f5e",
+      "target": "stem_radioactive_decay",
+      "family": "stem_radioactive_decay",
+      "meets_bar": true,
+      "why_not": [],
+      "P": 0.8781,
+      "P_stored": 0.8781,
+      "novelty": 0.0,
+      "novelty_raw": 1.0,
+      "building_block": "catalog",
+      "builds_on": 0.0,
+      "building_blocks": [],
+      "athanor_verdict": "APPROVE",
+      "rank": 0.5269,
+      "hunt": {
+        "unknown": false,
+        "in_oeis": false,
+        "oeis_reuse": 0.1667,
+        "oeis_checked": true,
+        "family": "stem_radioactive_decay",
+        "siblings_passed": 0,
+        "expected": 0.0,
+        "novelty_shadow": 0.0,
+        "chained_by": 0,
+        "P_shadow": 0.6281,
+        "meets_bar_shadow": false,
+        "rank_shadow": 0.3769,
+        "shadow_pos": 33
+      },
+      "group_count": 1,
+      "group_ids": [
+        "imp_d88f5e_50"
+      ],
+      "position": 5,
+      "line": "Building block `stem_radioactive_decay` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.8781."
+    },
+    {
       "id": "imp_6284c8_50",
       "title": "Chain+seek `pisano_prime_period` from invariant priors",
       "cycle_id": "20261116T044217Z_6284c8",
@@ -532,13 +649,13 @@
         "P_shadow": 0.6274,
         "meets_bar_shadow": false,
         "rank_shadow": 0.3764,
-        "shadow_pos": 31
+        "shadow_pos": 34
       },
       "group_count": 1,
       "group_ids": [
         "imp_6284c8_50"
       ],
-      "position": 3,
+      "position": 6,
       "line": "Building block `pisano_prime_period` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.8774."
     },
     {
@@ -571,13 +688,13 @@
         "P_shadow": 0.575,
         "meets_bar_shadow": false,
         "rank_shadow": 0.345,
-        "shadow_pos": 36
+        "shadow_pos": 39
       },
       "group_count": 1,
       "group_ids": [
         "imp_09bd86_49"
       ],
-      "position": 4,
+      "position": 7,
       "line": "Building block `touchard_congruence` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.825."
     },
     {
@@ -610,13 +727,13 @@
         "P_shadow": 0.575,
         "meets_bar_shadow": false,
         "rank_shadow": 0.345,
-        "shadow_pos": 37
+        "shadow_pos": 40
       },
       "group_count": 1,
       "group_ids": [
         "imp_856c19_50"
       ],
-      "position": 5,
+      "position": 8,
       "line": "Building block `jacobi_two_squares` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.825."
     },
     {
@@ -649,26 +766,26 @@
         "P_shadow": 0.575,
         "meets_bar_shadow": false,
         "rank_shadow": 0.345,
-        "shadow_pos": 38
+        "shadow_pos": 41
       },
       "group_count": 1,
       "group_ids": [
         "imp_b020ff_50"
       ],
-      "position": 6,
+      "position": 9,
       "line": "Building block `zeckendorf_unique` (catalog; textbook, not novel) \u2014 Oracle passed it in its own cycle; P 0.825."
     }
   ],
   "hunt_shadow": {
-    "ts": "2026-12-07T16:55:09Z",
-    "cycle_id": "20261207T164754Z_e4f21f",
+    "ts": "2026-12-07T23:53:42Z",
+    "cycle_id": "20261207T234711Z_66af1f",
     "mode": "report_only",
     "guidance": {
       "mode": "live",
       "strength": 1.0,
       "K_PRIOR": 0.10921
     },
-    "n_meet_bar_actual": 38,
+    "n_meet_bar_actual": 41,
     "n_meet_bar_shadow": 14,
     "n_unknown_claims": 33,
     "unknown_targets": [
@@ -715,6 +832,9 @@
       "imp_ed50db_50",
       "imp_9f3f23_50",
       "imp_76bd3e_50",
+      "imp_e4f21f_50",
+      "imp_52921f_50",
+      "imp_d88f5e_50",
       "imp_6284c8_50",
       "imp_09bd86_49",
       "imp_856c19_50",
@@ -864,7 +984,7 @@
       }
     ],
     "near_misses": {
-      "oracle_rows": 3,
+      "oracle_rows": 1,
       "shifted_window_failures": [],
       "single_reason_kills": []
     }
@@ -884,5 +1004,5 @@
     "building_blocks": "novelty=0 for ranking; listed separately"
   },
   "note": "View only. Does not authorize or change anything. Only James authorizes.",
-  "cycle_id": "20261207T164754Z_e4f21f"
+  "cycle_id": "20261207T234711Z_66af1f"
 }

@@ -220,6 +220,15 @@
    "elite": null,
    "hits": 1
   },
+  "stem_enable:catalog|other|held_out": {
+   "attempts": 2,
+   "elite": {
+    "cycle_id": "20261207T233209Z_52921f",
+    "mutation": "stem_malus_law",
+    "ts": "2026-12-07T23:34:27Z"
+   },
+   "hits": 2
+  },
   "stem_enable:catalog|relativity|checked": {
    "attempts": 1,
    "elite": null,
@@ -231,21 +240,25 @@
    "hits": 0
   },
   "stem_enable:catalog|thermo|held_out": {
-   "attempts": 2,
-   "elite": null,
-   "hits": 1
+   "attempts": 3,
+   "elite": {
+    "cycle_id": "20261207T164754Z_e4f21f",
+    "mutation": "stem_ideal_gas_isochoric",
+    "ts": "2026-12-07T16:50:38Z"
+   },
+   "hits": 2
   }
  },
- "n_cells": 31,
- "n_elites": 20,
+ "n_cells": 32,
+ "n_elites": 22,
  "note": "derived from append-only logs; elites = novelty-gate hits with an Oracle PASS keep",
  "shadow": {
   "top_with": [
-   "stem_malus_law",
-   "stem_radioactive_decay",
-   "stem_bernoulli_pressure",
-   "stem_capacitance_series",
-   "stem_doppler_stationary"
+   "stem_easy_pad_units",
+   "catalan_bounded",
+   "motzkin_bounded",
+   "narayana_sum",
+   "pythagorean_generation"
   ],
   "top_without": [
    "oeis_a000032_lucas_norm",

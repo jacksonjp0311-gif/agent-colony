@@ -327,13 +327,13 @@ STEM_CHECKS: list[tuple[str, Callable[[], bool], bool]] = [
     ), True),
     ("stem_malus_law", lambda: all(
         check_malus_law(i0, th) for i0 in (1, 10) for th in (0, 30, 45, 60, 90)
-    ), False),
+    ), True),
     ("stem_radioactive_decay", lambda: all(
         check_radioactive_decay(n0, lam) for n0 in (1, 1000) for lam in (0.1, 1, 2)
-    ), False),
+    ), True),
     ("stem_bernoulli_pressure", lambda: all(
         check_bernoulli_pressure(h) for h in (0.5, 2, 10, 80)
-    ), False),
+    ), True),
     ("stem_capacitance_series", lambda: all(
         check_capacitance_series(c1, c2, v) for c1 in (1e-6, 1e-3, 2) for c2 in (2e-6, 4e-3, 5) for v in (1, 12, 120)
     ), False),

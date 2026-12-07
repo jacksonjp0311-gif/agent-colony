@@ -1,8 +1,8 @@
-# Proposal shortlist — 2026-12-07 11:55 AM ET
+# Proposal shortlist — 2026-12-07 06:53 PM ET
 
 View only: nothing here is authorized. Only James authorizes.
 
-38 of 226 proposals meet the authorize bar (29 after grouping near-duplicates; 23 colony-authored, 6 building blocks). Rank = 0.6*P + 0.2*novelty + 0.2*builds_on.
+41 of 229 proposals meet the authorize bar (32 after grouping near-duplicates; 23 colony-authored, 9 building blocks). Rank = 0.6*P + 0.2*novelty + 0.2*builds_on.
 
 | # | Proposal | P | Novelty | Builds on | Athanor | Similar | Shadow # (P) | What it is |
 |---|---|---:|---:|---:|---|---:|---|---|
@@ -17,7 +17,7 @@ View only: nothing here is authorized. Only James authorizes.
 | 9 | imp_dbe023_50 | 0.8774 | 1.0 | 0.0 | n/a yet | 1 | 4 (0.8774) | Enable `authored_frontier_cong_x2f9c7891_w1` (Oracle passed it in its own cycle); builds on frontier:frontier_holds; P 0.8774, novelty 1.0. |
 | 10 | imp_70e921_50 | 0.8769 | 1.0 | 0.0 | n/a yet | 2 | 18 (0.6515, below bar) | Enable `authored_frontier_divides_xc90ee275_w2` (Oracle passed it in its own cycle); builds on frontier:frontier_holds; P 0.8769, novelty 1.0. |
 
-## Building blocks enabled (6 groups meet the bar)
+## Building blocks enabled (9 groups meet the bar)
 
 Textbook / classical lemmas (desk catalog incl. the 68954ec refill, or a classical identity). They meet the bar but are not novel: novelty counts as 0 for ranking and they are kept out of the top list above.
 
@@ -25,14 +25,17 @@ Textbook / classical lemmas (desk catalog incl. the 68954ec refill, or a classic
 |---|---|---:|---|---|---:|---|---|
 | 1 | imp_9f3f23_50 | 0.8822 | catalog | n/a yet | 1 | 29 (0.6322, below bar) | Building block `kummer_carries` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8822. |
 | 2 | imp_76bd3e_50 | 0.8812 | catalog | APPROVE | 1 | 30 (0.6312, below bar) | Building block `jordan_totient_j2` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8812. |
-| 3 | imp_6284c8_50 | 0.8774 | catalog | n/a yet | 1 | 31 (0.6274, below bar) | Building block `pisano_prime_period` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8774. |
-| 4 | imp_09bd86_49 | 0.825 | catalog | APPROVE | 1 | 36 (0.575, below bar) | Building block `touchard_congruence` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
-| 5 | imp_856c19_50 | 0.825 | catalog | n/a yet | 1 | 37 (0.575, below bar) | Building block `jacobi_two_squares` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
-| 6 | imp_b020ff_50 | 0.825 | catalog | n/a yet | 1 | 38 (0.575, below bar) | Building block `zeckendorf_unique` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
+| 3 | imp_e4f21f_50 | 0.8803 | catalog | APPROVE | 1 | 31 (0.6303, below bar) | Building block `chebyshev_t_recurrence` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8803. |
+| 4 | imp_52921f_50 | 0.879 | catalog | APPROVE | 1 | 32 (0.629, below bar) | Building block `stem_malus_law` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.879. |
+| 5 | imp_d88f5e_50 | 0.8781 | catalog | APPROVE | 1 | 33 (0.6281, below bar) | Building block `stem_radioactive_decay` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8781. |
+| 6 | imp_6284c8_50 | 0.8774 | catalog | n/a yet | 1 | 34 (0.6274, below bar) | Building block `pisano_prime_period` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.8774. |
+| 7 | imp_09bd86_49 | 0.825 | catalog | APPROVE | 1 | 39 (0.575, below bar) | Building block `touchard_congruence` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
+| 8 | imp_856c19_50 | 0.825 | catalog | n/a yet | 1 | 40 (0.575, below bar) | Building block `jacobi_two_squares` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
+| 9 | imp_b020ff_50 | 0.825 | catalog | n/a yet | 1 | 41 (0.575, below bar) | Building block `zeckendorf_unique` (catalog; textbook, not novel) — Oracle passed it in its own cycle; P 0.825. |
 
 ## Hunt shadow (view only — would-be ranking if the unknown were rewarded)
 
-Rules in colony/hunt_shadow.py. Would meet the bar: 14 (actual 38). Unknown claims (Oracle-surviving, not textbook, not in OEIS): 33 (0 with OEIS unchecked). Would drop out of the bar: 24; would enter: 0.
+Rules in colony/hunt_shadow.py. Would meet the bar: 14 (actual 41). Unknown claims (Oracle-surviving, not textbook, not in OEIS): 33 (0 with OEIS unchecked). Would drop out of the bar: 27; would enter: 0.
 
 | Shadow # | Proposal | Target | P → P_shadow | Shadow bar | Unknown | Expected | Actual # |
 |---:|---|---|---|---|---|---:|---:|
@@ -52,9 +55,9 @@ Excluded (reason: count): hearing: 2, no_oracle_pass_in_own_cycle: 32, novelty_k
 
 ## Frontier conjectures (self-chosen; LIVE)
 
-Mode `live`. Last cycle: 19 tested, 7 survived held-out, 12 falsified, 3 machine-checked, 0 surprises; dropped 9 duplicates, 65 trivial rewrites. OEIS index: available. Pre-registration Brier: 0.0771.
-Totals: tested 39855, survived 13746, surprises 257, false surprises (failed later re-test) 0.
-Reference check (Stage 2, `live`): last cycle 0 explained by a reference, 1 with no reference found.
+Mode `live`. Last cycle: 16 tested, 4 survived held-out, 12 falsified, 0 machine-checked, 0 surprises; dropped 11 duplicates, 66 trivial rewrites. OEIS index: available. Pre-registration Brier: 0.077.
+Totals: tested 39959, survived 13777, surprises 257, false surprises (failed later re-test) 0.
+Reference check (Stage 2, `live`): last cycle 0 explained by a reference, 0 with no reference found.
 
 | Statement | Label | Reference check | OEIS | Hunt v |
 |---|---|---|---|---|
