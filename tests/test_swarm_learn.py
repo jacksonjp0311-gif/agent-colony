@@ -512,8 +512,10 @@ def test_rule_trial_adopts_only_on_strict_improvement(tmp_path, monkeypatch):
     assert SL.active_rules(state=st) == []
 
     # A second trial that actually improves is adopted.
+    # Wait out the post-revert cooldown (cycle_index is still the primed value).
     st2 = SL.load_state()  # empty; reuse in-memory st after we clear trial
     st["reverted_count"] = 1
+    st["cycle_index"] = int(st.get("cycle_index") or 0) + SL.RULE_REVERT_COOLDOWN_CYCLES
     started = SL.start_rule_trial(park, cycle_id="c1", state=st)
     assert started["ok"] is True
     better = [_metric(f"u{i}", targets=1) for i in range(7)]

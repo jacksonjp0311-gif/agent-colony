@@ -258,6 +258,26 @@ def experiment_holder(requester: str) -> str | None:
     return None if out is None else str(out)
 
 
+
+def cycle_has_other_experiment(cycle_id: str, *, exclude_id: str | None = None) -> bool | None:
+    """True if another experiment covers ``cycle_id``.
+
+    Standalone (no host): False (no overlaps). Bound host that cannot answer: None
+    (fail closed). Hive must not import colony.
+    """
+    if _heal is None:
+        return False
+    fn = getattr(_heal, "cycle_has_other_experiment", None)
+    if not callable(fn):
+        return None
+    try:
+        return fn(cycle_id, exclude_id=exclude_id)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+
+
 def heal_replay_proposal(*args: Any, **kwargs: Any) -> dict[str, Any]:
     if _heal is not None:
         return _heal.replay_proposal(*args, **kwargs)
