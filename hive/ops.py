@@ -469,13 +469,8 @@ def _validate_author_pack_family(action: Mapping[str, Any]) -> ValidatedAction:
     kind = str(action.get("kind") or ("stem_enable" if pack == "stem" else "hard_enable")).strip().lower()
     if kind not in PACK_KINDS:
         return _reject("author_pack_family", dict(action), "bad_kind")
-    # Textbook restatements are not pack items.
-    try:
-        from colony.novelty_gate import textbook_reuse_score
-        if textbook_reuse_score(name) >= 0.34:
-            return _reject("author_pack_family", dict(action), "textbook_restatement")
-    except Exception:
-        pass
+    # Textbook restatements are rejected on the colony side (novelty_gate),
+    # not here: Hive sources must not import colony.
     return _accept("author_pack_family", {
         "name": name,
         "pack": pack,

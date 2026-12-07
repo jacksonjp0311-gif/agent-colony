@@ -72,8 +72,10 @@ def test_new_ops_reject_invariants_and_loosening():
 
     assert validate({"op": "author_pack_family", "name": "easy_pad_new",
                      "pack": "hard_tier"}).ok is False
-    assert validate({"op": "author_pack_family", "name": "pascal_identity_hockey_stick",
-                     "pack": "hard_tier"}).reason == "textbook_restatement"
+    # Textbook reuse lives on the colony gate (Hive must not import colony).
+    from colony.method_ops import colony_gate
+    assert colony_gate({"op": "author_pack_family", "name": "pascal_identity_hockey_stick",
+                        "pack": "hard_tier"})["reason"] == "textbook_restatement"
     assert validate({"op": "author_pack_family", "name": "authorize_true",
                      "pack": "hard_tier"}).ok is False
     v = validate({"op": "author_pack_family", "name": "pack_family_swarm_broad",

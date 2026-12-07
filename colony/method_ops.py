@@ -99,6 +99,23 @@ def card_action(card: Mapping[str, Any]) -> dict[str, Any]:
     return dict(card.get("op") or {})
 
 
+def colony_gate(action: Mapping[str, Any]) -> dict[str, Any]:
+    """Hive validate, plus colony-only checks Hive cannot import (textbook reuse)."""
+    from hive.ops import validate
+    v = validate(action)
+    if not v.ok:
+        return {"ok": False, "reason": v.reason, "op": v.op, "fingerprint": v.fingerprint,
+                "action": dict(action)}
+    payload = v.as_dict()
+    if payload.get("op") == "author_pack_family":
+        from colony.novelty_gate import textbook_reuse_score
+        if textbook_reuse_score(str(payload.get("name") or "")) >= 0.34:
+            return {"ok": False, "reason": "textbook_restatement", "op": v.op,
+                    "fingerprint": v.fingerprint, "action": payload}
+    return {"ok": True, "reason": v.reason, "op": v.op, "fingerprint": v.fingerprint,
+            "action": payload}
+
+
 def load_cards(path: Path | None = None) -> list[dict[str, Any]]:
     p = path or CARDS_PATH
     out: list[dict[str, Any]] = []
@@ -132,10 +149,10 @@ def method_op_records(cards: Iterable[Mapping[str, Any]]) -> list[dict[str, Any]
         fc = CONCEPT_CLASS.get(_concept(card))
         if not fc or not op:
             continue
-        v = validate(op)
-        if not v.ok:
+        gated = colony_gate(op)
+        if not gated["ok"]:
             continue
-        op = v.as_dict()  # canonical payload (structural ops included)
+        op = gated["action"]  # canonical payload (structural ops included)
         key = (f"{op.get('op')}:{op.get('name') or op.get('family') or op.get('target_kind') or ''}"
                f":{op.get('direction') or op.get('field') or op.get('pattern') or ''}")
         rid = f"method_op:{fc}:{key}"

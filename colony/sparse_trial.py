@@ -101,11 +101,8 @@ def propose_one(localized: Mapping[str, Any] | None) -> dict[str, Any] | None:
 
 
 def host_gate(action: Mapping[str, Any]) -> dict[str, Any]:
-    from hive.ops import validate
-    v = validate(action)
-    out = {"ok": v.ok, "reason": v.reason, "op": v.op, "fingerprint": v.fingerprint,
-           "action": v.as_dict() if v.ok else dict(action)}
-    return out
+    from colony.method_ops import colony_gate
+    return colony_gate(action)
 
 
 def _pattern_hits(action: Mapping[str, Any], text: str) -> bool:
