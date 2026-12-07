@@ -66,7 +66,8 @@ def paths(tmp_path, monkeypatch):
 def test_bank_never_asks_past_the_100_result_window_and_puts_computable_first():
     bank = TS.query_bank(FakeTool())
     assert bank and all(b["page"] < 10 for b in bank)
-    kinds = [b["kind"] for b in bank]
+    core = [b for b in bank if not b.get("bank")]  # first bank only (later banks append)
+    kinds = [b["kind"] for b in core]
     assert kinds.index("plain") > max(i for i, k in enumerate(kinds) if k == "def")
     assert len({b["key"] for b in bank}) == len(bank)
 
