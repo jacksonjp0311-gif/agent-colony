@@ -4180,3 +4180,33 @@ def experiment_holder(requester: str) -> str | None:
     """Item 104 host hook for Hive: None if ``requester`` may open an experiment, else why not."""
     from colony.experiment_reservation import experiment_holder as _eh
     return _eh(requester)
+
+
+def cycle_has_other_experiment(cycle_id: str, *, exclude_id: str | None = None) -> bool | None:
+    """True if another reserved experiment covers this cycle.
+
+    None means the reservation log could not be read (fail closed).
+    Un-timestamped cycle ids (unit-test names) report False: no overlap is known.
+    """
+    try:
+        from colony.experiment_reservation import cycle_ts, trial_intervals
+    except Exception:
+        return None
+    ts = cycle_ts(cycle_id)
+    if not ts:
+        return False
+    try:
+        intervals = trial_intervals()
+    except Exception:
+        return None
+    for iv in intervals:
+        if exclude_id and iv.get("id") == exclude_id:
+            continue
+        start = iv.get("start")
+        if not start:
+            continue
+        end = iv.get("end") or "9999"
+        if str(start) <= ts < str(end):
+            return True
+    return False
+

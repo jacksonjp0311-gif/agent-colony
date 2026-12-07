@@ -119,6 +119,10 @@ METRICS_KEEP = 48
 EVIDENCE_KEEP = 200
 CURVE_KEEP = 200
 
+# One rule fingerprint: cooldown after a revert, retire after two reverts.
+RULE_REVERT_COOLDOWN_CYCLES = 7
+RULE_REVERTS_TO_RETIRE = 2
+
 
 def _utc() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -171,6 +175,8 @@ def _empty_state() -> dict[str, Any]:
         "library_persisted": False,
         "pending_apply": None,
         "retired_actions": {},
+        "rule_cooldowns": {},
+        "retired_rules": {},
     }
 
 
@@ -211,6 +217,10 @@ def load_state() -> dict[str, Any]:
         st["pending_apply"] = None
     if not isinstance(st.get("retired_actions"), dict):
         st["retired_actions"] = {}
+    if not isinstance(st.get("rule_cooldowns"), dict):
+        st["rule_cooldowns"] = {}
+    if not isinstance(st.get("retired_rules"), dict):
+        st["retired_rules"] = {}
     return st
 
 
@@ -1118,6 +1128,124 @@ def start_knob_trial(proposal: Proposal, *, cycle_id: str, state: dict[str, Any]
     return {"ok": True, "reason": "trial_started", "trial": trial, "via": "self_heal"}
 
 
+
+def _rule_cycle_rank(rule: Mapping[str, Any]) -> tuple[int, int, int]:
+    """Later / adopted entries win when deduping a fingerprint."""
+    adopted = 1 if (rule.get("active") and not rule.get("trial")) else 0
+    # Prefer an explicit cycle_index when present, else list order is applied by the caller.
+    try:
+        idx = int(rule.get("cycle_index"))
+    except (TypeError, ValueError):
+        idx = -1
+    try:
+        started = str(rule.get("adopted_cycle") or rule.get("started_cycle") or "")
+    except Exception:
+        started = ""
+    return (adopted, idx, 1 if started else 0)
+
+
+def _dedupe_rules_by_fingerprint(rules: list[Any]) -> list[dict[str, Any]]:
+    """One entry per fingerprint; prefer adopted over in-trial, then a later cycle."""
+    best: dict[str, tuple[int, dict[str, Any]]] = {}
+    order: list[str] = []
+    for i, raw in enumerate(list(rules or [])):
+        if not isinstance(raw, dict):
+            continue
+        fp = str(raw.get("fingerprint") or "")
+        if not fp:
+            continue
+        rank = _rule_cycle_rank(raw) + (i,)
+        if fp not in best:
+            order.append(fp)
+            best[fp] = (rank, raw)
+            continue
+        if rank > best[fp][0]:
+            best[fp] = (rank, raw)
+    return [best[fp][1] for fp in order]
+
+
+def _rule_was_on(state: Mapping[str, Any], fingerprint: str, cycle_id: str) -> bool:
+    """True if this rule fingerprint was in trial or adopted during ``cycle_id``."""
+    fp = str(fingerprint or "")
+    cid = str(cycle_id or "")
+    if not fp or not cid:
+        return False
+    # Evidence of a closed window covering this cycle.
+    for ev in list(state.get("evidence") or []):
+        if not isinstance(ev, dict):
+            continue
+        if str(ev.get("fingerprint") or "") != fp:
+            continue
+        if ev.get("event") not in ("adopt", "revert", "trial_voided_confound"):
+            continue
+        start = str(ev.get("started_cycle") or "")
+        end = str(ev.get("cycle_id") or "")
+        if start and end and start <= cid <= end:
+            return True
+        # An adopt stays on after the close until a later revert of the same fp.
+        if ev.get("event") == "adopt" and end and cid > end:
+            later_revert = False
+            for ev2 in list(state.get("evidence") or []):
+                if not isinstance(ev2, dict):
+                    continue
+                if str(ev2.get("fingerprint") or "") != fp:
+                    continue
+                if ev2.get("event") == "revert" and str(ev2.get("cycle_id") or "") >= end                         and str(ev2.get("cycle_id") or "") < cid:
+                    later_revert = True
+                    break
+            if not later_revert:
+                return True
+    # Currently adopted (no close evidence yet in some states).
+    for r in list(state.get("rules") or []):
+        if not isinstance(r, dict):
+            continue
+        if str(r.get("fingerprint") or "") != fp or not r.get("active"):
+            continue
+        start = str(r.get("started_cycle") or r.get("adopted_cycle") or "")
+        if start and cid >= start and not r.get("trial"):
+            return True
+        if start and r.get("trial") and cid >= start:
+            return True
+    return False
+
+
+def _clean_rule_baseline_rows(
+    state: Mapping[str, Any],
+    fingerprint: str,
+    window: int,
+) -> tuple[list[dict[str, Any]] | None, str | None]:
+    """Rows where this rule was off and no other experiment overlapped.
+
+    Returns (rows, None) or (None, reason). Fail-closed if overlap data is unreadable.
+    """
+    try:
+        from hive import host
+        st = host.heal_load_state()
+        raw = [host.heal_rescore_metric_row(r) for r in list((st or {}).get("metrics") or [])]
+    except Exception:
+        return None, "not_enough_metrics"
+    clean: list[dict[str, Any]] = []
+    for row in raw:
+        if not isinstance(row, dict):
+            continue
+        cid = str(row.get("cycle_id") or "")
+        if _rule_was_on(state, fingerprint, cid):
+            continue
+        try:
+            from hive import host as _h
+            other = _h.cycle_has_other_experiment(cid)
+        except Exception:
+            return None, "reservation_unreadable"
+        if other is None:
+            return None, "reservation_unreadable"
+        if other:
+            continue
+        clean.append(row)
+    if len(clean) < int(window):
+        return None, "not_enough_metrics"
+    return clean[-int(window):], None
+
+
 def start_rule_trial(proposal: Proposal, *, cycle_id: str, state: dict[str, Any]) -> dict[str, Any]:
     """Equivalent windowed trial for a non-knob action, same fixed metric."""
     if state.get("trial"):
@@ -1125,6 +1253,17 @@ def start_rule_trial(proposal: Proposal, *, cycle_id: str, state: dict[str, Any]
     held = _reservation_holder("hive_rule")
     if held:
         return {"ok": False, "reason": held}
+    fp = str(proposal.fingerprint or "")
+    retired = (state.get("retired_rules") or {}).get(fp)
+    if retired:
+        return {"ok": False, "reason": "rule_retired"}
+    cool = (state.get("rule_cooldowns") or {}).get(fp) or {}
+    try:
+        until = int(cool.get("until_index"))
+    except (TypeError, ValueError):
+        until = 0
+    if until and int(state.get("cycle_index") or 0) < until:
+        return {"ok": False, "reason": "rule_cooldown"}
     try:
         from hive import host
         current_knob = host.heal_current_knob
@@ -1133,9 +1272,9 @@ def start_rule_trial(proposal: Proposal, *, cycle_id: str, state: dict[str, Any]
         window = int(current_knob("evaluation_window"))
     except Exception:
         window = 6
-    rows = _heal_window_rows(window)
-    if len(rows) < window:
-        return {"ok": False, "reason": "not_enough_metrics"}
+    rows, why = _clean_rule_baseline_rows(state, fp, window)
+    if rows is None:
+        return {"ok": False, "reason": why or "not_enough_metrics"}
     if not _rows_have_signal(rows):
         return {"ok": False, "reason": "no_signal_baseline"}
     try:
@@ -1315,24 +1454,49 @@ def maybe_close_rule_trial(state: dict[str, Any], cycle_id: str) -> dict[str, An
     helped = trial_score > baseline_score
     fp = str(trial.get("fingerprint") or "")
     decision = "adopt" if helped else "revert"
-    # Activate or drop the rule.
-    rules = []
-    for r in list(state.get("rules") or []):
-        if str(r.get("fingerprint") or "") == fp and r.get("trial"):
-            if helped:
-                r = dict(r)
-                r["trial"] = False
-                r["active"] = True
-                r["adopted_cycle"] = cycle_id
-                rules.append(r)
-            # else: drop (revert)
-        else:
-            rules.append(r)
-    state["rules"] = rules
+    # Activate or drop the rule. One live entry per fingerprint.
     if helped:
+        kept = None
+        others = []
+        for r in list(state.get("rules") or []):
+            if str(r.get("fingerprint") or "") != fp:
+                others.append(r)
+                continue
+            row = dict(r)
+            row["trial"] = False
+            row["active"] = True
+            row["adopted_cycle"] = cycle_id
+            kept = row
+        state["rules"] = others + ([kept] if kept else [])
         state["adopted_count"] = int(state.get("adopted_count") or 0) + 1
+        # A successful adopt clears a prior cooldown for this fingerprint.
+        cools = dict(state.get("rule_cooldowns") or {})
+        cools.pop(fp, None)
+        state["rule_cooldowns"] = cools
     else:
+        state["rules"] = [
+            r for r in list(state.get("rules") or [])
+            if str(r.get("fingerprint") or "") != fp
+        ]
         state["reverted_count"] = int(state.get("reverted_count") or 0) + 1
+        cools = dict(state.get("rule_cooldowns") or {})
+        prev = dict(cools.get(fp) or {})
+        n_reverts = int(prev.get("reverts") or 0) + 1
+        idx = int(state.get("cycle_index") or 0)
+        cools[fp] = {
+            "until_index": idx + RULE_REVERT_COOLDOWN_CYCLES,
+            "reverts": n_reverts,
+            "last_cycle": cycle_id,
+        }
+        state["rule_cooldowns"] = cools
+        if n_reverts >= RULE_REVERTS_TO_RETIRE:
+            retired = dict(state.get("retired_rules") or {})
+            retired[fp] = {
+                "reverts": n_reverts,
+                "retired_cycle": cycle_id,
+                "retired_index": idx,
+            }
+            state["retired_rules"] = retired
     ev = append_evidence(state, {
         "event": decision,
         "cycle_id": cycle_id,
@@ -2725,9 +2889,13 @@ def on_cycle(cycle_id: str = "") -> dict[str, Any]:
 
 
 def active_rules(*, state: dict[str, Any] | None = None) -> list[dict[str, Any]]:
-    """Currently active non-knob rules (skip, park, ceiling, family, desk)."""
+    """Currently active non-knob rules (skip, park, ceiling, family, desk).
+
+    Deduped at read time: one entry per fingerprint (adopted beats in-trial,
+    later cycle wins). Historical duplicate rows are left on disk.
+    """
     st = state if state is not None else load_state()
-    return [r for r in list(st.get("rules") or []) if r.get("active")]
+    return _dedupe_rules_by_fingerprint([r for r in list(st.get("rules") or []) if r.get("active")])
 
 
 def visibility(state: dict[str, Any] | None = None) -> dict[str, Any]:
