@@ -159,6 +159,50 @@ def test_latest_machine_verdict_overrules_prior_pass(tmp_path):
     assert oracle_backed("m", "other", log=log)["ok"] is False
 
 
+def _copy_lifecycle_fixture(root: Path, dest: Path) -> None:
+    """Copy only the source a Society cycle executes, not live logs or arm state.
+
+    The worker still runs the real bench, growth, fitness and spawn code, and
+    the same assertions. Live ``society/systems``, ``frontier``, receipts and
+    the accumulated ``WITNESS.md`` are not inputs to those checks; copying
+    them made the 180s subprocess time out on scheduled evolve runs.
+    """
+    import shutil
+
+    shutil.copytree(
+        root / "colony",
+        dest / "colony",
+        ignore=shutil.ignore_patterns("__pycache__", "*.jsonl", "*.b64"),
+    )
+    ignore = shutil.ignore_patterns("__pycache__", "*.jsonl", "*.b64", ".stem_backups")
+
+    def _take(rel: str) -> None:
+        src = root / rel
+        if not src.exists():
+            return
+        target = dest / rel
+        if src.is_dir():
+            shutil.copytree(src, target, ignore=ignore)
+        else:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, target)
+
+    for rel in (
+        "society/__init__.py",
+        "society/benchmarks",
+        "society/genomes",
+        "society/personas",
+        "society/hive",
+        "society/sandbox_pilots",
+        "society/shortlist",
+        "society/artifacts",
+    ):
+        _take(rel)
+    # The cycle may write here; start empty so production state is not loaded.
+    for rel in ("society/systems", "society/receipts", "society/frontier", "society/briefs"):
+        (dest / rel).mkdir(parents=True, exist_ok=True)
+
+
 @pytest.mark.parametrize("scenario", ["retirement", "diagnostics"])
 def test_two_normal_cycles_and_failed_stage_diagnostics(tmp_path, scenario):
     """Run the actual Society -> Spark -> GrowthLoop path in a disposable source tree."""
@@ -169,9 +213,7 @@ def test_two_normal_cycles_and_failed_stage_diagnostics(tmp_path, scenario):
     import sys
 
     root = Path(__file__).resolve().parents[1]
-    for directory in ("colony", "society"):
-        shutil.copytree(root / directory, tmp_path / directory,
-                        ignore=shutil.ignore_patterns("__pycache__", "*.jsonl", "*.b64"))
+    _copy_lifecycle_fixture(root, tmp_path)
     # Historical sieve entries assume the optional C backend. Use the repository's
     # ordinary finite catalog here so this lifecycle regression also runs offline
     # without libprimesieve; retain the real bench, growth, fitness and spawn code.
