@@ -41,10 +41,19 @@ def _row(name):
     return next(r for r in LI.HARD_TIER_LEMMAS if r[0] == name)
 
 
+from colony.trust import catalog_enable_audit as CEA
+
+BASELINE = CEA.load_baseline()
+
+
 @pytest.mark.parametrize("name", NEW_HARD)
-def test_new_hard_family_is_disabled_and_holds(name):
+def test_new_hard_family_shipped_disabled_and_holds(name):
+    # Shipped disabled in #92; the colony may since have enabled it through the Oracle.
+    # Either state is legal here; scripts/audit_catalog_enables.py checks that every enable
+    # since the baseline has an Oracle pass and a keep lesson.
     n, fn, enabled = _row(name)
-    assert enabled is False
+    assert enabled in (False, True)
+    assert name not in BASELINE["hard"]
     assert fn() is True
     assert (name, "hard_enable", f"enable:{name}") in MUTATION_SNIPPETS
     assert name in HARDER_BAND
@@ -60,10 +69,34 @@ def test_new_hard_families_are_not_in_the_lesson_ledger():
         assert name not in blob
 
 
-def test_enabled_count_unchanged():
-    # The 187 already-enabled families stay enabled; we only added disabled entries.
-    assert sum(1 for *_rest, e in LI.HARD_TIER_LEMMAS if e) == 187
-    assert len(LI.HARD_TIER_LEMMAS) == 208
+def test_enabled_count_is_baseline_plus_new_enables():
+    now = CEA.current_enabled()
+    new = CEA.new_enables(BASELINE, now)
+    # Nothing in the baseline was silently lost, and every new enable is a catalog
+    # entry that shipped disabled (the Oracle flips False->True; nothing appears enabled).
+    assert len(BASELINE["hard"]) == 187
+    assert sum(1 for *_r, e in LI.HARD_TIER_LEMMAS if e) == len(now["hard"] & BASELINE["hard"]) + len(new["hard"])
+    names = {n for n, _f, _e in LI.HARD_TIER_LEMMAS}
+    assert new["hard"] <= names
+
+
+def test_enable_audit_flags_an_enable_without_oracle_pass_or_keep():
+    enables = {"hard": {"menon_identity", "pick_theorem_lattice"}, "stem": {"stem_malus_law"}}
+    oracle = [{"mutation": "menon_identity", "kind": "hard_enable", "passed": True},
+              {"mutation": "pick_theorem_lattice", "kind": "hard_enable", "passed": False},
+              {"mutation": "stem_malus_law", "kind": "hard_enable", "passed": True}]  # wrong kind
+    lessons = [{"mutation": "menon_identity", "decision": "keep"},
+               {"mutation": "stem_malus_law", "decision": "keep"}]
+    r = CEA.audit(enables, oracle, lessons)
+    assert not r["ok"]
+    bad = {u["name"]: u["missing"] for u in r["unbacked"]}
+    assert "menon_identity" not in bad
+    assert bad["pick_theorem_lattice"] == ["oracle_pass", "keep_lesson"]
+    assert bad["stem_malus_law"] == ["oracle_pass"]
+    assert CEA.audit({"hard": {"menon_identity"}, "stem": set()}, oracle, lessons)["ok"]
+    # A revert lesson is not a keep.
+    assert not CEA.audit({"hard": {"menon_identity"}, "stem": set()}, oracle,
+                         [{"mutation": "menon_identity", "decision": "revert"}])["ok"]
 
 
 def test_checks_are_not_vacuous():
@@ -104,7 +137,7 @@ def test_harder_holdout_passes_on_treatment(treatment):
         assert r.get("status") == "pass" and r.get("applied") is True and r.get("ok") is True, (name, r)
 
 
-def test_existing_enabled_family_is_not_in_harder_band():
-    enabled = [n for n, _f, e in LI.HARD_TIER_LEMMAS if e]
-    assert enabled
-    assert HARDER_BAND.isdisjoint(enabled)
+def test_baseline_enabled_family_is_not_in_harder_band():
+    # The 187 families enabled before #92 never get the second band; only the new ones do.
+    assert len(BASELINE["hard"]) == 187
+    assert HARDER_BAND.isdisjoint(BASELINE["hard"])

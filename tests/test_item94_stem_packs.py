@@ -46,9 +46,11 @@ def test_new_stem_family_holds_and_starts_disabled(name):
 
 def test_disabled_entries_do_not_change_the_live_bench():
     m = _impl()
-    on = {r[0] for r in m.STEM_CHECKS if r[0] in NEW and r[2] is True}  # enabled since by the Oracle
-    assert set(m.run_stem_checks()) == {"suvat_identity", "projectile_range", "circular_centripetal",
-                                        "energy_work"} | on
+    on = {r[0] for r in m.STEM_CHECKS if r[2] is True}
+    off = {r[0] for r in m.STEM_CHECKS if r[2] is False}
+    assert {"suvat_identity", "projectile_range", "circular_centripetal", "energy_work"} <= on
+    assert set(m.run_stem_checks()) == on
+    assert off.isdisjoint(m.run_stem_checks())
 
 
 def test_checks_are_not_vacuous():
@@ -68,5 +70,9 @@ def test_checks_are_not_vacuous():
 
 def test_oracle_stripped_sees_disabled_new_entry():
     from colony.oracle import sense_stripped_baseline
-    r = sense_stripped_baseline("stem_rc_discharge", "stem_enable")
+    m = _impl()
+    off = [r[0] for r in m.STEM_CHECKS if r[0] in NEW and r[2] is False]
+    if not off:
+        pytest.skip("every item-94 family has been enabled through the Oracle")
+    r = sense_stripped_baseline(off[0], "stem_enable")
     assert r["stripped_fails_usefulness"] is True and r["in_catalog"] is True and r["already_enabled"] is False
