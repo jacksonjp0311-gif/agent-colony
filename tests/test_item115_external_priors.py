@@ -1,6 +1,7 @@
 """Item 115: externally authored Hive priors and live fetches behind COLONY_EXTERNAL_PRIORS."""
 from __future__ import annotations
 
+import json
 import urllib.request
 
 import pytest
@@ -34,13 +35,16 @@ def test_off_means_no_bias_and_no_fetch(monkeypatch, arm, switch):
     assert XP.bias_delta(type("P", (), {"fingerprint": "park_cycles", "match": _M(500)})()) == 0
     from colony.tools.reciprocal_exchange import fetch_remote, merge_remote
     from colony.tools.locus_link import ask_locus
+    from colony.tools import ear
     assert fetch_remote("colony") == []
     assert merge_remote("colony") == 0
     assert ask_locus()["available"] is False
+    assert ear.read_ear() is None
     XP.after_propose(None, None)
     XP.cycle_habit()
     assert XP.attribution()["external_priors"] is False
     assert XP.attribution()["colony_chosen"] is False
+    assert "live_fetch_witness_ear" in XP.COMPONENTS
 
 
 def test_treatment_live_is_default(monkeypatch):
@@ -106,3 +110,48 @@ def test_scoreboard_marks_external_attribution(tmp_path, monkeypatch):
     out = twin.update_scoreboard(path=board, treatment=t, control=dict(t), append=True,
                                  control_root_path=tmp_path / "nope")
     assert out["history"][-1]["external_priors"]["treatment"] is False
+
+
+def test_ear_does_not_fetch_when_priors_off(tmp_path, monkeypatch):
+    from colony.tools import ear
+    monkeypatch.setattr(ear, "STORE", tmp_path / "ear.jsonl")
+    monkeypatch.setenv("COLONY_ARM", "control")
+    monkeypatch.setenv(XP.SWITCH, "live")
+    _no_network(monkeypatch)
+    assert ear.read_ear() is None
+    rec = ear.observe()
+    assert rec["available"] is False
+    assert rec["skipped"] == "COLONY_EXTERNAL_PRIORS off"
+    log = (tmp_path / "ear.jsonl").read_text(encoding="utf-8")
+    assert "COLONY_EXTERNAL_PRIORS off" in log
+
+
+def test_ear_fetches_witness_when_treatment_live(tmp_path, monkeypatch):
+    from colony.tools import ear
+    monkeypatch.setattr(ear, "STORE", tmp_path / "ear.jsonl")
+    monkeypatch.setenv("COLONY_ARM", "treatment")
+    monkeypatch.delenv(XP.SWITCH, raising=False)
+    payload = (
+        json.dumps({"note": "ignore"}) + "\n"
+        + json.dumps({"frozen": {"task": "t1", "real_score": 1,
+                                 "sham_score": 0, "transfer": True}}) + "\n"
+    )
+
+    class _Resp:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self):
+            return payload.encode()
+
+    monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: _Resp())
+    frozen = ear.read_ear()
+    assert frozen == {"task": "t1", "real_score": 1, "sham_score": 0, "transfer": True}
+    rec = ear.observe()
+    assert rec["available"] is True
+    assert rec["task"] == "t1" and rec["transfer"] is True
+    assert "skipped" not in rec
+    assert "t1" in (tmp_path / "ear.jsonl").read_text(encoding="utf-8")
