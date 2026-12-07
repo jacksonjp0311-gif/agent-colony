@@ -72,6 +72,18 @@ HELD_OUT_GRIDS: dict[str, tuple[str, list[tuple]]] = {
     "stem_wheatstone_balance": ("check_wheatstone_balance", [
         (r1, r2, r3, r4, rg) for r1, r2, r3, r4 in ((2, 4, 5, 10), (3, 3, 8, 8), (2, 4, 5, 11), (7, 2, 3, 1))
         for rg in (0.5, 120)]),
+    "stem_ideal_gas_isochoric": ("check_ideal_gas_isochoric", [
+        (n, vol, t1, t2) for n in (0.5, 3.5) for vol in (0.25, 4, 8)
+        for t1, t2 in ((150, 500), (500, 900), (180, 720))]),
+    "stem_malus_law": ("check_malus_law", list(itertools.product(
+        (0.5, 25), (5, 22.5, 67.5, 80, 135)))),
+    "stem_radioactive_decay": ("check_radioactive_decay", list(itertools.product(
+        (0.5, 1.0e5), (0.01, 3.5, 7)))),
+    "stem_bernoulli_pressure": ("check_bernoulli_pressure", [(h,) for h in (0.125, 1.25, 3.5, 15, 25, 200)]),
+    "stem_capacitance_series": ("check_capacitance_series", list(itertools.product(
+        (5e-7, 8e-3, 7), (3e-7, 1.5e-2, 11), (0.5, 24, 400)))),
+    "stem_doppler_stationary": ("check_doppler_stationary", list(itertools.product(
+        (50, 880, 4000), (300, 1480), (3, 35, 120)))),
 }
 
 

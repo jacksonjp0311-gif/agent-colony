@@ -173,12 +173,12 @@ def sense_cas_pack(mutation: str, kind: str = "", claim_text: str = "") -> dict[
 
 
 def enable_stem(src: str, name: str) -> str | None:
-    """Flip STEM_CHECKS entry False→True."""
-    pat = re.compile(rf'(\("{re.escape(name)}",\s*.*?,\s*)False(\))', re.S)
+    """Flip STEM_CHECKS entry False→True for that name only (never a later family)."""
+    pat = re.compile(rf'(\("{re.escape(name)}",\s*.*?,\s*)(True|False)(\))', re.S)
     m = pat.search(src)
-    if not m:
+    if not m or m.group(2) != "False":
         return None
-    return src[: m.start()] + m.group(1) + "True" + m.group(2) + src[m.end() :]
+    return src[: m.start()] + m.group(1) + "True" + m.group(3) + src[m.end() :]
 
 
 STEM_MUTATIONS: list[tuple[str, str, str]] = [
@@ -193,6 +193,12 @@ STEM_MUTATIONS: list[tuple[str, str, str]] = [
     ("stem_thin_lens_matrix", "stem_enable", "enable:stem_thin_lens_matrix"),
     ("stem_velocity_addition", "stem_enable", "enable:stem_velocity_addition"),
     ("stem_wheatstone_balance", "stem_enable", "enable:stem_wheatstone_balance"),
+    ("stem_ideal_gas_isochoric", "stem_enable", "enable:stem_ideal_gas_isochoric"),
+    ("stem_malus_law", "stem_enable", "enable:stem_malus_law"),
+    ("stem_radioactive_decay", "stem_enable", "enable:stem_radioactive_decay"),
+    ("stem_bernoulli_pressure", "stem_enable", "enable:stem_bernoulli_pressure"),
+    ("stem_capacitance_series", "stem_enable", "enable:stem_capacitance_series"),
+    ("stem_doppler_stationary", "stem_enable", "enable:stem_doppler_stationary"),
     ("stem_easy_pad_units", "stem_easy_pad", "pad"),
 ]
 
