@@ -4,521 +4,10 @@
   "flag_threshold": 0.75,
   "note": "Shadow only. Live novelty (novelty_gate.textbook_reuse_score) is unchanged.",
   "totals": {
-    "n": 519,
-    "ok": 519
+    "n": 528,
+    "ok": 528
   },
   "rows": [
-    {
-      "ts": "2026-11-18T02:46:02Z",
-      "cycle_id": "20261118T024430Z_d8ae3e",
-      "mutation": "authored_mut_swap_related_sequence_e654b0dbd9aa",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "e654b0dbd9aa",
-        "reverted",
-        "dbd",
-        "hard",
-        "enable",
-        "score",
-        "true",
-        "pass"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A128756",
-          "name_sha256": "6322ffdda7181b95",
-          "coverage": 0.25,
-          "bm25": -11.105
-        },
-        {
-          "anum": "A159880",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A123400",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A125032",
-          "name_sha256": "a269de7ac71ab44e",
-          "coverage": 0.1667,
-          "bm25": -14.357
-        },
-        {
-          "anum": "A065176",
-          "name_sha256": "f6fbf9b1a0033747",
-          "coverage": 0.1667,
-          "bm25": -12.791
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T03:44:58Z",
-      "cycle_id": "",
-      "mutation": "Chain+seek `authored_mut_swap_related_sequence_e654b0dbd9aa` from invariant priors",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.0,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "chain",
-        "seek",
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "e654b0dbd9aa",
-        "from",
-        "invariant",
-        "priors",
-        "enable",
-        "dbd"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A363861",
-          "name_sha256": "9ffac27761ab7546",
-          "coverage": 0.25,
-          "bm25": -17.303
-        },
-        {
-          "anum": "A208735",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208734",
-          "name_sha256": "79472b3df374d927",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208733",
-          "name_sha256": "fe89b080f3ceff7d",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208732",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.25,
-          "bm25": -16.533
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T04:30:35Z",
-      "cycle_id": "20261118T042847Z_3cd35f",
-      "mutation": "authored_mut_swap_related_sequence_71a3566eec17",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "71a3566eec17",
-        "reverted",
-        "eec",
-        "hard",
-        "enable",
-        "score",
-        "true",
-        "pass"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A128756",
-          "name_sha256": "6322ffdda7181b95",
-          "coverage": 0.25,
-          "bm25": -11.105
-        },
-        {
-          "anum": "A159880",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A123400",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A125032",
-          "name_sha256": "a269de7ac71ab44e",
-          "coverage": 0.1667,
-          "bm25": -14.357
-        },
-        {
-          "anum": "A065176",
-          "name_sha256": "f6fbf9b1a0033747",
-          "coverage": 0.1667,
-          "bm25": -12.791
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T04:54:57Z",
-      "cycle_id": "",
-      "mutation": "Chain+seek `authored_mut_swap_related_sequence_71a3566eec17` from invariant priors",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.0,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "chain",
-        "seek",
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "71a3566eec17",
-        "from",
-        "invariant",
-        "priors",
-        "enable",
-        "eec"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A363861",
-          "name_sha256": "9ffac27761ab7546",
-          "coverage": 0.25,
-          "bm25": -17.303
-        },
-        {
-          "anum": "A208735",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208734",
-          "name_sha256": "79472b3df374d927",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208733",
-          "name_sha256": "fe89b080f3ceff7d",
-          "coverage": 0.25,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208732",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.25,
-          "bm25": -16.533
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T05:43:59Z",
-      "cycle_id": "20261118T054151Z_5f731b",
-      "mutation": "authored_mut_swap_related_sequence_854586f86d46",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "854586f86d46",
-        "reverted",
-        "hard",
-        "enable",
-        "score",
-        "true",
-        "pass",
-        "oracle"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A128756",
-          "name_sha256": "6322ffdda7181b95",
-          "coverage": 0.25,
-          "bm25": -11.105
-        },
-        {
-          "anum": "A159880",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A123400",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A125032",
-          "name_sha256": "a269de7ac71ab44e",
-          "coverage": 0.1667,
-          "bm25": -14.357
-        },
-        {
-          "anum": "A065176",
-          "name_sha256": "f6fbf9b1a0033747",
-          "coverage": 0.1667,
-          "bm25": -12.791
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T06:07:05Z",
-      "cycle_id": "",
-      "mutation": "Chain+seek `authored_mut_swap_related_sequence_854586f86d46` from invariant priors",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.0,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "chain",
-        "seek",
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "854586f86d46",
-        "from",
-        "invariant",
-        "priors",
-        "enable"
-      ],
-      "shadow_textbook_reuse": 0.2727,
-      "matches": [
-        {
-          "anum": "A363861",
-          "name_sha256": "9ffac27761ab7546",
-          "coverage": 0.2727,
-          "bm25": -17.303
-        },
-        {
-          "anum": "A208735",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208734",
-          "name_sha256": "79472b3df374d927",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208733",
-          "name_sha256": "fe89b080f3ceff7d",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208732",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T07:38:05Z",
-      "cycle_id": "20261118T073625Z_62a11a",
-      "mutation": "authored_mut_swap_related_sequence_df664b88d631",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "df664b88d631",
-        "reverted",
-        "hard",
-        "enable",
-        "score",
-        "true",
-        "pass",
-        "oracle"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A128756",
-          "name_sha256": "6322ffdda7181b95",
-          "coverage": 0.25,
-          "bm25": -11.105
-        },
-        {
-          "anum": "A159880",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A123400",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A125032",
-          "name_sha256": "a269de7ac71ab44e",
-          "coverage": 0.1667,
-          "bm25": -14.357
-        },
-        {
-          "anum": "A065176",
-          "name_sha256": "f6fbf9b1a0033747",
-          "coverage": 0.1667,
-          "bm25": -12.791
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T07:43:23Z",
-      "cycle_id": "",
-      "mutation": "Chain+seek `authored_mut_swap_related_sequence_df664b88d631` from invariant priors",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.0,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "chain",
-        "seek",
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "df664b88d631",
-        "from",
-        "invariant",
-        "priors",
-        "enable"
-      ],
-      "shadow_textbook_reuse": 0.2727,
-      "matches": [
-        {
-          "anum": "A363861",
-          "name_sha256": "9ffac27761ab7546",
-          "coverage": 0.2727,
-          "bm25": -17.303
-        },
-        {
-          "anum": "A208735",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208734",
-          "name_sha256": "79472b3df374d927",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208733",
-          "name_sha256": "fe89b080f3ceff7d",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        },
-        {
-          "anum": "A208732",
-          "name_sha256": "5c5858a4044f3670",
-          "coverage": 0.2727,
-          "bm25": -16.533
-        }
-      ],
-      "would_flag": false
-    },
-    {
-      "ts": "2026-11-18T11:57:37Z",
-      "cycle_id": "20261118T115552Z_3b7d06",
-      "mutation": "authored_mut_swap_related_sequence_bf79c060344a",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "mut",
-        "swap",
-        "related",
-        "sequence",
-        "bf79c060344a",
-        "reverted",
-        "hard",
-        "enable",
-        "score",
-        "true",
-        "pass",
-        "oracle"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A128756",
-          "name_sha256": "6322ffdda7181b95",
-          "coverage": 0.25,
-          "bm25": -11.105
-        },
-        {
-          "anum": "A159880",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A123400",
-          "name_sha256": "69fd7f93cbeccea0",
-          "coverage": 0.1667,
-          "bm25": -14.864
-        },
-        {
-          "anum": "A125032",
-          "name_sha256": "a269de7ac71ab44e",
-          "coverage": 0.1667,
-          "bm25": -14.357
-        },
-        {
-          "anum": "A065176",
-          "name_sha256": "f6fbf9b1a0033747",
-          "coverage": 0.1667,
-          "bm25": -12.791
-        }
-      ],
-      "would_flag": false
-    },
     {
       "ts": "2026-11-18T12:04:37Z",
       "cycle_id": "",
@@ -3406,6 +2895,519 @@
           "name_sha256": "3a369ac1540d728d",
           "coverage": 0.1667,
           "bm25": -12.515
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:33:22Z",
+      "cycle_id": "20261207T163042Z_09bd86",
+      "mutation": "touchard_congruence",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "touchard",
+        "congruence",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle"
+      ],
+      "shadow_textbook_reuse": 0.0833,
+      "matches": [
+        {
+          "anum": "A237042",
+          "name_sha256": "a186e436754bab79",
+          "coverage": 0.0833,
+          "bm25": -26.311
+        },
+        {
+          "anum": "A249855",
+          "name_sha256": "cda13f7e020d9580",
+          "coverage": 0.0833,
+          "bm25": -25.918
+        },
+        {
+          "anum": "A309180",
+          "name_sha256": "1f7d065e4f09223a",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        },
+        {
+          "anum": "A075978",
+          "name_sha256": "8bad39b9fa8a18e3",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        },
+        {
+          "anum": "A075975",
+          "name_sha256": "50d0fb9c26218698",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:33:36Z",
+      "cycle_id": "20261207T163042Z_09bd86",
+      "mutation": "wolstenholme_binomial",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "wolstenholme",
+        "binomial",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A088164",
+          "name_sha256": "7b3943b749ef890d",
+          "coverage": 0.1667,
+          "bm25": -15.587
+        },
+        {
+          "anum": "A034602",
+          "name_sha256": "3d64dfd68cb1e2b8",
+          "coverage": 0.1667,
+          "bm25": -15.218
+        },
+        {
+          "anum": "A237042",
+          "name_sha256": "a186e436754bab79",
+          "coverage": 0.0833,
+          "bm25": -26.311
+        },
+        {
+          "anum": "A249855",
+          "name_sha256": "cda13f7e020d9580",
+          "coverage": 0.0833,
+          "bm25": -25.918
+        },
+        {
+          "anum": "A309180",
+          "name_sha256": "1f7d065e4f09223a",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:33:51Z",
+      "cycle_id": "20261207T163042Z_09bd86",
+      "mutation": "menon_identity",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "menon",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle",
+        "not"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A089956",
+          "name_sha256": "ef037518096d2d66",
+          "coverage": 0.1667,
+          "bm25": -23.55
+        },
+        {
+          "anum": "A121244",
+          "name_sha256": "177b1b51f4e984cc",
+          "coverage": 0.1667,
+          "bm25": -12.515
+        },
+        {
+          "anum": "A237042",
+          "name_sha256": "a186e436754bab79",
+          "coverage": 0.0833,
+          "bm25": -26.311
+        },
+        {
+          "anum": "A249855",
+          "name_sha256": "cda13f7e020d9580",
+          "coverage": 0.0833,
+          "bm25": -25.918
+        },
+        {
+          "anum": "A309180",
+          "name_sha256": "1f7d065e4f09223a",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:42:43Z",
+      "cycle_id": "20261207T164023Z_76bd3e",
+      "mutation": "jordan_totient_j2",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "totient",
+        "jordan",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A379833",
+          "name_sha256": "5117e5872214ad21",
+          "coverage": 0.1667,
+          "bm25": -18.755
+        },
+        {
+          "anum": "A395181",
+          "name_sha256": "9ee1d361156752aa",
+          "coverage": 0.1667,
+          "bm25": -18.237
+        },
+        {
+          "anum": "A379717",
+          "name_sha256": "b31b5c3bf54ff830",
+          "coverage": 0.1667,
+          "bm25": -18.237
+        },
+        {
+          "anum": "A379715",
+          "name_sha256": "4d383c6c7d442fe7",
+          "coverage": 0.1667,
+          "bm25": -18.237
+        },
+        {
+          "anum": "A382663",
+          "name_sha256": "01986ae36d5bdd23",
+          "coverage": 0.1667,
+          "bm25": -17.748
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:42:58Z",
+      "cycle_id": "20261207T164023Z_76bd3e",
+      "mutation": "postage_coprime_conductor",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "postage",
+        "coprime",
+        "conductor",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked"
+      ],
+      "shadow_textbook_reuse": 0.0833,
+      "matches": [
+        {
+          "anum": "A237042",
+          "name_sha256": "a186e436754bab79",
+          "coverage": 0.0833,
+          "bm25": -26.311
+        },
+        {
+          "anum": "A249855",
+          "name_sha256": "cda13f7e020d9580",
+          "coverage": 0.0833,
+          "bm25": -25.918
+        },
+        {
+          "anum": "A344734",
+          "name_sha256": "310b62776e93385b",
+          "coverage": 0.0833,
+          "bm25": -25.396
+        },
+        {
+          "anum": "A309180",
+          "name_sha256": "1f7d065e4f09223a",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        },
+        {
+          "anum": "A075978",
+          "name_sha256": "8bad39b9fa8a18e3",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:43:12Z",
+      "cycle_id": "20261207T164023Z_76bd3e",
+      "mutation": "sophie_germain_identity",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "sophie",
+        "germain",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A171161",
+          "name_sha256": "673bb146038cf35b",
+          "coverage": 0.1667,
+          "bm25": -25.176
+        },
+        {
+          "anum": "A111207",
+          "name_sha256": "519669c2aae02f3a",
+          "coverage": 0.1667,
+          "bm25": -23.883
+        },
+        {
+          "anum": "A118573",
+          "name_sha256": "0bb2dd0a0ca3fae7",
+          "coverage": 0.1667,
+          "bm25": -23.481
+        },
+        {
+          "anum": "A118504",
+          "name_sha256": "4236267637044357",
+          "coverage": 0.1667,
+          "bm25": -23.481
+        },
+        {
+          "anum": "A111206",
+          "name_sha256": "2a09da0373761479",
+          "coverage": 0.1667,
+          "bm25": -23.481
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:50:12Z",
+      "cycle_id": "20261207T164754Z_e4f21f",
+      "mutation": "chebyshev_t_recurrence",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "chebyshev",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked",
+        "oracle",
+        "not"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A089956",
+          "name_sha256": "ef037518096d2d66",
+          "coverage": 0.1667,
+          "bm25": -23.55
+        },
+        {
+          "anum": "A121244",
+          "name_sha256": "177b1b51f4e984cc",
+          "coverage": 0.1667,
+          "bm25": -12.515
+        },
+        {
+          "anum": "A237042",
+          "name_sha256": "a186e436754bab79",
+          "coverage": 0.0833,
+          "bm25": -26.311
+        },
+        {
+          "anum": "A249855",
+          "name_sha256": "cda13f7e020d9580",
+          "coverage": 0.0833,
+          "bm25": -25.918
+        },
+        {
+          "anum": "A309180",
+          "name_sha256": "1f7d065e4f09223a",
+          "coverage": 0.0833,
+          "bm25": -24.005
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:50:26Z",
+      "cycle_id": "20261207T164754Z_e4f21f",
+      "mutation": "pick_theorem_lattice",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "pick",
+        "theorem",
+        "lattice",
+        "kept",
+        "hard",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "pass",
+        "machine",
+        "checked"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A007236",
+          "name_sha256": "c7527707d708821d",
+          "coverage": 0.1667,
+          "bm25": -19.912
+        },
+        {
+          "anum": "A179543",
+          "name_sha256": "95d0c8eccfd10217",
+          "coverage": 0.1667,
+          "bm25": -16.48
+        },
+        {
+          "anum": "A071799",
+          "name_sha256": "461b8ea41bd8b947",
+          "coverage": 0.1667,
+          "bm25": -13.588
+        },
+        {
+          "anum": "A071800",
+          "name_sha256": "21f751d346b85df9",
+          "coverage": 0.1667,
+          "bm25": -12.053
+        },
+        {
+          "anum": "A071798",
+          "name_sha256": "396dadaeaa11da0f",
+          "coverage": 0.1667,
+          "bm25": -11.864
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-07T16:50:38Z",
+      "cycle_id": "20261207T164754Z_e4f21f",
+      "mutation": "stem_ideal_gas_isochoric",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.0,
+      "live_novel": true,
+      "status": "ok",
+      "terms": [
+        "stem",
+        "ideal",
+        "gas",
+        "isochoric",
+        "kept",
+        "enable",
+        "lemma",
+        "score",
+        "checks",
+        "hard",
+        "pass",
+        "machine"
+      ],
+      "shadow_textbook_reuse": 0.1667,
+      "matches": [
+        {
+          "anum": "A007236",
+          "name_sha256": "c7527707d708821d",
+          "coverage": 0.1667,
+          "bm25": -27.362
+        },
+        {
+          "anum": "A272002",
+          "name_sha256": "e2d37367b466f31a",
+          "coverage": 0.1667,
+          "bm25": -19.166
+        },
+        {
+          "anum": "A272001",
+          "name_sha256": "8d3ad4a49ec4c635",
+          "coverage": 0.1667,
+          "bm25": -19.166
+        },
+        {
+          "anum": "A248503",
+          "name_sha256": "a6bf08b803ac9b01",
+          "coverage": 0.1667,
+          "bm25": -18.319
+        },
+        {
+          "anum": "A272005",
+          "name_sha256": "e18845667f58a0b8",
+          "coverage": 0.1667,
+          "bm25": -15.278
         }
       ],
       "would_flag": false

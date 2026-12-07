@@ -1,40 +1,45 @@
 {
   "version": 1,
-  "updated_at": "2026-11-26T03:58:14Z",
-  "hits": 0,
-  "kills": 30,
+  "updated_at": "2026-12-07T16:50:38Z",
+  "hits": 9,
+  "kills": 21,
   "rows": 30,
-  "kill_rows": 30,
+  "kill_rows": 21,
   "counting": "per_target_latest",
   "latest": {
-    "ts": "2026-11-26T03:58:14Z",
-    "cycle_id": "20261126T035313Z_4f6575",
-    "mutation": "binomial_identities",
-    "kind": "claim_theme",
-    "novel_to_commons": false,
-    "kills": [
-      "already_in_lesson_ledger_or_history",
-      "stripped_baseline_does_not_fail_usefulness",
-      "held_out:hard_tier_green_and_hard_enable"
-    ],
+    "ts": "2026-12-07T16:50:38Z",
+    "cycle_id": "20261207T164754Z_e4f21f",
+    "mutation": "stem_ideal_gas_isochoric",
+    "kind": "stem_enable",
+    "novel_to_commons": true,
+    "kills": [],
     "textbook_reuse": 0.0,
-    "in_ledger": true,
+    "in_ledger": false,
     "own_authoring_record_only": false,
     "oracle_used": "caller_verdict",
     "stripped": {
       "already_enabled": false,
-      "in_catalog": false,
-      "hard_pass": 187,
-      "hard_n": 187,
-      "stripped_fails_usefulness": false,
-      "score": 0.8668,
-      "impl_id": "lemma_impl_v2_basic10_hard187"
+      "in_catalog": true,
+      "hard_pass": 195,
+      "hard_n": 195,
+      "stripped_fails_usefulness": true,
+      "score": 0.8697,
+      "impl_id": "lemma_impl_v2_basic10_hard188"
     },
     "held_out": {
-      "survives": false,
-      "reason": "hard_tier_green_and_hard_enable",
-      "hard_pass": 187,
-      "ok": true
+      "survives": true,
+      "test": "stem_held_out_v1",
+      "hard_pass": 195,
+      "stem_n_pass": 6,
+      "n_held_out": 18,
+      "mutants": 28,
+      "mutants_killed": 15,
+      "reason": "stem_harder_instance_green"
+    },
+    "stem_triviality": {
+      "trivial": false,
+      "reason": "independent_route_or_unanalyzable:call",
+      "test": "stem_triviality_v1"
     },
     "note": "Novelty = new-to-commons under machine gates only. Not theorem discovery. Textbook reuse \u2248 0 required. Not AGI."
   },

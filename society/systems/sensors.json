@@ -1,53 +1,96 @@
 {
-  "ts": "2026-12-07T15:42:32Z",
-  "cycle_id": "20261207T154202Z_768655",
+  "ts": "2026-12-07T16:48:20Z",
+  "cycle_id": "20261207T164754Z_e4f21f",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
-    "recent": {}
+    "recent": {
+      "touchard_congruence": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "wolstenholme_binomial": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "menon_identity": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "jordan_totient_j2": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "postage_coprime_conductor": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "sophie_germain_identity": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      }
+    }
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8214,
-      "slope": -0.000105,
-      "min": 0.8214,
-      "max": 0.8235
+      "last": 0.8012,
+      "slope": -0.001641,
+      "min": 0.7958,
+      "max": 0.8221
     },
     "novelty": {
-      "last": 0.0,
-      "slope": 0.0,
+      "last": 0.2,
+      "slope": 0.010839,
       "min": 0.0,
-      "max": 0.0
+      "max": 0.2
     },
     "kill_rate": {
-      "last": 0.3859,
-      "slope": 0.0,
-      "min": 0.3859,
+      "last": 0.3836,
+      "slope": -0.000123,
+      "min": 0.3836,
       "max": 0.3859
     },
     "kill_rate_term": {
-      "last": 0.8973,
-      "slope": 0.0,
-      "min": 0.8973,
+      "last": 0.8953,
+      "slope": -0.000108,
+      "min": 0.8953,
       "max": 0.8973
     },
     "lesson_uptake": {
-      "last": 0.9,
-      "slope": 0.0,
-      "min": 0.9,
+      "last": 0.36,
+      "slope": -0.037762,
+      "min": 0.36,
       "max": 0.9
     }
   },
   "stall": {
-    "stalled": true,
-    "aggregate_range": 0.0006,
-    "novelty_max": 0.0,
+    "stalled": false,
+    "aggregate_range": 0.0259,
+    "novelty_max": 0.2,
     "window": 6,
-    "reason": "aggregate flat and novelty 0"
+    "reason": "moving"
   },
   "catalog": {
-    "enabled": 197,
+    "enabled": 203,
     "disabled": [
       "adversarial_vandermonde_asymmetric",
       "authored_frontier_cong_xd9add9e9_w1",
@@ -61,7 +104,9 @@
       "authored_mut_swap_related_sequence_7a48b113081b",
       "authored_mut_swap_related_sequence_7f7f296d8a72",
       "authored_mut_swap_related_sequence_d4676245056a",
-      "authored_mut_widen_range_a52065c8485c"
+      "authored_mut_widen_range_a52065c8485c",
+      "chebyshev_t_recurrence",
+      "pick_theorem_lattice"
     ],
     "authored": [
       "authored_bell_triangle_recurrence__binomial_inversion_small_w1",
@@ -175,7 +220,7 @@
       "authored_sum_first_n_odds__bell_triangle_recurrence_w1",
       "authored_vandermonde_conv__stirling_second_row_w1"
     ],
-    "exhausted_recent": 10
+    "exhausted_recent": 4
   },
   "guides": {
     "n_guides": 17,
@@ -189,23 +234,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.275,
+      "ratio": 0.891,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.324,
+      "ratio": 0.945,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.423,
+      "ratio": 0.926,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.299,
+      "ratio": 0.937,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.231,
+      "ratio": 0.873,
       "drift": false
     }
   },
@@ -213,11 +258,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 855275715,
-      "collatz_descent": 966200000,
+      "collatz_descent": 969400000,
       "legendre_square_gap": 4892607,
       "lehmer_totient": 467800001,
-      "erdos_straus": 2096475,
-      "twin_primes_hl": 1206200000,
+      "erdos_straus": 2098975,
+      "twin_primes_hl": 1210200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -229,11 +274,11 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4525,
+        "challenged": 4519,
         "blocked": 0
       },
       "lemma_mutation": {
-        "challenged": 374,
+        "challenged": 380,
         "blocked": 0
       },
       "claim": {
@@ -241,8 +286,8 @@
         "blocked": 0
       }
     },
-    "post_challenger_oracle_kill_rate": 0.2723,
-    "post_challenger_oracle_judged": 470,
+    "post_challenger_oracle_kill_rate": 0.2689,
+    "post_challenger_oracle_judged": 476,
     "pre_challenger_oracle_kill_rate": 0.1488,
     "pre_challenger_oracle_judged": 215,
     "post_challenger_frontier_recheck_fail_rate": 0.0,
@@ -266,23 +311,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 1.0,
+    "success_rate": 0.5,
     "completed": 10,
     "last": [
       [
         null,
-        "2026-12-07T15:06:43Z"
+        "2026-12-07T16:20:58Z"
       ],
       [
         null,
-        "2026-12-07T14:58:42Z"
+        "2026-12-07T16:12:52Z"
       ],
       [
-        "success",
-        "2026-12-07T13:56:18Z"
+        "failure",
+        "2026-12-07T15:57:04Z"
       ]
     ],
-    "fetched_at": "2026-12-07T15:10:35Z"
+    "fetched_at": "2026-12-07T16:24:16Z"
   },
   "feeds": {
     "by_source": {
@@ -330,7 +375,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-07T15:10:34Z"
+      "ts": "2026-12-07T16:24:15Z"
     },
     "health": {
       "arxiv": {
@@ -356,9 +401,9 @@
     }
   },
   "signals": [
-    "stall: aggregate flat (0.0006) and novelty 0 for 6 cycles → seek fresh feed themes / author feed-confirmed checks",
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
+    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
+    "ci_health: success_rate 0.5 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }

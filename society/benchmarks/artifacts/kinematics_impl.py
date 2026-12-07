@@ -324,7 +324,7 @@ STEM_CHECKS: list[tuple[str, Callable[[], bool], bool]] = [
     ("stem_ideal_gas_isochoric", lambda: all(
         check_ideal_gas_isochoric(n, vol, t1, t2)
         for n in (1, 2) for vol in (0.5, 1, 2) for t1 in (200, 300, 400) for t2 in (200, 300, 400) if t1 != t2
-    ), False),
+    ), True),
     ("stem_malus_law", lambda: all(
         check_malus_law(i0, th) for i0 in (1, 10) for th in (0, 30, 45, 60, 90)
     ), False),

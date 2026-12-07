@@ -3014,14 +3014,14 @@ HARD_TIER_LEMMAS: list[tuple[str, Callable[[], bool], bool]] = [
     ("authored_mut_swap_related_sequence_674fad12f030", check_authored_mut_swap_related_sequence_674fad12f030, False),
     ("authored_mut_widen_range_a52065c8485c", check_authored_mut_widen_range_a52065c8485c, False),
     # Harder higher-n band (2026-12-07). Disabled until the Oracle hard_enables.
-    ("touchard_congruence", lambda: all(check_touchard_catalan(p) for p in range(3, 400)), False),
-    ("wolstenholme_binomial", lambda: all(check_wolstenholme_binomial(p) for p in range(5, 80)), False),
-    ("menon_identity", lambda: all(check_menon_identity(n) for n in range(1, 400)), False),
-    ("jordan_totient_j2", lambda: all(check_jordan_totient_j2(n) for n in range(1, 500)), False),
-    ("postage_coprime_conductor", lambda: all(check_frobenius_coin(a, b) for a in range(2, 30) for b in range(a + 1, 36)), False),
-    ("sophie_germain_identity", lambda: all(check_sophie_germain_identity(a, b) for a in range(0, 40) for b in range(0, 40)), False),
-    ("chebyshev_t_recurrence", lambda: all(check_chebyshev_t_recurrence(n) for n in range(0, 120)), False),
-    ("pick_theorem_lattice", lambda: all(check_pick_theorem_lattice(a, b) for a in range(1, 40) for b in range(1, 40)), False),
+    ("touchard_congruence", lambda: all(check_touchard_catalan(p) for p in range(3, 400)), True),
+    ("wolstenholme_binomial", lambda: all(check_wolstenholme_binomial(p) for p in range(5, 80)), True),
+    ("menon_identity", lambda: all(check_menon_identity(n) for n in range(1, 400)), True),
+    ("jordan_totient_j2", lambda: all(check_jordan_totient_j2(n) for n in range(1, 500)), True),
+    ("postage_coprime_conductor", lambda: all(check_frobenius_coin(a, b) for a in range(2, 30) for b in range(a + 1, 36)), True),
+    ("sophie_germain_identity", lambda: all(check_sophie_germain_identity(a, b) for a in range(0, 40) for b in range(0, 40)), True),
+    ("chebyshev_t_recurrence", lambda: all(check_chebyshev_t_recurrence(n) for n in range(0, 120)), True),
+    ("pick_theorem_lattice", lambda: all(check_pick_theorem_lattice(a, b) for a in range(1, 40) for b in range(1, 40)), True),
 ]
 
 

@@ -69,13 +69,13 @@
    "hits": 5
   },
   "hard_enable:catalog|binomial|checked": {
-   "attempts": 1,
+   "attempts": 2,
    "elite": {
     "cycle_id": "20261017T153608Z_57362b",
     "mutation": "alternating_binomial_row",
     "ts": "2026-10-17T15:36:39Z"
    },
-   "hits": 1
+   "hits": 2
   },
   "hard_enable:catalog|geometry|checked": {
    "attempts": 1,
@@ -97,31 +97,31 @@
    "hits": 2
   },
   "hard_enable:catalog|number_theory|checked": {
-   "attempts": 6,
+   "attempts": 8,
    "elite": {
     "cycle_id": "20261017T135450Z_471d30",
     "mutation": "mobius_divisor_sum",
     "ts": "2026-10-17T13:55:12Z"
    },
-   "hits": 6
+   "hits": 8
   },
   "hard_enable:catalog|orthogonal_poly|checked": {
-   "attempts": 1,
+   "attempts": 2,
    "elite": {
     "cycle_id": "20261116T033914Z_856c19",
     "mutation": "legendre_factorial_valuation",
     "ts": "2026-11-16T03:41:18Z"
    },
-   "hits": 1
+   "hits": 2
   },
   "hard_enable:catalog|other|checked": {
-   "attempts": 25,
+   "attempts": 29,
    "elite": {
     "cycle_id": "20261017T104417Z_b83c74",
     "mutation": "fermat_little",
     "ts": "2026-10-17T10:44:36Z"
    },
-   "hits": 25
+   "hits": 29
   },
   "hard_enable:catalog|set_partitions_perms|checked": {
    "attempts": 5,
@@ -241,11 +241,11 @@
  "note": "derived from append-only logs; elites = novelty-gate hits with an Oracle PASS keep",
  "shadow": {
   "top_with": [
-   "stem_easy_pad_units",
-   "catalan_bounded",
-   "motzkin_bounded",
-   "narayana_sum",
-   "pythagorean_generation"
+   "stem_malus_law",
+   "stem_radioactive_decay",
+   "stem_bernoulli_pressure",
+   "stem_capacitance_series",
+   "stem_doppler_stationary"
   ],
   "top_without": [
    "oeis_a000032_lucas_norm",

@@ -4,11 +4,11 @@
   "self_reject_rate": 0.0,
   "by_kind": {
     "frontier": {
-      "challenged": 4525,
+      "challenged": 4516,
       "blocked": 0
     },
     "lemma_mutation": {
-      "challenged": 374,
+      "challenged": 383,
       "blocked": 0
     },
     "claim": {
@@ -16,13 +16,13 @@
       "blocked": 0
     }
   },
-  "post_challenger_oracle_judged": 470,
-  "post_challenger_oracle_kill_rate": 0.2723,
+  "post_challenger_oracle_judged": 479,
+  "post_challenger_oracle_kill_rate": 0.2672,
   "pre_challenger_oracle_judged": 215,
   "pre_challenger_oracle_kill_rate": 0.1488,
   "post_challenger_frontier_recheck_fail_rate": 0.0,
   "challenger_catches": [],
   "can_approve": false,
   "note": "Observability only: the Challenger can block, never approve; not part of aggregate fitness.",
-  "updated_at": "2026-12-07T15:47:04Z"
+  "updated_at": "2026-12-07T16:51:27Z"
 }
