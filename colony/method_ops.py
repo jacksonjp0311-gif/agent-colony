@@ -1,7 +1,8 @@
 """Item 91: knowledge-library method cards -> Hive-testable method ops.
 
 A method card (``data/commons/method_cards.jsonl``, item 79) already names one
-bounded Hive op (today: ``set_knob`` name + direction). On its own a card
+bounded Hive op (usually ``set_knob`` name + direction). A short, explicit list
+is converted to structural or checker ops instead (not set_knob aliases). On its own a card
 finding has no Bitwork match, so its margin is 0 and the Wilson gate always
 abstains: the card is never tested.
 
@@ -49,7 +50,70 @@ KNOB_CONCEPT: dict[str, str] = {
     "stall_cycles": "prediction_error",
     "family_rotation_penalty": "novelty_diversity",
     "unused_menu_cycles": "working_memory_attention",
+    "retry_policy_cycles": "prediction_error",
 }
+
+
+
+# Explicit short list: these card ids become structural / checker method ops.
+# Everything else stays on the card's own (already-validated) op, usually set_knob.
+STRUCTURAL_CARD_OPS: dict[str, dict[str, Any]] = {
+    "mc_93ae4b835e45": {  # novelty over repetition
+        "op": "add_checker_known_bad",
+        "pattern": "repeated claim form",
+        "pattern_type": "literal",
+        "known_bad": "repeated claim form textbook restatement",
+    },
+    "mc_c54402191c99": {  # replay failed attempts
+        "op": "add_checker_known_bad",
+        "pattern": "replayed failed attempt",
+        "pattern_type": "literal",
+        "known_bad": "replayed failed attempt restated without a new check",
+    },
+    "mc_8efa602cd2c2": {  # curriculum: easier then harder
+        "op": "widen_definition",
+        "family": "hard_tier_window",
+        "field": "range_hi",
+        "delta": 10,
+    },
+    "mc_bacbbd75d04b": {  # perturb more widely
+        "op": "widen_definition",
+        "family": "stem_pack_window",
+        "field": "range_hi",
+        "delta": 8,
+    },
+    "mc_1ac9672070ad": {  # sample more broadly
+        "op": "author_pack_family",
+        "name": "pack_family_swarm_broad",
+        "pack": "hard_tier",
+        "kind": "hard_enable",
+    },
+}
+
+
+def card_action(card: Mapping[str, Any]) -> dict[str, Any]:
+    """The Hive op a card converts to: structural short-list first, else the card's own op."""
+    cid = str(card.get("id") or "")
+    if cid in STRUCTURAL_CARD_OPS:
+        return dict(STRUCTURAL_CARD_OPS[cid])
+    return dict(card.get("op") or {})
+
+
+def colony_gate(action: Mapping[str, Any]) -> dict[str, Any]:
+    """Hive validate, plus colony-only checks Hive cannot import (textbook reuse)."""
+    from hive.ops import validate
+    v = validate(action)
+    if not v.ok:
+        return {"ok": False, "reason": v.reason, "op": v.op, "fingerprint": v.fingerprint,
+                "action": dict(action)}
+    payload = v.as_dict()
+    if payload.get("op") == "author_pack_family":
+        from colony.novelty_gate import textbook_reuse_score
+        if textbook_reuse_score(str(payload.get("name") or "")) >= 0.34:
+            return {"ok": False, "reason": "textbook_restatement", "op": v.op,
+                    "fingerprint": v.fingerprint, "action": payload}
+    return {"ok": True, "reason": v.reason, "op": v.op, "fingerprint": v.fingerprint,
+            "action": payload}
 
 
 def load_cards(path: Path | None = None) -> list[dict[str, Any]]:
@@ -81,14 +145,16 @@ def method_op_records(cards: Iterable[Mapping[str, Any]]) -> list[dict[str, Any]
 
     by_id: dict[str, dict[str, Any]] = {}
     for card in cards:
-        op = dict(card.get("op") or {})
+        op = card_action(card)
         fc = CONCEPT_CLASS.get(_concept(card))
         if not fc or not op:
             continue
-        v = validate(op)
-        if not v.ok:
+        gated = colony_gate(op)
+        if not gated["ok"]:
             continue
-        key = f"{op.get('op')}:{op.get('name') or op.get('target_kind') or ''}:{op.get('direction') or ''}"
+        op = gated["action"]  # canonical payload (structural ops included)
+        key = (f"{op.get('op')}:{op.get('name') or op.get('family') or op.get('target_kind') or ''}"
+               f":{op.get('direction') or op.get('field') or op.get('pattern') or ''}")
         rid = f"method_op:{fc}:{key}"
         rec = by_id.get(rid)
         if rec is None:

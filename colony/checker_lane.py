@@ -53,6 +53,7 @@ CANDIDATE_KINDS = frozenset({
     "triviality_pattern",
     "stricter_novelty",
     "wider_shifted_window",
+    "checker_known_bad",
 })
 LOOSENING_ACTIONS = frozenset({
     "allow", "exempt", "loosen", "relax", "whitelist", "permit", "drop", "disable",
@@ -302,7 +303,7 @@ def _textbook_score(verdict: dict[str, Any]) -> float | None:
 def candidate_fires(candidate: dict[str, Any], verdict: dict[str, Any]) -> bool:
     """Whether this candidate would add a kill on ``verdict`` (simulation)."""
     kind = str(candidate.get("kind") or "")
-    if kind in ("trap_pattern", "triviality_pattern"):
+    if kind in ("trap_pattern", "triviality_pattern", "checker_known_bad"):
         pat = str(candidate.get("pattern") or "").strip()
         if not pat:
             return False
