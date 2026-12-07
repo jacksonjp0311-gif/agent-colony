@@ -2645,6 +2645,144 @@ CANDIDATE_LEMMAS: list[tuple[str, Callable[[], bool], bool]] = [
     ("sum_first_n_cubes", lambda: all(check_sum_first_n_cubes(n) for n in range(0, 30)), True),
 ]
 
+# Harder, higher-n band (2026-12-07). Classical finite-window checks, shipped
+# DISABLED. The Oracle may hard_enable them; this is not a theorem claim.
+# Windows are longer than the earlier pack so the existing shifted holdout
+# (and the treatment-only second band) has more headroom.
+
+
+def _catalan_n(n: int) -> int:
+    return math.comb(2 * n, n) // (n + 1)
+
+
+def check_touchard_catalan(p: int) -> bool:
+    """Touchard: C_p ≡ 2 (mod p) for odd primes p (finite window, not a proof)."""
+    if not _is_prime(p) or p == 2:
+        return True
+    return _catalan_n(p) % p == 2
+
+
+def check_wolstenholme_binomial(p: int) -> bool:
+    """Wolstenholme: binom(2p-1, p-1) ≡ 1 (mod p^3) for primes p >= 5 (finite window)."""
+    if not _is_prime(p) or p < 5:
+        return True
+    return math.comb(2 * p - 1, p - 1) % (p ** 3) == 1
+
+
+def _divisor_count(n: int) -> int:
+    c, i = 0, 1
+    while i * i <= n:
+        if n % i == 0:
+            c += 1 if i * i == n else 2
+        i += 1
+    return c
+
+
+def check_menon_identity(n: int) -> bool:
+    """Menon: sum_{1<=k<=n, gcd(k,n)=1} gcd(k-1, n) = phi(n) * d(n) (finite window)."""
+    if n < 1:
+        return True
+    left = sum(math.gcd(k - 1, n) for k in range(1, n + 1) if math.gcd(k, n) == 1)
+    return left == _phi(n) * _divisor_count(n)
+
+
+def check_jordan_totient_j2(n: int) -> bool:
+    """Jordan totient J_2(n) = n^2 prod_{p|n} (1-1/p^2) equals sum_{d|n} mu(d) (n/d)^2."""
+    if n < 1:
+        return True
+    m, j, i = n, n * n, 2
+    while i * i <= m:
+        if m % i == 0:
+            while m % i == 0:
+                m //= i
+            j = j // (i * i) * (i * i - 1)
+        i += 1
+    if m > 1:
+        j = j // (m * m) * (m * m - 1)
+    s = 0
+    d = 1
+    seen: set[int] = set()
+    while d * d <= n:
+        if n % d == 0:
+            for t in (d, n // d):
+                if t in seen:
+                    continue
+                seen.add(t)
+                mu, x, p, ok = 1, t, 2, True
+                while p * p <= x:
+                    if x % p == 0:
+                        x //= p
+                        if x % p == 0:
+                            mu, ok = 0, False
+                            break
+                        mu = -mu
+                    p += 1
+                if ok and x > 1:
+                    mu = -mu
+                s += mu * (n // t) * (n // t)
+        d += 1
+    return j == s
+
+
+def _representable(n: int, a: int, b: int) -> bool:
+    x = 0
+    while a * x <= n:
+        if (n - a * x) % b == 0:
+            return True
+        x += 1
+    return False
+
+
+def check_frobenius_coin(a: int, b: int) -> bool:
+    """Frobenius coin: for coprime a,b > 1, ab-a-b is not a nonneg. integer combination,
+    and every larger integer up through ab-a-b+min(a,b) is (finite window)."""
+    if a < 2 or b < 2 or math.gcd(a, b) != 1 or a == b:
+        return True
+    f = a * b - a - b
+    if _representable(f, a, b):
+        return False
+    return all(_representable(f + k, a, b) for k in range(1, min(a, b) + 1))
+
+
+def check_sophie_germain_identity(a: int, b: int) -> bool:
+    """Sophie Germain: a^4 + 4 b^4 = (a^2 + 2ab + 2b^2)(a^2 - 2ab + 2b^2)."""
+    left = a ** 4 + 4 * b ** 4
+    right = (a * a + 2 * a * b + 2 * b * b) * (a * a - 2 * a * b + 2 * b * b)
+    return left == right
+
+
+def _chebyshev_t(n: int, x: int) -> int:
+    if n == 0:
+        return 1
+    if n == 1:
+        return x
+    t0, t1 = 1, x
+    for _ in range(2, n + 1):
+        t0, t1 = t1, 2 * x * t1 - t0
+    return t1
+
+
+def check_chebyshev_t_recurrence(n: int) -> bool:
+    """Chebyshev T_n: T_n(1)=1, T_n(-1)=(-1)^n, and the three-term recurrence at x=2,3."""
+    if n < 0:
+        return True
+    if _chebyshev_t(n, 1) != 1 or _chebyshev_t(n, -1) != ((-1) ** n):
+        return False
+    for x in (2, 3):
+        if n >= 2 and _chebyshev_t(n, x) != 2 * x * _chebyshev_t(n - 1, x) - _chebyshev_t(n - 2, x):
+            return False
+    return True
+
+
+def check_pick_theorem_lattice(a: int, b: int) -> bool:
+    """Pick's theorem on the axis-aligned lattice rectangle [0,a]x[0,b]: I + B/2 - 1 = ab."""
+    if a < 1 or b < 1:
+        return True
+    interior = (a - 1) * (b - 1)
+    boundary = 2 * (a + b)
+    return interior + boundary / 2 - 1 == a * b
+
+
 # Hard tier: adversarial + multi-step. Start with NONE enabled so textbook-only
 # baseline is measurable; conjecture desk (or mile) enables/adds hard checks.
 # After harden mile we seed two hard checks so score has a real hard component.
@@ -2875,6 +3013,15 @@ HARD_TIER_LEMMAS: list[tuple[str, Callable[[], bool], bool]] = [
     ("authored_mut_swap_related_sequence_64cfeb1aea4b", check_authored_mut_swap_related_sequence_64cfeb1aea4b, False),
     ("authored_mut_swap_related_sequence_674fad12f030", check_authored_mut_swap_related_sequence_674fad12f030, False),
     ("authored_mut_widen_range_a52065c8485c", check_authored_mut_widen_range_a52065c8485c, False),
+    # Harder higher-n band (2026-12-07). Disabled until the Oracle hard_enables.
+    ("touchard_congruence", lambda: all(check_touchard_catalan(p) for p in range(3, 400)), False),
+    ("wolstenholme_binomial", lambda: all(check_wolstenholme_binomial(p) for p in range(5, 80)), False),
+    ("menon_identity", lambda: all(check_menon_identity(n) for n in range(1, 400)), False),
+    ("jordan_totient_j2", lambda: all(check_jordan_totient_j2(n) for n in range(1, 500)), False),
+    ("postage_coprime_conductor", lambda: all(check_frobenius_coin(a, b) for a in range(2, 30) for b in range(a + 1, 36)), False),
+    ("sophie_germain_identity", lambda: all(check_sophie_germain_identity(a, b) for a in range(0, 40) for b in range(0, 40)), False),
+    ("chebyshev_t_recurrence", lambda: all(check_chebyshev_t_recurrence(n) for n in range(0, 120)), False),
+    ("pick_theorem_lattice", lambda: all(check_pick_theorem_lattice(a, b) for a in range(1, 40) for b in range(1, 40)), False),
 ]
 
 
