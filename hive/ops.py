@@ -194,6 +194,12 @@ def _validate_set_knob(action: Mapping[str, Any]) -> ValidatedAction:
         return _reject("set_knob", dict(action), f"self_heal_unavailable:{exc}")
     if is_invariant_name(name) or name not in KNOB_SPECS:
         return _reject("set_knob", dict(action), "unknown_or_invariant_knob")
+    try:
+        if host.heal_is_pinned_knob(name):
+            return _reject("set_knob", dict(action), "pinned")
+    except Exception:
+        if name in getattr(host, "PINNED_KNOBS", {}):
+            return _reject("set_knob", dict(action), "pinned")
     direction = str(action.get("direction") or "").strip().lower()
     if direction not in ("up", "down", ""):
         return _reject("set_knob", dict(action), "bad_direction")

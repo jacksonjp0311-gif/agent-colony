@@ -161,7 +161,7 @@ def test_flat_baseline_opens_narrowed_trial_instead_of_skipping(tmp_path, monkey
     assert prop["to"] == 1755 and prop["exploratory"] is True
     assert prop["predicted_targets"] == ["oc_GF"]
     assert prop["narrowed_after_overshoot"] == {"failed_to": 2310, "cap_reason": "time_cap"}
-    assert prop["window"] == 6  # full window, scored strictly better as before
+    assert prop["window"] == 7  # full window, scored strictly better as before
     st = SH.start_trial(prop, state=st, cycle_id="c")
     start = [e for e in st["evidence"] if e["event"] == "trial_start"][-1]
     assert start["narrowed_after_overshoot"]["cap_reason"] == "time_cap"

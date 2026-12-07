@@ -46,10 +46,6 @@
     [
       "step_size",
       "down"
-    ],
-    [
-      "evaluation_window",
-      "up"
     ]
   ],
   "immediate_reentry": [

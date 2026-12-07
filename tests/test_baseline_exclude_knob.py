@@ -103,6 +103,8 @@ def _two_knob_fingerprints():
     """Digests for the same code with perturb_cooldown_cycles at 6 and at 8."""
     st = SH.load_state()
     knobs = dict(SH.default_knobs())
+    if SH._pinning_active():
+        knobs.update(SH.PINNED_KNOBS)
     knobs["perturb_cooldown_cycles"] = 6
     st["knobs"] = knobs
     SH.save_state(st)
@@ -201,7 +203,7 @@ def test_start_rule_trial_opens_after_just_closed_knob_trial(tmp_path, monkeypat
         "to": 6,
     }
     st["trial"] = None
-    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(6)])
+    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(7)])
     st["metrics"] = rows
     st["cycle_index"] = 20
     SH.save_state(st)
@@ -232,7 +234,7 @@ def _just_closed_cooldown_state():
         "direction": "up",
     }
     st["trial"] = None
-    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(6)])
+    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(7)])
     st["metrics"] = rows
     st["cycle_index"] = 20
     SH.save_state(st)
@@ -304,7 +306,7 @@ def test_propose_trial_also_excludes_the_just_closed_knob(tmp_path, monkeypatch)
         "direction": "up",
     }
     st["trial"] = None
-    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(6)])
+    rows = _with_signal([_metric(f"t{i}", env8["digest"], env8) for i in range(7)])
     st["metrics"] = rows
     st["cycle_index"] = 20
     # knob_last_trial for cooldown should not block a *cap* trial

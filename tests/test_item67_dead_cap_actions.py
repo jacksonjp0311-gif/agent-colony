@@ -142,7 +142,7 @@ def test_standalone_host_frontier_is_plain_step(monkeypatch):
 
 # --- (a) retire the dead action ------------------------------------------
 
-def _prime_signal(n=6):
+def _prime_signal(n=7):
     st = SH.load_state()
     fp = SH.environment_fingerprint(state=st)["digest"]
     rows = []
@@ -247,10 +247,10 @@ def _supply_only_window(tmp_path, monkeypatch):
     st["metrics"] = [
         {"cycle_id": f"b{i}", "new_oracle_targets": i % 2, "new_depth": 0,
          "oracle_passes": 528, "oracle_pass_delta": 0,
-         "score": SH.score_metrics(i % 2, 0, 0)} for i in range(6)
+         "score": SH.score_metrics(i % 2, 0, 0)} for i in range(7)
     ]
-    st["cycle_index"] = 5
-    st["cycles"] = [f"b{i}" for i in range(6)]
+    st["cycle_index"] = 6
+    st["cycles"] = [f"b{i}" for i in range(7)]
     SH.save_state(st)
     return SH.load_state()
 

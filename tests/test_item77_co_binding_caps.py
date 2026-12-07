@@ -135,7 +135,7 @@ def test_proposal_is_one_triple_trial(tmp_path, monkeypatch):
     assert prop["coupled_more"][0]["to"] <= 16.0
     assert prop["predicted_targets"] == [T] and prop["exploratory"] is True
     assert prop["cobind"]["predicted_gain"] > prop["cobind"]["best_single_gain"]
-    assert prop["window"] == 6 and prop["authorized"] is False
+    assert prop["window"] == 7 and prop["authorized"] is False
     st = SH.start_trial(prop, state=st, cycle_id="c")
     k = st["knobs"]
     assert k["gf_term_cap"] == prop["to"] and k["deep_digits"] == prop["coupled"]["to"]

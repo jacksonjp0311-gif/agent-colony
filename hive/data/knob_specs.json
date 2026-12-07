@@ -136,7 +136,7 @@
   },
   {
     "default": 6,
-    "doc": "Cycles of trial vs baseline compared before adopt or revert.",
+    "doc": "Cycles of trial vs baseline compared before adopt or revert. Pinned at 7 on the treatment arm; the control arm keeps the code default of 6.",
     "group": "meta",
     "hi": 12,
     "kind": "int",

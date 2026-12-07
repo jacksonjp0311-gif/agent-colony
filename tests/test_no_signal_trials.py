@@ -29,7 +29,7 @@ def _metric(cycle_id, targets=0, depth=0, delta=0, passes=528):
     }
 
 
-def _prime(n=6, signal=False):
+def _prime(n=7, signal=False):
     st = SH.load_state()
     fp = SH.environment_fingerprint(state=st)["digest"]
     rows = []

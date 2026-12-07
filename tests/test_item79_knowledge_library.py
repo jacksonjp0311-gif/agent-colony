@@ -192,13 +192,13 @@ def _prime_signal():
     st = SH.load_state()
     fp = SH.environment_fingerprint(state=st)["digest"]
     rows = []
-    for i in range(6):
+    for i in range(7):
         d = 1 if i % 2 == 0 else -1
         rows.append({"cycle_id": f"b{i}", "new_oracle_targets": 0, "new_depth": 0, "oracle_passes": 528,
                      "oracle_pass_delta": d, "score": SH.score_metrics(0, 0, d), "env_fingerprint": fp})
     st["metrics"] = rows
-    st["cycle_index"] = 5
-    st["cycles"] = [f"b{i}" for i in range(6)]
+    st["cycle_index"] = 6
+    st["cycles"] = [f"b{i}" for i in range(7)]
     SH.save_state(st)
     return SH.load_state()
 

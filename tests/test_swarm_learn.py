@@ -61,7 +61,7 @@ def _with_signal(rows):
     return rows
 
 
-def _prime_heal(n=6, score_targets=0):
+def _prime_heal(n=7, score_targets=0):
     st = SH.load_state()
     fp = SH.environment_fingerprint(state=st)["digest"]
     rows = [_metric(f"b{i}", targets=score_targets) for i in range(n)]
@@ -179,6 +179,10 @@ def test_seed_patterns_are_deterministic_and_validate(tmp_path, monkeypatch):
     assert len(negatives) == 4
     for p in positives:
         v = FA.validate(p["action"])
+        # evaluation_window is pinned at 7; historical window-raise seeds no longer validate.
+        if (p.get("action") or {}).get("name") == "evaluation_window":
+            assert v.ok is False, p["id"]
+            continue
         assert v.ok is True, (p["id"], v.reason)
     for p in invariant_neg:
         v = FA.validate(p["action"])
@@ -390,7 +394,7 @@ def test_teach_from_adopt_and_revert_compounds(tmp_path, monkeypatch):
 def test_rule_trial_uses_corrected_new_depth_metric(tmp_path, monkeypatch):
     """A same-depth beyond=true hold must not count as progress (PR #7)."""
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6, score_targets=0)
+    _prime_heal(7, score_targets=0)
     # The corrected counter scores a same-depth hold as 0.
     log = {
         "attempts": [
@@ -430,7 +434,7 @@ def test_at_most_one_action_per_cycle_constant():
 
 def test_start_knob_trial_defers_when_heal_busy(tmp_path, monkeypatch):
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6)
+    _prime_heal(7)
     st = SH.load_state()
     trial = {
         "knob": "park_cycles", "from": 6, "to": 8, "direction": "up",
@@ -475,7 +479,7 @@ def test_start_knob_trial_and_rule_trial_need_metrics(tmp_path, monkeypatch):
 
 def test_rule_trial_adopts_only_on_strict_improvement(tmp_path, monkeypatch):
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6)
+    _prime_heal(7)
     st = SL.load_state()
     park = SL.Proposal(
         role="pathfinder", label="dead_end_streak",
@@ -486,18 +490,18 @@ def test_rule_trial_adopts_only_on_strict_improvement(tmp_path, monkeypatch):
     started = SL.start_rule_trial(park, cycle_id="c0", state=st)
     assert started["ok"] is True
     assert any(r.get("trial") for r in st["rules"])
-    # Feed six flat metric rows — should revert (not strictly higher).
+    # Feed a full window of flat metric rows — should revert (not strictly higher).
     # maybe_close_rule_trial calls collect_metrics; stub it to our rows.
-    rows = _with_signal([_metric(f"t{i}") for i in range(6)])
+    rows = _with_signal([_metric(f"t{i}") for i in range(7)])
     idx = {"i": 0}
 
     def _collect(cycle_id, stall_state=None):
-        r = rows[min(idx["i"], 5)]
+        r = rows[min(idx["i"], 6)]
         idx["i"] += 1
         return r
 
     monkeypatch.setattr(SH, "collect_metrics", _collect)
-    for i in range(6):
+    for i in range(7):
         st = SL.maybe_close_rule_trial(st, f"t{i}")
     assert st.get("trial") is None
     assert st["reverted_count"] == 1
@@ -512,16 +516,16 @@ def test_rule_trial_adopts_only_on_strict_improvement(tmp_path, monkeypatch):
     st["reverted_count"] = 1
     started = SL.start_rule_trial(park, cycle_id="c1", state=st)
     assert started["ok"] is True
-    better = [_metric(f"u{i}", targets=1) for i in range(6)]
+    better = [_metric(f"u{i}", targets=1) for i in range(7)]
     idx["i"] = 0
 
     def _collect2(cycle_id, stall_state=None):
-        r = better[min(idx["i"], 5)]
+        r = better[min(idx["i"], 6)]
         idx["i"] += 1
         return r
 
     monkeypatch.setattr(SH, "collect_metrics", _collect2)
-    for i in range(6):
+    for i in range(7):
         st = SL.maybe_close_rule_trial(st, f"u{i}")
     assert st["adopted_count"] == 1
     assert st["last_decision"]["event"] == "adopt"
@@ -677,7 +681,7 @@ def test_hive_knob_trial_records_fingerprint_and_voids_on_cap_change(tmp_path, m
     """A Hive-started set_knob trial uses self-heal start_trial, so a
     mid-trial cap change voids it. Harvest must not teach from the void."""
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6)
+    _prime_heal(7)
     proposal = SL.Proposal(
         role="improver", label="no_progress_perturb",
         action={"op": "set_knob", "name": "perturb_cooldown_cycles", "direction": "up"},
@@ -719,7 +723,7 @@ def test_hive_knob_trial_records_fingerprint_and_voids_on_cap_change(tmp_path, m
 
 def test_hive_rule_trial_voids_on_fingerprint_change_without_teaching(tmp_path, monkeypatch):
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6)
+    _prime_heal(7)
     park = SL.Proposal(
         role="pathfinder", label="dead_end_streak",
         action={"op": "add_park_rule", "target_kind": "dead_end", "cycles": 12},
@@ -767,7 +771,7 @@ def test_hive_rule_trial_voids_on_fingerprint_change_without_teaching(tmp_path, 
 def test_unrecorded_hive_rule_trial_voids(tmp_path, monkeypatch):
     """A rule trial started under older code (no fingerprint) is voided."""
     _isolate(tmp_path, monkeypatch)
-    _prime_heal(6)
+    _prime_heal(7)
     st = SL.load_state()
     st["trial"] = {
         "op": "add_park_rule",

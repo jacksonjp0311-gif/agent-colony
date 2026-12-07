@@ -26,6 +26,13 @@ _priors: Any = None
 # Names that can never appear as a knob or rule target. Kept in the
 # same spirit as the colony's frozen-rule list; Hive also applies this
 # list on its own when no host is bound.
+# Mirrors colony.self_heal.PINNED_KNOBS. Hive does not import the colony.
+# A set_knob on these names is illegal even when no host is bound.
+PINNED_KNOBS: dict[str, int | float] = {
+    "evaluation_window": 7,
+}
+
+
 INVARIANT_FRAGMENTS = (
     "p_min", "pmin", "standing_trust", "authorize_p",
     "authored_cap", "max_authored", "authored_check",
@@ -154,6 +161,15 @@ def _cast(spec: Any, value: Any) -> int | float:
     return int(round(float(value)))
 
 
+def heal_is_pinned_knob(name: str) -> bool:
+    if _heal is not None:
+        try:
+            return bool(_heal.is_pinned_knob(name))
+        except Exception:
+            pass
+    return str(name or "") in PINNED_KNOBS
+
+
 def heal_in_bounds(name: str, value: Any) -> bool:
     if _heal is not None:
         return bool(_heal.in_bounds(name, value))
@@ -187,7 +203,7 @@ def heal_stepped_value(
     if _heal is not None:
         return _heal.stepped_value(name, direction, current=current, step_size=step_size)
     specs = knob_specs()
-    if heal_is_invariant_name(name) or name not in specs:
+    if heal_is_invariant_name(name) or name not in specs or name in PINNED_KNOBS:
         return None
     spec = specs[name]
     cur = current if current is not None else heal_current_knob(name)

@@ -28,7 +28,7 @@ def _isolate(tmp_path, monkeypatch):
     monkeypatch.setattr(SL, "RULES_PATH", tmp_path / "swarm_rules.json")
 
 
-def _prime_signal(n=6):
+def _prime_signal(n=7):
     st = SH.load_state()
     fp = SH.environment_fingerprint(state=st)["digest"]
     rows = []
