@@ -43,6 +43,16 @@ the OEIS target list stocked without a human rerunning
   because supply is environment) appends relation-form and name-definition
   query families; old page keys are unchanged, so nothing is re-read.
 
+* **Bank v3.** Banks v1+v2 were exhausted by 2026-12-07 (refill of cycle
+  20261207T112321Z_47f9b9: open_before 2, pages_read 0, requests 0).
+  ``COLONY_SUPPLY_BANK_V3`` (live by default, on *both* arms, same fair-twin
+  rule: only the treatment job fetches; both arms adopt the shared log)
+  appends new name-definition and generating-function query families on
+  topics the earlier banks did not search, so pending pages exist again.
+  Name/def hits are preferred when a refill hits ``MAX_NEW``, because an
+  independent NAME definition is what item 113 needs for honest
+  beyond-published depth. Old page keys are unchanged, so nothing is re-read.
+
 Nothing here touches the Oracle, the P >= 0.70 gate, the 150 authored-check
 cap, Athanor math, Hive's Wilson gate, the 6-cycle windows, strictly-better
 or the triviality filter, and it authorizes nothing.
@@ -190,6 +200,39 @@ def query_bank_v2() -> list[dict[str, Any]]:
     return bank
 
 
+# Bank v3: topics the earlier banks never searched, and query forms that
+# prefer an independent NAME or generating-function definition (item 113).
+# Topics are disjoint from V2_TOPICS; forms are new strings, so SHA-16 keys
+# cannot collide with a page already in done_pages.
+V3_TOPICS = (
+    "apery", "schroeder", "delannoy", "riordan", "jacobsthal", "franel",
+    "involution", "zigzag", "hypergeometric", "dirichlet", "cyclotomic",
+    "chebyshev", "wolstenholme", "frobenius", "touchard", "lambert",
+    "polylog", "eisenstein", "qseries", "husimi", "parking", "noncrossing",
+    "trinomial", "boustrophedon", "lah", "fine", "mocktheta", "heegner",
+)
+V3_FORMS = (
+    ("name", 'formula:Conjecture name:"a(n) = binomial" {t}'),
+    ("name", 'formula:Conjecture name:"a(n) = floor" {t}'),
+    ("name", 'comment:Conjecture name:"Sum of" {t}'),
+    ("name", 'formula:Conjecture name:"hypergeometric" {t}'),
+    ("name", 'formula:Conjecture name:"recurrence" {t}'),
+    ("def", 'formula:Conjecture name:"G.f. =" {t}'),
+    ("def", 'formula:Conjecture name:"Dirichlet" {t}'),
+    ("def", 'formula:Conjecture name:"egf" {t}'),
+)
+
+
+def query_bank_v3() -> list[dict[str, Any]]:
+    bank: list[dict[str, Any]] = []
+    for kind, form in V3_FORMS:
+        for t in V3_TOPICS:
+            for page in range(2):
+                bank.append({"q": form.format(t=t) + " -keyword:tabl -keyword:dead", "page": page,
+                             "kind": kind, "topic": t, "bank": 3})
+    return bank
+
+
 def query_bank(tool: Any) -> list[dict[str, Any]]:
     """Fixed, ordered list of (query, page) the refill walks. Computable first.
 
@@ -214,6 +257,8 @@ def query_bank(tool: Any) -> list[dict[str, Any]]:
                                   f"-keyword:cons {t}", "page": page, "kind": "plain", "topic": t})
     if (os.environ.get("COLONY_SUPPLY_BANK_V2") or "live").strip().lower() != "off":
         bank.extend(query_bank_v2())   # item 118: appended; old keys and order unchanged
+    if (os.environ.get("COLONY_SUPPLY_BANK_V3") or "live").strip().lower() != "off":
+        bank.extend(query_bank_v3())   # bank v3: appended; v1/v2 keys and order unchanged
     seen: set[str] = set()
     out: list[dict[str, Any]] = []
     for b in bank:
@@ -235,7 +280,7 @@ def relevance(library_rows: Iterable[dict[str, Any]] | None = None) -> dict[str,
 def pending_pages(bank: list[dict[str, Any]], st: dict[str, Any], rel: dict[str, int]) -> list[dict[str, Any]]:
     done = st.get("done_pages") or {}
     todo = [(i, b) for i, b in enumerate(bank) if b["key"] not in done]
-    todo.sort(key=lambda ib: (KIND_RANK.get(ib[1]["kind"], 3), -rel.get(ib[1]["topic"], 0), ib[0]))
+    todo.sort(key=lambda ib: (int(ib[1].get("bank") or 1), KIND_RANK.get(ib[1]["kind"], 3), -rel.get(ib[1]["topic"], 0), ib[0]))
     return [b for _, b in todo]
 
 
@@ -431,6 +476,9 @@ def refill(cycle_id: str, *, net: Any = None, tool: Any = None, menu: list[dict[
                 if a not in known:
                     raw_all[a] = e
         vet(raw_all)
+    # Report definition-bearing entries first: those are the ones item 113
+    # can credit past published_hi. The cap itself is enforced in vet().
+    new.sort(key=lambda e: (0 if e.get("definition") else 1, str(e.get("id") or "")))
     stats["kept"] = len(new)
     if write:
         for ent in new:

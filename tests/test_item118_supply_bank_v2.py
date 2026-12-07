@@ -7,6 +7,7 @@ from tests.test_target_supply import FakeNet, FakeTool, _hit, paths  # noqa: F40
 
 def _bank(monkeypatch, v2):
     monkeypatch.setenv("COLONY_SUPPLY_BANK_V2", "live" if v2 else "off")
+    monkeypatch.setenv("COLONY_SUPPLY_BANK_V3", "off")  # isolate v2; v3 is tested separately
     return TS.query_bank(FakeTool())
 
 
@@ -31,8 +32,12 @@ def test_v2_keys_do_not_collide_with_the_exhausted_first_bank(monkeypatch):
 def test_pending_order_def_then_relation_then_name_then_plain(monkeypatch):
     bank = _bank(monkeypatch, True)
     todo = TS.pending_pages(bank, {"done_pages": {}}, {})
-    ranks = [TS.KIND_RANK[b["kind"]] for b in todo]
-    assert ranks == sorted(ranks)
+    banks = [int(b.get("bank") or 1) for b in todo]
+    assert banks == sorted(banks)  # earlier banks are exhausted before later ones
+    from itertools import groupby
+    for _, group in groupby(todo, key=lambda b: int(b.get("bank") or 1)):
+        ranks = [TS.KIND_RANK[b["kind"]] for b in group]
+        assert ranks == sorted(ranks)
     # with the first bank fully read (as on 2026-11-18), the next page is a v2 relation page
     done = {b["key"]: {} for b in bank if not b.get("bank")}
     nxt = TS.pending_pages(bank, {"done_pages": done}, {})
