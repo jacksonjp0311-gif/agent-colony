@@ -3029,11 +3029,35 @@
    "status": "holds_on_range",
    "tested_hi": 7999,
    "credit": 0.05
+  },
+  "oc_A276314_0": {
+   "attempts": 1,
+   "status": "holds_on_range",
+   "tested_hi": 181,
+   "credit": 0.0
+  },
+  "oc_A135582_0": {
+   "attempts": 1,
+   "status": "holds_on_range",
+   "tested_hi": 257,
+   "credit": 0.0
+  },
+  "oc_A132364_0": {
+   "attempts": 1,
+   "status": "holds_on_range",
+   "tested_hi": 257,
+   "credit": 0.0
+  },
+  "oc_A276310_0": {
+   "attempts": 1,
+   "status": "holds_on_range",
+   "tested_hi": 157,
+   "credit": 0.0
   }
  },
  "families": {
   "relation": {
-   "attempts": 739,
+   "attempts": 743,
    "credit": 24.1488
   },
   "gf": {
