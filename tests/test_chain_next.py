@@ -231,3 +231,102 @@ def test_workflow_passes_needs_json():
     from pathlib import Path
     s = Path(".github/workflows/colony-evolve.yml").read_text()
     assert "NEEDS_JSON: ${{ toJSON(needs) }}" in s
+
+
+# --- ghost runs (queued forever with zero jobs, e.g. 47900045623) ---------
+from datetime import datetime, timezone
+
+_NOW = datetime(2026, 12, 8, 6, 0, tzinfo=timezone.utc)
+_CUR = {"id": 100, "status": "in_progress", "created_at": "2026-12-08T04:30:00Z"}
+_GHOST = {"id": 47900045623, "status": "queued", "created_at": "2026-12-07T19:19:33Z"}
+
+
+def _split(runs, jobs=0, now=_NOW):
+    return CN.split_ghost_runs(runs, 100, now=now, job_count=lambda r: jobs)
+
+
+def test_ghost_queued_zero_jobs_old_is_ignored():
+    kept, ghosts = _split([_CUR, _GHOST])
+    assert [g["id"] for g in ghosts] == [47900045623]
+    ok, reason = CN.should_dispatch(
+        chain_var=None, ref="refs/heads/main", current_run_id=100,
+        other_active=kept, prior_completed=[], current_evolve_result="success",
+    )
+    assert (ok, reason) == (True, "ok")
+
+
+@pytest.mark.parametrize("status", ["pending", "requested"])
+def test_ghost_pending_and_requested_also_ignored(status):
+    kept, ghosts = _split([_CUR, dict(_GHOST, status=status)])
+    assert len(ghosts) == 1
+
+
+def test_run_with_jobs_still_active():
+    kept, ghosts = _split([_CUR, _GHOST], jobs=2)
+    assert ghosts == []
+    assert any(r["id"] == 47900045623 for r in kept)
+
+
+def test_young_zero_job_run_still_active():
+    young = dict(_GHOST, created_at="2026-12-08T05:30:00Z")
+    cur = dict(_CUR, created_at="2026-12-08T05:45:00Z")
+    kept, ghosts = _split([cur, young])
+    assert ghosts == []
+
+
+def test_pending_run_created_after_current_still_active():
+    # A real run James started while this one runs: older than 60 min but
+    # created after the current run, so it is waiting its turn (PR #27).
+    cur = dict(_CUR, created_at="2026-12-08T03:00:00Z")
+    waiting = {"id": 7, "status": "pending", "created_at": "2026-12-08T04:00:00Z"}
+    kept, ghosts = _split([cur, waiting])
+    assert ghosts == []
+    ok, reason = CN.should_dispatch(
+        chain_var=None, ref="refs/heads/main", current_run_id=100,
+        other_active=kept, prior_completed=[], current_evolve_result="success",
+    )
+    assert (ok, reason) == (False, "already_active")
+
+
+def test_in_progress_and_waiting_never_ghost():
+    for status in ("in_progress", "waiting"):
+        kept, ghosts = _split([_CUR, dict(_GHOST, status=status)])
+        assert ghosts == []
+
+
+def test_unknown_job_count_or_timestamps_count_as_active():
+    kept, ghosts = _split([_CUR, _GHOST], jobs=None)
+    assert ghosts == []
+    kept, ghosts = _split([_CUR, dict(_GHOST, created_at=None)])
+    assert ghosts == []
+    # Current run not in the list: no reference time, nothing is a ghost.
+    kept, ghosts = _split([_GHOST])
+    assert ghosts == []
+
+    def boom(r):
+        raise RuntimeError("api down")
+    kept, ghosts = CN.split_ghost_runs([_CUR, _GHOST], 100, now=_NOW, job_count=boom)
+    assert ghosts == []
+
+
+def test_main_ignores_ghost_and_dispatches(monkeypatch, capsys):
+    def fake_list(repo, status, token):
+        if status == "in_progress":
+            return [dict(_CUR, created_at="2026-12-08T04:30:00Z")]
+        if status == "queued":
+            return [_GHOST]
+        return []
+    sent = []
+    monkeypatch.setattr(CN, "_list_runs", fake_list)
+    monkeypatch.setattr(CN, "_job_count", lambda repo, token, rid: 0)
+    monkeypatch.setattr(CN, "_dispatch", lambda repo, token, inputs: sent.append(dict(inputs)))
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("CURRENT_RUN_ID", "100")
+    monkeypatch.setenv("EVOLVE_RESULT", "success")
+    monkeypatch.delenv("NEEDS_JSON", raising=False)
+    monkeypatch.delenv("COLONY_CHAIN", raising=False)
+    assert CN.main() == 0
+    out = capsys.readouterr().out
+    assert "ignore ghost run id=47900045623" in out
+    assert len(sent) == 1 and sent[0]["authorize"] == "false"
