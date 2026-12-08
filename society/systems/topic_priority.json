@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "communication-efficient",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-08T18:47:08Z",
-  "updated_cycle": "20261208T184341Z_5b00eb",
+  "updated_at": "2026-12-08T19:50:12Z",
+  "updated_cycle": "20261208T194610Z_1c41b2",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
