@@ -1,22 +1,21 @@
 {
-  "last_attempt_at": "2026-12-08T02:30:13Z",
+  "last_attempt_at": "2026-12-08T03:33:09Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-08T02:30:13Z",
+  "last_ok_at": "2026-12-08T03:33:09Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Ad-Hoc Teamwork from Human Demonstrations",
-      "abstract_snippet": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datasets are usually unlabeled: trajectories do not identify which player, group, or convention produced them. As a result, standard proxy-based evaluations can mi",
-      "url": "https://arxiv.org/abs/2612.08646",
-      "arxiv_id": "2612.08646",
+      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+      "abstract_snippet": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL",
+      "url": "https://arxiv.org/abs/2612.09235",
+      "arxiv_id": "2612.09235",
       "doi": "",
       "authors": [
-        "Darius Muglich",
-        "Niklas Lauffer",
-        "Tin Dizdarević",
-        "Jakob Foerster"
+        "Muhammad Ibrahim",
+        "Atefeh Termehchi",
+        "Ekram Hossain"
       ],
       "year": 2026,
       "tags": [
@@ -26,21 +25,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T02:30:13Z"
+      "fetched_at": "2026-12-08T03:33:09Z"
     },
     {
       "source": "arxiv",
-      "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
-      "abstract_snippet": "Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class information along specific embedding directions. However, conventional fine-tuning typically disregards this structure, initializing task-specific classifier heads randomly. To explicitly leverage this phenomenon, we propose a",
-      "url": "https://arxiv.org/abs/2612.08641",
-      "arxiv_id": "2612.08641",
+      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+      "abstract_snippet": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad",
+      "url": "https://arxiv.org/abs/2612.09233",
+      "arxiv_id": "2612.09233",
       "doi": "",
       "authors": [
-        "Jinhee Park",
-        "Hee Bin Yoo",
-        "Minjun Kim",
-        "Byoung-Tak Zhang",
-        "Junseok Kwon"
+        "Pouya Shaeri",
+        "Yasaman Mohammadpour",
+        "Ariane Middel"
       ],
       "year": 2026,
       "tags": [
@@ -50,17 +47,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T02:30:13Z"
+      "fetched_at": "2026-12-08T03:33:09Z"
     },
     {
       "source": "arxiv",
-      "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
-      "abstract_snippet": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of lear",
-      "url": "https://arxiv.org/abs/2612.08638",
-      "arxiv_id": "2612.08638",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "abstract_snippet": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D incl",
+      "url": "https://arxiv.org/abs/2612.09231",
+      "arxiv_id": "2612.09231",
       "doi": "",
       "authors": [
-        "Hee Bin Yoo"
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh",
+        "Jinya Sakurai",
+        "Efe Tarhan",
+        "Oğuzhan Fatih Kar"
       ],
       "year": 2026,
       "tags": [
@@ -70,20 +72,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T02:30:13Z"
+      "fetched_at": "2026-12-08T03:33:09Z"
     },
     {
       "source": "arxiv",
-      "title": "Triangle Counting in Sublinear Settings",
-      "abstract_snippet": "This survey reviews approximate triangle counting in streaming and oracle settings. We first discuss earlier approaches based on local sampling, wedge closure, and graph sparsification. We then provide an in-depth explanation of Seshadhri's sublinear query algorithm, focusing on its construction, heavy and light vertices, triangle weights, and the sampling procedure used in the absence of a unifor",
-      "url": "https://arxiv.org/abs/2612.08636",
-      "arxiv_id": "2612.08636",
+      "title": "An EHR foundation model for clinical decision-making in intensive care",
+      "abstract_snippet": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we presen",
+      "url": "https://arxiv.org/abs/2612.09222",
+      "arxiv_id": "2612.09222",
       "doi": "",
       "authors": [
-        "Aditya Gupta",
-        "Aniket Khan",
-        "Atharva Kumbhar",
-        "Metul Prabhu"
+        "Xiao Yang",
+        "Xuejiao Zhao",
+        "Zhiqi Shen"
       ],
       "year": 2026,
       "tags": [
@@ -93,22 +94,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T02:30:13Z"
+      "fetched_at": "2026-12-08T03:33:09Z"
     },
     {
       "source": "arxiv",
-      "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
-      "abstract_snippet": "World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three representative WAM formulations, we find that selectively retaining approximately one quarter of the most action-sensitive world features preserves clo",
-      "url": "https://arxiv.org/abs/2612.08628",
-      "arxiv_id": "2612.08628",
+      "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+      "abstract_snippet": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runt",
+      "url": "https://arxiv.org/abs/2612.09221",
+      "arxiv_id": "2612.09221",
       "doi": "",
       "authors": [
-        "Xiaoheng Ma",
-        "Yichen Lai",
-        "Jinhao Zhang",
-        "Hongrui Wang",
-        "Fan Zhang",
-        "Law Fu Chung"
+        "Hossein Entezari Zarch",
+        "Lingyi Liu",
+        "Binh Tang",
+        "Baolin Li",
+        "Shaojing Li",
+        "Murali Annavaram"
       ],
       "year": 2026,
       "tags": [
@@ -118,7 +119,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T02:30:13Z"
+      "fetched_at": "2026-12-08T03:33:09Z"
     }
   ]
 }

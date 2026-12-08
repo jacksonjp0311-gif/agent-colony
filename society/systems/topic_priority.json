@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "agent-to-business",
+      "topic": "a)-b$",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "any-to-any",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-08T02:53:45Z",
-  "updated_cycle": "20261208T024942Z_d0212d",
+  "updated_at": "2026-12-08T03:53:00Z",
+  "updated_cycle": "20261208T034941Z_8542eb",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
