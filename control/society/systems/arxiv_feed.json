@@ -1,24 +1,19 @@
 {
-  "last_attempt_at": "2026-12-08T06:09:50Z",
+  "last_attempt_at": "2026-12-08T07:13:54Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-08T06:09:50Z",
+  "last_ok_at": "2026-12-08T07:13:54Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning",
-      "abstract_snippet": "FP8 reduces compute and memory costs in large-scale deep learning, but bootstrapping, nonstationary targets, and closed-loop feedback between policies and data distributions make deep reinforcement learning sensitive to low-precision perturbations. High-capacity multitask critics further increase training-state memory costs. We find that deterministic writeback in FP8-resident online actor--critic",
-      "url": "https://arxiv.org/abs/2612.10972",
-      "arxiv_id": "2612.10972",
+      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
+      "abstract_snippet": "Standard autoregressive language models bind memory, reasoning, and speech inside a single residual stream terminated by final layer normalization. In this paper we show that hallucination is not a memory-storage defect: even with 100%-accurate associative memory, confabulation is manufactured by single-stream normalized geometry. Curbing it requires pre-readout resonance and surround gating, surg",
+      "url": "https://arxiv.org/abs/2612.11563",
+      "arxiv_id": "2612.11563",
       "doi": "",
       "authors": [
-        "Yuliang Cai",
-        "Qiyang Zhou",
-        "Yuanjian Wu",
-        "Peng Wang",
-        "Liang Ding",
-        "Li Shen"
+        "Frederick von Rönge"
       ],
       "year": 2026,
       "tags": [
@@ -28,19 +23,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T06:09:51Z"
+      "fetched_at": "2026-12-08T07:13:54Z"
     },
     {
       "source": "arxiv",
-      "title": "Characterization of graphs with second largest eigenvalue at most 1 and clique number at least 90",
-      "abstract_snippet": "The problem of characterizing graphs whose second largest adjacency eigenvalue does not exceed 1 was posed by A. J. Hoffman and remains open in general. We resolve it for graphs with clique number at least 90. Let $λ_2(G)$ be the second largest eigenvalue of the adjacency matrix $A(G)$ of a graph $G$, and let $\\overline{G}$ denote the complement of $G$. Let $\\mathbf{b}_G\\in\\{0,1\\}^{V(G)}$ indicate",
-      "url": "https://arxiv.org/abs/2612.10969",
-      "arxiv_id": "2612.10969",
+      "title": "Finite Differences and Total Nonnegativity of Polynomial Translation",
+      "abstract_snippet": "Let f(x) be a polynomial with nonnegative coefficients, and consider its positive translations f(x+s), where s is a positive real number. We prove that the normalized coefficients of f(x+s) form a completely monotone sequence, meaning that all alternating finite differences are nonnegative. We also establish sharp inequalities between coefficients at arbitrary indices. Furthermore, for any increas",
+      "url": "https://arxiv.org/abs/2612.11561",
+      "arxiv_id": "2612.11561",
       "doi": "",
       "authors": [
-        "Chaohui Chen",
-        "Hangxi Cha",
-        "Haiying Shan"
+        "Xiaofan Qiao",
+        "Guanwu Liu"
       ],
       "year": 2026,
       "tags": [
@@ -50,19 +44,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T06:09:51Z"
+      "fetched_at": "2026-12-08T07:13:54Z"
     },
     {
       "source": "arxiv",
-      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
-      "abstract_snippet": "The physical world contains a wide range of modalities that are largely absent from foundation model pre-training, many of which may never be represented in internet-scale datasets. While modern foundation models have demonstrated increasing effectiveness in limited-data settings, it remains unclear whether these capabilities extend beyond text and images. To this end, we investigate modality onbo",
-      "url": "https://arxiv.org/abs/2612.10961",
-      "arxiv_id": "2612.10961",
+      "title": "Existential definability in $\\mathbb{F}_p(t)$",
+      "abstract_snippet": "Assuming the results of the companion paper [Fpt-B], for each prime $p$, we give an existential formula in the language of rings uniformly defining $\\mathbb{F}_q[u]$ in $\\mathbb{F}_q(t)$ for $u\\in\\mathbb{F}_q(t)$, for all $q=p^ν$, and deduce that the existential theory of $\\mathbb{F}_q(t)$ in the language of rings is undecidable. We also characterize both the sets existentially definable with para",
+      "url": "https://arxiv.org/abs/2612.11560",
+      "arxiv_id": "2612.11560",
       "doi": "",
       "authors": [
-        "Michelle Li",
-        "Milan Ganai",
-        "Marco Pavone"
+        "Arno Fehm"
       ],
       "year": 2026,
       "tags": [
@@ -72,18 +64,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T06:09:51Z"
+      "fetched_at": "2026-12-08T07:13:54Z"
     },
     {
       "source": "arxiv",
-      "title": "Forbidden subgraphs for bounded $H$-avoiding chromatic numbers",
-      "abstract_snippet": "For a graph $H$ with at least two edges, an $H$-avoiding coloring of a graph $G$ is a proper coloring of $G$ with no bicolored copy of $H$. We characterize the graphs $F$ for which the $H$-avoiding chromatic number is bounded on the class of graphs containing no $F$ as a subgraph, and show that the same characterization holds for its list version. This characterization answers four questions of Ch",
-      "url": "https://arxiv.org/abs/2612.10953",
-      "arxiv_id": "2612.10953",
+      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+      "abstract_snippet": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffusion training, the error also depends on the sampled noise level, so a high loss may reflect a challe",
+      "url": "https://arxiv.org/abs/2612.11542",
+      "arxiv_id": "2612.11542",
       "doi": "",
       "authors": [
-        "Boram Park",
-        "Yoshio Sano"
+        "Aryan Das",
+        "Surjo Dey",
+        "Koushik Biswas",
+        "Shubham Kumar Nigam",
+        "Arnab Bhattacharya",
+        "Vinay Kumar Verma"
       ],
       "year": 2026,
       "tags": [
@@ -93,19 +89,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T06:09:51Z"
+      "fetched_at": "2026-12-08T07:13:54Z"
     },
     {
       "source": "arxiv",
-      "title": "Quantitative Convergence and Uniform Error Bounds for Third-Order Langevin Samplers",
-      "abstract_snippet": "Third-order Langevin samplers use an auxiliary variable to give the velocity a finite memory. For smooth, strongly convex potentials, we quantify how quickly the samplers forget their initial state and how accurately they sample the target distribution. When the effective friction is fixed at a sufficiently large value, four symmetric splitting methods can keep the same step size as the memory tim",
-      "url": "https://arxiv.org/abs/2612.10950",
-      "arxiv_id": "2612.10950",
+      "title": "A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station",
+      "abstract_snippet": "Designing a serial production line can require throughput estimates for thousands of configurations, each needing its own simulation. Decomposition methods, which approximate the line by a chain of two-machine lines, are faster, but each is derived for a given blocking rule and failure model. We train a Transformer on simulated lines to estimate throughput from each station's processing-time distr",
+      "url": "https://arxiv.org/abs/2612.11536",
+      "arxiv_id": "2612.11536",
       "doi": "",
       "authors": [
-        "Yahui Wang",
-        "Yingli Wang",
-        "Yinhao Wu"
+        "Silvestro Vespoli"
       ],
       "year": 2026,
       "tags": [
@@ -115,7 +109,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T06:09:51Z"
+      "fetched_at": "2026-12-08T07:13:54Z"
     }
   ]
 }
