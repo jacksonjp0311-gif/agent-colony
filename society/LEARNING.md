@@ -11,7 +11,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Method cards tried: **2**
 - Kept: **27**
 - Reverted (including twin-not-better): **34**
-- Voided (environment changed mid-trial): **26**
+- Voided (environment changed mid-trial): **27**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **11**
 - Waiting on a twin judgment: **0**
@@ -33,7 +33,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
 | `set_knob:evaluation_window` | 13 | 3 | 9 | 230‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
-| `set_knob:gf_term_cap` | 15 | 6 | 4 | 400‰ |
+| `set_knob:gf_term_cap` | 16 | 6 | 4 | 375‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
@@ -42,7 +42,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261123T210005Z_2f4d83` (baseline 21.0, trial 9.0)
 - `reverted` · card `—` · family `set_knob:perturb_cooldown_cycles` · cycle `20261124T015904Z_56955f` (baseline 22.0, trial 15.0)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261124T141738Z_446d2a` (baseline 29.0, trial 23.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261124T170959Z_af2c74` (baseline 19.0, trial 14.0)
@@ -54,19 +53,20 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `kept` · card `—` · family `set_knob:evaluation_window` · cycle `20261126T005125Z_276c73` (baseline 13.0, trial 22.0)
 - `kept` · card `—` · family `set_knob:evaluation_window` · cycle `20261126T035313Z_4f6575` (baseline 24.0, trial 25.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261126T155020Z_039883` (baseline 28.0, trial 18.0)
+- `voided` · card `—` · family `set_knob:gf_term_cap` · cycle `20261208T072015Z_09539a` (baseline 16.0, trial None)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 854 papers across 14/14 fields, 442 concepts, 211 cards formed, 2 tested, 1 kept.
+knowledge: 867 papers across 14/14 fields, 454 concepts, 214 cards formed, 2 tested, 1 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 89 | 12 | 3 | 0 | 0 |
-| cognitive_science | 21 | 9 | 9 | 1 | 1 |
-| consciousness_self_models | 24 | 18 | 3 | 0 | 0 |
+| cognitive_science | 24 | 11 | 10 | 1 | 1 |
+| consciousness_self_models | 27 | 20 | 3 | 0 | 0 |
 | learning_theory | 47 | 52 | 2 | 0 | 0 |
 | mathematics | 139 | 1 | 1 | 0 | 0 |
-| meta_learning | 34 | 23 | 6 | 0 | 0 |
+| meta_learning | 41 | 31 | 8 | 0 | 0 |
 | multi_agent_systems | 25 | 11 | 2 | 0 | 0 |
 | neural_architecture | 119 | 85 | 15 | 0 | 0 |
 | open_endedness | 83 | 83 | 85 | 0 | 0 |
@@ -82,7 +82,7 @@ knowledge: 854 papers across 14/14 fields, 442 concepts, 211 cards formed, 2 tes
 - `specialist_routing` — 66 papers (neural_architecture, physics_complex_systems): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 31 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 24 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
-- `meta_controller` — 18 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
+- `meta_controller` — 21 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
 
