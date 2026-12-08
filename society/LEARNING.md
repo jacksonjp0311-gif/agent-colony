@@ -59,7 +59,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 912 papers across 14/14 fields, 478 concepts, 220 cards formed, 3 tested, 1 kept.
+knowledge: 919 papers across 14/14 fields, 478 concepts, 220 cards formed, 3 tested, 1 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -73,7 +73,7 @@ knowledge: 912 papers across 14/14 fields, 478 concepts, 220 cards formed, 3 tes
 | neural_architecture | 127 | 91 | 15 | 0 | 0 |
 | open_endedness | 83 | 83 | 85 | 0 | 0 |
 | optimization_search | 76 | 84 | 44 | 1 | 0 |
-| physics_complex_systems | 45 | 14 | 3 | 0 | 0 |
+| physics_complex_systems | 52 | 14 | 3 | 0 | 0 |
 | recursive_self_improvement | 84 | 7 | 10 | 0 | 0 |
 | self_learning_loops | 56 | 29 | 13 | 1 | 0 |
 | swarm_collective_intelligence | 28 | 24 | 21 | 0 | 0 |
