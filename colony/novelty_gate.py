@@ -383,6 +383,16 @@ def evaluate(
     stem_triv = stem_triviality_kill(name, kind or "")
     if stem_triv and stem_triv.get("trivial"):
         kills.append(f"trivial:{stem_triv.get('reason')}")
+    honest_on = False
+    honest: list[str] = []
+    try:  # Honest novelty (treatment only; COLONY_NOVELTY_HONEST, off on control)
+        from colony import novelty_honest as _nh
+        honest_on = _nh.enabled()
+        if honest_on and name:
+            honest = _nh.honest_kills(name, claim_text)
+            kills.extend(honest)
+    except Exception:  # noqa: BLE001
+        honest = []
 
     # Oracle mile: novelty alone is not enough — Oracle must also not kill
     oracle_used = "own_run"
@@ -445,6 +455,7 @@ def evaluate(
         "stripped": stripped,
         "held_out": held,
         **({"stem_triviality": stem_triv} if stem_triv is not None else {}),
+        **({"honest_novelty": {"on": True, "kills": honest}} if honest_on else {}),
         "note": (
             "Novelty = new-to-commons under machine gates only. "
             "Not theorem discovery. Textbook reuse ≈ 0 required. Not AGI."

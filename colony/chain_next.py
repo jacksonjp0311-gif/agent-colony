@@ -14,7 +14,8 @@ import json
 import os
 import subprocess
 import sys
-from typing import Any, Iterable, Mapping
+from datetime import datetime, timezone
+from typing import Any, Callable, Iterable, Mapping
 
 WORKFLOW_ID = 367686498
 WORKFLOW_FILE = "colony-evolve.yml"
@@ -31,6 +32,18 @@ _ACTIVE_STATUSES = frozenset({"queued", "in_progress", "waiting", "pending", "re
 # status in _ACTIVE_STATUSES.
 ACTIVE_LIST_STATUSES = ("in_progress", "queued", "waiting", "pending", "requested")
 _IGNORE_CONCLUSIONS = frozenset({"cancelled", "skipped", "action_required", "neutral", "stale"})
+# Ghost runs: GitHub sometimes leaves a run "queued" forever with zero jobs
+# and refuses to cancel or delete it (run 47900045623, 2026-12-07). Such a
+# run is ignored by the active check only when ALL of these hold:
+#   * status is queued / pending / requested (never in_progress or waiting),
+#   * it is older than GHOST_MIN_AGE_MINUTES,
+#   * the current run was created after it (the concurrency queue has
+#     already moved past it, so it is not a real run waiting its turn),
+#   * the jobs API reports zero jobs for it.
+# Anything unknown (missing timestamps, jobs API error) counts as active,
+# so real pending / requested runs still block a dispatch (PR #27).
+GHOST_MIN_AGE_MINUTES = 60
+_GHOST_STATUSES = frozenset({"queued", "pending", "requested"})
 
 
 def kill_switch_off(chain_var: str | None) -> bool:
@@ -124,6 +137,87 @@ def active_other_runs(
         if status in _ACTIVE_STATUSES:
             out.append(run)
     return out
+
+
+def _parse_ts(value: Any) -> datetime | None:
+    text = str(value or "").strip()
+    if not text:
+        return None
+    try:
+        dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+def is_ghost_run(
+    run: Mapping[str, Any],
+    *,
+    now: datetime,
+    current_created_at: Any,
+    job_count: Callable[[Mapping[str, Any]], int | None],
+    min_age_minutes: int = GHOST_MIN_AGE_MINUTES,
+) -> bool:
+    """True only for a stale zero-job queued run the queue has moved past."""
+    status = str(run.get("status") or "").strip().lower()
+    if status not in _GHOST_STATUSES:
+        return False
+    created = _parse_ts(run.get("created_at"))
+    current = _parse_ts(current_created_at)
+    if created is None or current is None:
+        return False
+    if (now - created).total_seconds() < min_age_minutes * 60:
+        return False
+    if not created < current:
+        return False
+    try:
+        jobs = job_count(run)
+    except Exception:  # noqa: BLE001 - unknown means active
+        return False
+    return jobs == 0
+
+
+def split_ghost_runs(
+    runs: Iterable[Mapping[str, Any]],
+    current_run_id: int | str | None,
+    *,
+    now: datetime,
+    job_count: Callable[[Mapping[str, Any]], int | None],
+    min_age_minutes: int = GHOST_MIN_AGE_MINUTES,
+) -> tuple[list[Mapping[str, Any]], list[Mapping[str, Any]]]:
+    """Split listed runs into (kept, ghosts). The current run is kept as-is.
+
+    The current run's ``created_at`` comes from the listed runs (it is
+    in_progress while chain-next runs). If it is not found, nothing is a
+    ghost.
+    """
+    runs = list(runs)
+    current = str(current_run_id or "").strip()
+    current_created_at = None
+    for run in runs:
+        if str(run.get("id") or "").strip() == current:
+            current_created_at = run.get("created_at")
+            break
+    kept: list[Mapping[str, Any]] = []
+    ghosts: list[Mapping[str, Any]] = []
+    seen_ghost: set[str] = set()
+    for run in runs:
+        rid = str(run.get("id") or "").strip()
+        if rid != current and is_ghost_run(
+            run,
+            now=now,
+            current_created_at=current_created_at,
+            job_count=job_count,
+            min_age_minutes=min_age_minutes,
+        ):
+            if rid not in seen_ghost:
+                ghosts.append(run)
+                seen_ghost.add(rid)
+            continue
+        kept.append(run)
+    return kept, ghosts
 
 
 def should_dispatch(
@@ -249,6 +343,21 @@ def _list_runs(repo: str, status: str, token: str | None) -> list[dict[str, Any]
     return [r for r in runs if isinstance(r, dict)]
 
 
+def _job_count(repo: str, token: str | None, run_id: Any) -> int | None:
+    """Total jobs for a run, or None when the API cannot be read."""
+    proc = _gh(
+        ["api", f"repos/{repo}/actions/runs/{run_id}/jobs?per_page=1"],
+        token=token,
+    )
+    if proc.returncode != 0:
+        return None
+    try:
+        data = json.loads(proc.stdout or "{}")
+        return int(data.get("total_count"))
+    except (TypeError, ValueError):
+        return None
+
+
 def _dispatch(repo: str, token: str | None, inputs: Mapping[str, str]) -> None:
     args = [
         "workflow", "run", str(WORKFLOW_ID),
@@ -290,6 +399,19 @@ def main(argv: list[str] | None = None) -> int:
     except Exception as exc:
         print(f"chain: error listing runs: {exc}", flush=True)
         return 1
+
+    other_active, ghosts = split_ghost_runs(
+        other_active,
+        current_run_id,
+        now=datetime.now(timezone.utc),
+        job_count=lambda r: _job_count(repo, token, r.get("id")),
+    )
+    for g in ghosts:
+        print(
+            f"chain: ignore ghost run id={g.get('id')} status={g.get('status')} "
+            f"created_at={g.get('created_at')} jobs=0",
+            flush=True,
+        )
 
     ok, reason = should_dispatch(
         chain_var=chain_var,

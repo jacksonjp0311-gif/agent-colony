@@ -1,21 +1,24 @@
 {
-  "last_attempt_at": "2026-12-08T03:33:09Z",
+  "last_attempt_at": "2026-12-08T06:16:04Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-08T03:33:09Z",
+  "last_ok_at": "2026-12-08T06:16:04Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
-      "abstract_snippet": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL",
-      "url": "https://arxiv.org/abs/2612.09235",
-      "arxiv_id": "2612.09235",
+      "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning",
+      "abstract_snippet": "FP8 reduces compute and memory costs in large-scale deep learning, but bootstrapping, nonstationary targets, and closed-loop feedback between policies and data distributions make deep reinforcement learning sensitive to low-precision perturbations. High-capacity multitask critics further increase training-state memory costs. We find that deterministic writeback in FP8-resident online actor--critic",
+      "url": "https://arxiv.org/abs/2612.10972",
+      "arxiv_id": "2612.10972",
       "doi": "",
       "authors": [
-        "Muhammad Ibrahim",
-        "Atefeh Termehchi",
-        "Ekram Hossain"
+        "Yuliang Cai",
+        "Qiyang Zhou",
+        "Yuanjian Wu",
+        "Peng Wang",
+        "Liang Ding",
+        "Li Shen"
       ],
       "year": 2026,
       "tags": [
@@ -25,19 +28,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T03:33:09Z"
+      "fetched_at": "2026-12-08T06:16:04Z"
     },
     {
       "source": "arxiv",
-      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
-      "abstract_snippet": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad",
-      "url": "https://arxiv.org/abs/2612.09233",
-      "arxiv_id": "2612.09233",
+      "title": "Characterization of graphs with second largest eigenvalue at most 1 and clique number at least 90",
+      "abstract_snippet": "The problem of characterizing graphs whose second largest adjacency eigenvalue does not exceed 1 was posed by A. J. Hoffman and remains open in general. We resolve it for graphs with clique number at least 90. Let $λ_2(G)$ be the second largest eigenvalue of the adjacency matrix $A(G)$ of a graph $G$, and let $\\overline{G}$ denote the complement of $G$. Let $\\mathbf{b}_G\\in\\{0,1\\}^{V(G)}$ indicate",
+      "url": "https://arxiv.org/abs/2612.10969",
+      "arxiv_id": "2612.10969",
       "doi": "",
       "authors": [
-        "Pouya Shaeri",
-        "Yasaman Mohammadpour",
-        "Ariane Middel"
+        "Chaohui Chen",
+        "Hangxi Cha",
+        "Haiying Shan"
       ],
       "year": 2026,
       "tags": [
@@ -47,22 +50,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T03:33:09Z"
+      "fetched_at": "2026-12-08T06:16:04Z"
     },
     {
       "source": "arxiv",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "abstract_snippet": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D incl",
-      "url": "https://arxiv.org/abs/2612.09231",
-      "arxiv_id": "2612.09231",
+      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "abstract_snippet": "The physical world contains a wide range of modalities that are largely absent from foundation model pre-training, many of which may never be represented in internet-scale datasets. While modern foundation models have demonstrated increasing effectiveness in limited-data settings, it remains unclear whether these capabilities extend beyond text and images. To this end, we investigate modality onbo",
+      "url": "https://arxiv.org/abs/2612.10961",
+      "arxiv_id": "2612.10961",
       "doi": "",
       "authors": [
-        "Jason Toskov",
-        "Oriol Barbany",
-        "Rishubh Singh",
-        "Jinya Sakurai",
-        "Efe Tarhan",
-        "Oğuzhan Fatih Kar"
+        "Michelle Li",
+        "Milan Ganai",
+        "Marco Pavone"
       ],
       "year": 2026,
       "tags": [
@@ -72,19 +72,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T03:33:09Z"
+      "fetched_at": "2026-12-08T06:16:04Z"
     },
     {
       "source": "arxiv",
-      "title": "An EHR foundation model for clinical decision-making in intensive care",
-      "abstract_snippet": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we presen",
-      "url": "https://arxiv.org/abs/2612.09222",
-      "arxiv_id": "2612.09222",
+      "title": "Forbidden subgraphs for bounded $H$-avoiding chromatic numbers",
+      "abstract_snippet": "For a graph $H$ with at least two edges, an $H$-avoiding coloring of a graph $G$ is a proper coloring of $G$ with no bicolored copy of $H$. We characterize the graphs $F$ for which the $H$-avoiding chromatic number is bounded on the class of graphs containing no $F$ as a subgraph, and show that the same characterization holds for its list version. This characterization answers four questions of Ch",
+      "url": "https://arxiv.org/abs/2612.10953",
+      "arxiv_id": "2612.10953",
       "doi": "",
       "authors": [
-        "Xiao Yang",
-        "Xuejiao Zhao",
-        "Zhiqi Shen"
+        "Boram Park",
+        "Yoshio Sano"
       ],
       "year": 2026,
       "tags": [
@@ -94,22 +93,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T03:33:09Z"
+      "fetched_at": "2026-12-08T06:16:04Z"
     },
     {
       "source": "arxiv",
-      "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
-      "abstract_snippet": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runt",
-      "url": "https://arxiv.org/abs/2612.09221",
-      "arxiv_id": "2612.09221",
+      "title": "Quantitative Convergence and Uniform Error Bounds for Third-Order Langevin Samplers",
+      "abstract_snippet": "Third-order Langevin samplers use an auxiliary variable to give the velocity a finite memory. For smooth, strongly convex potentials, we quantify how quickly the samplers forget their initial state and how accurately they sample the target distribution. When the effective friction is fixed at a sufficiently large value, four symmetric splitting methods can keep the same step size as the memory tim",
+      "url": "https://arxiv.org/abs/2612.10950",
+      "arxiv_id": "2612.10950",
       "doi": "",
       "authors": [
-        "Hossein Entezari Zarch",
-        "Lingyi Liu",
-        "Binh Tang",
-        "Baolin Li",
-        "Shaojing Li",
-        "Murali Annavaram"
+        "Yahui Wang",
+        "Yingli Wang",
+        "Yinhao Wu"
       ],
       "year": 2026,
       "tags": [
@@ -119,7 +115,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T03:33:09Z"
+      "fetched_at": "2026-12-08T06:16:04Z"
     }
   ]
 }
