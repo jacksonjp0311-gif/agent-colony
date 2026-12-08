@@ -8,7 +8,9 @@ Mandatory checks (any failure → exit code 1, and the report is still written):
   3. the suite left live colony state byte-identical (no test rows leak into commits);
   4. hard benches: society/benchmarks/latest.json ok_all is true after a fresh run;
   5. no interrupted desk mutation is pending (rollback journal absent or recoverable);
-  6. holdout integrity: evaluation/MANIFEST.sha256 matches (tamper detection).
+  6. holdout integrity: evaluation/MANIFEST.sha256 matches (tamper detection);
+  7. every pack identity enabled since the shipped baseline has an Oracle ``passed: true``
+     verdict of its kind and a keep lesson (colony.trust.catalog_enable_audit).
 """
 from __future__ import annotations
 
@@ -92,6 +94,11 @@ def run_gate(*, skip_tests: bool = False, python: str = sys.executable) -> dict[
 
     m = manifest_check()
     add("holdout_manifest_intact", m["ok"], **{k: v for k, v in m.items() if k != "ok"})
+
+    from colony.trust.catalog_enable_audit import live_audit
+    ce = live_audit()
+    add("catalog_enables_oracle_backed", ce.get("ok") is True, n_new_enables=ce.get("n_new_enables"),
+        unbacked=ce.get("unbacked"), **({"error": ce["error"]} if ce.get("error") else {}))
 
     ok = all(c["ok"] for c in checks)
     return {"ok": ok, "when": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "checks": checks,
