@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-08T12:07:05Z",
-  "cycle_id": "20261208T120639Z_2c54b6",
+  "ts": "2026-12-08T13:05:37Z",
+  "cycle_id": "20261208T130511Z_51e8df",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,10 +94,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8209,
-      "slope": -0.000115,
+      "last": 0.8219,
+      "slope": 0.000314,
       "min": 0.802,
-      "max": 0.8212
+      "max": 0.8221
     },
     "novelty": {
       "last": 0.4667,
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0192,
+    "aggregate_range": 0.0025,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,33 +274,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.647,
+      "ratio": 0.747,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.616,
+      "ratio": 0.75,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.679,
+      "ratio": 0.785,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.759,
+      "ratio": 0.741,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.679,
+      "ratio": 0.677,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 863275715,
+      "goldbach_even": 864875715,
       "collatz_descent": 985400000,
-      "legendre_square_gap": 4972607,
-      "lehmer_totient": 475800001,
+      "legendre_square_gap": 4988607,
+      "lehmer_totient": 477400001,
       "erdos_straus": 2111475,
       "twin_primes_hl": 1230200000,
       "oeis_A104062_next": 518690000001
@@ -356,29 +356,29 @@
     "last": [
       [
         null,
+        "2026-12-08T12:40:07Z"
+      ],
+      [
+        "success",
         "2026-12-08T11:40:59Z"
       ],
       [
         "success",
         "2026-12-08T10:26:25Z"
-      ],
-      [
-        "success",
-        "2026-12-08T09:29:33Z"
       ]
     ],
-    "fetched_at": "2026-12-08T11:45:09Z"
+    "fetched_at": "2026-12-08T12:44:16Z"
   },
   "feeds": {
     "by_source": {
-      "arxiv": 423,
+      "arxiv": 425,
       "oeis": 5,
-      "crossref": 192,
+      "crossref": 193,
       "wikipedia": 22,
       "oeis_conj": 248
     },
     "by_kind": {
-      "paper": 615,
+      "paper": 618,
       "sequence": 5,
       "summary": 22,
       "conj_sequence": 248
@@ -386,57 +386,62 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 8,
+          "new": 2,
+          "ok": true
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 5,
+          "new": 1,
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 10,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 1,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-08T11:45:08Z"
+      "ts": "2026-12-08T12:44:05Z"
     },
     "health": {
       "arxiv": {
         "fail": 17,
-        "ok": 149
+        "ok": 150
       },
       "crossref": {
         "fail": 0,
-        "ok": 153
+        "ok": 154
       },
       "oeis": {
         "fail": 0,
-        "ok": 153
+        "ok": 154
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 149
+        "ok": 150
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 153
+        "ok": 154
       }
     }
   },
