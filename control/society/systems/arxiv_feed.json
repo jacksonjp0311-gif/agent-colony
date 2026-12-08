@@ -1,19 +1,22 @@
 {
-  "last_attempt_at": "2026-12-08T07:13:54Z",
+  "last_attempt_at": "2026-12-08T08:22:04Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-08T07:13:54Z",
+  "last_ok_at": "2026-12-08T08:22:04Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
-      "abstract_snippet": "Standard autoregressive language models bind memory, reasoning, and speech inside a single residual stream terminated by final layer normalization. In this paper we show that hallucination is not a memory-storage defect: even with 100%-accurate associative memory, confabulation is manufactured by single-stream normalized geometry. Curbing it requires pre-readout resonance and surround gating, surg",
-      "url": "https://arxiv.org/abs/2612.11563",
-      "arxiv_id": "2612.11563",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "abstract_snippet": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational ",
+      "url": "https://arxiv.org/abs/2612.11716",
+      "arxiv_id": "2612.11716",
       "doi": "",
       "authors": [
-        "Frederick von Rönge"
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
       ],
       "year": 2026,
       "tags": [
@@ -23,18 +26,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T07:13:54Z"
+      "fetched_at": "2026-12-08T08:22:04Z"
     },
     {
       "source": "arxiv",
-      "title": "Finite Differences and Total Nonnegativity of Polynomial Translation",
-      "abstract_snippet": "Let f(x) be a polynomial with nonnegative coefficients, and consider its positive translations f(x+s), where s is a positive real number. We prove that the normalized coefficients of f(x+s) form a completely monotone sequence, meaning that all alternating finite differences are nonnegative. We also establish sharp inequalities between coefficients at arbitrary indices. Furthermore, for any increas",
-      "url": "https://arxiv.org/abs/2612.11561",
-      "arxiv_id": "2612.11561",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "abstract_snippet": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,",
+      "url": "https://arxiv.org/abs/2612.11710",
+      "arxiv_id": "2612.11710",
       "doi": "",
       "authors": [
-        "Xiaofan Qiao",
-        "Guanwu Liu"
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin",
+        "Amir Zadeh",
+        "Chuan Li"
       ],
       "year": 2026,
       "tags": [
@@ -44,17 +51,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T07:13:54Z"
+      "fetched_at": "2026-12-08T08:22:04Z"
     },
     {
       "source": "arxiv",
-      "title": "Existential definability in $\\mathbb{F}_p(t)$",
-      "abstract_snippet": "Assuming the results of the companion paper [Fpt-B], for each prime $p$, we give an existential formula in the language of rings uniformly defining $\\mathbb{F}_q[u]$ in $\\mathbb{F}_q(t)$ for $u\\in\\mathbb{F}_q(t)$, for all $q=p^ν$, and deduce that the existential theory of $\\mathbb{F}_q(t)$ in the language of rings is undecidable. We also characterize both the sets existentially definable with para",
-      "url": "https://arxiv.org/abs/2612.11560",
-      "arxiv_id": "2612.11560",
+      "title": "The planar Hadwiger-Debrunner (4,3) number equals 4",
+      "abstract_snippet": "We show that the planar Hadwiger--Debrunner (4,3) number equals 4: every finite family of convex sets in the plane in which some three of any four intersect can be pierced by four points, and there is such a family that cannot be pierced by three points.",
+      "url": "https://arxiv.org/abs/2612.11695",
+      "arxiv_id": "2612.11695",
       "doi": "",
       "authors": [
-        "Arno Fehm"
+        "Dohyeon Lee"
       ],
       "year": 2026,
       "tags": [
@@ -64,22 +71,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T07:13:54Z"
+      "fetched_at": "2026-12-08T08:22:04Z"
     },
     {
       "source": "arxiv",
-      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
-      "abstract_snippet": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffusion training, the error also depends on the sampled noise level, so a high loss may reflect a challe",
-      "url": "https://arxiv.org/abs/2612.11542",
-      "arxiv_id": "2612.11542",
+      "title": "Batched Grover Search for Problems in Computational Geometry",
+      "abstract_snippet": "Many output-sensitive geometric algorithms maintain disjoint coordinate intervals and, in every round, need a random or an extreme input point from each interval. For $n$ input points in arbitrary order, the points of different intervals interleave, and separate Grover searches for $k$ intervals cost $Θ(k\\sqrt n)$ quantum queries. We introduce \\emph{batched Grover search}, a quantum algorithm whic",
+      "url": "https://arxiv.org/abs/2612.11694",
+      "arxiv_id": "2612.11694",
       "doi": "",
       "authors": [
-        "Aryan Das",
-        "Surjo Dey",
-        "Koushik Biswas",
-        "Shubham Kumar Nigam",
-        "Arnab Bhattacharya",
-        "Vinay Kumar Verma"
+        "Khaled Elbassioni",
+        "Saurabh Ray"
       ],
       "year": 2026,
       "tags": [
@@ -89,17 +92,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T07:13:54Z"
+      "fetched_at": "2026-12-08T08:22:04Z"
     },
     {
       "source": "arxiv",
-      "title": "A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station",
-      "abstract_snippet": "Designing a serial production line can require throughput estimates for thousands of configurations, each needing its own simulation. Decomposition methods, which approximate the line by a chain of two-machine lines, are faster, but each is derived for a given blocking rule and failure model. We train a Transformer on simulated lines to estimate throughput from each station's processing-time distr",
-      "url": "https://arxiv.org/abs/2612.11536",
-      "arxiv_id": "2612.11536",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "abstract_snippet": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's ",
+      "url": "https://arxiv.org/abs/2612.11691",
+      "arxiv_id": "2612.11691",
       "doi": "",
       "authors": [
-        "Silvestro Vespoli"
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez",
+        "Eric A. Vance",
+        "Ashutosh Trivedi"
       ],
       "year": 2026,
       "tags": [
@@ -109,7 +116,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T07:13:54Z"
+      "fetched_at": "2026-12-08T08:22:04Z"
     }
   ]
 }
