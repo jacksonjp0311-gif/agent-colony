@@ -47,3 +47,4 @@
 {"ts": "2026-11-26T04:02:33.560006+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:7939c33c"}
 {"ts": "2026-11-26T15:55:51.453944+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:21195287"}
 {"ts": "2026-12-08T07:26:57.042184+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:deace91f"}
+{"ts": "2026-12-08T12:11:23.150829+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:d836f2e3"}

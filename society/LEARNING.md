@@ -8,9 +8,9 @@ lead on Oracle passes or verified depth. Fitness alone never
 decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
-- Method cards tried: **2**
+- Method cards tried: **3**
 - Kept: **27**
-- Reverted (including twin-not-better): **34**
+- Reverted (including twin-not-better): **35**
 - Voided (environment changed mid-trial): **27**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
@@ -22,6 +22,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 | Card | Method | Tried | Kept | Reverted | Keep rate |
 | --- | --- | ---: | ---: | ---: | ---: |
+| `mc_407ba78c887c` | Spend a bounded share of attention on less-used desks and targets. | 1 | 0 | 1 | 0‰ |
 | `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 1 | 0 | 1 | 0‰ |
 | `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 3 | 2 | 1 | 666‰ |
 
@@ -37,12 +38,12 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
+| `set_knob:routing_explore_weight` | 1 | 0 | 1 | 0‰ |
 | `set_knob:step_size` | 15 | 3 | 7 | 200‰ |
 | `set_knob:unused_menu_cycles` | 3 | 2 | 1 | 666‰ |
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:perturb_cooldown_cycles` · cycle `20261124T015904Z_56955f` (baseline 22.0, trial 15.0)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261124T141738Z_446d2a` (baseline 29.0, trial 23.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261124T170959Z_af2c74` (baseline 19.0, trial 14.0)
 - `kept` · card `—` · family `set_knob:step_size` · cycle `20261124T194032Z_8650dd` (baseline 18.0, trial 20.0)
@@ -54,10 +55,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `kept` · card `—` · family `set_knob:evaluation_window` · cycle `20261126T035313Z_4f6575` (baseline 24.0, trial 25.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261126T155020Z_039883` (baseline 28.0, trial 18.0)
 - `voided` · card `—` · family `set_knob:gf_term_cap` · cycle `20261208T072015Z_09539a` (baseline 16.0, trial None)
+- `reverted` · card `mc_407ba78c887c` · family `set_knob:routing_explore_weight` · cycle `20261208T120639Z_2c54b6` (baseline 19.0, trial 16.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 903 papers across 14/14 fields, 471 concepts, 220 cards formed, 2 tested, 1 kept.
+knowledge: 912 papers across 14/14 fields, 478 concepts, 220 cards formed, 3 tested, 1 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -68,20 +70,20 @@ knowledge: 903 papers across 14/14 fields, 471 concepts, 220 cards formed, 2 tes
 | mathematics | 152 | 1 | 1 | 0 | 0 |
 | meta_learning | 41 | 31 | 8 | 0 | 0 |
 | multi_agent_systems | 26 | 12 | 2 | 0 | 0 |
-| neural_architecture | 119 | 85 | 15 | 0 | 0 |
+| neural_architecture | 127 | 91 | 15 | 0 | 0 |
 | open_endedness | 83 | 83 | 85 | 0 | 0 |
-| optimization_search | 76 | 84 | 44 | 0 | 0 |
+| optimization_search | 76 | 84 | 44 | 1 | 0 |
 | physics_complex_systems | 45 | 14 | 3 | 0 | 0 |
 | recursive_self_improvement | 84 | 7 | 10 | 0 | 0 |
-| self_learning_loops | 55 | 28 | 13 | 1 | 0 |
+| self_learning_loops | 56 | 29 | 13 | 1 | 0 |
 | swarm_collective_intelligence | 28 | 24 | 21 | 0 | 0 |
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
 
 - `novelty_archive` — 90 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
-- `specialist_routing` — 66 papers (neural_architecture, physics_complex_systems): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
+- `specialist_routing` — 71 papers (neural_architecture, physics_complex_systems): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 31 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
-- `self_play_challenger` — 24 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
+- `self_play_challenger` — 25 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
 - `meta_controller` — 21 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
