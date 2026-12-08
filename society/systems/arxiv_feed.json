@@ -1,23 +1,22 @@
 {
-  "last_attempt_at": "2026-12-08T00:49:22Z",
+  "last_attempt_at": "2026-12-08T02:30:13Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-08T00:49:22Z",
+  "last_ok_at": "2026-12-08T02:30:13Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "abstract_snippet": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final pred",
-      "url": "https://arxiv.org/abs/2612.07984",
-      "arxiv_id": "2612.07984",
+      "title": "Ad-Hoc Teamwork from Human Demonstrations",
+      "abstract_snippet": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datasets are usually unlabeled: trajectories do not identify which player, group, or convention produced them. As a result, standard proxy-based evaluations can mi",
+      "url": "https://arxiv.org/abs/2612.08646",
+      "arxiv_id": "2612.08646",
       "doi": "",
       "authors": [
-        "George Stoica",
-        "Yashas Samaga",
-        "Ali Farhadi",
-        "Ranjay Krishna",
-        "Judy Hoffman"
+        "Darius Muglich",
+        "Niklas Lauffer",
+        "Tin Dizdarević",
+        "Jakob Foerster"
       ],
       "year": 2026,
       "tags": [
@@ -27,18 +26,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T00:49:22Z"
+      "fetched_at": "2026-12-08T02:30:13Z"
     },
     {
       "source": "arxiv",
-      "title": "Using a new class of group closure on the Cayley Isomorphism problem",
-      "abstract_snippet": "We use the class of $5/2$-groups to solve the Cayley Isomorphism problem for several important families of groups. This class of permutation groups, previously introduced by the first author, was inspired by the class of automorphism groups of vertex-transitive graphs, but also includes automorphism groups of other combinatorial objects, such as configurations. We show that a number of infinite fa",
-      "url": "https://arxiv.org/abs/2612.07956",
-      "arxiv_id": "2612.07956",
+      "title": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+      "abstract_snippet": "Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class information along specific embedding directions. However, conventional fine-tuning typically disregards this structure, initializing task-specific classifier heads randomly. To explicitly leverage this phenomenon, we propose a",
+      "url": "https://arxiv.org/abs/2612.08641",
+      "arxiv_id": "2612.08641",
       "doi": "",
       "authors": [
-        "Ted Dobson",
-        "Joy Morris"
+        "Jinhee Park",
+        "Hee Bin Yoo",
+        "Minjun Kim",
+        "Byoung-Tak Zhang",
+        "Junseok Kwon"
       ],
       "year": 2026,
       "tags": [
@@ -48,18 +50,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T00:49:22Z"
+      "fetched_at": "2026-12-08T02:30:13Z"
     },
     {
       "source": "arxiv",
-      "title": "Manifold-Weighted Neural Networks",
-      "abstract_snippet": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified",
-      "url": "https://arxiv.org/abs/2612.07950",
-      "arxiv_id": "2612.07950",
+      "title": "Emergence and Generalization of Neural Representations: From Learning to Unlearning",
+      "abstract_snippet": "Deep neural networks have achieved remarkable success, yet their internal mechanisms remain underexplored. In particular, how representations emerge, how they generalize, and how information can be modified are largely unknown, because most studies treat these networks as black-box systems. This dissertation addresses this gap by developing a theoretical framework that models the emergence of lear",
+      "url": "https://arxiv.org/abs/2612.08638",
+      "arxiv_id": "2612.08638",
       "doi": "",
       "authors": [
-        "Junyu Ren",
-        "Lek-Heng Lim"
+        "Hee Bin Yoo"
       ],
       "year": 2026,
       "tags": [
@@ -69,17 +70,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T00:49:22Z"
+      "fetched_at": "2026-12-08T02:30:13Z"
     },
     {
       "source": "arxiv",
-      "title": "A sharp bound on congruence density in finite lattice extensions",
-      "abstract_snippet": "The congruence density}of a finite lattice of order $n$ is its number of congruences divided by $2^{n-1}$. Let $S$ be a sublattice of a finite lattice $L$. Let $d$ be the larger of the increases from $S$ to $L$ in the numbers of join-reducible and meet-reducible elements. We prove that the congruence density of $L$ is at most $2^{-d}$ times that of $S$, answering a question of Gábor~Czédli. For ev",
-      "url": "https://arxiv.org/abs/2612.07944",
-      "arxiv_id": "2612.07944",
+      "title": "Triangle Counting in Sublinear Settings",
+      "abstract_snippet": "This survey reviews approximate triangle counting in streaming and oracle settings. We first discuss earlier approaches based on local sampling, wedge closure, and graph sparsification. We then provide an in-depth explanation of Seshadhri's sublinear query algorithm, focusing on its construction, heavy and light vertices, triangle weights, and the sampling procedure used in the absence of a unifor",
+      "url": "https://arxiv.org/abs/2612.08636",
+      "arxiv_id": "2612.08636",
       "doi": "",
       "authors": [
-        "George Grätzer"
+        "Aditya Gupta",
+        "Aniket Khan",
+        "Atharva Kumbhar",
+        "Metul Prabhu"
       ],
       "year": 2026,
       "tags": [
@@ -89,22 +93,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T00:49:22Z"
+      "fetched_at": "2026-12-08T02:30:13Z"
     },
     {
       "source": "arxiv",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "abstract_snippet": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering",
-      "url": "https://arxiv.org/abs/2612.07943",
-      "arxiv_id": "2612.07943",
+      "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+      "abstract_snippet": "World action models (WAMs) use the rich representations of video-pretrained world models for robot control, but existing methods typically rely on large action experts and dense world--action interactions. Through feature interventions across three representative WAM formulations, we find that selectively retaining approximately one quarter of the most action-sensitive world features preserves clo",
+      "url": "https://arxiv.org/abs/2612.08628",
+      "arxiv_id": "2612.08628",
       "doi": "",
       "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "Javier Rojas Balderrama",
-        "Aurélien Bellet",
-        "Antoine Boutet"
+        "Xiaoheng Ma",
+        "Yichen Lai",
+        "Jinhao Zhang",
+        "Hongrui Wang",
+        "Fan Zhang",
+        "Law Fu Chung"
       ],
       "year": 2026,
       "tags": [
@@ -114,7 +118,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-08T00:49:22Z"
+      "fetched_at": "2026-12-08T02:30:13Z"
     }
   ]
 }

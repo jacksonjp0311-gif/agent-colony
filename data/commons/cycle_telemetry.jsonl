@@ -1797,3 +1797,6 @@
 {"ts": "2026-12-08T00:33:35.974721+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 44, "outcome": "adopted_elsewhere", "adoption_notes": 0}
 {"ts": "2026-12-08T00:43:22.845890+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 43, "outcome": "adopted_elsewhere", "adoption_notes": 0}
 {"ts": "2026-12-08T00:55:17.958174+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 43, "outcome": "adopted_elsewhere", "adoption_notes": 0}
+{"ts": "2026-12-08T02:35:20.243999+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 43, "outcome": "adopted_elsewhere", "adoption_notes": 0}
+{"ts": "2026-12-08T02:45:09.724477+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 42, "outcome": "adopted_elsewhere", "adoption_notes": 0}
+{"ts": "2026-12-08T02:55:00.245943+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 42, "outcome": "adopted_elsewhere", "adoption_notes": 0}

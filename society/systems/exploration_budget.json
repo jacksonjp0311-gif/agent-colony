@@ -1,36 +1,15 @@
 {
-  "ts": "2026-12-08T00:53:54Z",
+  "ts": "2026-12-08T02:54:03Z",
   "fp": 0.5,
   "last_outcome": {
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261208T004851Z_4b5093"
+    "cycle_id": "20261208T024942Z_d0212d"
   },
   "note": "actuation controlled experiment \u2014 bounded fp nudge",
   "last_oracle_passes": 641,
   "spawn_retire_log": [
-    {
-      "ts": "2026-11-26T17:36:30Z",
-      "cycle_id": "20261126T173109Z_a24d4b",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-11-26T18:13:54Z",
-      "cycle_id": "20261126T180840Z_30b84b",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-11-26T18:21:45Z",
-      "cycle_id": "20261126T181639Z_9c78d4",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
     {
       "ts": "2026-11-26T18:29:57Z",
       "cycle_id": "20261126T182420Z_03604a",
@@ -289,9 +268,30 @@
       "event": "pressure_retire_no_oracle_lift",
       "delta_pass": 0.0,
       "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-08T02:35:29Z",
+      "cycle_id": "20261208T022933Z_8d8aee",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-08T02:45:20Z",
+      "cycle_id": "20261208T023941Z_4bece4",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-08T02:55:10Z",
+      "cycle_id": "20261208T024942Z_d0212d",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
     }
   ],
-  "updated_at": "2026-12-08T00:55:31Z",
+  "updated_at": "2026-12-08T02:55:10Z",
   "mutate_distribution": {
     "vandermonde_conv": 0.001304,
     "hockey_stick": 0.001304,
@@ -314,12 +314,12 @@
     "binomial_inversion_small": 0.001304,
     "legendre_duplication_small": 0.001304,
     "stem_easy_pad_units": 0.001304,
-    "easy_pad_assoc_add": 0.000999,
-    "easy_pad_zero_identity": 0.000999,
-    "easy_pad_square_again": 0.000999,
-    "easy_pad_diff_squares": 0.000999,
-    "easy_pad_commutativity": 0.000999,
-    "easy_pad_abs_identity": 0.000999,
+    "easy_pad_assoc_add": 0.001,
+    "easy_pad_zero_identity": 0.001,
+    "easy_pad_square_again": 0.001,
+    "easy_pad_diff_squares": 0.001,
+    "easy_pad_commutativity": 0.001,
+    "easy_pad_abs_identity": 0.001,
     "fermat_little": 0.001724,
     "euler_theorem": 0.001724,
     "wilson_theorem": 0.001724,
@@ -384,22 +384,22 @@
     "stem_bernoulli_pressure": 0.017101,
     "stem_capacitance_series": 0.017101,
     "stem_doppler_stationary": 0.017101,
-    "oeis_a000032_lucas_norm": 0.038837,
-    "oeis_a001006_motzkin_ballot_sum": 0.038837,
-    "oeis_a005043_riordan_motzkin": 0.038837,
-    "oeis_a001850_central_delannoy": 0.038837,
-    "oeis_a006318_schroeder_paths": 0.038837,
-    "oeis_a000085_involutions": 0.038837,
-    "oeis_a001045_jacobsthal_sum": 0.038837,
-    "oeis_a002426_central_trinomial": 0.038837,
-    "oeis_a000111_zigzag_boustrophedon": 0.038837,
-    "oeis_a000262_lah_row_sums": 0.038837,
-    "oeis_a001764_ternary_trees": 0.038837,
-    "oeis_a000957_fine_no_hills": 0.038837,
-    "oeis_a001003_little_schroeder": 0.038837,
-    "oeis_a005259_apery_recurrence": 0.038837,
-    "oeis_a000172_franel_recurrence": 0.038837,
-    "oeis_a002893_hexagonal_walks": 0.038837
+    "oeis_a000032_lucas_norm": 0.038836,
+    "oeis_a001006_motzkin_ballot_sum": 0.038836,
+    "oeis_a005043_riordan_motzkin": 0.038836,
+    "oeis_a001850_central_delannoy": 0.038836,
+    "oeis_a006318_schroeder_paths": 0.038836,
+    "oeis_a000085_involutions": 0.038836,
+    "oeis_a001045_jacobsthal_sum": 0.038836,
+    "oeis_a002426_central_trinomial": 0.038836,
+    "oeis_a000111_zigzag_boustrophedon": 0.038836,
+    "oeis_a000262_lah_row_sums": 0.038836,
+    "oeis_a001764_ternary_trees": 0.038836,
+    "oeis_a000957_fine_no_hills": 0.038836,
+    "oeis_a001003_little_schroeder": 0.038836,
+    "oeis_a005259_apery_recurrence": 0.038836,
+    "oeis_a000172_franel_recurrence": 0.038836,
+    "oeis_a002893_hexagonal_walks": 0.038836
   },
   "revert_penalties": {
     "easy_pad_diff_squares": 3,
