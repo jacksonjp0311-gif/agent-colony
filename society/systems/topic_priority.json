@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "a)-b$",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "any-to-any",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-08T03:53:00Z",
-  "updated_cycle": "20261208T034941Z_8542eb",
+  "updated_at": "2026-12-08T06:37:40Z",
+  "updated_cycle": "20261208T063337Z_4ef1bd",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

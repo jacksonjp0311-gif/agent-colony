@@ -64,13 +64,13 @@
       "reads": 60
     },
     "neural_architecture": {
-      "cards_formed": 14,
+      "cards_formed": 15,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 77,
+      "concepts": 85,
       "distinct_concepts": 10,
-      "papers": 111,
-      "reads": 60
+      "papers": 119,
+      "reads": 61
     },
     "open_endedness": {
       "cards_formed": 85,
@@ -112,19 +112,19 @@
       "cards_formed": 13,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 22,
+      "concepts": 28,
       "distinct_concepts": 5,
-      "papers": 49,
-      "reads": 60
+      "papers": 55,
+      "reads": 61
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 18,
+      "cards_formed": 21,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 21,
+      "concepts": 24,
       "distinct_concepts": 2,
-      "papers": 24,
-      "reads": 60
+      "papers": 28,
+      "reads": 61
     }
   },
   "fields_with_papers": 14,
@@ -185,7 +185,7 @@
         "physics_complex_systems"
       ],
       "idea": "specialist_routing",
-      "n_papers": 59
+      "n_papers": 66
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -217,7 +217,33 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 28
+      "n_papers": 31
+    },
+    {
+      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
+      "examples": [
+        {
+          "arxiv_id": "2611.15426",
+          "field": "self_learning_loops",
+          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
+        },
+        {
+          "arxiv_id": "2611.10841",
+          "field": "self_learning_loops",
+          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
+        },
+        {
+          "arxiv_id": "2611.08908",
+          "field": "self_learning_loops",
+          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
+        }
+      ],
+      "fields": [
+        "recursive_self_improvement",
+        "self_learning_loops"
+      ],
+      "idea": "self_play_challenger",
+      "n_papers": 24
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -246,40 +272,14 @@
       ],
       "idea": "meta_controller",
       "n_papers": 18
-    },
-    {
-      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
-      "examples": [
-        {
-          "arxiv_id": "2611.15426",
-          "field": "self_learning_loops",
-          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
-        },
-        {
-          "arxiv_id": "2611.10841",
-          "field": "self_learning_loops",
-          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
-        },
-        {
-          "arxiv_id": "2611.08908",
-          "field": "self_learning_loops",
-          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
-        }
-      ],
-      "fields": [
-        "recursive_self_improvement",
-        "self_learning_loops"
-      ],
-      "idea": "self_play_challenger",
-      "n_papers": 18
     }
   ],
   "totals": {
-    "cards_formed": 207,
+    "cards_formed": 211,
     "cards_kept": 1,
     "cards_tested": 2,
-    "concepts": 425,
-    "papers": 836,
-    "reads": 901
+    "concepts": 442,
+    "papers": 854,
+    "reads": 904
   }
 }
