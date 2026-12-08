@@ -1,24 +1,10 @@
 {
-  "ts": "2026-12-07T23:47:35Z",
-  "cycle_id": "20261207T234711Z_66af1f",
+  "ts": "2026-12-08T00:49:26Z",
+  "cycle_id": "20261208T004851Z_4b5093",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
     "recent": {
-      "touchard_congruence": {
-        "last": "keep",
-        "streak": 1,
-        "n": 1,
-        "keeps": 1,
-        "reverts": 0
-      },
-      "wolstenholme_binomial": {
-        "last": "keep",
-        "streak": 1,
-        "n": 1,
-        "keeps": 1,
-        "reverts": 0
-      },
       "menon_identity": {
         "last": "keep",
         "streak": 1,
@@ -81,46 +67,67 @@
         "n": 1,
         "keeps": 1,
         "reverts": 0
+      },
+      "stem_bernoulli_pressure": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "stem_capacitance_series": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
+      },
+      "stem_doppler_stationary": {
+        "last": "keep",
+        "streak": 1,
+        "n": 1,
+        "keeps": 1,
+        "reverts": 0
       }
     }
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8122,
-      "slope": -0.001774,
+      "last": 0.8162,
+      "slope": -0.000576,
       "min": 0.7958,
-      "max": 0.822
+      "max": 0.8217
     },
     "novelty": {
-      "last": 0.3667,
-      "slope": 0.03648,
+      "last": 0.4667,
+      "slope": 0.050583,
       "min": 0.0,
-      "max": 0.3667
+      "max": 0.4667
     },
     "kill_rate": {
-      "last": 0.3818,
-      "slope": -0.000409,
-      "min": 0.3818,
+      "last": 0.3807,
+      "slope": -0.000567,
+      "min": 0.3807,
       "max": 0.3859
     },
     "kill_rate_term": {
-      "last": 0.8936,
-      "slope": -0.000368,
-      "min": 0.8936,
+      "last": 0.8926,
+      "slope": -0.00051,
+      "min": 0.8926,
       "max": 0.8973
     },
     "lesson_uptake": {
       "last": 0.36,
-      "slope": -0.066084,
+      "slope": -0.06042,
       "min": 0.36,
       "max": 0.9
     }
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0255,
-    "novelty_max": 0.3667,
+    "aggregate_range": 0.0105,
+    "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
   },
@@ -267,23 +274,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.631,
+      "ratio": 1.312,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.63,
+      "ratio": 1.328,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.636,
+      "ratio": 1.336,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.795,
+      "ratio": 1.281,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 2.372,
+      "ratio": 38.684,
       "drift": true
     }
   },
@@ -291,11 +298,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 856875715,
-      "collatz_descent": 969400000,
+      "collatz_descent": 972600000,
       "legendre_square_gap": 4908607,
       "lehmer_totient": 469400001,
-      "erdos_straus": 2098975,
-      "twin_primes_hl": 1210200000,
+      "erdos_straus": 2101475,
+      "twin_primes_hl": 1214200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -307,11 +314,11 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4514,
+        "challenged": 4511,
         "blocked": 0
       },
       "lemma_mutation": {
-        "challenged": 385,
+        "challenged": 388,
         "blocked": 0
       },
       "claim": {
@@ -319,8 +326,8 @@
         "blocked": 0
       }
     },
-    "post_challenger_oracle_kill_rate": 0.2661,
-    "post_challenger_oracle_judged": 481,
+    "post_challenger_oracle_kill_rate": 0.2645,
+    "post_challenger_oracle_judged": 484,
     "pre_challenger_oracle_kill_rate": 0.1488,
     "pre_challenger_oracle_judged": 215,
     "post_challenger_frontier_recheck_fail_rate": 0.0,
@@ -349,18 +356,18 @@
     "last": [
       [
         null,
+        "2026-12-08T00:17:01Z"
+      ],
+      [
+        "success",
+        "2026-12-08T00:15:25Z"
+      ],
+      [
+        "success",
         "2026-12-07T23:22:13Z"
-      ],
-      [
-        "success",
-        "2026-12-07T20:51:18Z"
-      ],
-      [
-        "success",
-        "2026-12-07T20:47:02Z"
       ]
     ],
-    "fetched_at": "2026-12-07T23:26:18Z"
+    "fetched_at": "2026-12-08T00:20:07Z"
   },
   "feeds": {
     "by_source": {
@@ -379,41 +386,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 9,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-07T23:26:11Z"
+      "ts": "2026-12-08T00:20:06Z"
     },
     "health": {
       "arxiv": {

@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T23:49:06Z",
-  "passes": 639,
+  "updated_at": "2026-12-08T00:41:16Z",
+  "passes": 641,
   "kills": 394,
   "easy_pad_kills": 32,
-  "kill_rate": 0.3814,
+  "kill_rate": 0.3807,
   "kill_rate_scope": "full_log",
   "recent_window": {
     "rows": 60,
@@ -103,7 +103,7 @@
     "note": "Widen Oracle mutate distribution. Fail kills keep. Not discovery."
   },
   "latest": {
-    "ts": "2026-12-07T23:49:06Z",
+    "ts": "2026-12-08T00:41:16Z",
     "passed": true,
     "kills": [],
     "hear": {
@@ -113,8 +113,8 @@
       "attack_weight": 0.35,
       "support_weight": 0.55,
       "msg_ids": [],
-      "propose": "PROPOSE for Oracle HEAR: `stem_bernoulli_pressure` kind=stem_enable. lemma mutation stem_bernoulli_pressure 1.0->1.0 Not discovery. cycle=20261207T234711Z_66af1f.",
-      "attack": "WEIGH: `stem_bernoulli_pressure` (stem_enable) \u2014 require held-out harder + stripped baseline fail + CAS probe. No Oracle pass \u2192 no keep."
+      "propose": "PROPOSE for Oracle HEAR: `stem_doppler_stationary` kind=stem_enable. lemma mutation stem_doppler_stationary 1.0->1.0 Not discovery. cycle=20261208T003843Z_b868ef.",
+      "attack": "WEIGH: `stem_doppler_stationary` (stem_enable) \u2014 require held-out harder + stripped baseline fail + CAS probe. No Oracle pass \u2192 no keep."
     },
     "sense": {
       "stripped": {
@@ -132,8 +132,8 @@
         "pack": "stem_kinematics",
         "survives": true,
         "ok_for_oracle": true,
-        "n_pass": 9,
-        "n_checks": 9,
+        "n_pass": 11,
+        "n_checks": 11,
         "score": 1.0,
         "reason": "stem_held_out_green",
         "hard_pass_delta": 1,
@@ -203,15 +203,15 @@
         }
       },
       "still_candidate_until_authorize": true,
-      "mutation": "stem_bernoulli_pressure",
+      "mutation": "stem_doppler_stationary",
       "kind": "stem_enable",
       "note": "Collective keep weight only if Oracle SENSE passes. Durable accepted still needs human authorize P\u22650.70 selective."
     },
     "fitness_credit": true,
-    "mutation": "stem_bernoulli_pressure",
+    "mutation": "stem_doppler_stationary",
     "kind": "stem_enable",
     "source": "conjecture_desk",
-    "cycle_id": "20261207T234711Z_66af1f",
+    "cycle_id": "20261208T003843Z_b868ef",
     "note": "Oracle PASS \u2014 keep as candidate until authorize.",
     "not_agi": true,
     "not_discovery": true

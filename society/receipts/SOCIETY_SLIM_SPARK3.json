@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-07T23:54:19Z",
+  "when": "2026-12-08T01:01:57Z",
   "mile": "spark3-port",
   "cycle_count": 894,
   "fitness_latest": {
@@ -655,11 +655,11 @@
   },
   "benches": {
     "ok_all": true,
-    "aggregate_score": 0.9141
+    "aggregate_score": 0.9014
   },
   "novelty_gate": {
-    "hits": 12,
-    "kills": 18
+    "hits": 14,
+    "kills": 16
   },
   "debate_multihop": {
     "action_changed": true,
@@ -675,14 +675,14 @@
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261207T234711Z_66af1f"
+    "cycle_id": "20261208T004851Z_4b5093"
   },
   "oracle": {
-    "passes": 639,
+    "passes": 641,
     "kills": 394,
     "easy_pad_kills": 32,
-    "total": 1033,
-    "kill_rate": 0.3814
+    "total": 1035,
+    "kill_rate": 0.3807
   },
   "easy_pad_dies": true,
   "note": "Slim CI receipt. Giant JSONL not rewritten. Spark3 Athanor+PulseMesh port mile. Not AGI. Not novel theorems."

@@ -1,238 +1,24 @@
 {
   "version": 1,
   "totals": {
-    "assessed": 338,
-    "verdict_APPROVE": 338,
-    "tentative_keeps": 310,
+    "assessed": 340,
+    "verdict_APPROVE": 340,
+    "tentative_keeps": 312,
     "guard_ran": 312,
-    "profile:colony/fixed@1.0.0:APPROVE": 338,
-    "profile:selfmod/adaptive@1.1.0:APPROVE": 338,
+    "profile:colony/fixed@1.0.0:APPROVE": 340,
+    "profile:selfmod/adaptive@1.1.0:APPROVE": 340,
     "profile:tsp/adaptive@1.1.0:APPROVE": 225,
-    "probe:state:APPROVE": 320,
-    "profile:tsp/adaptive@1.1.0:REFINE": 113,
-    "profile:tsp/adaptive@1.1.0:would_block_keep": 92,
+    "probe:state:APPROVE": 322,
+    "profile:tsp/adaptive@1.1.0:REFINE": 115,
+    "profile:tsp/adaptive@1.1.0:would_block_keep": 94,
     "veto:live:would_veto_keep": 21,
     "veto_area:score": 21,
     "blocked_keep_live:veto": 21,
     "blocked_keep_live": 21,
     "blocked_keep_live:state": 21,
-    "veto_scoped_out:item98": 5
+    "veto_scoped_out:item98": 7
   },
   "rows": [
-    {
-      "ts": "2026-11-16T23:31:57Z",
-      "cycle_id": "20261116T233004Z_af21ba",
-      "mutation": "authored_mut_swap_related_sequence_b9ccb7463b3e",
-      "kind": "hard_enable",
-      "mode": "live",
-      "tentative_keep": true,
-      "source": "Athanor 3.0.0 (James Jackson)",
-      "verdict": "APPROVE",
-      "reason": "selfmod/adaptive@1.1.0[state probe]: H7>=threshold",
-      "gate_profile": "selfmod/adaptive@1.1.0",
-      "validity_passed": true,
-      "validity_failures": 0,
-      "validity_first_failure": null,
-      "guard": {
-        "ran": true,
-        "passed": true,
-        "reason": "ok",
-        "seconds": 1.424,
-        "n_basic": 10,
-        "n_hard": 188,
-        "n_pass": 198
-      },
-      "profiles": {
-        "colony/fixed@1.0.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 1.0,
-          "tau": 0.7,
-          "tol": 1.0,
-          "dphi_max": 0.233333,
-          "valid": true
-        },
-        "selfmod/adaptive@1.1.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 1.0,
-          "tau": 0.75,
-          "tol": 0.7,
-          "dphi_max": 0.333333,
-          "valid": true
-        },
-        "tsp/adaptive@1.1.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 0.8,
-          "tau": 0.78,
-          "tol": 0.7,
-          "dphi_max": 0.333333,
-          "valid": true
-        }
-      },
-      "n_probes": 199,
-      "probe": "state",
-      "legacy_verdict": "APPROVE",
-      "state_verdict": "APPROVE",
-      "state_dphi": {
-        "checks_basic": 0.0,
-        "checks_catalog": 0.0,
-        "checks_authored": 0.233333,
-        "coverage": 0.233333,
-        "score": 0.0,
-        "tier_ok": 0.0,
-        "runtime": 0.004125,
-        "structure": 0.0,
-        "novelty_mix": 0.079645,
-        "oracle_pattern": 0.0
-      },
-      "state_drift_raw": {
-        "checks_basic": 0.0,
-        "checks_catalog": 0.0,
-        "checks_authored": 0.5,
-        "coverage": 0.035714,
-        "score": 0.0,
-        "tier_ok": 0.0,
-        "runtime": 0.003945,
-        "structure": 0.0,
-        "novelty_mix": 0.003413,
-        "oracle_pattern": 0.0
-      },
-      "state_error": null,
-      "veto": {
-        "vetoed": false,
-        "areas": [],
-        "thresholds": {},
-        "calibrated": true,
-        "mode": "live"
-      },
-      "state_h7": 1.0,
-      "drift_nonzero": [],
-      "structural": 0.0,
-      "e_cur": 0.14300000000000002,
-      "e_best": 0.14300000000000002,
-      "step": 288,
-      "would_block": false,
-      "block": false,
-      "would_veto": false,
-      "would_block_by_probe": {
-        "legacy": false,
-        "state": false
-      },
-      "would_block_by_profile": {
-        "colony/fixed@1.0.0": false,
-        "selfmod/adaptive@1.1.0": false,
-        "tsp/adaptive@1.1.0": false
-      }
-    },
-    {
-      "ts": "2026-11-17T00:32:34Z",
-      "cycle_id": "20261117T003050Z_3512b6",
-      "mutation": "authored_mut_swap_related_sequence_d7641743d5d4",
-      "kind": "hard_enable",
-      "mode": "live",
-      "tentative_keep": true,
-      "source": "Athanor 3.0.0 (James Jackson)",
-      "verdict": "APPROVE",
-      "reason": "selfmod/adaptive@1.1.0[state probe]: H7>=threshold",
-      "gate_profile": "selfmod/adaptive@1.1.0",
-      "validity_passed": true,
-      "validity_failures": 0,
-      "validity_first_failure": null,
-      "guard": {
-        "ran": true,
-        "passed": true,
-        "reason": "ok",
-        "seconds": 1.284,
-        "n_basic": 10,
-        "n_hard": 188,
-        "n_pass": 198
-      },
-      "profiles": {
-        "colony/fixed@1.0.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 1.0,
-          "tau": 0.7,
-          "tol": 1.0,
-          "dphi_max": 0.233333,
-          "valid": true
-        },
-        "selfmod/adaptive@1.1.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 1.0,
-          "tau": 0.75,
-          "tol": 0.7,
-          "dphi_max": 0.333333,
-          "valid": true
-        },
-        "tsp/adaptive@1.1.0": {
-          "verdict": "APPROVE",
-          "reason": "H7>=threshold",
-          "h7": 0.8,
-          "tau": 0.78,
-          "tol": 0.7,
-          "dphi_max": 0.333333,
-          "valid": true
-        }
-      },
-      "n_probes": 199,
-      "probe": "state",
-      "legacy_verdict": "APPROVE",
-      "state_verdict": "APPROVE",
-      "state_dphi": {
-        "checks_basic": 0.0,
-        "checks_catalog": 0.0,
-        "checks_authored": 0.233333,
-        "coverage": 0.233333,
-        "score": 0.004667,
-        "tier_ok": 0.0,
-        "runtime": 0.018763,
-        "structure": 0.0,
-        "novelty_mix": 0.079645,
-        "oracle_pattern": 0.0
-      },
-      "state_drift_raw": {
-        "checks_basic": 0.0,
-        "checks_catalog": 0.0,
-        "checks_authored": 0.5,
-        "coverage": 0.035714,
-        "score": 0.0002,
-        "tier_ok": 0.0,
-        "runtime": 0.017943,
-        "structure": 0.0,
-        "novelty_mix": 0.003413,
-        "oracle_pattern": 0.0
-      },
-      "state_error": null,
-      "veto": {
-        "vetoed": false,
-        "areas": [],
-        "thresholds": {},
-        "calibrated": true,
-        "mode": "live"
-      },
-      "state_h7": 1.0,
-      "drift_nonzero": [],
-      "structural": 0.0,
-      "e_cur": 0.14300000000000002,
-      "e_best": 0.14300000000000002,
-      "step": 289,
-      "would_block": false,
-      "block": false,
-      "would_veto": false,
-      "would_block_by_probe": {
-        "legacy": false,
-        "state": false
-      },
-      "would_block_by_profile": {
-        "colony/fixed@1.0.0": false,
-        "selfmod/adaptive@1.1.0": false,
-        "tsp/adaptive@1.1.0": false
-      }
-    },
     {
       "ts": "2026-11-17T02:59:15Z",
       "cycle_id": "20261117T025720Z_e61e08",
@@ -5418,12 +5204,248 @@
         "selfmod/adaptive@1.1.0": false,
         "tsp/adaptive@1.1.0": true
       }
+    },
+    {
+      "ts": "2026-12-08T00:31:26Z",
+      "cycle_id": "20261208T002810Z_27efa2",
+      "mutation": "stem_capacitance_series",
+      "kind": "stem_enable",
+      "mode": "live",
+      "tentative_keep": true,
+      "source": "Athanor 3.0.0 (James Jackson)",
+      "verdict": "APPROVE",
+      "reason": "selfmod/adaptive@1.1.0[state probe]: H7>=threshold",
+      "gate_profile": "selfmod/adaptive@1.1.0",
+      "validity_passed": true,
+      "validity_failures": 0,
+      "validity_first_failure": null,
+      "guard": null,
+      "profiles": {
+        "colony/fixed@1.0.0": {
+          "verdict": "APPROVE",
+          "reason": "H7>=threshold",
+          "h7": 0.8,
+          "tau": 0.7,
+          "tol": 1.0,
+          "dphi_max": 1.278979,
+          "valid": true
+        },
+        "selfmod/adaptive@1.1.0": {
+          "verdict": "APPROVE",
+          "reason": "H7>=threshold",
+          "h7": 0.8,
+          "tau": 0.75,
+          "tol": 0.7,
+          "dphi_max": 1.827112,
+          "valid": true
+        },
+        "tsp/adaptive@1.1.0": {
+          "verdict": "REFINE",
+          "reason": "H7 in refine band",
+          "h7": 0.6,
+          "tau": 0.78,
+          "tol": 0.7,
+          "dphi_max": 1.827112,
+          "valid": true
+        }
+      },
+      "n_probes": 11,
+      "probe": "state",
+      "legacy_verdict": "APPROVE",
+      "state_verdict": "APPROVE",
+      "state_dphi": {
+        "checks_basic": 0.0,
+        "checks_catalog": 0.233333,
+        "checks_authored": 0.0,
+        "coverage": 0.233333,
+        "score": 0.833333,
+        "tier_ok": 0.0,
+        "runtime": 1.278979,
+        "structure": 0.0,
+        "novelty_mix": 0.0,
+        "oracle_pattern": 0.0
+      },
+      "state_drift_raw": {
+        "checks_basic": 0.0,
+        "checks_catalog": 0.5,
+        "checks_authored": 0.0,
+        "coverage": 0.035714,
+        "score": 0.035714,
+        "tier_ok": 0.0,
+        "runtime": 1.223126,
+        "structure": 0.0,
+        "novelty_mix": 0.0,
+        "oracle_pattern": 0.0
+      },
+      "state_error": null,
+      "veto": {
+        "vetoed": true,
+        "areas": [
+          "score"
+        ],
+        "thresholds": {
+          "score": 0.015
+        },
+        "calibrated": true,
+        "mode": "live"
+      },
+      "state_h7": 0.8,
+      "drift_nonzero": [],
+      "structural": 0.0,
+      "e_cur": 0.0,
+      "e_best": 0.0,
+      "step": 338,
+      "would_block": false,
+      "block": false,
+      "would_veto": false,
+      "veto_scope": {
+        "mode": "live",
+        "waive": true,
+        "item": 98,
+        "structural": {
+          "match": true,
+          "why_not": []
+        },
+        "quality": {
+          "ok": true,
+          "why": "non_trivial_and_held_out"
+        },
+        "would_waive": true
+      },
+      "veto_scoped_out": true,
+      "would_block_by_probe": {
+        "legacy": false,
+        "state": false
+      },
+      "would_block_by_profile": {
+        "colony/fixed@1.0.0": false,
+        "selfmod/adaptive@1.1.0": false,
+        "tsp/adaptive@1.1.0": true
+      }
+    },
+    {
+      "ts": "2026-12-08T00:41:16Z",
+      "cycle_id": "20261208T003843Z_b868ef",
+      "mutation": "stem_doppler_stationary",
+      "kind": "stem_enable",
+      "mode": "live",
+      "tentative_keep": true,
+      "source": "Athanor 3.0.0 (James Jackson)",
+      "verdict": "APPROVE",
+      "reason": "selfmod/adaptive@1.1.0[state probe]: H7>=threshold",
+      "gate_profile": "selfmod/adaptive@1.1.0",
+      "validity_passed": true,
+      "validity_failures": 0,
+      "validity_first_failure": null,
+      "guard": null,
+      "profiles": {
+        "colony/fixed@1.0.0": {
+          "verdict": "APPROVE",
+          "reason": "H7>=threshold",
+          "h7": 0.9,
+          "tau": 0.7,
+          "tol": 1.0,
+          "dphi_max": 0.833333,
+          "valid": true
+        },
+        "selfmod/adaptive@1.1.0": {
+          "verdict": "APPROVE",
+          "reason": "H7>=threshold",
+          "h7": 0.9,
+          "tau": 0.75,
+          "tol": 0.7,
+          "dphi_max": 1.190475,
+          "valid": true
+        },
+        "tsp/adaptive@1.1.0": {
+          "verdict": "REFINE",
+          "reason": "H7 in refine band",
+          "h7": 0.7,
+          "tau": 0.78,
+          "tol": 0.7,
+          "dphi_max": 1.190475,
+          "valid": true
+        }
+      },
+      "n_probes": 12,
+      "probe": "state",
+      "legacy_verdict": "APPROVE",
+      "state_verdict": "APPROVE",
+      "state_dphi": {
+        "checks_basic": 0.0,
+        "checks_catalog": 0.233333,
+        "checks_authored": 0.0,
+        "coverage": 0.233333,
+        "score": 0.833333,
+        "tier_ok": 0.0,
+        "runtime": 0.003069,
+        "structure": 0.0,
+        "novelty_mix": 0.0,
+        "oracle_pattern": 0.0
+      },
+      "state_drift_raw": {
+        "checks_basic": 0.0,
+        "checks_catalog": 0.5,
+        "checks_authored": 0.0,
+        "coverage": 0.035714,
+        "score": 0.035714,
+        "tier_ok": 0.0,
+        "runtime": 0.002935,
+        "structure": 0.0,
+        "novelty_mix": 0.0,
+        "oracle_pattern": 0.0
+      },
+      "state_error": null,
+      "veto": {
+        "vetoed": true,
+        "areas": [
+          "score"
+        ],
+        "thresholds": {
+          "score": 0.015
+        },
+        "calibrated": true,
+        "mode": "live"
+      },
+      "state_h7": 0.9,
+      "drift_nonzero": [],
+      "structural": 0.0,
+      "e_cur": 0.0,
+      "e_best": 0.0,
+      "step": 339,
+      "would_block": false,
+      "block": false,
+      "would_veto": false,
+      "veto_scope": {
+        "mode": "live",
+        "waive": true,
+        "item": 98,
+        "structural": {
+          "match": true,
+          "why_not": []
+        },
+        "quality": {
+          "ok": true,
+          "why": "non_trivial_and_held_out"
+        },
+        "would_waive": true
+      },
+      "veto_scoped_out": true,
+      "would_block_by_probe": {
+        "legacy": false,
+        "state": false
+      },
+      "would_block_by_profile": {
+        "colony/fixed@1.0.0": false,
+        "selfmod/adaptive@1.1.0": false,
+        "tsp/adaptive@1.1.0": true
+      }
     }
   ],
   "schedule": {
-    "step": 338,
+    "step": 340,
     "best_e": 0.0
   },
-  "updated_at": "2026-12-07T23:49:06Z",
+  "updated_at": "2026-12-08T00:41:16Z",
   "note": "Athanor gate (Athanor 3.0.0 (James Jackson)) on lemma-desk self-edits. shadow = report-only; live = a keep needs APPROVE (monotone, after the Oracle; never changes Oracle, P or authorize)."
 }

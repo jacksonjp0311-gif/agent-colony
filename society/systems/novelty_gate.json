@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T23:49:09Z",
-  "hits": 12,
-  "kills": 18,
+  "updated_at": "2026-12-08T00:41:19Z",
+  "hits": 14,
+  "kills": 16,
   "rows": 30,
-  "kill_rows": 18,
+  "kill_rows": 16,
   "counting": "per_target_latest",
   "latest": {
-    "ts": "2026-12-07T23:49:09Z",
-    "cycle_id": "20261207T234711Z_66af1f",
-    "mutation": "stem_bernoulli_pressure",
+    "ts": "2026-12-08T00:41:19Z",
+    "cycle_id": "20261208T003843Z_b868ef",
+    "mutation": "stem_doppler_stationary",
     "kind": "stem_enable",
     "novel_to_commons": true,
     "kills": [],
@@ -23,22 +23,22 @@
       "hard_pass": 195,
       "hard_n": 195,
       "stripped_fails_usefulness": true,
-      "score": 0.8722,
+      "score": 0.8671,
       "impl_id": "lemma_impl_v2_basic10_hard195"
     },
     "held_out": {
       "survives": true,
       "test": "stem_held_out_v1",
       "hard_pass": 195,
-      "stem_n_pass": 9,
-      "n_held_out": 6,
-      "mutants": 33,
-      "mutants_killed": 16,
+      "stem_n_pass": 11,
+      "n_held_out": 18,
+      "mutants": 13,
+      "mutants_killed": 8,
       "reason": "stem_harder_instance_green"
     },
     "stem_triviality": {
       "trivial": false,
-      "reason": "independent_route_or_unanalyzable:call",
+      "reason": "independent_route_or_unanalyzable:return",
       "test": "stem_triviality_v1"
     },
     "note": "Novelty = new-to-commons under machine gates only. Not theorem discovery. Textbook reuse \u2248 0 required. Not AGI."

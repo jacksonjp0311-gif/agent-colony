@@ -221,13 +221,13 @@
    "hits": 1
   },
   "stem_enable:catalog|other|held_out": {
-   "attempts": 2,
+   "attempts": 5,
    "elite": {
     "cycle_id": "20261207T233209Z_52921f",
     "mutation": "stem_malus_law",
     "ts": "2026-12-07T23:34:27Z"
    },
-   "hits": 2
+   "hits": 5
   },
   "stem_enable:catalog|relativity|checked": {
    "attempts": 1,

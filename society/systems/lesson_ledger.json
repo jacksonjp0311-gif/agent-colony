@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T23:49:31Z",
-  "updated_cycle": "20261207T234711Z_66af1f",
+  "updated_at": "2026-12-08T00:53:39Z",
+  "updated_cycle": "20261208T004851Z_4b5093",
   "n_active": 80,
-  "n_keeps": 12,
+  "n_keeps": 14,
   "n_reverts": 0,
   "skill_bias": {
     "geometer.gather": 0.08,
@@ -20,312 +20,14 @@
   },
   "recent": [
     {
-      "id": "les_Z_52921f_stem_malus_law",
-      "ts": "2026-12-07T23:34:28Z",
-      "cycle_id": "20261207T233209Z_52921f",
+      "id": "les_Z_27efa2_stem_capacitance_series",
+      "ts": "2026-12-08T00:31:30Z",
+      "cycle_id": "20261208T002810Z_27efa2",
       "type": "keep",
       "decision": "keep",
       "check": "lemma_microbench",
-      "mutation": "stem_malus_law",
-      "what": "Kept `stem_malus_law` (stem_enable): lemma score 0.9125\u21920.9562 checks 6\u21927 hard_pass 6\u21927 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=internal_score: internal lemma score 0.9125->0.9562 (hard_pass 6->7); Oracle passed; internal benchmark only, not a capability claim | novelty_gate novel=True kills=[]",
-      "source": "conjecture_desk",
-      "family": "outcome",
-      "before_score": 0.9125,
-      "after_score": 0.9562,
-      "skill_bias": {
-        "geometer.gather": 0.08,
-        "improver.improve": 0.06,
-        "spark.emergence": 0.04
-      },
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "lemma",
-        "stem_enable",
-        "keep"
-      ],
-      "evidence": [
-        "society/benchmarks/lemma_microbench.py",
-        "artifacts:lemma_impl"
-      ],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "conjecture_desk",
-        "cycle_id": "20261207T233209Z_52921f",
-        "check": "lemma_microbench",
-        "evidence": [
-          "society/benchmarks/lemma_microbench.py",
-          "artifacts:lemma_impl"
-        ]
-      },
-      "scope": "mutation:stem_malus_law",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `stem_malus_law` contradicts decision=keep"
-    },
-    {
-      "id": "les_Z_52921f_vandermonde",
-      "ts": "2026-12-07T23:34:40Z",
-      "cycle_id": "20261207T233209Z_52921f",
-      "type": "skip",
-      "decision": "skip",
-      "check": "theme_probe_cooldown",
-      "mutation": "vandermonde",
-      "what": "skip saturated claim_theme vandermonde: no harder unused window",
-      "source": "claim_pipeline",
-      "family": "claim_theme",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "theme_probe_cooldown",
-        "saturated_claim_theme"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "claim_pipeline",
-        "cycle_id": "20261207T233209Z_52921f",
-        "check": "theme_probe_cooldown",
-        "evidence": []
-      },
-      "scope": "mutation:vandermonde",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_52921f_binomial_identities",
-      "ts": "2026-12-07T23:34:41Z",
-      "cycle_id": "20261207T233209Z_52921f",
-      "type": "skip",
-      "decision": "skip",
-      "check": "oracle_seen_claim",
-      "mutation": "binomial_identities",
-      "what": "skip re-oracle of binomial_identities:2612.07956",
-      "source": "claim_pipeline",
-      "family": "novelty",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "binomial_identities:2612.07956",
-      "tags": [
-        "repeat_claim"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "claim_pipeline",
-        "cycle_id": "20261207T233209Z_52921f",
-        "check": "oracle_seen_claim",
-        "evidence": []
-      },
-      "scope": "mutation:binomial_identities",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_52921f_pilot",
-      "ts": "2026-12-07T23:34:59Z",
-      "cycle_id": "20261207T233209Z_52921f",
-      "type": "skip",
-      "decision": "skip",
-      "check": "pilot",
-      "mutation": "",
-      "what": "empty rsi_bias pilot suppressed",
-      "source": "pilot_lane",
-      "family": "rsi",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "empty_rsi_bias"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "pilot_lane",
-        "cycle_id": "20261207T233209Z_52921f",
-        "check": "pilot",
-        "evidence": []
-      },
-      "scope": "check:pilot",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_d88f5e_stem_radioactive_decay",
-      "ts": "2026-12-07T23:41:53Z",
-      "cycle_id": "20261207T234002Z_d88f5e",
-      "type": "keep",
-      "decision": "keep",
-      "check": "lemma_microbench",
-      "mutation": "stem_radioactive_decay",
-      "what": "Kept `stem_radioactive_decay` (stem_enable): lemma score 0.9562\u21921.0 checks 7\u21928 hard_pass 7\u21928 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=internal_score: internal lemma score 0.9562->1.0 (hard_pass 7->8); Oracle passed; internal benchmark only, not a capability claim | novelty_gate novel=True kills=[]",
-      "source": "conjecture_desk",
-      "family": "outcome",
-      "before_score": 0.9562,
-      "after_score": 1.0,
-      "skill_bias": {
-        "geometer.gather": 0.08,
-        "improver.improve": 0.06,
-        "spark.emergence": 0.04
-      },
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "lemma",
-        "stem_enable",
-        "keep"
-      ],
-      "evidence": [
-        "society/benchmarks/lemma_microbench.py",
-        "artifacts:lemma_impl"
-      ],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "conjecture_desk",
-        "cycle_id": "20261207T234002Z_d88f5e",
-        "check": "lemma_microbench",
-        "evidence": [
-          "society/benchmarks/lemma_microbench.py",
-          "artifacts:lemma_impl"
-        ]
-      },
-      "scope": "mutation:stem_radioactive_decay",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `stem_radioactive_decay` contradicts decision=keep"
-    },
-    {
-      "id": "les_Z_d88f5e_vandermonde",
-      "ts": "2026-12-07T23:41:58Z",
-      "cycle_id": "20261207T234002Z_d88f5e",
-      "type": "skip",
-      "decision": "skip",
-      "check": "theme_probe_cooldown",
-      "mutation": "vandermonde",
-      "what": "skip saturated claim_theme vandermonde: no harder unused window",
-      "source": "claim_pipeline",
-      "family": "claim_theme",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "theme_probe_cooldown",
-        "saturated_claim_theme"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "claim_pipeline",
-        "cycle_id": "20261207T234002Z_d88f5e",
-        "check": "theme_probe_cooldown",
-        "evidence": []
-      },
-      "scope": "mutation:vandermonde",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_d88f5e_binomial_identities",
-      "ts": "2026-12-07T23:41:58Z",
-      "cycle_id": "20261207T234002Z_d88f5e",
-      "type": "skip",
-      "decision": "skip",
-      "check": "oracle_seen_claim",
-      "mutation": "binomial_identities",
-      "what": "skip re-oracle of binomial_identities:2612.07956",
-      "source": "claim_pipeline",
-      "family": "novelty",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "binomial_identities:2612.07956",
-      "tags": [
-        "repeat_claim"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "claim_pipeline",
-        "cycle_id": "20261207T234002Z_d88f5e",
-        "check": "oracle_seen_claim",
-        "evidence": []
-      },
-      "scope": "mutation:binomial_identities",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_d88f5e_pilot",
-      "ts": "2026-12-07T23:42:16Z",
-      "cycle_id": "20261207T234002Z_d88f5e",
-      "type": "skip",
-      "decision": "skip",
-      "check": "pilot",
-      "mutation": "",
-      "what": "empty rsi_bias pilot suppressed",
-      "source": "pilot_lane",
-      "family": "rsi",
-      "before_score": null,
-      "after_score": null,
-      "skill_bias": {},
-      "genome_prior": {},
-      "catalog_hint": {},
-      "proposal_fingerprint": "",
-      "tags": [
-        "empty_rsi_bias"
-      ],
-      "evidence": [],
-      "author": null,
-      "expired": false,
-      "status": "candidate",
-      "provenance": {
-        "source": "pilot_lane",
-        "cycle_id": "20261207T234002Z_d88f5e",
-        "check": "pilot",
-        "evidence": []
-      },
-      "scope": "check:pilot",
-      "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
-    },
-    {
-      "id": "les_Z_66af1f_stem_bernoulli_pressure",
-      "ts": "2026-12-07T23:49:09Z",
-      "cycle_id": "20261207T234711Z_66af1f",
-      "type": "keep",
-      "decision": "keep",
-      "check": "lemma_microbench",
-      "mutation": "stem_bernoulli_pressure",
-      "what": "Kept `stem_bernoulli_pressure` (stem_enable): lemma score 1.0\u21921.0 checks 8\u21929 hard_pass 8\u21929 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=coverage: coverage: hard_pass 8->9 with lemma score flat 1.0->1.0; Oracle passed; adds a machine check, not a capability gain | novelty_gate novel=True kills=[]",
+      "mutation": "stem_capacitance_series",
+      "what": "Kept `stem_capacitance_series` (stem_enable): lemma score 1.0\u21921.0 checks 9\u219210 hard_pass 9\u219210 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=coverage: coverage: hard_pass 9->10 with lemma score flat 1.0->1.0; Oracle passed; adds a machine check, not a capability gain | novelty_gate novel=True kills=[]",
       "source": "conjecture_desk",
       "family": "outcome",
       "before_score": 1.0,
@@ -352,21 +54,21 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261207T234711Z_66af1f",
+        "cycle_id": "20261208T002810Z_27efa2",
         "check": "lemma_microbench",
         "evidence": [
           "society/benchmarks/lemma_microbench.py",
           "artifacts:lemma_impl"
         ]
       },
-      "scope": "mutation:stem_bernoulli_pressure",
+      "scope": "mutation:stem_capacitance_series",
       "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `stem_bernoulli_pressure` contradicts decision=keep"
+      "invalidated_if": "a later Oracle/holdout verdict on `stem_capacitance_series` contradicts decision=keep"
     },
     {
-      "id": "les_Z_66af1f_vandermonde",
-      "ts": "2026-12-07T23:49:12Z",
-      "cycle_id": "20261207T234711Z_66af1f",
+      "id": "les_Z_27efa2_vandermonde",
+      "ts": "2026-12-08T00:31:36Z",
+      "cycle_id": "20261208T002810Z_27efa2",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -390,7 +92,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261207T234711Z_66af1f",
+        "cycle_id": "20261208T002810Z_27efa2",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -399,9 +101,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_66af1f_binomial_identities",
-      "ts": "2026-12-07T23:49:13Z",
-      "cycle_id": "20261207T234711Z_66af1f",
+      "id": "les_Z_27efa2_binomial_identities",
+      "ts": "2026-12-08T00:31:37Z",
+      "cycle_id": "20261208T002810Z_27efa2",
       "type": "skip",
       "decision": "skip",
       "check": "oracle_seen_claim",
@@ -424,7 +126,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261207T234711Z_66af1f",
+        "cycle_id": "20261208T002810Z_27efa2",
         "check": "oracle_seen_claim",
         "evidence": []
       },
@@ -433,9 +135,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
     },
     {
-      "id": "les_Z_66af1f_pilot",
-      "ts": "2026-12-07T23:49:30Z",
-      "cycle_id": "20261207T234711Z_66af1f",
+      "id": "les_Z_27efa2_pilot",
+      "ts": "2026-12-08T00:31:58Z",
+      "cycle_id": "20261208T002810Z_27efa2",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -458,7 +160,297 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261207T234711Z_66af1f",
+        "cycle_id": "20261208T002810Z_27efa2",
+        "check": "pilot",
+        "evidence": []
+      },
+      "scope": "check:pilot",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_b868ef_stem_doppler_stationary",
+      "ts": "2026-12-08T00:41:19Z",
+      "cycle_id": "20261208T003843Z_b868ef",
+      "type": "keep",
+      "decision": "keep",
+      "check": "lemma_microbench",
+      "mutation": "stem_doppler_stationary",
+      "what": "Kept `stem_doppler_stationary` (stem_enable): lemma score 1.0\u21921.0 checks 10\u219211 hard_pass 10\u219211 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=coverage: coverage: hard_pass 10->11 with lemma score flat 1.0->1.0; Oracle passed; adds a machine check, not a capability gain | novelty_gate novel=True kills=[]",
+      "source": "conjecture_desk",
+      "family": "outcome",
+      "before_score": 1.0,
+      "after_score": 1.0,
+      "skill_bias": {
+        "geometer.gather": 0.08,
+        "improver.improve": 0.06,
+        "spark.emergence": 0.04
+      },
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "",
+      "tags": [
+        "lemma",
+        "stem_enable",
+        "keep"
+      ],
+      "evidence": [
+        "society/benchmarks/lemma_microbench.py",
+        "artifacts:lemma_impl"
+      ],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "conjecture_desk",
+        "cycle_id": "20261208T003843Z_b868ef",
+        "check": "lemma_microbench",
+        "evidence": [
+          "society/benchmarks/lemma_microbench.py",
+          "artifacts:lemma_impl"
+        ]
+      },
+      "scope": "mutation:stem_doppler_stationary",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `stem_doppler_stationary` contradicts decision=keep"
+    },
+    {
+      "id": "les_Z_b868ef_vandermonde",
+      "ts": "2026-12-08T00:41:24Z",
+      "cycle_id": "20261208T003843Z_b868ef",
+      "type": "skip",
+      "decision": "skip",
+      "check": "theme_probe_cooldown",
+      "mutation": "vandermonde",
+      "what": "skip saturated claim_theme vandermonde: no harder unused window",
+      "source": "claim_pipeline",
+      "family": "claim_theme",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "",
+      "tags": [
+        "theme_probe_cooldown",
+        "saturated_claim_theme"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "claim_pipeline",
+        "cycle_id": "20261208T003843Z_b868ef",
+        "check": "theme_probe_cooldown",
+        "evidence": []
+      },
+      "scope": "mutation:vandermonde",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_b868ef_binomial_identities",
+      "ts": "2026-12-08T00:41:25Z",
+      "cycle_id": "20261208T003843Z_b868ef",
+      "type": "skip",
+      "decision": "skip",
+      "check": "oracle_seen_claim",
+      "mutation": "binomial_identities",
+      "what": "skip re-oracle of binomial_identities:2612.07956",
+      "source": "claim_pipeline",
+      "family": "novelty",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "binomial_identities:2612.07956",
+      "tags": [
+        "repeat_claim"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "claim_pipeline",
+        "cycle_id": "20261208T003843Z_b868ef",
+        "check": "oracle_seen_claim",
+        "evidence": []
+      },
+      "scope": "mutation:binomial_identities",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_b868ef_pilot",
+      "ts": "2026-12-08T00:41:43Z",
+      "cycle_id": "20261208T003843Z_b868ef",
+      "type": "skip",
+      "decision": "skip",
+      "check": "pilot",
+      "mutation": "",
+      "what": "empty rsi_bias pilot suppressed",
+      "source": "pilot_lane",
+      "family": "rsi",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "",
+      "tags": [
+        "empty_rsi_bias"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "pilot_lane",
+        "cycle_id": "20261208T003843Z_b868ef",
+        "check": "pilot",
+        "evidence": []
+      },
+      "scope": "check:pilot",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_4b5093_conjecture",
+      "ts": "2026-12-08T00:53:13Z",
+      "cycle_id": "20261208T004851Z_4b5093",
+      "type": "catalog_exhausted",
+      "decision": "skip",
+      "check": "conjecture",
+      "mutation": "",
+      "what": "catalog exhausted \u2014 OEIS idle turn (zero-credit family or beyond b-file)",
+      "source": "conjecture_desk",
+      "family": "hard_tier",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {
+        "oeis_idle": "beyond_bfile",
+        "target": "oc_A162533_0"
+      },
+      "proposal_fingerprint": "",
+      "tags": [
+        "catalog_exhausted",
+        "oeis_idle"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "conjecture_desk",
+        "cycle_id": "20261208T004851Z_4b5093",
+        "check": "conjecture",
+        "evidence": []
+      },
+      "scope": "check:conjecture",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_4b5093_vandermonde",
+      "ts": "2026-12-08T00:53:18Z",
+      "cycle_id": "20261208T004851Z_4b5093",
+      "type": "skip",
+      "decision": "skip",
+      "check": "theme_probe_cooldown",
+      "mutation": "vandermonde",
+      "what": "skip saturated claim_theme vandermonde: no harder unused window",
+      "source": "claim_pipeline",
+      "family": "claim_theme",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "",
+      "tags": [
+        "theme_probe_cooldown",
+        "saturated_claim_theme"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "claim_pipeline",
+        "cycle_id": "20261208T004851Z_4b5093",
+        "check": "theme_probe_cooldown",
+        "evidence": []
+      },
+      "scope": "mutation:vandermonde",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_4b5093_binomial_identities",
+      "ts": "2026-12-08T00:53:20Z",
+      "cycle_id": "20261208T004851Z_4b5093",
+      "type": "skip",
+      "decision": "skip",
+      "check": "oracle_seen_claim",
+      "mutation": "binomial_identities",
+      "what": "skip re-oracle of binomial_identities:2612.07956",
+      "source": "claim_pipeline",
+      "family": "novelty",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "binomial_identities:2612.07956",
+      "tags": [
+        "repeat_claim"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "claim_pipeline",
+        "cycle_id": "20261208T004851Z_4b5093",
+        "check": "oracle_seen_claim",
+        "evidence": []
+      },
+      "scope": "mutation:binomial_identities",
+      "counterexamples": [],
+      "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
+    },
+    {
+      "id": "les_Z_4b5093_pilot",
+      "ts": "2026-12-08T00:53:38Z",
+      "cycle_id": "20261208T004851Z_4b5093",
+      "type": "skip",
+      "decision": "skip",
+      "check": "pilot",
+      "mutation": "",
+      "what": "empty rsi_bias pilot suppressed",
+      "source": "pilot_lane",
+      "family": "rsi",
+      "before_score": null,
+      "after_score": null,
+      "skill_bias": {},
+      "genome_prior": {},
+      "catalog_hint": {},
+      "proposal_fingerprint": "",
+      "tags": [
+        "empty_rsi_bias"
+      ],
+      "evidence": [],
+      "author": null,
+      "expired": false,
+      "status": "candidate",
+      "provenance": {
+        "source": "pilot_lane",
+        "cycle_id": "20261208T004851Z_4b5093",
         "check": "pilot",
         "evidence": []
       },

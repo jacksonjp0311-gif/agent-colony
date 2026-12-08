@@ -336,10 +336,10 @@ STEM_CHECKS: list[tuple[str, Callable[[], bool], bool]] = [
     ), True),
     ("stem_capacitance_series", lambda: all(
         check_capacitance_series(c1, c2, v) for c1 in (1e-6, 1e-3, 2) for c2 in (2e-6, 4e-3, 5) for v in (1, 12, 120)
-    ), False),
+    ), True),
     ("stem_doppler_stationary", lambda: all(
         check_doppler_stationary(f, vs, u) for f in (100, 440, 1000) for vs in (340, 1500) for u in (5, 20, 80)
-    ), False),
+    ), True),
 ]
 
 

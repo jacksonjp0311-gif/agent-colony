@@ -1,8 +1,8 @@
-# Conjecture desk witness — 2026-12-07T23:49:10Z
+# Conjecture desk witness — 2026-12-08T00:53:14Z
 
 Hard-tier mutations; keep only if lemma score/hard_pass rises AND Oracle passes. Easy pads die on Oracle. Not discovery. Not AGI. Not Millennium.
 
-- `stem_bernoulli_pressure` (stem_enable) → **keep** 1.0→1.0 (+0.0000) — Kept `stem_bernoulli_pressure` (stem_enable): lemma score 1.0→1.0 checks 8→9 hard_pass 8→9 (machine-checked + Oracle pass; not novel discovery). | oracle=PASS fitness_credit=True kills=[] | promotion=coverage: coverage: hard_pass 8->9 with lemma score flat 1.0->1.0; Oracle passed; adds a machine check, not a capability gain | novelty_gate novel=True kills=[]
+- `none` (-) → **skip** 0.867→0.867 (+0.0000) — No pending hard-tier lemma mutations (catalog exhausted or empty). Cooled/blocked skipped: ['abel_summation', 'alternating_binomial_row', 'bell_stirling_sum', 'bell_triangle_recurrence', 'bezout_identity', 'binomial_hockey_deep', 'binomial_inversion_small', 'binomial_sum_row']. OEIS idle attempt: A162533 form=relation purpose=beyond_bfile.
   - themes: PANAME: An Open-Source Library for Evaluating the Privacy of, Analysis of blood components and the mechanism of anti-phary, Dynamic Deformation of Polycrystalline Alloys
 
 ## Honesty
