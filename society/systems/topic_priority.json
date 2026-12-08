@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "closed-form",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-08T07:46:25Z",
-  "updated_cycle": "20261208T074139Z_8d25cd",
+  "updated_at": "2026-12-08T08:56:27Z",
+  "updated_cycle": "20261208T085140Z_958ef1",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
