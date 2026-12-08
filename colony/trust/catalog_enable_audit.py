@@ -8,6 +8,7 @@ AND the lesson log holds a keep for it. Pure functions; the live check is
 from __future__ import annotations
 
 import ast
+import json
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
@@ -68,3 +69,35 @@ def audit(enables: Mapping[str, Iterable[str]], oracle_rows: Iterable[Mapping[st
                 unbacked.append({"pack": pack, "name": n, "missing": miss})
     return {"ok": not unbacked, "unbacked": unbacked,
             "n_new_enables": sum(len(list(v)) for v in enables.values())}
+
+
+def _rows(p: Path) -> list[dict[str, Any]]:
+    if not p.is_file():
+        return []
+    out: list[dict[str, Any]] = []
+    for x in p.read_text(encoding="utf-8").splitlines():
+        if x.strip():
+            try:
+                out.append(json.loads(x))
+            except ValueError:
+                continue
+    return out
+
+
+def live_audit(root: Path | None = None) -> dict[str, Any]:
+    """Audit the live tree: catalogs vs data/commons/oracle.jsonl and lessons.jsonl (read-only).
+
+    Used by ``scripts/audit_catalog_enables.py`` and by the trust gate check
+    ``catalog_enables_oracle_backed``. Any error reading the catalogs fails closed.
+    """
+    r = root or ROOT
+    try:
+        enables = new_enables(load_baseline(r / BASELINE.relative_to(ROOT)),
+                              current_enabled((r / LEMMA.relative_to(ROOT)).read_text(encoding="utf-8"),
+                                              (r / STEM.relative_to(ROOT)).read_text(encoding="utf-8")))
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "unbacked": [], "n_new_enables": 0, "error": f"catalog_unreadable: {exc}"}
+    res = audit(enables, _rows(r / "data" / "commons" / "oracle.jsonl"),
+                _rows(r / "data" / "commons" / "lessons.jsonl"))
+    res["new_enables"] = {k: sorted(v) for k, v in enables.items()}
+    return res
