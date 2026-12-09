@@ -27,6 +27,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
+
 ROOT = Path(__file__).resolve().parent.parent
 FITNESS_HISTORY = ROOT / "society" / "systems" / "fitness_history.jsonl"
 CONJECTURE_HISTORY = ROOT / "society" / "benchmarks" / "conjecture_history.jsonl"
@@ -45,10 +47,11 @@ def _utc() -> str:
 
 
 def _tail_jsonl(path: Path, n: int) -> list[dict[str, Any]]:
-    if not path.exists():
+    # Streams may be stored as bounded segments (colony.log_segments): read the tail across them.
+    if not path.exists() and not LS.manifest_path(path).is_file():
         return []
     try:
-        lines = path.read_text(encoding="utf-8").splitlines()[-n:]
+        lines = LS.tail_lines(path, n)
     except Exception:
         return []
     out = []

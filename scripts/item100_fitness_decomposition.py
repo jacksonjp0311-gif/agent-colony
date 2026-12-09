@@ -9,9 +9,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from colony import log_segments as LS  # noqa: E402
 WEIGHTS = {"tribute_quality": 0.18, "gather_coverage": 0.14, "build_reuse": 0.14, "comm_reply_rate": 0.11,
            "reply_quality": 0.06, "commons_signal": 0.04, "prize_boost": 0.16, "kill_rate_term": 0.07,
            "novelty": 0.05, "lesson_uptake": 0.05}
@@ -22,7 +26,8 @@ ARMS = {"treatment": ROOT / "society/systems/fitness_history.jsonl",
 def tail(path: Path, n: int) -> list[dict]:
     rows = []
     try:
-        for ln in path.read_text(encoding="utf-8").splitlines()[-n:]:
+        # the fitness history is stored as bounded segments (colony.log_segments)
+        for ln in LS.tail_lines(path, n):
             try:
                 rows.append(json.loads(ln))
             except json.JSONDecodeError:

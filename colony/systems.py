@@ -7,6 +7,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
+
 ROOT = Path(__file__).resolve().parent.parent
 SYSTEMS_DIR = ROOT / "society" / "systems"
 
@@ -228,7 +230,10 @@ class SystemWorkshop:
         path = self._resolve_system_path(rec["path"])
         content: Any = None
         if rec["kind"] == "ledger" or path.suffix == ".jsonl":
-            content = {"path": str(path), "lines": sum(1 for _ in path.open()) if path.exists() else 0}
+            content = {
+                "path": str(path),
+                "lines": sum(1 for _ in LS.iter_lines(path)) if (path.exists() or LS.manifest_path(path).is_file()) else 0,
+            }
         else:
             if path.exists():
                 content = json.loads(path.read_text(encoding="utf-8"))
@@ -255,8 +260,7 @@ class SystemWorkshop:
             return
         path = self._resolve_system_path(known["fitness_ledger"]["path"])
         path.parent.mkdir(parents=True, exist_ok=True)
-        with path.open("a", encoding="utf-8") as f:
-            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+        LS.append_bounded(path, json.dumps(row, ensure_ascii=False))
         known["fitness_ledger"]["use_count"] = int(known["fitness_ledger"].get("use_count") or 0) + 1
         known["fitness_ledger"]["last_used_cycle"] = row.get("cycle_id")
 
