@@ -1,22 +1,19 @@
 {
-  "last_attempt_at": "2026-12-09T00:59:13Z",
+  "last_attempt_at": "2026-12-09T02:05:02Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-09T00:59:13Z",
+  "last_ok_at": "2026-12-09T02:05:02Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "abstract_snippet": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational ",
-      "url": "https://arxiv.org/abs/2612.11716",
-      "arxiv_id": "2612.11716",
+      "title": "An Asymptotic Form of the Hadamard Conjecture",
+      "abstract_snippet": "For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\\{-1,1\\}^n$. This establishes an asymptotic form of the Hadamard conjecture.",
+      "url": "https://arxiv.org/abs/2612.12372",
+      "arxiv_id": "2612.12372",
       "doi": "",
       "authors": [
-        "Ananta R. Bhattarai",
-        "Helge Rhodin",
-        "Vladislav Golyanik",
-        "Kaede Shiohara"
+        "Caden Young"
       ],
       "year": 2026,
       "tags": [
@@ -26,22 +23,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:59:13Z"
+      "fetched_at": "2026-12-09T02:05:10Z"
     },
     {
       "source": "arxiv",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "abstract_snippet": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,",
-      "url": "https://arxiv.org/abs/2612.11710",
-      "arxiv_id": "2612.11710",
+      "title": "Constant-Time Solvability of Locally Checkable Problems on Trees Is Undecidable, and So Is the Solvability of Synchronous Byzantine Tasks with Five Processes",
+      "abstract_snippet": "We answer Question 1.7 of Grunau, Rozhon, and Brandt (PODC 2022): it is undecidable whether a locally checkable labeling (LCL) problem has deterministic LOCAL complexity $O(1)$ on trees of maximum degree 3, even without input labels. Degree 3 is the smallest degree bound for which this holds. The reduction is from the nilpotency problem of one-dimensional cellular automata. We first construct an L",
+      "url": "https://arxiv.org/abs/2612.12370",
+      "arxiv_id": "2612.12370",
       "doi": "",
       "authors": [
-        "Shantanu Jaiswal",
-        "Mihir Prabhudesai",
-        "Nikash Bhardwaj",
-        "Zheyang Qin",
-        "Amir Zadeh",
-        "Chuan Li"
+        "Danil M. Reznik"
       ],
       "year": 2026,
       "tags": [
@@ -51,17 +43,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:59:13Z"
+      "fetched_at": "2026-12-09T02:05:10Z"
     },
     {
       "source": "arxiv",
-      "title": "The planar Hadwiger-Debrunner (4,3) number equals 4",
-      "abstract_snippet": "We show that the planar Hadwiger--Debrunner (4,3) number equals 4: every finite family of convex sets in the plane in which some three of any four intersect can be pierced by four points, and there is such a family that cannot be pierced by three points.",
-      "url": "https://arxiv.org/abs/2612.11695",
-      "arxiv_id": "2612.11695",
+      "title": "Classification of Galois Demushkin groups of rank 3",
+      "abstract_snippet": "Let $F$ be a field whose maximal pro-$2$ Galois group $G_F(2)$ is a Demushkin group of rank $3$. We prove that $2$ is not a square in $F$. By the classification of Demushkin groups, due to Demushkin, Serre and Labute, this means that $G_F(2)$ is isomorphic to $G_{{\\mathbb Q}_2}(2)=\\langle x,y,z\\mid x^2y^4[y,z]=1\\rangle$. Thus exactly one of the infinitely many Demushkin groups of rank $3$ is the m",
+      "url": "https://arxiv.org/abs/2612.12368",
+      "arxiv_id": "2612.12368",
       "doi": "",
       "authors": [
-        "Dohyeon Lee"
+        "Jan Minac",
+        "Nguyen Duy Tan",
+        "Nguyen Xuan Tho"
       ],
       "year": 2026,
       "tags": [
@@ -71,18 +65,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:59:13Z"
+      "fetched_at": "2026-12-09T02:05:10Z"
     },
     {
       "source": "arxiv",
-      "title": "Batched Grover Search for Problems in Computational Geometry",
-      "abstract_snippet": "Many output-sensitive geometric algorithms maintain disjoint coordinate intervals and, in every round, need a random or an extreme input point from each interval. For $n$ input points in arbitrary order, the points of different intervals interleave, and separate Grover searches for $k$ intervals cost $Θ(k\\sqrt n)$ quantum queries. We introduce \\emph{batched Grover search}, a quantum algorithm whic",
-      "url": "https://arxiv.org/abs/2612.11694",
-      "arxiv_id": "2612.11694",
+      "title": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
+      "abstract_snippet": "Understanding evolving physical and chemical processes is essential for applications in food manufacturing, biomanufacturing, and materials science. Yet their underlying states are often only partially observable, requiring information from multiple sensory modalities. Existing multimodal benchmarks largely focus on visual, language, and acoustic observations, with limited coverage of olfactory se",
+      "url": "https://arxiv.org/abs/2612.12352",
+      "arxiv_id": "2612.12352",
       "doi": "",
       "authors": [
-        "Khaled Elbassioni",
-        "Saurabh Ray"
+        "Yanbaihui Liu",
+        "Zhuorui Jiang",
+        "Boyuan Chen"
       ],
       "year": 2026,
       "tags": [
@@ -92,21 +87,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:59:13Z"
+      "fetched_at": "2026-12-09T02:05:10Z"
     },
     {
       "source": "arxiv",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "abstract_snippet": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's ",
-      "url": "https://arxiv.org/abs/2612.11691",
-      "arxiv_id": "2612.11691",
+      "title": "Algorithmic Distance Problems in Token Graphs",
+      "abstract_snippet": "Let $G$ be a connected graph on $n$ vertices and $m$ edges. The $k$-token graph of $G$ is the graph, $F_k(G)$, whose vertices are the $k$-subsets of vertices of $G$, two of them being adjacent whenever their symmetric difference is an edge of $G$. In this paper we study two algorithmic distance problems on token graphs. The input to both problems consists $G$ and $k$. In the \\emph{furthest vertex ",
+      "url": "https://arxiv.org/abs/2612.12351",
+      "arxiv_id": "2612.12351",
       "doi": "",
       "authors": [
-        "Liang Yue",
-        "Lekai Chen",
-        "Alvaro Velasquez",
-        "Eric A. Vance",
-        "Ashutosh Trivedi"
+        "Ruy Fabila-Monroy",
+        "Sergio Gerardo Gómez-Galicia",
+        "Pablo Pérez-Lantero",
+        "Ana Trujillo-Negrete"
       ],
       "year": 2026,
       "tags": [
@@ -116,7 +110,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:59:13Z"
+      "fetched_at": "2026-12-09T02:05:10Z"
     }
   ]
 }
