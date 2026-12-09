@@ -1,19 +1,22 @@
 {
-  "last_attempt_at": "2026-12-09T03:09:52Z",
+  "last_attempt_at": "2026-12-09T11:48:13Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-09T03:09:52Z",
+  "last_ok_at": "2026-12-09T11:48:13Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "ShenBao: Dynamic Discrete Lower Envelopes under Structured Function Updates",
-      "abstract_snippet": "We study dynamic discrete lower envelopes on a fixed strictly increasing integer grid with arbitrary integer ordinates. A full query at integer slope s returns the rightmost minimizer of Y_i-sx_i, its ordinate, the minimum value, and the maximal half-open integer slope interval where it remains the rightmost winner. Updates add piecewise integer-affine functions with discontinuities and independen",
-      "url": "https://arxiv.org/abs/2612.12944",
-      "arxiv_id": "2612.12944",
+      "title": "Dynamic Edge Orientation in Iterated Logarithmic Time",
+      "abstract_snippet": "We study dynamic edge orientation in a graph on $n$ vertices that starts empty and undergoes a sequence of edge insertions and deletions while its arboricity stays at most $α$. The goal is to keep the out-degree of all vertices bounded while minimizing the update time. Since the 1999 work of Brodal and Fagerberg, two longstanding questions have been whether out-degree $O(α)$ can be maintained in $",
+      "url": "https://arxiv.org/abs/2612.13679",
+      "arxiv_id": "2612.13679",
       "doi": "",
       "authors": [
-        "Xin Shen"
+        "Gabriel Marques Domingues",
+        "David Erman",
+        "Minh Hang Nguyen",
+        "Shay Solomon"
       ],
       "year": 2026,
       "tags": [
@@ -23,19 +26,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T03:09:52Z"
+      "fetched_at": "2026-12-09T11:48:13Z"
     },
     {
       "source": "arxiv",
-      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
-      "abstract_snippet": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We prese",
-      "url": "https://arxiv.org/abs/2612.12943",
-      "arxiv_id": "2612.12943",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "abstract_snippet": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the",
+      "url": "https://arxiv.org/abs/2612.13673",
+      "arxiv_id": "2612.13673",
       "doi": "",
       "authors": [
-        "Daewoong Kim",
-        "Haehyun Cho",
-        "Changhoon Kim"
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
       ],
       "year": 2026,
       "tags": [
@@ -45,19 +48,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T03:09:52Z"
+      "fetched_at": "2026-12-09T11:48:13Z"
     },
     {
       "source": "arxiv",
-      "title": "Advancing broad learning through structured feature generation",
-      "abstract_snippet": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (BLS) has gained popularity as an efficient, effective, and incremental learning model. BLS relies on independent and identically distributed random feature generation. Although effi",
-      "url": "https://arxiv.org/abs/2612.12941",
-      "arxiv_id": "2612.12941",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "abstract_snippet": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against ",
+      "url": "https://arxiv.org/abs/2612.13667",
+      "arxiv_id": "2612.13667",
       "doi": "",
       "authors": [
-        "Mario Mallea",
-        "Àngela Nebot",
-        "Francisco Mugica"
+        "Mina Mikhael"
       ],
       "year": 2026,
       "tags": [
@@ -67,18 +68,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T03:09:52Z"
+      "fetched_at": "2026-12-09T11:48:13Z"
     },
     {
       "source": "arxiv",
-      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
-      "abstract_snippet": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affects pruning quality and identify a limitation of Fisher importance estimates for the allocation: when measured within a finite calibration window, they underestimate the relative im",
-      "url": "https://arxiv.org/abs/2612.12939",
-      "arxiv_id": "2612.12939",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "abstract_snippet": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta",
+      "url": "https://arxiv.org/abs/2612.13660",
+      "arxiv_id": "2612.13660",
       "doi": "",
       "authors": [
-        "Sangheon Lee",
-        "Hyuk-Jae Lee"
+        "Takuo Hamaguchi"
       ],
       "year": 2026,
       "tags": [
@@ -88,19 +88,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T03:09:52Z"
+      "fetched_at": "2026-12-09T11:48:13Z"
     },
     {
       "source": "arxiv",
-      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
-      "abstract_snippet": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret} with logarithmic loss for a \\textit{general class} of experts including probit function, under mild regularity conditions, but wi",
-      "url": "https://arxiv.org/abs/2612.12938",
-      "arxiv_id": "2612.12938",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "abstract_snippet": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately ",
+      "url": "https://arxiv.org/abs/2612.13657",
+      "arxiv_id": "2612.13657",
       "doi": "",
       "authors": [
-        "Michael Drmota",
-        "Philippe Jacquet",
-        "Wojciech Szpankowski"
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "Prashant Singh"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T03:09:52Z"
+      "fetched_at": "2026-12-09T11:48:13Z"
     }
   ]
 }
