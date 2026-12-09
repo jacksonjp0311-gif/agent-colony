@@ -1,19 +1,19 @@
 {
-  "last_attempt_at": "2026-12-09T02:05:02Z",
+  "last_attempt_at": "2026-12-09T03:09:52Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-09T02:05:02Z",
+  "last_ok_at": "2026-12-09T03:09:52Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "An Asymptotic Form of the Hadamard Conjecture",
-      "abstract_snippet": "For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\\{-1,1\\}^n$. This establishes an asymptotic form of the Hadamard conjecture.",
-      "url": "https://arxiv.org/abs/2612.12372",
-      "arxiv_id": "2612.12372",
+      "title": "ShenBao: Dynamic Discrete Lower Envelopes under Structured Function Updates",
+      "abstract_snippet": "We study dynamic discrete lower envelopes on a fixed strictly increasing integer grid with arbitrary integer ordinates. A full query at integer slope s returns the rightmost minimizer of Y_i-sx_i, its ordinate, the minimum value, and the maximal half-open integer slope interval where it remains the rightmost winner. Updates add piecewise integer-affine functions with discontinuities and independen",
+      "url": "https://arxiv.org/abs/2612.12944",
+      "arxiv_id": "2612.12944",
       "doi": "",
       "authors": [
-        "Caden Young"
+        "Xin Shen"
       ],
       "year": 2026,
       "tags": [
@@ -23,17 +23,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T02:05:10Z"
+      "fetched_at": "2026-12-09T03:09:52Z"
     },
     {
       "source": "arxiv",
-      "title": "Constant-Time Solvability of Locally Checkable Problems on Trees Is Undecidable, and So Is the Solvability of Synchronous Byzantine Tasks with Five Processes",
-      "abstract_snippet": "We answer Question 1.7 of Grunau, Rozhon, and Brandt (PODC 2022): it is undecidable whether a locally checkable labeling (LCL) problem has deterministic LOCAL complexity $O(1)$ on trees of maximum degree 3, even without input labels. Degree 3 is the smallest degree bound for which this holds. The reduction is from the nilpotency problem of one-dimensional cellular automata. We first construct an L",
-      "url": "https://arxiv.org/abs/2612.12370",
-      "arxiv_id": "2612.12370",
+      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "abstract_snippet": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We prese",
+      "url": "https://arxiv.org/abs/2612.12943",
+      "arxiv_id": "2612.12943",
       "doi": "",
       "authors": [
-        "Danil M. Reznik"
+        "Daewoong Kim",
+        "Haehyun Cho",
+        "Changhoon Kim"
       ],
       "year": 2026,
       "tags": [
@@ -43,19 +45,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T02:05:10Z"
+      "fetched_at": "2026-12-09T03:09:52Z"
     },
     {
       "source": "arxiv",
-      "title": "Classification of Galois Demushkin groups of rank 3",
-      "abstract_snippet": "Let $F$ be a field whose maximal pro-$2$ Galois group $G_F(2)$ is a Demushkin group of rank $3$. We prove that $2$ is not a square in $F$. By the classification of Demushkin groups, due to Demushkin, Serre and Labute, this means that $G_F(2)$ is isomorphic to $G_{{\\mathbb Q}_2}(2)=\\langle x,y,z\\mid x^2y^4[y,z]=1\\rangle$. Thus exactly one of the infinitely many Demushkin groups of rank $3$ is the m",
-      "url": "https://arxiv.org/abs/2612.12368",
-      "arxiv_id": "2612.12368",
+      "title": "Advancing broad learning through structured feature generation",
+      "abstract_snippet": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (BLS) has gained popularity as an efficient, effective, and incremental learning model. BLS relies on independent and identically distributed random feature generation. Although effi",
+      "url": "https://arxiv.org/abs/2612.12941",
+      "arxiv_id": "2612.12941",
       "doi": "",
       "authors": [
-        "Jan Minac",
-        "Nguyen Duy Tan",
-        "Nguyen Xuan Tho"
+        "Mario Mallea",
+        "Àngela Nebot",
+        "Francisco Mugica"
       ],
       "year": 2026,
       "tags": [
@@ -65,19 +67,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T02:05:10Z"
+      "fetched_at": "2026-12-09T03:09:52Z"
     },
     {
       "source": "arxiv",
-      "title": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
-      "abstract_snippet": "Understanding evolving physical and chemical processes is essential for applications in food manufacturing, biomanufacturing, and materials science. Yet their underlying states are often only partially observable, requiring information from multiple sensory modalities. Existing multimodal benchmarks largely focus on visual, language, and acoustic observations, with limited coverage of olfactory se",
-      "url": "https://arxiv.org/abs/2612.12352",
-      "arxiv_id": "2612.12352",
+      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "abstract_snippet": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affects pruning quality and identify a limitation of Fisher importance estimates for the allocation: when measured within a finite calibration window, they underestimate the relative im",
+      "url": "https://arxiv.org/abs/2612.12939",
+      "arxiv_id": "2612.12939",
       "doi": "",
       "authors": [
-        "Yanbaihui Liu",
-        "Zhuorui Jiang",
-        "Boyuan Chen"
+        "Sangheon Lee",
+        "Hyuk-Jae Lee"
       ],
       "year": 2026,
       "tags": [
@@ -87,20 +88,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T02:05:10Z"
+      "fetched_at": "2026-12-09T03:09:52Z"
     },
     {
       "source": "arxiv",
-      "title": "Algorithmic Distance Problems in Token Graphs",
-      "abstract_snippet": "Let $G$ be a connected graph on $n$ vertices and $m$ edges. The $k$-token graph of $G$ is the graph, $F_k(G)$, whose vertices are the $k$-subsets of vertices of $G$, two of them being adjacent whenever their symmetric difference is an edge of $G$. In this paper we study two algorithmic distance problems on token graphs. The input to both problems consists $G$ and $k$. In the \\emph{furthest vertex ",
-      "url": "https://arxiv.org/abs/2612.12351",
-      "arxiv_id": "2612.12351",
+      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "abstract_snippet": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret} with logarithmic loss for a \\textit{general class} of experts including probit function, under mild regularity conditions, but wi",
+      "url": "https://arxiv.org/abs/2612.12938",
+      "arxiv_id": "2612.12938",
       "doi": "",
       "authors": [
-        "Ruy Fabila-Monroy",
-        "Sergio Gerardo Gómez-Galicia",
-        "Pablo Pérez-Lantero",
-        "Ana Trujillo-Negrete"
+        "Michael Drmota",
+        "Philippe Jacquet",
+        "Wojciech Szpankowski"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +110,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T02:05:10Z"
+      "fetched_at": "2026-12-09T03:09:52Z"
     }
   ]
 }
