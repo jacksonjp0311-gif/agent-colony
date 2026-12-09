@@ -1,0 +1,53 @@
+{
+  "bounded": true,
+  "kind": "fitness_history",
+  "note": "Append-only segment list. The concatenation of the segments in order is byte-identical to the original single file (original.sha256). Segment 1 stays at the primary path; later segments live in the stem directory. A sealed segment is never modified; new appends go to the active segment and roll to a new one before the bound would be crossed.",
+  "original": {
+    "bytes": 104206311,
+    "lines": 1453,
+    "sha256": "fe229e8be10cfd2d6f5dbe52ec3089f87dd0274ccc8dbde5cca3f560c1a474ce"
+  },
+  "primary": "fitness_history.jsonl",
+  "segments": [
+    {
+      "bytes": 47129838,
+      "id": 1,
+      "kind": "file",
+      "last_line_sha256": "f6b679f58d27f1db892be0a0d2de7787c9b8ddca0f13dc7afd17cc492ace1079",
+      "lines": 1053,
+      "path": "fitness_history.jsonl",
+      "prev_sha256": "",
+      "sha256": "9bea3f58d4fc988d00e3b3140b607c735643c99a31b978f126cb4e61c9ec1049",
+      "status": "closed"
+    },
+    {
+      "bytes": 47145463,
+      "id": 2,
+      "kind": "file",
+      "last_line_sha256": "e8d4e43ebfc426ec27bef1692f66bdbde1f771cac8393d637d4d20b1d4a352e3",
+      "lines": 335,
+      "path": "fitness_history/fitness_history-0002.jsonl",
+      "prev_sha256": "f6b679f58d27f1db892be0a0d2de7787c9b8ddca0f13dc7afd17cc492ace1079",
+      "sha256": "bc3d12ae9de79823470819e9bed4e99c99205555493ce63757d77f212456c12b",
+      "status": "closed"
+    },
+    {
+      "bytes": 9931010,
+      "id": 3,
+      "kind": "file",
+      "last_line_sha256": "9e1857b7511bfb2b4ae31d5c4e644c18ed368e97ee972fbaea8b4a3948790853",
+      "lines": 65,
+      "path": "fitness_history/fitness_history-0003.jsonl",
+      "prev_sha256": "e8d4e43ebfc426ec27bef1692f66bdbde1f771cac8393d637d4d20b1d4a352e3",
+      "sha256": "cdefd7dd347bf89c64a79a2d867e33d3d5e96acb6d1491cdbeb39ee8227ee5ce",
+      "status": "active"
+    }
+  ],
+  "threshold_bytes": 47185920,
+  "total": {
+    "bytes": 104206311,
+    "lines": 1453,
+    "segments": 3
+  },
+  "version": 2
+}

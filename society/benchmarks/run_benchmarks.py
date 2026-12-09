@@ -38,8 +38,10 @@ def main() -> dict:
         except Exception:
             prev = None
     latest.write_text(json.dumps(payload, indent=2) + "\n")
-    with (ROOT / "history.jsonl").open("a") as f:
-        f.write(json.dumps(payload) + "\n")
+    # Bounded append-only stream (rolls to a new segment before GitHub's size limit).
+    from colony.log_segments import append_bounded
+
+    append_bounded(ROOT / "history.jsonl", json.dumps(payload))
     delta = None
     if prev and isinstance(prev.get("aggregate_score"), (int, float)):
         delta = round(agg - float(prev["aggregate_score"]), 4)

@@ -8,8 +8,10 @@
       "id": 1,
       "kind": "file",
       "last_line_sha256": "dd055b9f20368693c85e7f3c39176b4ee2a5281a5a991f19cba1921151e430ce",
+      "lines": 50268,
       "path": "ledger.jsonl",
       "prev_sha256": "",
+      "sha256": "97a2c203a7ef2a20934e8edfb531f757457be18eca4164fb08e14d7f66186e4e",
       "status": "closed"
     },
     {
@@ -17,8 +19,10 @@
       "id": 2,
       "kind": "file",
       "last_line_sha256": "0349cba34c63c6142096d765759e42dd240714d9d5f92ce4dc7151298b38e41c",
+      "lines": 36518,
       "path": "ledger/ledger-0002.jsonl",
       "prev_sha256": "dd055b9f20368693c85e7f3c39176b4ee2a5281a5a991f19cba1921151e430ce",
+      "sha256": "0d006f8bc13ab1e8fadcb7fdad8d3b0657f649160d88a38942dec6e97803da36",
       "status": "closed"
     },
     {
@@ -26,19 +30,28 @@
       "id": 3,
       "kind": "file",
       "last_line_sha256": "2cf3addadc869edddef88dc3c5abe8aa6153037fd5237321309ccf4d3ea005bb",
+      "lines": 36558,
       "path": "ledger/ledger-0003.jsonl",
       "prev_sha256": "0349cba34c63c6142096d765759e42dd240714d9d5f92ce4dc7151298b38e41c",
+      "sha256": "ca72ea4543e8d6e0c5ed5465d607ebc3f7233c8fe3252645ff1deec3a0c28221",
       "status": "closed"
     },
     {
       "bytes": 19921771,
       "id": 4,
       "kind": "file",
+      "lines": 17352,
       "path": "ledger/ledger-0004.jsonl",
       "prev_sha256": "2cf3addadc869edddef88dc3c5abe8aa6153037fd5237321309ccf4d3ea005bb",
+      "sha256": "8cafa390690d9a10d8296b893eb9794d13b7370cee102775b2c4d2281ecbb192",
       "status": "active"
     }
   ],
   "threshold_bytes": 41943040,
-  "version": 1
+  "total": {
+    "bytes": 162332747,
+    "lines": 140696,
+    "segments": 4
+  },
+  "version": 2
 }

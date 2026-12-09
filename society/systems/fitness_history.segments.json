@@ -1,0 +1,53 @@
+{
+  "bounded": true,
+  "kind": "fitness_history",
+  "note": "Append-only segment list. The concatenation of the segments in order is byte-identical to the original single file (original.sha256). Segment 1 stays at the primary path; later segments live in the stem directory. A sealed segment is never modified; new appends go to the active segment and roll to a new one before the bound would be crossed.",
+  "original": {
+    "bytes": 104546876,
+    "lines": 2127,
+    "sha256": "b213a07c7cf9754474ee4068322c6721a1ff1b08804138bb01605f2e3f5d97ba"
+  },
+  "primary": "fitness_history.jsonl",
+  "segments": [
+    {
+      "bytes": 47103590,
+      "id": 1,
+      "kind": "file",
+      "last_line_sha256": "a860b88634145f08cda28c32c606d9e959ce627719e385e57b7e47e9e8ec015e",
+      "lines": 1724,
+      "path": "fitness_history.jsonl",
+      "prev_sha256": "",
+      "sha256": "395aac6157edc368f96c3d6acdc4646c9e3e6d06903261b61a3ef18026a7d93d",
+      "status": "closed"
+    },
+    {
+      "bytes": 47053968,
+      "id": 2,
+      "kind": "file",
+      "last_line_sha256": "091e466cd628b1cdd9410a34e255db8666247e1a937bd8eff41e3741bde83050",
+      "lines": 335,
+      "path": "fitness_history/fitness_history-0002.jsonl",
+      "prev_sha256": "a860b88634145f08cda28c32c606d9e959ce627719e385e57b7e47e9e8ec015e",
+      "sha256": "0b3931a203e1188425da5bcd218051641d31c83d8aebeeaee95cf77bf1e2078e",
+      "status": "closed"
+    },
+    {
+      "bytes": 10389318,
+      "id": 3,
+      "kind": "file",
+      "last_line_sha256": "9e1857b7511bfb2b4ae31d5c4e644c18ed368e97ee972fbaea8b4a3948790853",
+      "lines": 68,
+      "path": "fitness_history/fitness_history-0003.jsonl",
+      "prev_sha256": "091e466cd628b1cdd9410a34e255db8666247e1a937bd8eff41e3741bde83050",
+      "sha256": "c41f26a5ec93bdde9be5c8aedb3e657d6d250cde824af5164cc75afdb50ca50e",
+      "status": "active"
+    }
+  ],
+  "threshold_bytes": 47185920,
+  "total": {
+    "bytes": 104546876,
+    "lines": 2127,
+    "segments": 3
+  },
+  "version": 2
+}

@@ -36,6 +36,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "society" / "shortlist"
 ORACLE_LOG = ROOT / "data" / "commons" / "oracle.jsonl"
@@ -333,7 +335,7 @@ def shard_proposals(path: Path | None = None) -> list[dict[str, Any]]:
     p = path or (STATE_PATH.parent / "society_shards" / "improvement_proposals.jsonl")
     out: list[dict[str, Any]] = []
     try:
-        for ln in p.read_text(encoding="utf-8").splitlines():
+        for ln in LS.iter_lines(p):
             try:
                 e = json.loads(ln)
             except json.JSONDecodeError:

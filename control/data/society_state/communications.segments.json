@@ -8,19 +8,28 @@
       "id": 1,
       "kind": "file",
       "last_line_sha256": "7894946ef84d40e67b837781bb5c53f2e25284f92ab56d9bcc5a136a27a9df39",
+      "lines": 54499,
       "path": "communications.jsonl",
       "prev_sha256": "",
+      "sha256": "848ab8b4eb56e6625490cd25a6483fe9ef0e74bad9c1edf8d1b71f52b4730478",
       "status": "closed"
     },
     {
       "bytes": 25742885,
       "id": 2,
       "kind": "file",
+      "lines": 33446,
       "path": "communications/communications-0002.jsonl",
       "prev_sha256": "7894946ef84d40e67b837781bb5c53f2e25284f92ab56d9bcc5a136a27a9df39",
+      "sha256": "6aacd483b9f02737726d84abfe5c30d2ea9a84e876370b083d935313b8d90056",
       "status": "active"
     }
   ],
   "threshold_bytes": 41943040,
-  "version": 1
+  "total": {
+    "bytes": 67686837,
+    "lines": 87945,
+    "segments": 2
+  },
+  "version": 2
 }

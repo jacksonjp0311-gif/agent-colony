@@ -32,6 +32,13 @@ from typing import Any, Iterator, Mapping
 DEFAULT_THRESHOLD = 40 * 1024 * 1024
 THRESHOLD_ENV = "COLONY_LOG_SEGMENT_BYTES"
 
+# Hard bound for the growing fitness / benchmark-history streams (PR for the
+# run 48294239044 push rejection: a single file reached 100.14 MiB). A
+# segment never holds more than this many bytes: ``append_bounded`` rolls to
+# a new segment as soon as the next append would cross it. 45 MiB leaves
+# more than 2x headroom under GitHub's 100 MiB per-file hard limit.
+SEGMENT_BOUND_BYTES = 45 * 1024 * 1024
+
 # Shared-prefix segments (control reading a frozen treatment prefix)
 # are identified by this kind.
 SHARED_PREFIX = "shared_prefix"
@@ -47,6 +54,19 @@ def threshold_bytes(override: int | None = None) -> int:
         except ValueError:
             pass
     return DEFAULT_THRESHOLD
+
+
+def bounded_threshold(override: int | None = None) -> int:
+    """Segment bound for the bounded streams: env override, else the constant."""
+    if override is not None:
+        return max(1, int(override))
+    raw = (os.environ.get(THRESHOLD_ENV) or "").strip()
+    if raw:
+        try:
+            return max(1, int(raw))
+        except ValueError:
+            pass
+    return SEGMENT_BOUND_BYTES
 
 
 def manifest_path(primary: Path) -> Path:
@@ -259,11 +279,55 @@ def count_lines(primary: Path) -> int:
     return sum(1 for line in iter_lines(primary) if line.strip())
 
 
+def file_stats(path: Path, *, limit: int | None = None) -> tuple[int, int, str]:
+    """``(bytes, lines, sha256)`` of a file, or of its first ``limit`` bytes.
+
+    ``lines`` counts newline-terminated lines plus a final unterminated one.
+    """
+    h = hashlib.sha256()
+    total = 0
+    lines = 0
+    last = b""
+    if not path.is_file():
+        return 0, 0, h.hexdigest()
+    remaining = None if limit is None else max(0, int(limit))
+    with path.open("rb") as fh:
+        while True:
+            want = 1024 * 1024 if remaining is None else min(1024 * 1024, remaining)
+            if want <= 0:
+                break
+            chunk = fh.read(want)
+            if not chunk:
+                break
+            if remaining is not None:
+                remaining -= len(chunk)
+            h.update(chunk)
+            total += len(chunk)
+            lines += chunk.count(b"\n")
+            last = chunk[-1:]
+    if total and last != b"\n":
+        lines += 1
+    return total, lines, h.hexdigest()
+
+
 def _close_entry(primary: Path, entry: dict[str, Any]) -> dict[str, Any]:
     path = _resolve(primary, entry)
     out = dict(entry)
     out["status"] = "closed"
-    out["bytes"] = _file_bytes(path)
+    prior_sha = str(entry.get("sha256") or "")
+    prior_bytes = entry.get("bytes")
+    if prior_sha and isinstance(prior_bytes, int) and prior_bytes > 0:
+        # A sealed record exists for this segment. Bless the final size and
+        # hash only if the recorded prefix is intact (append-only). If it was
+        # altered, keep the old record so ``segment_tools verify`` fails loudly.
+        _, _, prefix_sha = file_stats(path, limit=prior_bytes)
+        if prefix_sha != prior_sha:
+            out["last_line_sha256"] = last_line_sha256(path)
+            return out
+    size, lines, sha = file_stats(path)
+    out["bytes"] = size
+    out["lines"] = lines
+    out["sha256"] = sha
     out["last_line_sha256"] = last_line_sha256(path)
     return out
 
@@ -303,8 +367,11 @@ def ensure_manifest(primary: Path, *, threshold: int | None = None) -> dict[str,
     return man
 
 
-def maybe_rotate(primary: Path, *, threshold: int | None = None) -> dict[str, Any]:
-    """If the active segment is at or over the threshold, open a new one.
+def maybe_rotate(
+    primary: Path, *, threshold: int | None = None, incoming: int = 0
+) -> dict[str, Any]:
+    """If the active segment is at the threshold, or ``incoming`` more bytes
+    would push it past the threshold, open a new one.
 
     The previous file is not renamed, truncated, or rewritten. The
     manifest is the only thing that changes (plus a new empty file).
@@ -339,7 +406,8 @@ def maybe_rotate(primary: Path, *, threshold: int | None = None) -> dict[str, An
         return man
     path = _resolve(primary, active)
     size = _file_bytes(path)
-    if size < limit:
+    would_exceed = int(incoming) > 0 and size > 0 and size + int(incoming) > limit
+    if size < limit and not would_exceed:
         return man
     closed = _close_entry(primary, active)
     nxt = int(closed.get("id") or 1) + 1
@@ -356,9 +424,11 @@ def maybe_rotate(primary: Path, *, threshold: int | None = None) -> dict[str, An
     return man
 
 
-def active_path(primary: Path, *, threshold: int | None = None) -> Path:
+def active_path(
+    primary: Path, *, threshold: int | None = None, incoming: int = 0
+) -> Path:
     """Path that the next append should write to. May rotate first."""
-    man = maybe_rotate(primary, threshold=threshold)
+    man = maybe_rotate(primary, threshold=threshold, incoming=incoming)
     segs = list(man.get("segments") or [])
     if not segs:
         return primary
@@ -385,20 +455,95 @@ def append_line(
     Returns the path that was written. Earlier segment bytes are
     never modified.
     """
-    dest = active_path(primary, threshold=threshold)
-    dest.parent.mkdir(parents=True, exist_ok=True)
     body = line if line.endswith("\n") else line + "\n"
-    with dest.open("a", encoding=encoding) as fh:
+    dest = active_path(
+        primary, threshold=threshold, incoming=len(body.encode(encoding))
+    )
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with dest.open("a", encoding=encoding, newline="") as fh:
         fh.write(body)
-    # Keep the manifest byte count honest for the active segment.
+    # Keep the manifest byte count honest for a legacy active segment.
+    # A segment with a sealed record (sha256) is left as sealed: its
+    # bytes/lines/sha256 change only at ``segment_tools seal``, which checks
+    # that the sealed prefix is intact before it updates them.
     man = load_manifest(primary)
     if man and man.get("segments"):
-        man["segments"][-1]["bytes"] = _file_bytes(dest)
-        try:
-            save_manifest(primary, man)
-        except OSError:
-            pass
+        last = man["segments"][-1]
+        if not last.get("sha256"):
+            last["bytes"] = _file_bytes(dest)
+            try:
+                save_manifest(primary, man)
+            except OSError:
+                pass
     return dest
+
+
+def append_bounded(
+    primary: Path,
+    line: str,
+    *,
+    bound: int | None = None,
+    encoding: str = "utf-8",
+) -> Path:
+    """Append one line to a bounded stream (fitness history, bench history).
+
+    The single writer path for streams that grow without limit. Appends to
+    the current segment and rolls to a new numbered segment when the next
+    append would take it past ``SEGMENT_BOUND_BYTES``. A sealed segment is
+    never modified.
+    """
+    return append_line(
+        primary, line, threshold=bounded_threshold(bound), encoding=encoding
+    )
+
+
+def tail_lines(primary: Path, n: int, *, encoding: str = "utf-8") -> list[str]:
+    """Last ``n`` raw lines across all segments, in order (oldest first)."""
+    n = int(n)
+    if n <= 0:
+        return []
+    entries = segment_entries(primary)
+    if not entries:
+        if not primary.is_file():
+            return []
+        entries = [{"id": 1, "path": primary.name}]
+    if any(e.get("kind") == SHARED_PREFIX or e.get("limit_bytes") is not None for e in entries):
+        from collections import deque
+
+        return list(deque(iter_lines(primary, encoding=encoding), maxlen=n))
+    out: list[bytes] = []
+    for entry in reversed(entries):
+        path = _resolve(primary, entry)
+        if not path.is_file():
+            continue
+        out = _tail_bytes_lines(path, n - len(out)) + out
+        if len(out) >= n:
+            break
+    return [b.decode(encoding) for b in out[-n:]]
+
+
+def _tail_bytes_lines(path: Path, n: int) -> list[bytes]:
+    """Last ``n`` lines of one file (each with its newline), read from the end."""
+    if n <= 0:
+        return []
+    with path.open("rb") as fh:
+        fh.seek(0, os.SEEK_END)
+        pos = fh.tell()
+        buf = b""
+        while pos > 0 and buf.count(b"\n") <= n:
+            step = min(1024 * 256, pos)
+            pos -= step
+            fh.seek(pos)
+            buf = fh.read(step) + buf
+    parts = buf.split(b"\n")
+    if parts and parts[-1] == b"":
+        parts.pop()
+        lines = [p + b"\n" for p in parts]
+    else:
+        lines = [p + b"\n" for p in parts[:-1]] + ([parts[-1]] if parts else [])
+    if pos > 0:
+        lines = lines[1:]  # first piece may be a partial line
+    return lines[-n:]
 
 
 def attach_shared_prefix(
@@ -487,11 +632,16 @@ def verify_chain(primary: Path) -> tuple[bool, str]:
 
 __all__ = (
     "DEFAULT_THRESHOLD",
+    "SEGMENT_BOUND_BYTES",
     "SHARED_PREFIX",
     "THRESHOLD_ENV",
     "active_path",
+    "append_bounded",
     "append_line",
     "attach_shared_prefix",
+    "bounded_threshold",
+    "file_stats",
+    "tail_lines",
     "count_lines",
     "ensure_manifest",
     "iter_lines",

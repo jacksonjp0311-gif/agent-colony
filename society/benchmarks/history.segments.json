@@ -1,0 +1,42 @@
+{
+  "bounded": true,
+  "kind": "history",
+  "note": "Append-only segment list. The concatenation of the segments in order is byte-identical to the original single file (original.sha256). Segment 1 stays at the primary path; later segments live in the stem directory. A sealed segment is never modified; new appends go to the active segment and roll to a new one before the bound would be crossed.",
+  "original": {
+    "bytes": 50073122,
+    "lines": 4877,
+    "sha256": "22ffacf29c091ffb4ff10ac6d44aa13e03b3f5e3ac88384d9c43a69f50a06b71"
+  },
+  "primary": "history.jsonl",
+  "segments": [
+    {
+      "bytes": 47177630,
+      "id": 1,
+      "kind": "file",
+      "last_line_sha256": "163f791da5c264ccf8179f21c56da58c891b6a7a8a027cf7a31d81a5df0bdcc4",
+      "lines": 4626,
+      "path": "history.jsonl",
+      "prev_sha256": "",
+      "sha256": "e9cfb93cb0972a27e6cb7c67c6ee82d64a06311e2b22c191d45c9627faf8f6c0",
+      "status": "closed"
+    },
+    {
+      "bytes": 2895492,
+      "id": 2,
+      "kind": "file",
+      "last_line_sha256": "52227728d9f675cbf15634faa802d8f99becc5c769ba661afb84e8da127ce00c",
+      "lines": 251,
+      "path": "history/history-0002.jsonl",
+      "prev_sha256": "163f791da5c264ccf8179f21c56da58c891b6a7a8a027cf7a31d81a5df0bdcc4",
+      "sha256": "d0653e4d932c6e7355a60e9f334caf619adb18a5d185305294fabb07e8ee7b7f",
+      "status": "active"
+    }
+  ],
+  "threshold_bytes": 47185920,
+  "total": {
+    "bytes": 50073122,
+    "lines": 4877,
+    "segments": 2
+  },
+  "version": 2
+}

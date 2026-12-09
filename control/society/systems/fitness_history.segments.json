@@ -1,0 +1,31 @@
+{
+  "bounded": true,
+  "kind": "fitness_history",
+  "note": "Append-only segment list. The concatenation of the segments in order is byte-identical to the original single file (original.sha256). Segment 1 stays at the primary path; later segments live in the stem directory. A sealed segment is never modified; new appends go to the active segment and roll to a new one before the bound would be crossed.",
+  "original": {
+    "bytes": 3901301,
+    "lines": 2474,
+    "sha256": "9b2529c1a125721120eef91625e6f024604ddfd8a9d16b2d30f7758405ac38f5"
+  },
+  "primary": "fitness_history.jsonl",
+  "segments": [
+    {
+      "bytes": 3901301,
+      "id": 1,
+      "kind": "file",
+      "last_line_sha256": "393147ce92bc8d607a124cbe73db8614dd97970a38e828a3ebacbf7e2af88635",
+      "lines": 2474,
+      "path": "fitness_history.jsonl",
+      "prev_sha256": "",
+      "sha256": "9b2529c1a125721120eef91625e6f024604ddfd8a9d16b2d30f7758405ac38f5",
+      "status": "active"
+    }
+  ],
+  "threshold_bytes": 47185920,
+  "total": {
+    "bytes": 3901301,
+    "lines": 2474,
+    "segments": 1
+  },
+  "version": 2
+}

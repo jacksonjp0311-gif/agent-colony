@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
 from colony.arm import REPO_ROOT, control_root, control_is_seeded, fork_path
 
 # Shared scoreboard: constructed without Path.__truediv__ so the control
@@ -80,21 +81,21 @@ def _load(path: Path) -> dict[str, Any] | None:
 
 
 def _jsonl_last(path: Path) -> dict[str, Any] | None:
-    if not path.exists():
+    # Bounded streams are stored as segments; read them in manifest order.
+    if not path.exists() and not LS.manifest_path(path).is_file():
         return None
     last: dict[str, Any] | None = None
     try:
-        with path.open(encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if not line:
-                    continue
-                try:
-                    row = json.loads(line)
-                except json.JSONDecodeError:
-                    continue
-                if isinstance(row, dict):
-                    last = row
+        for line in LS.iter_lines(path):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                row = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(row, dict):
+                last = row
     except OSError:
         return None
     return last

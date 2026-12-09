@@ -401,6 +401,20 @@ jobs:
           print("slim receipts written (quiet)")
           PY
 
+      - name: Segment manifests — seal and verify (fail before the push, not at it)
+        # Storage mechanics only. A bounded stream (fitness history, bench history,
+        # witness, ledger, communications) is stored as numbered segments with a
+        # manifest of {bytes, lines, sha256} per segment. `seal` re-records the
+        # active segment after checking every sealed byte is unchanged (append-only);
+        # `verify` fails the job on any size/line/hash mismatch, or on any file over
+        # 95 MiB, so a layout problem fails here loudly instead of as a GH001 push
+        # rejection (run 48294239044: a single 100.14 MiB fitness_history.jsonl).
+        run: |
+          set -euo pipefail
+          export PYTHONPATH=.
+          python -m colony.segment_tools seal --root .
+          python -m colony.segment_tools verify --root .
+
       - name: Commit slim society outputs
         run: |
           set -euo pipefail
@@ -562,6 +576,20 @@ jobs:
           if [ "$OFFLINE" = "true" ]; then ARGS+=(--offline); fi
           python -m colony "${ARGS[@]}"
           python -m colony dashboard || true
+
+      - name: Segment manifests — seal and verify (fail before the push, not at it)
+        # Storage mechanics only. A bounded stream (fitness history, bench history,
+        # witness, ledger, communications) is stored as numbered segments with a
+        # manifest of {bytes, lines, sha256} per segment. `seal` re-records the
+        # active segment after checking every sealed byte is unchanged (append-only);
+        # `verify` fails the job on any size/line/hash mismatch, or on any file over
+        # 95 MiB, so a layout problem fails here loudly instead of as a GH001 push
+        # rejection (run 48294239044: a single 100.14 MiB fitness_history.jsonl).
+        run: |
+          set -euo pipefail
+          export PYTHONPATH=.
+          python -m colony.segment_tools seal --root .
+          python -m colony.segment_tools verify --root .
 
       - name: Commit control state only (never treatment data/ or society/)
         run: |

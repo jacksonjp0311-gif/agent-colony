@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
+
 ROOT = Path(__file__).resolve().parent.parent
 LATEST = ROOT / "society" / "benchmarks" / "latest.json"
 HISTORY = ROOT / "society" / "benchmarks" / "history.jsonl"
@@ -23,10 +25,10 @@ def _load_latest() -> dict[str, Any] | None:
 
 
 def _previous_aggregate() -> float | None:
-    if not HISTORY.exists():
+    if not HISTORY.exists() and not LS.manifest_path(HISTORY).is_file():
         return None
     try:
-        lines = [ln for ln in HISTORY.read_text().splitlines() if ln.strip()]
+        lines = [ln for ln in LS.tail_lines(HISTORY, 8) if ln.strip()]
         if len(lines) < 2:
             return None
         prev = json.loads(lines[-2])

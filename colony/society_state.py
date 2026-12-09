@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from colony import log_segments as LS
 from colony import state_segments as SS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,7 +57,7 @@ class SocietyState:
         if STATE_SHARDS and shards_dir.is_dir():
             for key in ("improvement_proposals", "fitness_history", "improvements"):
                 shard = shards_dir / f"{key}.jsonl"
-                if not shard.exists():
+                if not shard.exists() and not LS.manifest_path(shard).is_file():
                     continue
                 # Inline state keeps tails; shards are append-only archive — do not re-inflate fully
                 try:
@@ -81,23 +82,25 @@ class SocietyState:
         shard_path = shards_dir / f"{key}.jsonl"
         # Fitness keeps the cycles just recorded, not only the rows leaving the inline window.
         pending = arr if mirror_tail else arr[:-max_inline]
-        # Append once (track by id/ts to avoid dupes on re-save)
+        # Append once (track by id/ts to avoid dupes on re-save). Shards are
+        # bounded append-only streams: the single writer rolls to a new segment
+        # before a file could reach GitHub's 100 MiB limit (run 48294239044).
         existing_ids: set[str] = set()
-        if shard_path.exists():
-            for ln in shard_path.read_text(encoding="utf-8").splitlines()[-5000:]:
-                try:
-                    e = json.loads(ln)
-                    existing_ids.add(str(e.get("id") or e.get("ts") or ""))
-                except json.JSONDecodeError:
-                    continue
-        with shard_path.open("a", encoding="utf-8") as f:
-            for e in pending:
-                eid = str((e or {}).get("id") or (e or {}).get("ts") or "")
-                if eid and eid in existing_ids:
-                    continue
-                f.write(json.dumps(e, ensure_ascii=False) + "\n")
-                if eid:
-                    existing_ids.add(eid)
+        for ln in LS.tail_lines(shard_path, 5000):
+            try:
+                e = json.loads(ln)
+                existing_ids.add(str(e.get("id") or e.get("ts") or ""))
+            except json.JSONDecodeError:
+                continue
+        if not shard_path.exists():
+            shard_path.touch()
+        for e in pending:
+            eid = str((e or {}).get("id") or (e or {}).get("ts") or "")
+            if eid and eid in existing_ids:
+                continue
+            LS.append_bounded(shard_path, json.dumps(e, ensure_ascii=False))
+            if eid:
+                existing_ids.add(eid)
         if len(arr) > max_inline:
             self.data[key] = arr[-max_inline:]
         try:

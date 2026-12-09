@@ -4,7 +4,9 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent; W = list(zip(sys.argv[1::2], sys.argv[2::2])); T0, T1 = W[0][0], W[-1][1]
 def rows(p):
     out=[]
-    for l in (R/p).read_text().splitlines():
+    sys.path.insert(0, str(R))
+    from colony import log_segments as LS  # bounded streams are stored as segments
+    for l in LS.iter_lines(R/p):
         try: out.append(json.loads(l))
         except Exception: pass
     return out
