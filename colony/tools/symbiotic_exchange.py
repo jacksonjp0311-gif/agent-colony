@@ -16,6 +16,8 @@ EXCHANGE = ROOT / "data" / "commons" / "exchange.jsonl"
 # the Colony watch job sets COLONY_EXCHANGE_FILE to its own file
 # (data/commons/exchange_watch.jsonl), which evolve folds in append-only.
 WATCH_EXCHANGE = ROOT / "data" / "commons" / "exchange_watch.jsonl"
+# Dedicated append-only prior channel for external MCP / NEXUS GATE callers (one writer per file).
+NEXUS_EXCHANGE = ROOT / "data" / "commons" / "exchange_nexus.jsonl"
 
 
 def write_path() -> Path:
@@ -124,6 +126,31 @@ def agreed_prior(fingerprint: str) -> int:
         return 0
 
 
+def read_nexus_priors(limit: int = 50, path: Path | None = None) -> List[Dict[str, Any]]:
+    """Read recent external MCP / NEXUS GATE prior receipts.
+
+    Priors only; never verdicts or authorizations. Fail-open returns [].
+    """
+    src = path or NEXUS_EXCHANGE
+    if not src.exists():
+        return []
+    out: List[Dict[str, Any]] = []
+    try:
+        for line in src.read_text(encoding="utf-8", errors="replace").splitlines()[-limit:]:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+                if isinstance(rec, dict) and rec.get("authorized") is False:
+                    out.append(rec)
+            except Exception:
+                continue
+    except Exception:
+        return []
+    return out
+
+
 def kept_prior(fingerprint: str) -> int:
     """Bonus if a kept record matches this fingerprint or its knob.
 
@@ -186,3 +213,28 @@ def foreign_kept_prior(fingerprint: str, my_source: str = "colony") -> int:
         return 0
     except Exception:
         return 0
+
+
+def read_nexus_priors(limit: int = 50, path: Path | None = None) -> List[Dict[str, Any]]:
+    """Read recent external MCP / NEXUS GATE prior receipts.
+
+    Priors only; never verdicts or authorizations. Fail-open returns [].
+    """
+    src = path or NEXUS_EXCHANGE
+    if not src.exists():
+        return []
+    out: List[Dict[str, Any]] = []
+    try:
+        for line in src.read_text(encoding="utf-8", errors="replace").splitlines()[-limit:]:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+                if isinstance(rec, dict) and rec.get("authorized") is False:
+                    out.append(rec)
+            except Exception:
+                continue
+    except Exception:
+        return []
+    return out

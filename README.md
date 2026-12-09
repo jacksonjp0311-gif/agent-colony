@@ -254,3 +254,17 @@ Each pulls the other's receipts before scoring. Foreign fingerprints are priors,
 `society/systems/self_heal.json` holds the keep: `adopted_count` and `event: adopt`.
 `data/commons/crystallized.jsonl` holds durable `kept` records.
 A proposal is not a keep.
+
+## Governed MCP bridge (NEXUS GATE)
+
+`python -B -m colony.mcp_server` exposes a zero-dependency stdio MCP server so frontier models
+(Codex, Grok, Antigravity/Gemini, Claude) and local PEGASUS can inspect the colony and submit
+non-authorizing external priors:
+
+- Read-only: `colony_status`, `colony_sense`, `colony_recall`, `colony_verify_invariants`
+- Prior-only write: `colony_submit_prior` appends exclusively to `data/commons/exchange_nexus.jsonl`
+  (honoring one writer per file; never touches `exchange.jsonl` or `crystallized.jsonl`, and never
+  authorizes a keep).
+
+See [`docs/EVOLUTION_PLAN_2026-12.md`](docs/EVOLUTION_PLAN_2026-12.md) for the staged roadmap and
+hard invariants.
