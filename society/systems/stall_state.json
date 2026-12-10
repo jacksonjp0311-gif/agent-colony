@@ -1360,7 +1360,10 @@
     "20261210T062633Z_631aae",
     "20261210T071802Z_528d20",
     "20261210T072906Z_94b757",
-    "20261210T073958Z_d422df"
+    "20261210T073958Z_d422df",
+    "20261210T082646Z_e8ca07",
+    "20261210T083855Z_29b09d",
+    "20261210T085017Z_248660"
   ],
   "proposal_parks": {
     "254f76bd3854": {
@@ -1396,18 +1399,6 @@
     }
   },
   "pass_history": [
-    {
-      "cycle_id": "20261207T141749Z_f47d36",
-      "pass_total": 627
-    },
-    {
-      "cycle_id": "20261207T142854Z_c14b99",
-      "pass_total": 627
-    },
-    {
-      "cycle_id": "20261207T151813Z_469e37",
-      "pass_total": 627
-    },
     {
       "cycle_id": "20261207T153018Z_f7e685",
       "pass_total": 627
@@ -1715,21 +1706,21 @@
     {
       "cycle_id": "20261210T073958Z_d422df",
       "pass_total": 641
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "pass_total": 641
+    },
+    {
+      "cycle_id": "20261210T083855Z_29b09d",
+      "pass_total": 641
+    },
+    {
+      "cycle_id": "20261210T085017Z_248660",
+      "pass_total": 641
     }
   ],
   "kill_history": [
-    {
-      "cycle_id": "20261207T141749Z_f47d36",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261207T142854Z_c14b99",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261207T151813Z_469e37",
-      "kills": []
-    },
     {
       "cycle_id": "20261207T153018Z_f7e685",
       "kills": []
@@ -2037,69 +2028,21 @@
     {
       "cycle_id": "20261210T073958Z_d422df",
       "kills": []
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261210T083855Z_29b09d",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261210T085017Z_248660",
+      "kills": []
     }
   ],
   "turns": [
-    {
-      "cycle_id": "20261126T040740Z_9f39bb",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261126T041917Z_dbc964",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261126T041917Z_dbc964",
-      "kind": "oeis_idle",
-      "name": "oc_A308775_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261126T041917Z_dbc964",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "ci_preflight",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261126T045737Z_a6f7f7",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261126T045737Z_a6f7f7",
-      "kind": "oeis_idle",
-      "name": "oc_A162533_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261126T045737Z_a6f7f7",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261126T050800Z_185447",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261126T050800Z_185447",
-      "kind": "oeis_idle",
-      "name": "oc_A162533_0",
-      "outcome": "attempt"
-    },
     {
       "cycle_id": "20261126T050800Z_185447",
       "kind": "claim_theme",
@@ -4439,16 +4382,69 @@
       "kind": "claim_theme",
       "name": "vandermonde",
       "outcome": "skip"
+    },
+    {
+      "cycle_id": "ci_preflight",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "kind": "oeis_idle",
+      "name": "oc_A321776_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261210T083855Z_29b09d",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261210T083855Z_29b09d",
+      "kind": "oeis_idle",
+      "name": "oc_A162533_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261210T083855Z_29b09d",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261210T085017Z_248660",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261210T085017Z_248660",
+      "kind": "oeis_idle",
+      "name": "oc_A176479_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261210T085017Z_248660",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
     }
   ],
   "targets_tried": [
-    {
-      "cycle_id": "20261125T231743Z_a52be3",
-      "targets": [
-        "oc_A188788_0"
-      ],
-      "kind": "depth"
-    },
     {
       "cycle_id": "20261125T232731Z_7cf3bd",
       "targets": [
@@ -5080,19 +5076,20 @@
       "cycle_id": "20261210T073958Z_d422df",
       "targets": [
         "oc_A324275_0"
+      ],
+      "kind": "depth"
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "targets": [
+        "oc_A321776_0"
       ],
       "kind": "depth"
     }
   ],
   "last_new_pass_cycle": "20261208T003843Z_b868ef",
-  "last_depth_progress_cycle": "20261210T073958Z_d422df",
+  "last_depth_progress_cycle": "20261210T082646Z_e8ca07",
   "depth_progress_history": [
-    {
-      "cycle_id": "20261125T231743Z_a52be3",
-      "targets": [
-        "oc_A188788_0"
-      ]
-    },
     {
       "cycle_id": "20261125T232731Z_7cf3bd",
       "targets": [
@@ -5647,9 +5644,15 @@
       "targets": [
         "oc_A324275_0"
       ]
+    },
+    {
+      "cycle_id": "20261210T082646Z_e8ca07",
+      "targets": [
+        "oc_A321776_0"
+      ]
     }
   ],
-  "stall_cycles": 0,
+  "stall_cycles": 2,
   "perturb": {
     "active": false,
     "entered_at": "20261208T202946Z_9696bf",

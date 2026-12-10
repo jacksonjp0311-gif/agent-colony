@@ -64,16 +64,16 @@
       "reads": 64
     },
     "neural_architecture": {
-      "cards_formed": 15,
+      "cards_formed": 16,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 91,
+      "concepts": 96,
       "distinct_concepts": 11,
-      "papers": 127,
-      "reads": 64
+      "papers": 134,
+      "reads": 65
     },
     "open_endedness": {
-      "cards_formed": 97,
+      "cards_formed": 101,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 98,
@@ -109,13 +109,13 @@
       "reads": 64
     },
     "self_learning_loops": {
-      "cards_formed": 13,
+      "cards_formed": 14,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 29,
-      "distinct_concepts": 5,
-      "papers": 56,
-      "reads": 64
+      "concepts": 35,
+      "distinct_concepts": 7,
+      "papers": 62,
+      "reads": 65
     },
     "swarm_collective_intelligence": {
       "cards_formed": 21,
@@ -124,7 +124,7 @@
       "concepts": 24,
       "distinct_concepts": 2,
       "papers": 28,
-      "reads": 64
+      "reads": 65
     }
   },
   "fields_with_papers": 14,
@@ -185,7 +185,7 @@
         "physics_complex_systems"
       ],
       "idea": "specialist_routing",
-      "n_papers": 71
+      "n_papers": 75
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -244,7 +244,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 26
+      "n_papers": 30
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -276,11 +276,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 243,
+    "cards_formed": 249,
     "cards_kept": 1,
     "cards_tested": 3,
-    "concepts": 517,
-    "papers": 1004,
-    "reads": 961
+    "concepts": 528,
+    "papers": 1017,
+    "reads": 964
   }
 }
