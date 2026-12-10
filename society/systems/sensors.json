@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-10T11:17:30Z",
-  "cycle_id": "20261210T111652Z_191546",
+  "ts": "2026-12-10T12:21:23Z",
+  "cycle_id": "20261210T122052Z_5507b5",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,10 +94,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.847,
-      "slope": 1.1e-05,
-      "min": 0.8466,
-      "max": 0.8475
+      "last": 0.849,
+      "slope": 0.000132,
+      "min": 0.8469,
+      "max": 0.849
     },
     "novelty": {
       "last": 0.4667,
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0006,
+    "aggregate_range": 0.0021,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,23 +274,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.932,
+      "ratio": 0.707,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.928,
+      "ratio": 0.695,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.932,
+      "ratio": 0.724,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.931,
+      "ratio": 0.766,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.914,
+      "ratio": 0.637,
       "drift": false
     }
   },
@@ -298,11 +298,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 885675715,
-      "collatz_descent": 1011000000,
+      "collatz_descent": 1014200000,
       "legendre_square_gap": 5116607,
       "lehmer_totient": 490200001,
-      "erdos_straus": 2143975,
-      "twin_primes_hl": 1262200000,
+      "erdos_straus": 2148975,
+      "twin_primes_hl": 1266200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -356,18 +356,18 @@
     "last": [
       [
         null,
+        "2026-12-10T11:53:02Z"
+      ],
+      [
+        "success",
         "2026-12-10T10:45:28Z"
       ],
       [
         "success",
         "2026-12-10T09:28:30Z"
-      ],
-      [
-        "success",
-        "2026-12-10T08:15:37Z"
       ]
     ],
-    "fetched_at": "2026-12-10T10:48:52Z"
+    "fetched_at": "2026-12-10T11:56:30Z"
   },
   "feeds": {
     "by_source": {
@@ -415,7 +415,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-10T10:48:51Z"
+      "ts": "2026-12-10T11:56:29Z"
     },
     "health": {
       "arxiv": {
