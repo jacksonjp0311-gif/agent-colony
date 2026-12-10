@@ -11,7 +11,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Method cards tried: **3**
 - Kept: **27**
 - Reverted (including twin-not-better): **36**
-- Voided (environment changed mid-trial): **27**
+- Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
@@ -34,7 +34,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
 | `set_knob:evaluation_window` | 13 | 3 | 9 | 230‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
-| `set_knob:gf_term_cap` | 17 | 6 | 5 | 352‰ |
+| `set_knob:gf_term_cap` | 18 | 6 | 5 | 333‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
@@ -44,7 +44,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261124T170959Z_af2c74` (baseline 19.0, trial 14.0)
 - `kept` · card `—` · family `set_knob:step_size` · cycle `20261124T194032Z_8650dd` (baseline 18.0, trial 20.0)
 - `kept` · card `—` · family `set_knob:step_size` · cycle `20261124T215001Z_33e498` (baseline 17.0, trial 25.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261125T004811Z_70ff30` (baseline 28.0, trial 25.0)
@@ -56,19 +55,20 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `voided` · card `—` · family `set_knob:gf_term_cap` · cycle `20261208T072015Z_09539a` (baseline 16.0, trial None)
 - `reverted` · card `mc_407ba78c887c` · family `set_knob:routing_explore_weight` · cycle `20261208T120639Z_2c54b6` (baseline 19.0, trial 16.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261208T204758Z_683055` (baseline 21.0, trial 15.0)
+- `voided` · card `—` · family `set_knob:gf_term_cap` · cycle `20261210T033303Z_d66ec0` (baseline 41.0, trial None)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 935 papers across 14/14 fields, 486 concepts, 229 cards formed, 3 tested, 1 kept.
+knowledge: 945 papers across 14/14 fields, 493 concepts, 231 cards formed, 3 tested, 1 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 97 | 12 | 3 | 0 | 0 |
 | cognitive_science | 24 | 11 | 10 | 1 | 1 |
-| consciousness_self_models | 27 | 20 | 3 | 0 | 0 |
+| consciousness_self_models | 29 | 22 | 3 | 0 | 0 |
 | learning_theory | 54 | 59 | 2 | 0 | 0 |
 | mathematics | 152 | 1 | 1 | 0 | 0 |
-| meta_learning | 41 | 31 | 8 | 0 | 0 |
+| meta_learning | 49 | 36 | 10 | 0 | 0 |
 | multi_agent_systems | 26 | 12 | 2 | 0 | 0 |
 | neural_architecture | 127 | 91 | 15 | 0 | 0 |
 | open_endedness | 91 | 91 | 94 | 0 | 0 |
@@ -84,7 +84,7 @@ knowledge: 935 papers across 14/14 fields, 486 concepts, 229 cards formed, 3 tes
 - `specialist_routing` — 71 papers (neural_architecture, physics_complex_systems): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 31 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 25 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
-- `meta_controller` — 21 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
+- `meta_controller` — 23 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
 

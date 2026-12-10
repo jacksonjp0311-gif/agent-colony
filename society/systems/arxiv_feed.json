@@ -1,22 +1,23 @@
 {
-  "last_attempt_at": "2026-12-09T00:05:01Z",
+  "last_attempt_at": "2026-12-10T04:05:12Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-09T00:05:01Z",
+  "last_ok_at": "2026-12-10T04:05:12Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "abstract_snippet": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational ",
-      "url": "https://arxiv.org/abs/2612.11716",
-      "arxiv_id": "2612.11716",
+      "title": "Model Averaging for Density-Convoluted Support Vector Machines",
+      "abstract_snippet": "The density-convoluted support vector machine (DCSVM) replaces the non-smooth hinge loss with a smooth kernel-convoluted loss, facilitating efficient optimization while retaining strong classification performance. However, as a single-model approach, its predictive performance may still be affected by model selection uncertainty. To address this issue, we propose a model averaging framework for de",
+      "url": "https://arxiv.org/abs/2612.14809",
+      "arxiv_id": "2612.14809",
       "doi": "",
       "authors": [
-        "Ananta R. Bhattarai",
-        "Helge Rhodin",
-        "Vladislav Golyanik",
-        "Kaede Shiohara"
+        "Jiale Liu",
+        "Rong Zhu",
+        "Sheng Fu",
+        "Jiahui Zou",
+        "Guohua Zou"
       ],
       "year": 2026,
       "tags": [
@@ -26,22 +27,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:05:01Z"
+      "fetched_at": "2026-12-10T04:05:12Z"
     },
     {
       "source": "arxiv",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "abstract_snippet": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,",
-      "url": "https://arxiv.org/abs/2612.11710",
-      "arxiv_id": "2612.11710",
+      "title": "The Optimal Constant for the Kadison-Singer Problem",
+      "abstract_snippet": "The Kadison--Singer problem [KS59] was proposed in 1959 and resolved by Marcus, Spielman, and Srivastava [MSS15b] in 2013. The Kadison--Singer problem has many equivalent formulations. In this work, we consider two major formulations in discrepancy theory. The first is Weaver's partition formulation [Wea04]. If $u_1,\\ldots,u_n\\in\\mathbb C^d$ satisfy $\\sum_{i=1}^n u_i u_i^*=I_d$ and $\\|u_i\\|^2\\leqε",
+      "url": "https://arxiv.org/abs/2612.14795",
+      "arxiv_id": "2612.14795",
       "doi": "",
       "authors": [
-        "Shantanu Jaiswal",
-        "Mihir Prabhudesai",
-        "Nikash Bhardwaj",
-        "Zheyang Qin",
-        "Amir Zadeh",
-        "Chuan Li"
+        "Zhao Song",
+        "Song Yue"
       ],
       "year": 2026,
       "tags": [
@@ -51,17 +48,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:05:01Z"
+      "fetched_at": "2026-12-10T04:05:12Z"
     },
     {
       "source": "arxiv",
-      "title": "The planar Hadwiger-Debrunner (4,3) number equals 4",
-      "abstract_snippet": "We show that the planar Hadwiger--Debrunner (4,3) number equals 4: every finite family of convex sets in the plane in which some three of any four intersect can be pierced by four points, and there is such a family that cannot be pierced by three points.",
-      "url": "https://arxiv.org/abs/2612.11695",
-      "arxiv_id": "2612.11695",
+      "title": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
+      "abstract_snippet": "Prompt-based continual learning (CL) has shown strong potential for adapting large pre-trained models to sequential tasks while mitigating catastrophic forgetting in a parameter-efficient manner. Existing methods typically rely on prompt isolation or heuristic prompt reuse to reduce task interference. However, such strategies rarely model task transferability in the representation space, which may",
+      "url": "https://arxiv.org/abs/2612.14792",
+      "arxiv_id": "2612.14792",
       "doi": "",
       "authors": [
-        "Dohyeon Lee"
+        "Yiwen Wang",
+        "Weihao Tang",
+        "Diana Benavides-Prado",
+        "Yun Sing Koh"
       ],
       "year": 2026,
       "tags": [
@@ -71,18 +71,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:05:01Z"
+      "fetched_at": "2026-12-10T04:05:12Z"
     },
     {
       "source": "arxiv",
-      "title": "Batched Grover Search for Problems in Computational Geometry",
-      "abstract_snippet": "Many output-sensitive geometric algorithms maintain disjoint coordinate intervals and, in every round, need a random or an extreme input point from each interval. For $n$ input points in arbitrary order, the points of different intervals interleave, and separate Grover searches for $k$ intervals cost $Θ(k\\sqrt n)$ quantum queries. We introduce \\emph{batched Grover search}, a quantum algorithm whic",
-      "url": "https://arxiv.org/abs/2612.11694",
-      "arxiv_id": "2612.11694",
+      "title": "Avoiding All Patterns Except One",
+      "abstract_snippet": "A classical topic in combinatorics is the study of structures that avoid a given forbidden pattern. Here we take the opposite approach: we look at structures which avoid all the patterns of a given size $k$ except one. For patterns in permutations this viewpoint is not very productive, since for any $k\\ge 3$, every non-monotone permutation of size more than $k$ contains at least two patterns of si",
+      "url": "https://arxiv.org/abs/2612.14788",
+      "arxiv_id": "2612.14788",
       "doi": "",
       "authors": [
-        "Khaled Elbassioni",
-        "Saurabh Ray"
+        "Karolína Jediná",
+        "Vít Jelínek"
       ],
       "year": 2026,
       "tags": [
@@ -92,21 +92,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:05:01Z"
+      "fetched_at": "2026-12-10T04:05:12Z"
     },
     {
       "source": "arxiv",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "abstract_snippet": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's ",
-      "url": "https://arxiv.org/abs/2612.11691",
-      "arxiv_id": "2612.11691",
+      "title": "Posterior concentration for Poisson BCART models",
+      "abstract_snippet": "The testing-and-sieve approach is a fundamental tool for establishing posterior concentration rates in Bayesian classification and regression trees (BCART) and Bayesian additive regression trees (BART) models. For Gaussian models, posterior concentration under the empirical $L_2$ semimetric can be established via suitable test functions, making this semimetric particularly appealing. For other mod",
+      "url": "https://arxiv.org/abs/2612.14787",
+      "arxiv_id": "2612.14787",
       "doi": "",
       "authors": [
-        "Liang Yue",
-        "Lekai Chen",
-        "Alvaro Velasquez",
-        "Eric A. Vance",
-        "Ashutosh Trivedi"
+        "Lanpeng Ji",
+        "Xiaofan Peng"
       ],
       "year": 2026,
       "tags": [
@@ -116,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T00:05:01Z"
+      "fetched_at": "2026-12-10T04:05:12Z"
     }
   ]
 }
