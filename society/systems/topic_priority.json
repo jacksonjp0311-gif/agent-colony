@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "ceiling-aware]",
+      "topic": "bounded-degree",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "budget-aware",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T14:39:19Z",
-  "updated_cycle": "20261210T143523Z_a5c8a7",
+  "updated_at": "2026-12-10T15:57:27Z",
+  "updated_cycle": "20261210T155203Z_0f6c64",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
