@@ -76,7 +76,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "bounding-box",
+      "topic": "bounded-degree",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T20:02:31Z",
-  "updated_cycle": "20261210T195457Z_e2f0f4",
+  "updated_at": "2026-12-10T22:23:44Z",
+  "updated_cycle": "20261210T221716Z_82ee20",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

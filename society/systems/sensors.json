@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-10T19:55:34Z",
-  "cycle_id": "20261210T195457Z_e2f0f4",
+  "ts": "2026-12-10T22:17:49Z",
+  "cycle_id": "20261210T221716Z_82ee20",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,10 +94,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8471,
-      "slope": 0.000557,
-      "min": 0.829,
-      "max": 0.848
+      "last": 0.848,
+      "slope": 0.000154,
+      "min": 0.8462,
+      "max": 0.8482
     },
     "novelty": {
       "last": 0.4667,
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0013,
+    "aggregate_range": 0.0016,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,33 +274,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.802,
+      "ratio": 0.597,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.834,
+      "ratio": 0.583,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.84,
+      "ratio": 0.598,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.841,
+      "ratio": 0.713,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.839,
+      "ratio": 0.632,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 895275715,
+      "goldbach_even": 898475715,
       "collatz_descent": 1023800000,
-      "legendre_square_gap": 5164607,
-      "lehmer_totient": 495000001,
+      "legendre_square_gap": 5180607,
+      "lehmer_totient": 496600001,
       "erdos_straus": 2161091,
       "twin_primes_hl": 1278200000,
       "oeis_A104062_next": 518690000001
@@ -356,18 +356,18 @@
     "last": [
       [
         null,
+        "2026-12-10T20:33:28Z"
+      ],
+      [
+        "success",
         "2026-12-10T19:20:53Z"
       ],
       [
         "success",
         "2026-12-10T17:46:58Z"
-      ],
-      [
-        "success",
-        "2026-12-10T16:35:09Z"
       ]
     ],
-    "fetched_at": "2026-12-10T19:24:29Z"
+    "fetched_at": "2026-12-10T20:37:43Z"
   },
   "feeds": {
     "by_source": {
@@ -386,10 +386,9 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
@@ -416,7 +415,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-10T19:24:25Z"
+      "ts": "2026-12-10T20:37:42Z"
     },
     "health": {
       "arxiv": {
