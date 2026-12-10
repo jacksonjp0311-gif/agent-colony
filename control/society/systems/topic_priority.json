@@ -71,7 +71,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "ai-guided",
+      "topic": "a(n)=9^(-1)",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T15:30:02Z",
-  "updated_cycle": "20261210T152650Z_2c9b14",
+  "updated_at": "2026-12-10T16:52:43Z",
+  "updated_cycle": "20261210T164933Z_a462db",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
