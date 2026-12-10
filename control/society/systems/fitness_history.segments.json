@@ -10,21 +10,21 @@
   "primary": "fitness_history.jsonl",
   "segments": [
     {
-      "bytes": 3946598,
+      "bytes": 3953069,
       "id": 1,
       "kind": "file",
-      "last_line_sha256": "5f987bd880c5bdee10abfc6ddd8015cee0839213c26c4da0ed98f45958efbb30",
-      "lines": 2495,
+      "last_line_sha256": "68659e85fd49f07c1c1e480313b00dd9f60d371a02f9c7ef4609dd1580ea67c4",
+      "lines": 2498,
       "path": "fitness_history.jsonl",
       "prev_sha256": "",
-      "sha256": "5c593abe8d329190a09a52b81e193bd479cbcf5f5ac15555b14bec112ac19b11",
+      "sha256": "bcb1c883b53f1f80212ecd8727204b26fa52fcf05f1552cf4ad7a2373b89aab3",
       "status": "active"
     }
   ],
   "threshold_bytes": 47185920,
   "total": {
-    "bytes": 3946598,
-    "lines": 2495,
+    "bytes": 3953069,
+    "lines": 2498,
     "segments": 1
   },
   "version": 2

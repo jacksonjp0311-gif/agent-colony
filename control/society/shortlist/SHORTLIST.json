@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-10T11:04:41Z",
+  "ts": "2026-12-10T12:09:08Z",
   "view_only": true,
   "n_considered": 147,
   "n_meet_bar": 32,
@@ -425,8 +425,8 @@
   ],
   "building_blocks_enabled": [],
   "hunt_shadow": {
-    "ts": "2026-12-10T11:04:41Z",
-    "cycle_id": "20261210T105941Z_ff07ae",
+    "ts": "2026-12-10T12:09:08Z",
+    "cycle_id": "20261210T120514Z_8e6811",
     "mode": "report_only",
     "guidance": {
       "mode": "live",
@@ -643,5 +643,5 @@
     "building_blocks": "novelty=0 for ranking; listed separately"
   },
   "note": "View only. Does not authorize or change anything. Only James authorizes.",
-  "cycle_id": "20261210T105941Z_ff07ae"
+  "cycle_id": "20261210T120514Z_8e6811"
 }
