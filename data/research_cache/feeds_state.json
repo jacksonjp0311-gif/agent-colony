@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-10T16:38:57Z",
+    "fetched_at": "2026-12-10T17:51:22Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-10T17:46:58Z",
+        "id": 48608326015,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-10T17:48:42Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-10T16:35:09Z",
         "id": 48594572189,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-10T16:37:09Z"
+        "status": "completed",
+        "updated_at": "2026-12-10T17:47:01Z"
       },
       {
         "conclusion": "success",
@@ -90,14 +98,6 @@
         "name": "Colony watch",
         "status": "completed",
         "updated_at": "2026-12-10T04:44:09Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-10T04:42:25Z",
-        "id": 48473964860,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-10T05:47:56Z"
       }
     ],
     "success_rate": 1.0
@@ -109,19 +109,19 @@
     },
     "crossref": {
       "fail": 0,
-      "ok": 159
+      "ok": 160
     },
     "oeis": {
       "fail": 0,
-      "ok": 159
+      "ok": 160
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 155
+      "ok": 156
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 159
+      "ok": 160
     }
   },
   "last_error": {
@@ -130,10 +130,10 @@
   },
   "last_ok": {
     "arxiv": "2026-12-10T14:10:37Z",
-    "crossref": "2026-12-10T12:57:43Z",
-    "oeis": "2026-12-10T12:57:42Z",
-    "oeis_conj": "2026-12-10T12:57:43Z",
-    "wikipedia": "2026-12-10T12:57:44Z"
+    "crossref": "2026-12-10T17:51:20Z",
+    "oeis": "2026-12-10T17:51:18Z",
+    "oeis_conj": "2026-12-10T17:51:19Z",
+    "wikipedia": "2026-12-10T17:51:21Z"
   },
   "last_run": {
     "sources": {
@@ -147,27 +147,31 @@
         "ok": true
       },
       "crossref": {
-        "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "error": "",
+        "fetched": 2,
+        "new": 1,
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 7,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-10T16:38:56Z"
+    "ts": "2026-12-10T17:51:16Z"
   },
-  "runs": 670
+  "runs": 671
 }
