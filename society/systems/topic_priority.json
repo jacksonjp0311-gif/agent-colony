@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s10801-026-01554-3>",
+      "topic": "<https://doi.org/10.64388/irev9i12-1718865>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "articulation-based",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T08:54:43Z",
-  "updated_cycle": "20261210T085017Z_248660",
+  "updated_at": "2026-12-10T10:08:22Z",
+  "updated_cycle": "20261210T100357Z_f0f848",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
