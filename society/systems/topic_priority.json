@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.64388/irev9i12-1718865>",
+      "topic": "2-adic",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T10:08:22Z",
-  "updated_cycle": "20261210T100357Z_f0f848",
+  "updated_at": "2026-12-10T11:21:04Z",
+  "updated_cycle": "20261210T111652Z_191546",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

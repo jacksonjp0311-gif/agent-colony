@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-10T10:04:37Z",
-  "cycle_id": "20261210T100357Z_f0f848",
+  "ts": "2026-12-10T11:17:30Z",
+  "cycle_id": "20261210T111652Z_191546",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,8 +94,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8469,
-      "slope": 1.5e-05,
+      "last": 0.847,
+      "slope": 1.1e-05,
       "min": 0.8466,
       "max": 0.8475
     },
@@ -274,33 +274,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.047,
+      "ratio": 0.932,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.055,
+      "ratio": 0.928,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.978,
+      "ratio": 0.932,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.04,
+      "ratio": 0.931,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.993,
+      "ratio": 0.914,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 882475715,
+      "goldbach_even": 885675715,
       "collatz_descent": 1011000000,
-      "legendre_square_gap": 5100607,
-      "lehmer_totient": 488600001,
+      "legendre_square_gap": 5116607,
+      "lehmer_totient": 490200001,
       "erdos_straus": 2143975,
       "twin_primes_hl": 1262200000,
       "oeis_A104062_next": 518690000001
@@ -356,18 +356,18 @@
     "last": [
       [
         null,
+        "2026-12-10T10:45:28Z"
+      ],
+      [
+        "success",
         "2026-12-10T09:28:30Z"
       ],
       [
         "success",
         "2026-12-10T08:15:37Z"
-      ],
-      [
-        "success",
-        "2026-12-10T07:07:53Z"
       ]
     ],
-    "fetched_at": "2026-12-10T09:32:46Z"
+    "fetched_at": "2026-12-10T10:48:52Z"
   },
   "feeds": {
     "by_source": {
@@ -415,7 +415,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-10T09:32:45Z"
+      "ts": "2026-12-10T10:48:51Z"
     },
     "health": {
       "arxiv": {
