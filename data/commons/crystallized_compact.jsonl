@@ -49,3 +49,4 @@
 {"key": "colony:evaluation_window:up:9", "fingerprint": "evaluation_window:up:9", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-11-26T04:00:47.050445+00:00", "reactivated": true}
 {"key": "colony:dream:one-mind:49", "fingerprint": "dream:one-mind:49", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-12-07T10:19:19.458824+00:00", "reactivated": true}
 {"key": "colony:dream:one-mind:50", "fingerprint": "dream:one-mind:50", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-12-08T03:37:39.825509+00:00", "reactivated": true}
+{"key": "colony:dream:one-mind:51", "fingerprint": "dream:one-mind:51", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-12-08T20:34:03.467549+00:00", "reactivated": true}
