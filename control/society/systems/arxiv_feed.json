@@ -1,22 +1,23 @@
 {
-  "last_attempt_at": "2026-12-09T11:48:13Z",
+  "last_attempt_at": "2026-12-10T03:26:31Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-09T11:48:13Z",
+  "last_ok_at": "2026-12-10T03:26:31Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Dynamic Edge Orientation in Iterated Logarithmic Time",
-      "abstract_snippet": "We study dynamic edge orientation in a graph on $n$ vertices that starts empty and undergoes a sequence of edge insertions and deletions while its arboricity stays at most $α$. The goal is to keep the out-degree of all vertices bounded while minimizing the update time. Since the 1999 work of Brodal and Fagerberg, two longstanding questions have been whether out-degree $O(α)$ can be maintained in $",
-      "url": "https://arxiv.org/abs/2612.13679",
-      "arxiv_id": "2612.13679",
+      "title": "Model Averaging for Density-Convoluted Support Vector Machines",
+      "abstract_snippet": "The density-convoluted support vector machine (DCSVM) replaces the non-smooth hinge loss with a smooth kernel-convoluted loss, facilitating efficient optimization while retaining strong classification performance. However, as a single-model approach, its predictive performance may still be affected by model selection uncertainty. To address this issue, we propose a model averaging framework for de",
+      "url": "https://arxiv.org/abs/2612.14809",
+      "arxiv_id": "2612.14809",
       "doi": "",
       "authors": [
-        "Gabriel Marques Domingues",
-        "David Erman",
-        "Minh Hang Nguyen",
-        "Shay Solomon"
+        "Jiale Liu",
+        "Rong Zhu",
+        "Sheng Fu",
+        "Jiahui Zou",
+        "Guohua Zou"
       ],
       "year": 2026,
       "tags": [
@@ -26,19 +27,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T11:48:13Z"
+      "fetched_at": "2026-12-10T03:26:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "abstract_snippet": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the",
-      "url": "https://arxiv.org/abs/2612.13673",
-      "arxiv_id": "2612.13673",
+      "title": "The Optimal Constant for the Kadison-Singer Problem",
+      "abstract_snippet": "The Kadison--Singer problem [KS59] was proposed in 1959 and resolved by Marcus, Spielman, and Srivastava [MSS15b] in 2013. The Kadison--Singer problem has many equivalent formulations. In this work, we consider two major formulations in discrepancy theory. The first is Weaver's partition formulation [Wea04]. If $u_1,\\ldots,u_n\\in\\mathbb C^d$ satisfy $\\sum_{i=1}^n u_i u_i^*=I_d$ and $\\|u_i\\|^2\\leqε",
+      "url": "https://arxiv.org/abs/2612.14795",
+      "arxiv_id": "2612.14795",
       "doi": "",
       "authors": [
-        "Laurentiu-Georgian Vasilescu",
-        "Ritvik Gupta",
-        "Pavlos Andreadis"
+        "Zhao Song",
+        "Song Yue"
       ],
       "year": 2026,
       "tags": [
@@ -48,17 +48,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T11:48:13Z"
+      "fetched_at": "2026-12-10T03:26:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "abstract_snippet": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against ",
-      "url": "https://arxiv.org/abs/2612.13667",
-      "arxiv_id": "2612.13667",
+      "title": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
+      "abstract_snippet": "Prompt-based continual learning (CL) has shown strong potential for adapting large pre-trained models to sequential tasks while mitigating catastrophic forgetting in a parameter-efficient manner. Existing methods typically rely on prompt isolation or heuristic prompt reuse to reduce task interference. However, such strategies rarely model task transferability in the representation space, which may",
+      "url": "https://arxiv.org/abs/2612.14792",
+      "arxiv_id": "2612.14792",
       "doi": "",
       "authors": [
-        "Mina Mikhael"
+        "Yiwen Wang",
+        "Weihao Tang",
+        "Diana Benavides-Prado",
+        "Yun Sing Koh"
       ],
       "year": 2026,
       "tags": [
@@ -68,17 +71,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T11:48:13Z"
+      "fetched_at": "2026-12-10T03:26:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "abstract_snippet": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta",
-      "url": "https://arxiv.org/abs/2612.13660",
-      "arxiv_id": "2612.13660",
+      "title": "Avoiding All Patterns Except One",
+      "abstract_snippet": "A classical topic in combinatorics is the study of structures that avoid a given forbidden pattern. Here we take the opposite approach: we look at structures which avoid all the patterns of a given size $k$ except one. For patterns in permutations this viewpoint is not very productive, since for any $k\\ge 3$, every non-monotone permutation of size more than $k$ contains at least two patterns of si",
+      "url": "https://arxiv.org/abs/2612.14788",
+      "arxiv_id": "2612.14788",
       "doi": "",
       "authors": [
-        "Takuo Hamaguchi"
+        "Karolína Jediná",
+        "Vít Jelínek"
       ],
       "year": 2026,
       "tags": [
@@ -88,20 +92,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T11:48:13Z"
+      "fetched_at": "2026-12-10T03:26:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "abstract_snippet": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately ",
-      "url": "https://arxiv.org/abs/2612.13657",
-      "arxiv_id": "2612.13657",
+      "title": "Posterior concentration for Poisson BCART models",
+      "abstract_snippet": "The testing-and-sieve approach is a fundamental tool for establishing posterior concentration rates in Bayesian classification and regression trees (BCART) and Bayesian additive regression trees (BART) models. For Gaussian models, posterior concentration under the empirical $L_2$ semimetric can be established via suitable test functions, making this semimetric particularly appealing. For other mod",
+      "url": "https://arxiv.org/abs/2612.14787",
+      "arxiv_id": "2612.14787",
       "doi": "",
       "authors": [
-        "Yong Sheng Koay",
-        "Thorsten Glüsenkamp",
-        "Stefano Moretti",
-        "Prashant Singh"
+        "Lanpeng Ji",
+        "Xiaofan Peng"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-09T11:48:13Z"
+      "fetched_at": "2026-12-10T03:26:31Z"
     }
   ]
 }
