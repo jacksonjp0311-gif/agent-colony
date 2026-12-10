@@ -1,8 +1,8 @@
 {
-  "last_attempt_at": "2026-12-10T11:57:45Z",
-  "last_status": 200,
-  "retry_after_until": null,
-  "last_error": "",
+  "last_attempt_at": "2026-12-10T12:58:20Z",
+  "last_status": 429,
+  "retry_after_until": "2026-12-10T13:28:20Z",
+  "last_error": "HTTP 429 (throttled)",
   "last_ok_at": "2026-12-10T11:57:45Z",
   "hits": [
     {
