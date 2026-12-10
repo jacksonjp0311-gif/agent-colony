@@ -1,24 +1,22 @@
 {
-  "last_attempt_at": "2026-12-10T05:13:35Z",
+  "last_attempt_at": "2026-12-10T06:27:14Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-10T05:13:35Z",
+  "last_ok_at": "2026-12-10T06:27:14Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
-      "abstract_snippet": "Neural operators for time-dependent PDEs are commonly deployed through autoregressive rollout, repeatedly applying a learned one-step map to generate long trajectories. Although such models may achieve low one-step error, their predictions can drift over long rollouts, a failure that has been observed across architectures and datasets. We identify the source of this drift: the true solution operat",
-      "url": "https://arxiv.org/abs/2612.15344",
-      "arxiv_id": "2612.15344",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "abstract_snippet": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo",
+      "url": "https://arxiv.org/abs/2612.15491",
+      "arxiv_id": "2612.15491",
       "doi": "",
       "authors": [
-        "Muhammad Waasif Nadeem",
-        "Jephte Abijuru",
-        "Mayank Nagda",
-        "Phil Ostheimer",
-        "Yannick Werner",
-        "Akashdeep Kamra"
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
       ],
       "year": 2026,
       "tags": [
@@ -28,22 +26,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-10T05:13:35Z"
+      "fetched_at": "2026-12-10T06:27:14Z"
     },
     {
       "source": "arxiv",
-      "title": "Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions",
-      "abstract_snippet": "Speech spoofing detectors are known to exploit the non-speech around an utterance as a shortcut. Yet a detector is trained not on the stored recordings but on what the recipe delivers: common training pipelines cut, repeat and augment the audio, whereas evaluation usually uses full recordings. This data delivery step sets a cue's statistical association with the class. To know whether a detector l",
-      "url": "https://arxiv.org/abs/2612.15342",
-      "arxiv_id": "2612.15342",
+      "title": "On the science of autonomous research and discovery I",
+      "abstract_snippet": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti",
+      "url": "https://arxiv.org/abs/2612.15488",
+      "arxiv_id": "2612.15488",
       "doi": "",
       "authors": [
-        "Santiago Rubio",
-        "Antonio Almudévar",
-        "Dayana Ribas",
-        "Antonio Miguel",
-        "Eduardo Lleida",
-        "Alfonso Ortega"
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida"
       ],
       "year": 2026,
       "tags": [
@@ -53,22 +51,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-10T05:13:35Z"
+      "fetched_at": "2026-12-10T06:27:14Z"
     },
     {
       "source": "arxiv",
-      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-      "abstract_snippet": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked",
-      "url": "https://arxiv.org/abs/2612.15336",
-      "arxiv_id": "2612.15336",
+      "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+      "abstract_snippet": "In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge. We conjecture that every bipartite graph of Ore-degree $θ$ admits a strong edge coloring with at most $\\lfloor\\frac{θ^2}{4}\\rfloor$ colors. We prove the conjecture fractionally and asymptotically; the ",
+      "url": "https://arxiv.org/abs/2612.15484",
+      "arxiv_id": "2612.15484",
       "doi": "",
       "authors": [
-        "Hanyun Cui",
-        "Fansen Meng",
-        "Yuan Meng",
-        "Yufeng Yao",
-        "Kangye Ji",
-        "Zhi Wang"
+        "Eshal Adnan",
+        "Runze Wang"
       ],
       "year": 2026,
       "tags": [
@@ -78,22 +72,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-10T05:13:35Z"
+      "fetched_at": "2026-12-10T06:27:14Z"
     },
     {
       "source": "arxiv",
-      "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
-      "abstract_snippet": "Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. Using GPU-level telemetry from the MIT Supercloud dataset, we show that 88% of the squared five-minute changes in aggregate GPU power arise from fluctuations within running jobs, motivating a bottom-up forecasting approach. We propose a bottom-up predictor-corrector (BU",
-      "url": "https://arxiv.org/abs/2612.15332",
-      "arxiv_id": "2612.15332",
+      "title": "A deterministic $2$-approximation via linear programming for directed feedback vertex sets in tournaments",
+      "abstract_snippet": "We give a deterministic $2$-approximation algorithm for the node-weighted Directed Feedback Vertex Set problem in tournaments, with run time $O(n^{701})$ (suppressing factors polynomial in the encoding length of the weights). Our approach combines linear programming and dynamic programming. We derive new valid inequalities for variables indexed by nodes and pairs of nodes, using the analysis of th",
+      "url": "https://arxiv.org/abs/2612.15472",
+      "arxiv_id": "2612.15472",
       "doi": "",
       "authors": [
-        "Kristian Dalland",
-        "Hannan Chen",
-        "Kyongmin Yeo",
-        "Jiri Navratil",
-        "Souma Chowdhury",
-        "Jie Zhang"
+        "Ebrahim Ghorbani",
+        "Matthias Mnich"
       ],
       "year": 2026,
       "tags": [
@@ -103,17 +93,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-10T05:13:35Z"
+      "fetched_at": "2026-12-10T06:27:14Z"
     },
     {
       "source": "arxiv",
-      "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
-      "abstract_snippet": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy alone is not a sufficient criterion for such systems, because accuracy is a property of the sensor, while trust is a property of the decision. I propose an evidence ladder of five steps - signal fide",
-      "url": "https://arxiv.org/abs/2612.15331",
-      "arxiv_id": "2612.15331",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "abstract_snippet": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati",
+      "url": "https://arxiv.org/abs/2612.15470",
+      "arxiv_id": "2612.15470",
       "doi": "",
       "authors": [
-        "Michael Beigl"
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu"
       ],
       "year": 2026,
       "tags": [
@@ -123,7 +118,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-10T05:13:35Z"
+      "fetched_at": "2026-12-10T06:27:14Z"
     }
   ]
 }
