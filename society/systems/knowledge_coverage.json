@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 160,
-      "reads": 127
+      "papers": 168,
+      "reads": 128
     },
     "meta_learning": {
       "cards_formed": 10,
@@ -55,13 +55,13 @@
       "reads": 65
     },
     "multi_agent_systems": {
-      "cards_formed": 2,
+      "cards_formed": 3,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 12,
       "distinct_concepts": 5,
-      "papers": 26,
-      "reads": 63
+      "papers": 29,
+      "reads": 64
     },
     "neural_architecture": {
       "cards_formed": 15,
@@ -73,7 +73,7 @@
       "reads": 64
     },
     "open_endedness": {
-      "cards_formed": 96,
+      "cards_formed": 97,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 98,
@@ -82,7 +82,7 @@
       "reads": 64
     },
     "optimization_search": {
-      "cards_formed": 48,
+      "cards_formed": 51,
       "cards_kept": 0,
       "cards_tested": 1,
       "concepts": 92,
@@ -100,13 +100,13 @@
       "reads": 64
     },
     "recursive_self_improvement": {
-      "cards_formed": 10,
+      "cards_formed": 11,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 7,
-      "distinct_concepts": 5,
-      "papers": 84,
-      "reads": 63
+      "concepts": 9,
+      "distinct_concepts": 6,
+      "papers": 92,
+      "reads": 64
     },
     "self_learning_loops": {
       "cards_formed": 13,
@@ -214,10 +214,11 @@
         "open_endedness",
         "optimization_search",
         "physics_complex_systems",
+        "recursive_self_improvement",
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 31
+      "n_papers": 32
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -243,7 +244,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 25
+      "n_papers": 26
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -275,11 +276,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 237,
+    "cards_formed": 243,
     "cards_kept": 1,
     "cards_tested": 3,
-    "concepts": 515,
-    "papers": 985,
-    "reads": 958
+    "concepts": 517,
+    "papers": 1004,
+    "reads": 961
   }
 }

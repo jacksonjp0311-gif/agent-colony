@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 952,
- "last_refill_index": 951,
+ "cycle_index": 955,
+ "last_refill_index": 954,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -6353,6 +6353,78 @@
   "860c38b361670327": {
    "cycle_id": "20261210T061335Z_1b3323",
    "n_hits": 0
+  },
+  "031fd8cd86e02269": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "349f60fc2fcd34d1": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "ae08047841975377": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "5b10a50d1ae65ce2": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 1
+  },
+  "4463c38efb38a8bb": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "b6ff6c95830ae9d2": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "aa94ef656a2ac1fc": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "be9305b904b927b6": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "64b7996b9c4dc09f": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "42ea25d8c4565169": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "3ea55a4fe0072b77": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "2ab049f01a94c2af": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "396e4fb53893f452": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "5adecbe5a9219fbd": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
+  },
+  "7cc4f91d5264e0b6": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0,
+   "skipped": "duplicate_after_short_page"
+  },
+  "ef6b667f0d46a314": {
+   "cycle_id": "20261210T072906Z_94b757",
+   "n_hits": 0
   }
  },
  "rejected": {
@@ -6644,19 +6716,19 @@
   "A083178": "20261121T140403Z_0705a0",
   "A158196": "20261207T163042Z_09bd86"
  },
- "refills": 315,
+ "refills": 316,
  "added": 465,
  "last": {
-  "cycle_id": "20261210T061335Z_1b3323",
+  "cycle_id": "20261210T072906Z_94b757",
   "open_before": 3,
   "pages_read": 8,
   "pages_skipped_duplicate": 8,
   "requests": 8,
   "new": [],
   "stats": {
-   "entries": 0,
+   "entries": 1,
    "resolved_skipped": 0,
-   "keyword_skipped": 0,
+   "keyword_skipped": 1,
    "statements": 0,
    "parsed": 0,
    "no_bfile": 0,
@@ -6665,7 +6737,7 @@
   }
  },
  "run_requests": {
-  "run_id": "48474190279",
+  "run_id": "48493025831",
   "n": 8
  },
  "last_slot_refill_cycle": "20261126T140440Z_db5c9e",
