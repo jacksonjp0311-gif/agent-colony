@@ -26,6 +26,11 @@
       "from_topic": "compute-useful-math"
     },
     {
+      "topic": "$2$-approximation",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "$2$-factor",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -57,11 +62,6 @@
     },
     {
       "topic": "$k_k$-free",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "$k_t$-minor-free",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-10T04:58:52Z",
-  "updated_cycle": "20261210T045544Z_fdcea1",
+  "updated_at": "2026-12-10T06:05:50Z",
+  "updated_cycle": "20261210T060238Z_c161d1",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
