@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-10T04:05:16Z",
-  "cycle_id": "20261210T040436Z_e22153",
+  "ts": "2026-12-10T05:13:38Z",
+  "cycle_id": "20261210T051302Z_436bd1",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -95,9 +95,9 @@
     "n": 12,
     "aggregate": {
       "last": 0.8469,
-      "slope": -0.000874,
+      "slope": -0.000142,
       "min": 0.8116,
-      "max": 0.8482
+      "max": 0.8481
     },
     "novelty": {
       "last": 0.4667,
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0365,
+    "aggregate_range": 0.0361,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,23 +274,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.483,
+      "ratio": 0.912,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.473,
+      "ratio": 0.907,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.424,
+      "ratio": 0.92,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.187,
+      "ratio": 0.954,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.029,
+      "ratio": 1.004,
       "drift": false
     }
   },
@@ -298,11 +298,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 876075715,
-      "collatz_descent": 1001400000,
+      "collatz_descent": 1004600000,
       "legendre_square_gap": 5068607,
       "lehmer_totient": 485400001,
-      "erdos_straus": 2128975,
-      "twin_primes_hl": 1250200000,
+      "erdos_straus": 2133975,
+      "twin_primes_hl": 1254200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -351,23 +351,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.5455,
-    "completed": 11,
+    "success_rate": 0.7,
+    "completed": 10,
     "last": [
       [
         null,
-        "2026-12-10T03:21:40Z"
+        "2026-12-10T04:44:12Z"
       ],
       [
         "success",
-        "2026-12-09T22:28:23Z"
+        "2026-12-10T04:42:33Z"
       ],
       [
-        "success",
-        "2026-12-09T15:57:54Z"
+        null,
+        "2026-12-10T04:42:25Z"
       ]
     ],
-    "fetched_at": "2026-12-10T03:25:21Z"
+    "fetched_at": "2026-12-10T04:45:49Z"
   },
   "feeds": {
     "by_source": {
@@ -386,41 +386,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 6,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 5,
-          "new": 5,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 3,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 1,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-10T03:25:12Z"
+      "ts": "2026-12-10T04:45:48Z"
     },
     "health": {
       "arxiv": {
@@ -448,7 +443,7 @@
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.5455 → be conservative"
+    "ci_health: success_rate 0.7 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
