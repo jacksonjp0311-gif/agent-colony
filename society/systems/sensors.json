@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-10T12:21:23Z",
-  "cycle_id": "20261210T122052Z_5507b5",
+  "ts": "2026-12-10T13:28:11Z",
+  "cycle_id": "20261210T132732Z_77a573",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,9 +94,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.849,
-      "slope": 0.000132,
-      "min": 0.8469,
+      "last": 0.847,
+      "slope": -0.00046,
+      "min": 0.8295,
       "max": 0.849
     },
     "novelty": {
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0021,
+    "aggregate_range": 0.0195,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,33 +274,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.707,
+      "ratio": 1.049,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.695,
+      "ratio": 1.053,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.724,
+      "ratio": 1.042,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.766,
+      "ratio": 1.047,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.637,
+      "ratio": 1.066,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 885675715,
+      "goldbach_even": 888875715,
       "collatz_descent": 1014200000,
-      "legendre_square_gap": 5116607,
-      "lehmer_totient": 490200001,
+      "legendre_square_gap": 5132607,
+      "lehmer_totient": 491800001,
       "erdos_straus": 2148975,
       "twin_primes_hl": 1266200000,
       "oeis_A104062_next": 518690000001
@@ -356,29 +356,29 @@
     "last": [
       [
         null,
+        "2026-12-10T12:53:14Z"
+      ],
+      [
+        "success",
         "2026-12-10T11:53:02Z"
       ],
       [
         "success",
         "2026-12-10T10:45:28Z"
-      ],
-      [
-        "success",
-        "2026-12-10T09:28:30Z"
       ]
     ],
-    "fetched_at": "2026-12-10T11:56:30Z"
+    "fetched_at": "2026-12-10T12:57:45Z"
   },
   "feeds": {
     "by_source": {
       "arxiv": 437,
       "oeis": 5,
-      "crossref": 205,
+      "crossref": 208,
       "wikipedia": 22,
       "oeis_conj": 248
     },
     "by_kind": {
-      "paper": 642,
+      "paper": 645,
       "sequence": 5,
       "summary": 22,
       "conj_sequence": 248
@@ -386,57 +386,62 @@
     "last_run": {
       "sources": {
         "arxiv": {
+          "error": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:TimeoutError: The read operation timed out",
+          "fetched": 0,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": false
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 3,
+          "new": 3,
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 10,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 0,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-10T11:56:29Z"
+      "ts": "2026-12-10T12:57:22Z"
     },
     "health": {
       "arxiv": {
-        "fail": 17,
+        "fail": 18,
         "ok": 154
       },
       "crossref": {
         "fail": 0,
-        "ok": 158
+        "ok": 159
       },
       "oeis": {
         "fail": 0,
-        "ok": 158
+        "ok": 159
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 154
+        "ok": 155
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 158
+        "ok": 159
       }
     }
   },
