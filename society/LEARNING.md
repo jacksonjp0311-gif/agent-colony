@@ -16,7 +16,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **5** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 35, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 38, accuracy 0‰
 
 ## Per method card
 

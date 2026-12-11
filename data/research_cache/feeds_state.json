@@ -1,15 +1,47 @@
 {
   "ci_health": {
-    "completed": 11,
-    "fetched_at": "2026-12-11T00:03:16Z",
+    "completed": 10,
+    "fetched_at": "2026-12-11T01:12:07Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-11T01:08:45Z",
+        "id": 48687692723,
+        "name": "Colony evolve",
+        "status": "pending",
+        "updated_at": "2026-12-11T01:08:46Z"
+      },
+      {
+        "conclusion": "skipped",
+        "created_at": "2026-12-11T01:08:35Z",
+        "id": 48687670301,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-11T01:08:43Z"
+      },
+      {
+        "conclusion": null,
+        "created_at": "2026-12-11T01:08:25Z",
+        "id": 48687648139,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-11T01:10:07Z"
+      },
+      {
+        "conclusion": "cancelled",
+        "created_at": "2026-12-11T00:13:02Z",
+        "id": 48679572060,
+        "name": "Colony new-data deep",
+        "status": "completed",
+        "updated_at": "2026-12-11T01:08:28Z"
+      },
+      {
+        "conclusion": "cancelled",
         "created_at": "2026-12-10T23:09:47Z",
         "id": 48669646146,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-11T00:01:00Z"
+        "status": "completed",
+        "updated_at": "2026-12-11T01:08:33Z"
       },
       {
         "conclusion": "success",
@@ -66,46 +98,14 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-10T15:12:18Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-10T12:53:14Z",
-        "id": 48550269051,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-10T14:06:47Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-10T11:53:02Z",
-        "id": 48539866533,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-10T12:53:16Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-10T10:45:28Z",
-        "id": 48528328337,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-10T11:53:06Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-10T09:28:30Z",
-        "id": 48514888215,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-10T10:45:32Z"
       }
     ],
-    "success_rate": 1.0
+    "success_rate": 0.7
   },
   "health": {
     "arxiv": {
       "fail": 19,
-      "ok": 156
+      "ok": 157
     },
     "crossref": {
       "fail": 0,
@@ -129,7 +129,7 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-10T19:24:28Z",
+    "arxiv": "2026-12-11T01:12:06Z",
     "crossref": "2026-12-10T22:57:47Z",
     "oeis": "2026-12-10T22:57:44Z",
     "oeis_conj": "2026-12-10T22:57:45Z",
@@ -138,10 +138,10 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "math.CO:TimeoutError: The read operation timed out; math.NT:TimeoutError: The read operation timed out",
-        "fetched": 0,
+        "error": "",
+        "fetched": 8,
         "new": 0,
-        "ok": false
+        "ok": true
       },
       "ci_health": {
         "new": 0,
@@ -168,7 +168,7 @@
         "skipped": "ttl"
       }
     },
-    "ts": "2026-12-11T00:02:46Z"
+    "ts": "2026-12-11T01:12:03Z"
   },
-  "runs": 675
+  "runs": 676
 }
