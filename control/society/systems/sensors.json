@@ -1,21 +1,21 @@
 {
-  "ts": "2026-12-11T01:23:18Z",
-  "cycle_id": "20261211T012243Z_861900",
+  "ts": "2026-12-11T15:40:44Z",
+  "cycle_id": "20261211T154010Z_366251",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
     "recent": {
       "stem_elastic_collision": {
         "last": "skip",
-        "streak": 63,
-        "n": 63,
+        "streak": 60,
+        "n": 60,
         "keeps": 0,
         "reverts": 0
       },
       "stem_ideal_gas_isochoric": {
         "last": "skip",
-        "streak": 137,
-        "n": 137,
+        "streak": 140,
+        "n": 140,
         "keeps": 0,
         "reverts": 0
       }
@@ -24,8 +24,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8574,
-      "slope": -0.001699,
+      "last": 0.8214,
+      "slope": -0.001762,
       "min": 0.8214,
       "max": 0.8574
     },
@@ -208,10 +208,10 @@
     "verified": {
       "goldbach_even": 1042653379,
       "collatz_descent": 1215800000,
-      "legendre_square_gap": 6124607,
-      "lehmer_totient": 591000001,
+      "legendre_square_gap": 6140607,
+      "lehmer_totient": 592600001,
       "erdos_straus": 2336323,
-      "twin_primes_hl": 1518200000,
+      "twin_primes_hl": 1522200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
