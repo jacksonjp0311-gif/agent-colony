@@ -64,13 +64,13 @@
       "reads": 67
     },
     "neural_architecture": {
-      "cards_formed": 16,
+      "cards_formed": 18,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 96,
-      "distinct_concepts": 11,
-      "papers": 134,
-      "reads": 67
+      "concepts": 103,
+      "distinct_concepts": 12,
+      "papers": 142,
+      "reads": 68
     },
     "open_endedness": {
       "cards_formed": 101,
@@ -112,10 +112,10 @@
       "cards_formed": 14,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 35,
+      "concepts": 36,
       "distinct_concepts": 7,
-      "papers": 62,
-      "reads": 67
+      "papers": 64,
+      "reads": 68
     },
     "swarm_collective_intelligence": {
       "cards_formed": 21,
@@ -124,7 +124,7 @@
       "concepts": 24,
       "distinct_concepts": 2,
       "papers": 28,
-      "reads": 67
+      "reads": 68
     }
   },
   "fields_with_papers": 14,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 105
+      "n_papers": 106
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -185,7 +185,7 @@
         "physics_complex_systems"
       ],
       "idea": "specialist_routing",
-      "n_papers": 75
+      "n_papers": 78
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -244,7 +244,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 30
+      "n_papers": 31
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -276,11 +276,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 249,
+    "cards_formed": 251,
     "cards_kept": 1,
     "cards_tested": 3,
-    "concepts": 531,
-    "papers": 1027,
-    "reads": 1006
+    "concepts": 539,
+    "papers": 1037,
+    "reads": 1009
   }
 }

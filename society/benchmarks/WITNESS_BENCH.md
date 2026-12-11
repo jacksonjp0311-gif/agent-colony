@@ -1,12 +1,12 @@
-# Benchmark witness — 2026-12-11T16:09:50Z
+# Benchmark witness — 2026-12-11T17:07:27Z
 
 - ok_all: `True`
-- aggregate_score: `0.9066`
-- delta_vs_previous: `-0.0105`
+- aggregate_score: `0.9151`
+- delta_vs_previous: `-0.0252`
 
-- `fft_microbench` ok=True score=1.0 err=6.253262709264633e-12 s=0.001945 impl=fft_impl_cooley_tukey_iter_v1_slow0
-- `fft_stress_microbench` ok=True score=0.6681 err=7.367024535821709e-11 s=0.009529 impl=fft_impl_cooley_tukey_iter_v1_slow0
-- `autodiff_microbench` ok=True score=1.0 err=6.47925602059729e-11 s=0.000115 impl=autodiff_reverse_tape_v1
-- `lemma_microbench` ok=True score=0.8649 err=0.0 s=0.969713 impl=lemma_impl_v2_basic10_hard195
-- `kinematics_microbench` ok=True score=1.0 err=0.0 s=0.036146 impl=kinematics_impl_v1_enabled11
+- `fft_microbench` ok=True score=1.0 err=6.253262709264633e-12 s=0.001335 impl=fft_impl_cooley_tukey_iter_v1_slow0
+- `fft_stress_microbench` ok=True score=0.7075 err=7.367024535821709e-11 s=0.007144 impl=fft_impl_cooley_tukey_iter_v1_slow0
+- `autodiff_microbench` ok=True score=1.0 err=6.47925602059729e-11 s=8e-05 impl=autodiff_reverse_tape_v1
+- `lemma_microbench` ok=True score=0.8682 err=0.0 s=0.675362 impl=lemma_impl_v2_basic10_hard195
+- `kinematics_microbench` ok=True score=1.0 err=0.0 s=0.027512 impl=kinematics_impl_v1_enabled11
 

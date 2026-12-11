@@ -1,28 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:02:27Z",
-  "updated_cycle": "20261211T155818Z_0d3334",
+  "updated_at": "2026-12-11T17:02:34Z",
+  "updated_cycle": "20261211T165919Z_e09f45",
   "n_claims": 2,
   "n_proposed": 0,
   "recent_claims": [
-    {
-      "claim_id": "cl_binomial_identities_261217329",
-      "theme_id": "binomial_identities",
-      "text": "CLAIM CANDIDATE (not discovered): paper themes around `binomial_identities` from `Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number` may relate to lemma_microbench hard:binomial*. Raw scrape \u2260 discovery. Needs hard check + authorize.",
-      "provenance": {
-        "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
-        "arxiv_id": "2612.17329",
-        "doi": "",
-        "url": "https://arxiv.org/abs/2612.17329",
-        "source": "arxiv"
-      },
-      "bench_hint": "lemma_microbench hard:binomial*",
-      "status": "rejected_raw",
-      "hard_ok": false,
-      "note": "lemma score=0.8697 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | skip_seen_claim:binomial_identities:2612.17329",
-      "ts": "2026-12-11T16:02:27Z",
-      "not_discovery": true
-    },
     {
       "claim_id": "cl_vandermonde_170603762",
       "theme_id": "vandermonde",
@@ -37,8 +19,26 @@
       "bench_hint": "lemma_microbench hard:vandermonde*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.8697 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-11T16:02:27Z",
+      "note": "lemma score=0.8742 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-11T17:02:34Z",
+      "not_discovery": true
+    },
+    {
+      "claim_id": "cl_binomial_identities_261217329",
+      "theme_id": "binomial_identities",
+      "text": "CLAIM CANDIDATE (not discovered): paper themes around `binomial_identities` from `Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number` may relate to lemma_microbench hard:binomial*. Raw scrape \u2260 discovery. Needs hard check + authorize.",
+      "provenance": {
+        "title": "Two-distance embeddings in $\\mathbb{R}^d$ with fixed clique covering number",
+        "arxiv_id": "2612.17329",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.17329",
+        "source": "arxiv"
+      },
+      "bench_hint": "lemma_microbench hard:binomial*",
+      "status": "rejected_raw",
+      "hard_ok": false,
+      "note": "lemma score=0.8745 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | skip_seen_claim:binomial_identities:2612.17329",
+      "ts": "2026-12-11T17:02:34Z",
       "not_discovery": true
     }
   ],
