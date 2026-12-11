@@ -12,7 +12,7 @@
       "start": 4,
       "verified": {
         "lo": 4,
-        "hi": 1039453379,
+        "hi": 1042653379,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -24,15 +24,9 @@
       "literature": "Published computations report verification far beyond this range (e.g. Oliveira e Silva, Herzog & Pardi, to 4·10^18).",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-10T23:07:31Z",
-      "runs": 383,
+      "last_run": "2026-12-11T01:20:26Z",
+      "runs": 384,
       "extensions": [
-        {
-          "ts": "2026-12-09T02:11:19Z",
-          "lo": 1013859524,
-          "hi": 1017059523,
-          "seconds": 1.2771
-        },
         {
           "ts": "2026-12-09T11:55:37Z",
           "lo": 1017059524,
@@ -86,10 +80,16 @@
           "lo": 1036253380,
           "hi": 1039453379,
           "seconds": 2.4987
+        },
+        {
+          "ts": "2026-12-11T01:20:26Z",
+          "lo": 1039453380,
+          "hi": 1042653379,
+          "seconds": 2.403
         }
       ],
       "last_data": {
-        "max_least_prime": 1069
+        "max_least_prime": 1187
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -223,7 +223,7 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 6124607,
+        "hi": 6140607,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -235,15 +235,9 @@
       "literature": "Implied far beyond this range by published prime-gap computations; open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-10T23:12:47Z",
-      "runs": 383,
+      "last_run": "2026-12-11T01:25:30Z",
+      "runs": 384,
       "extensions": [
-        {
-          "ts": "2026-12-09T02:15:31Z",
-          "lo": 5964608,
-          "hi": 5980607,
-          "seconds": 1.1571
-        },
         {
           "ts": "2026-12-09T12:00:41Z",
           "lo": 5980608,
@@ -297,10 +291,16 @@
           "lo": 6108608,
           "hi": 6124607,
           "seconds": 1.9049
+        },
+        {
+          "ts": "2026-12-11T01:25:30Z",
+          "lo": 6124608,
+          "hi": 6140607,
+          "seconds": 1.8824
         }
       ],
       "last_data": {
-        "max_first_prime_offset": 269
+        "max_first_prime_offset": 226
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -430,7 +430,7 @@
       "start": 2,
       "verified": {
         "lo": 2,
-        "hi": 2333823,
+        "hi": 2336323,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -442,15 +442,9 @@
       "literature": "Published computer searches reach far beyond this range; open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-10T23:02:09Z",
-      "runs": 383,
+      "last_run": "2026-12-11T01:15:21Z",
+      "runs": 384,
       "extensions": [
-        {
-          "ts": "2026-12-09T02:07:08Z",
-          "lo": 2299424,
-          "hi": 2301923,
-          "seconds": 0.9392
-        },
         {
           "ts": "2026-12-09T11:50:32Z",
           "lo": 2301924,
@@ -504,10 +498,16 @@
           "lo": 2329424,
           "hi": 2333823,
           "seconds": 2.5068
+        },
+        {
+          "ts": "2026-12-11T01:15:21Z",
+          "lo": 2333824,
+          "hi": 2336323,
+          "seconds": 1.219
         }
       ],
       "last_data": {
-        "certificates": 297
+        "certificates": 174
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -2673,5 +2673,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T00:13:50Z"
+  "updated_at": "2026-12-11T01:25:46Z"
 }
