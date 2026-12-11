@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "bounding-box",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "ceiling-aware]",
+      "topic": "co-design",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-11T19:26:57Z",
-  "updated_cycle": "20261211T192156Z_ffb6fb",
+  "updated_at": "2026-12-11T20:46:38Z",
+  "updated_cycle": "20261211T204139Z_686f1c",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
