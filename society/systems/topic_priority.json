@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "co-design",
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-11T20:46:38Z",
-  "updated_cycle": "20261211T204139Z_686f1c",
+  "updated_at": "2026-12-11T22:07:58Z",
+  "updated_cycle": "20261211T220251Z_e8df71",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

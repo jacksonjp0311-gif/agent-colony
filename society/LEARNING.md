@@ -16,7 +16,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **5** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 53, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 56, accuracy 0‰
 
 ## Per method card
 
@@ -59,7 +59,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1063 papers across 14/14 fields, 551 concepts, 256 cards formed, 3 tested, 1 kept.
+knowledge: 1068 papers across 14/14 fields, 551 concepts, 261 cards formed, 3 tested, 1 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -71,10 +71,10 @@ knowledge: 1063 papers across 14/14 fields, 551 concepts, 256 cards formed, 3 te
 | meta_learning | 50 | 36 | 10 | 0 | 0 |
 | multi_agent_systems | 34 | 15 | 3 | 0 | 0 |
 | neural_architecture | 142 | 103 | 18 | 0 | 0 |
-| open_endedness | 106 | 105 | 104 | 0 | 0 |
+| open_endedness | 106 | 105 | 109 | 0 | 0 |
 | optimization_search | 86 | 94 | 51 | 1 | 0 |
 | physics_complex_systems | 59 | 17 | 4 | 0 | 0 |
-| recursive_self_improvement | 92 | 9 | 11 | 0 | 0 |
+| recursive_self_improvement | 97 | 9 | 11 | 0 | 0 |
 | self_learning_loops | 64 | 36 | 14 | 1 | 0 |
 | swarm_collective_intelligence | 28 | 24 | 21 | 0 | 0 |
 
