@@ -2,8 +2,8 @@
   "mode": "report_only",
   "note": "P, scores, novelty kills, desk decisions and authorization are unchanged. COLONY_HUNT=live only reorders/re-rewards exploration (colony/hunt.py); see colony/hunt_shadow.py for the rules.",
   "last": {
-    "ts": "2026-12-12T14:44:59Z",
-    "cycle_id": "20261212T143445Z_7fad81",
+    "ts": "2026-12-12T15:46:19Z",
+    "cycle_id": "20261212T153735Z_23863f",
     "mode": "report_only",
     "guidance": {
       "mode": "live",
@@ -218,51 +218,6 @@
     }
   },
   "history": [
-    {
-      "ts": "2026-12-12T02:30:46Z",
-      "cycle_id": "20261212T022258Z_0923f1",
-      "n_meet_bar_actual": 44,
-      "n_meet_bar_shadow": 14,
-      "n_unknown_claims": 33,
-      "drop_out_of_bar": 30,
-      "enter_bar": 0,
-      "guidance_mode": "live",
-      "near_misses": {
-        "oracle_rows": 0,
-        "shifted_window_failures": 0,
-        "single_reason_kills": 0
-      }
-    },
-    {
-      "ts": "2026-12-12T02:39:23Z",
-      "cycle_id": "20261212T023103Z_bd5ca3",
-      "n_meet_bar_actual": 44,
-      "n_meet_bar_shadow": 14,
-      "n_unknown_claims": 33,
-      "drop_out_of_bar": 30,
-      "enter_bar": 0,
-      "guidance_mode": "live",
-      "near_misses": {
-        "oracle_rows": 0,
-        "shifted_window_failures": 0,
-        "single_reason_kills": 0
-      }
-    },
-    {
-      "ts": "2026-12-12T02:48:13Z",
-      "cycle_id": "20261212T023940Z_012671",
-      "n_meet_bar_actual": 44,
-      "n_meet_bar_shadow": 14,
-      "n_unknown_claims": 33,
-      "drop_out_of_bar": 30,
-      "enter_bar": 0,
-      "guidance_mode": "live",
-      "near_misses": {
-        "oracle_rows": 0,
-        "shifted_window_failures": 0,
-        "single_reason_kills": 0
-      }
-    },
     {
       "ts": "2026-12-12T03:28:52Z",
       "cycle_id": "20261212T032003Z_468e84",
@@ -656,6 +611,51 @@
     {
       "ts": "2026-12-12T14:44:59Z",
       "cycle_id": "20261212T143445Z_7fad81",
+      "n_meet_bar_actual": 44,
+      "n_meet_bar_shadow": 14,
+      "n_unknown_claims": 33,
+      "drop_out_of_bar": 30,
+      "enter_bar": 0,
+      "guidance_mode": "live",
+      "near_misses": {
+        "oracle_rows": 0,
+        "shifted_window_failures": 0,
+        "single_reason_kills": 0
+      }
+    },
+    {
+      "ts": "2026-12-12T15:28:20Z",
+      "cycle_id": "20261212T152000Z_39073f",
+      "n_meet_bar_actual": 44,
+      "n_meet_bar_shadow": 14,
+      "n_unknown_claims": 33,
+      "drop_out_of_bar": 30,
+      "enter_bar": 0,
+      "guidance_mode": "live",
+      "near_misses": {
+        "oracle_rows": 0,
+        "shifted_window_failures": 0,
+        "single_reason_kills": 0
+      }
+    },
+    {
+      "ts": "2026-12-12T15:37:19Z",
+      "cycle_id": "20261212T152837Z_8065a1",
+      "n_meet_bar_actual": 44,
+      "n_meet_bar_shadow": 14,
+      "n_unknown_claims": 33,
+      "drop_out_of_bar": 30,
+      "enter_bar": 0,
+      "guidance_mode": "live",
+      "near_misses": {
+        "oracle_rows": 0,
+        "shifted_window_failures": 0,
+        "single_reason_kills": 0
+      }
+    },
+    {
+      "ts": "2026-12-12T15:46:19Z",
+      "cycle_id": "20261212T153735Z_23863f",
       "n_meet_bar_actual": 44,
       "n_meet_bar_shadow": 14,
       "n_unknown_claims": 33,
