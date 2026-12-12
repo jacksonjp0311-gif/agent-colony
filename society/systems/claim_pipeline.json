@@ -1,28 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T01:37:25Z",
-  "updated_cycle": "20261212T013252Z_dffd12",
+  "updated_at": "2026-12-12T02:43:12Z",
+  "updated_cycle": "20261212T023940Z_012671",
   "n_claims": 2,
   "n_proposed": 0,
   "recent_claims": [
-    {
-      "claim_id": "cl_vandermonde_170603762",
-      "theme_id": "vandermonde",
-      "text": "CLAIM CANDIDATE (not discovered): paper themes around `vandermonde` from `Attention Is All You Need` may relate to lemma_microbench hard:vandermonde*. Raw scrape \u2260 discovery. Needs hard check + authorize.",
-      "provenance": {
-        "title": "Attention Is All You Need",
-        "arxiv_id": "1706.03762",
-        "doi": "10.48550/arXiv.1706.03762",
-        "url": "https://arxiv.org/abs/1706.03762",
-        "source": "offline_seed"
-      },
-      "bench_hint": "lemma_microbench hard:vandermonde*",
-      "status": "rejected_raw",
-      "hard_ok": false,
-      "note": "lemma score=0.8668 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-12T01:37:25Z",
-      "not_discovery": true
-    },
     {
       "claim_id": "cl_binomial_identities_261217329",
       "theme_id": "binomial_identities",
@@ -37,8 +19,26 @@
       "bench_hint": "lemma_microbench hard:binomial*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.8674 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | skip_seen_claim:binomial_identities:2612.17329",
-      "ts": "2026-12-12T01:37:25Z",
+      "note": "lemma score=0.8722 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | skip_seen_claim:binomial_identities:2612.17329",
+      "ts": "2026-12-12T02:43:12Z",
+      "not_discovery": true
+    },
+    {
+      "claim_id": "cl_vandermonde_170603762",
+      "theme_id": "vandermonde",
+      "text": "CLAIM CANDIDATE (not discovered): paper themes around `vandermonde` from `Attention Is All You Need` may relate to lemma_microbench hard:vandermonde*. Raw scrape \u2260 discovery. Needs hard check + authorize.",
+      "provenance": {
+        "title": "Attention Is All You Need",
+        "arxiv_id": "1706.03762",
+        "doi": "10.48550/arXiv.1706.03762",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "source": "offline_seed"
+      },
+      "bench_hint": "lemma_microbench hard:vandermonde*",
+      "status": "rejected_raw",
+      "hard_ok": false,
+      "note": "lemma score=0.8723 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-12T02:43:12Z",
       "not_discovery": true
     }
   ],
