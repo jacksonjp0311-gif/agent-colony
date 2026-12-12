@@ -2221,3 +2221,6 @@
 {"ts": "2026-12-12T20:00:28Z", "cycle_id": "20261212T195553Z_ab1905", "kind": "memory_drift", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-12-12T20:10:25Z", "cycle_id": "20261212T200605Z_6d8917", "kind": "memory_drift", "drift": 0.073696, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-12-12T20:19:39Z", "cycle_id": "20261212T201520Z_1651c6", "kind": "memory_drift", "drift": 0.073696, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-12T21:02:04Z", "cycle_id": "20261212T205802Z_4cee41", "kind": "memory_drift", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-12T21:09:41Z", "cycle_id": "20261212T210555Z_6997ac", "kind": "memory_drift", "drift": 0.07377, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-12T21:17:36Z", "cycle_id": "20261212T211404Z_4c0ae3", "kind": "memory_drift", "drift": 0.073671, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}

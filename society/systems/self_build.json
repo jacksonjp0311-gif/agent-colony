@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1072,
+ "cycle_index": 1075,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261212T201520Z_1651c6",
+  "cycle_id": "20261212T211404Z_4c0ae3",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,35 +509,35 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 180,
-     "duplicate": 11,
-     "trivial_formal": 1,
-     "trivial_shuffle_null": 3,
-     "trivial_idle_part": 11,
-     "trivial_implied_parts": 60,
+     "fitted": 174,
+     "duplicate": 13,
+     "trivial_formal": 2,
+     "trivial_shuffle_null": 1,
+     "trivial_idle_part": 5,
+     "trivial_implied_parts": 39,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
-     "trivial_parity_rules": 1,
+     "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
      "expected_by_closure": 3,
      "loose_inequality": 0,
-     "tested": 15,
-     "survived": 3,
-     "falsified": 12,
+     "tested": 24,
+     "survived": 6,
+     "falsified": 18,
      "machine_checked": 3,
      "surprises": 0,
-     "known_result": 0,
+     "known_result": 1,
      "oeis_known": 0,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_confirmed on range": 2,
-     "trivial_known_in_principle(definition_parity)": 1,
-     "trivial_known_in_principle(compositional)": 1
+     "no_reference_found": 2,
+     "explained_by_known_check": 2,
+     "trivial_confirmed on range": 4
     }
    },
    {
@@ -549,21 +549,25 @@
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 0,
-    "skipped": "nothing_open"
+    "actions": 1,
+    "ids": [
+     "oc_A295287_0"
+    ]
    },
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 0,
-    "skipped": "nothing_open"
+    "actions": 1,
+    "ids": [
+     "oc_A156894_0"
+    ]
    }
   ],
-  "actions": 1,
-  "cpu_s": 28.09
+  "actions": 3,
+  "cpu_s": 67.181
  },
  "last_skip": {
-  "cycle_id": "20261212T201520Z_1651c6",
+  "cycle_id": "20261212T211404Z_4c0ae3",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
