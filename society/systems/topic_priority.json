@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$k$-jacobsthal",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "ai-powered",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "budget-aware",
+      "topic": "algorithm-choice",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-12T15:41:30Z",
-  "updated_cycle": "20261212T153735Z_23863f",
+  "updated_at": "2026-12-12T16:52:37Z",
+  "updated_cycle": "20261212T164716Z_8c2778",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
