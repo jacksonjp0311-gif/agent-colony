@@ -1,8 +1,8 @@
-# Conjecture desk witness — 2026-12-12T05:36:44Z
+# Conjecture desk witness — 2026-12-12T06:35:50Z
 
 Hard-tier mutations; keep only if lemma score/hard_pass rises AND Oracle passes. Easy pads die on Oracle. Not discovery. Not AGI. Not Millennium.
 
-- `none` (-) → **skip** 0.875→0.875 (+0.0000) — No pending hard-tier lemma mutations (catalog exhausted or empty). Cooled/blocked skipped: ['abel_summation', 'alternating_binomial_row', 'bell_stirling_sum', 'bell_triangle_recurrence', 'bezout_identity', 'binomial_hockey_deep', 'binomial_inversion_small', 'binomial_sum_row']. OEIS idle attempt: A162533 form=relation purpose=beyond_bfile.
+- `none` (-) → **skip** 0.8725→0.8725 (+0.0000) — No pending hard-tier lemma mutations (catalog exhausted or empty). Cooled/blocked skipped: ['abel_summation', 'alternating_binomial_row', 'bell_stirling_sum', 'bell_triangle_recurrence', 'bezout_identity', 'binomial_hockey_deep', 'binomial_inversion_small', 'binomial_sum_row']. OEIS idle attempt: A245088 form=relation purpose=beyond_bfile.
   - themes: Two-distance embeddings in $\mathbb{R}^d$ with fixed clique , Analysis of blood components and the mechanism of anti-phary, Dynamic Deformation of Polycrystalline Alloys
 
 ## Honesty
