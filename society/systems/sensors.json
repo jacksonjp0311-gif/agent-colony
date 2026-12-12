@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-12T10:40:40Z",
-  "cycle_id": "20261212T103955Z_b4548f",
+  "ts": "2026-12-12T12:05:57Z",
+  "cycle_id": "20261212T120516Z_e2bcc3",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -94,10 +94,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8285,
-      "slope": -0.00096,
+      "last": 0.847,
+      "slope": -0.00098,
       "min": 0.8285,
-      "max": 0.8494
+      "max": 0.8492
     },
     "novelty": {
       "last": 0.4667,
@@ -126,7 +126,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0197,
+    "aggregate_range": 0.0189,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -274,33 +274,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.464,
+      "ratio": 0.966,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.477,
+      "ratio": 0.981,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.469,
+      "ratio": 0.999,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.528,
-      "drift": true
+      "ratio": 1.036,
+      "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.636,
-      "drift": true
+      "ratio": 1.116,
+      "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 927275715,
+      "goldbach_even": 930475715,
       "collatz_descent": 1055800000,
-      "legendre_square_gap": 5324607,
-      "lehmer_totient": 511000001,
+      "legendre_square_gap": 5340607,
+      "lehmer_totient": 512600001,
       "erdos_straus": 2196091,
       "twin_primes_hl": 1318200000,
       "oeis_A104062_next": 518690000001
@@ -356,18 +356,18 @@
     "last": [
       [
         null,
+        "2026-12-12T09:46:17Z"
+      ],
+      [
+        "success",
         "2026-12-12T08:22:37Z"
       ],
       [
         "success",
         "2026-12-12T07:00:34Z"
-      ],
-      [
-        "success",
-        "2026-12-12T06:06:28Z"
       ]
     ],
-    "fetched_at": "2026-12-12T08:26:41Z"
+    "fetched_at": "2026-12-12T11:26:48Z"
   },
   "feeds": {
     "by_source": {
@@ -386,63 +386,67 @@
     "last_run": {
       "sources": {
         "arxiv": {
+          "error": "",
+          "fetched": 8,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
+          "error": "",
+          "fetched": 5,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 7,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 1,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-12T08:26:41Z"
+      "ts": "2026-12-12T11:26:39Z"
     },
     "health": {
       "arxiv": {
         "fail": 20,
-        "ok": 161
+        "ok": 162
       },
       "crossref": {
         "fail": 0,
-        "ok": 165
+        "ok": 166
       },
       "oeis": {
         "fail": 0,
-        "ok": 165
+        "ok": 166
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 161
+        "ok": 162
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 165
+        "ok": 166
       }
     }
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "bench_timing_drift: lemma_microbench, kinematics_microbench",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
