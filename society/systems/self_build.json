@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1075,
+ "cycle_index": 1078,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261212T211404Z_4c0ae3",
+  "cycle_id": "20261212T221543Z_de43ed",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,49 +509,43 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 174,
-     "duplicate": 13,
-     "trivial_formal": 2,
-     "trivial_shuffle_null": 1,
-     "trivial_idle_part": 5,
-     "trivial_implied_parts": 39,
+     "fitted": 180,
+     "duplicate": 15,
+     "trivial_formal": 0,
+     "trivial_shuffle_null": 3,
+     "trivial_idle_part": 9,
+     "trivial_implied_parts": 49,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
-     "trivial_case_split": 0,
+     "trivial_case_split": 1,
      "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
-     "trivial_digit_rule": 0,
-     "expected_by_closure": 3,
+     "trivial_digit_rule": 1,
+     "expected_by_closure": 6,
      "loose_inequality": 0,
-     "tested": 24,
-     "survived": 6,
-     "falsified": 18,
-     "machine_checked": 3,
+     "tested": 19,
+     "survived": 8,
+     "falsified": 11,
+     "machine_checked": 6,
      "surprises": 0,
-     "known_result": 1,
-     "oeis_known": 0,
+     "known_result": 0,
+     "oeis_known": 2,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "no_reference_found": 2,
-     "explained_by_known_check": 2,
-     "trivial_confirmed on range": 4
+     "trivial_known_in_principle(compositional)": 1,
+     "trivial_known_in_principle(definition_parity)": 1,
+     "trivial_confirmed on range": 1
     }
    },
    {
     "component": "oeis_prediction_error",
     "n": 1,
-    "actions": 0,
-    "skipped": "nothing_open"
-   },
-   {
-    "component": "oeis_calibrated_vote",
-    "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A295287_0"
+     "oc_A176479_0"
     ]
    },
    {
@@ -559,23 +553,83 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A156894_0"
+     "oc_A220902_0"
+    ]
+   },
+   {
+    "component": "oeis_calibrated_vote",
+    "n": 1,
+    "actions": 1,
+    "ids": [
+     "oc_A027175_0"
     ]
    }
   ],
-  "actions": 3,
-  "cpu_s": 67.181
+  "actions": 4,
+  "cpu_s": 111.081
  },
  "last_skip": {
-  "cycle_id": "20261212T211404Z_4c0ae3",
-  "reason": "self_heal_trial_open"
+  "cycle_id": "20261212T221543Z_de43ed",
+  "reason": "no_candidate_passed_self_test",
+  "rejected": [
+   {
+    "id": "bp_00efb7ae5baaa038",
+    "operator": "replace",
+    "reason": "dead_step:new_data_extra_push"
+   },
+   {
+    "id": "bp_02eae7f7c52efc38",
+    "operator": "replace",
+    "reason": "dead_step:new_data_extra_push"
+   },
+   {
+    "id": "bp_1493d0fa33468995",
+    "operator": "replace",
+    "reason": "dead_step:new_data_extra_push"
+   },
+   {
+    "id": "bp_3b6bfa603618caa2",
+    "operator": "replace",
+    "reason": "dead_step:new_data_extra_push"
+   },
+   {
+    "id": "bp_0a683aaa7dbccde5",
+    "operator": "replace",
+    "reason": "dead_step:oeis_replay_buffer"
+   },
+   {
+    "id": "bp_2e28edd7b4fff161",
+    "operator": "replace",
+    "reason": "dead_step:oeis_replay_buffer"
+   },
+   {
+    "id": "bp_32ecf364f5131dd1",
+    "operator": "replace",
+    "reason": "dead_step:oeis_replay_buffer"
+   },
+   {
+    "id": "bp_ec40012b92726555",
+    "operator": "replace",
+    "reason": "dead_step:oeis_replay_buffer"
+   },
+   {
+    "id": "bp_d0cb5580c68093cd",
+    "operator": "jump",
+    "reason": "dead_step:oeis_prediction_error"
+   },
+   {
+    "id": "bp_d96a347e80bdbb1f",
+    "operator": "resize",
+    "reason": "dead_step:oeis_prediction_error"
+   }
+  ]
  },
  "kept_count": 4,
  "reverted_count": 16,
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261212T191147Z_f368be",
+ "last_propose_cycle": "20261212T221543Z_de43ed",
  "operator_stats": {
   "add": {
    "tried": 7,
