@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "when": "2026-12-13T13:16:01+0000",
+  "when": "2026-12-13T14:25:09+0000",
   "checks": [
     {
       "check": "ablation_switches_off",
