@@ -9,14 +9,14 @@
     "meta-learning": 1,
     "autogpt-loops": 1,
     "opendevin": 1,
-    "debate": 2855,
-    "agent-societies": 125691,
+    "debate": 2858,
+    "agent-societies": 125835,
     "recursive-self-improvement": 2,
-    "compute-useful-math": 4030,
+    "compute-useful-math": 4033,
     "mathematics-foundations": 1,
-    "open-math-problems": 13072
+    "open-math-problems": 13087
   },
   "source": "gather_pass",
-  "updated_at": "2026-12-12T23:08:11Z",
-  "updated_cycle": "20261212T230626Z_ff2d28"
+  "updated_at": "2026-12-13T00:05:12Z",
+  "updated_cycle": "20261213T000335Z_65766d"
 }
