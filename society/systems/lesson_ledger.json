@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T08:40:01Z",
-  "updated_cycle": "20261213T083612Z_e45f92",
+  "updated_at": "2026-12-13T09:49:38Z",
+  "updated_cycle": "20261213T094439Z_2eaccf",
   "n_active": 80,
   "n_keeps": 0,
   "n_reverts": 0,
@@ -19,9 +19,9 @@
   },
   "recent": [
     {
-      "id": "les_Z_f06842_conjecture",
-      "ts": "2026-12-13T08:21:58Z",
-      "cycle_id": "20261213T081806Z_f06842",
+      "id": "les_Z_284baa_conjecture",
+      "ts": "2026-12-13T09:24:57Z",
+      "cycle_id": "20261213T091958Z_284baa",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -48,7 +48,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261213T081806Z_f06842",
+        "cycle_id": "20261213T091958Z_284baa",
         "check": "conjecture",
         "evidence": []
       },
@@ -57,9 +57,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_f06842_vandermonde",
-      "ts": "2026-12-13T08:22:02Z",
-      "cycle_id": "20261213T081806Z_f06842",
+      "id": "les_Z_284baa_vandermonde",
+      "ts": "2026-12-13T09:25:15Z",
+      "cycle_id": "20261213T091958Z_284baa",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -83,7 +83,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T081806Z_f06842",
+        "cycle_id": "20261213T091958Z_284baa",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -92,9 +92,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_f06842_binomial_identities",
-      "ts": "2026-12-13T08:22:03Z",
-      "cycle_id": "20261213T081806Z_f06842",
+      "id": "les_Z_284baa_binomial_identities",
+      "ts": "2026-12-13T09:25:16Z",
+      "cycle_id": "20261213T091958Z_284baa",
       "type": "skip",
       "decision": "skip",
       "check": "oracle_seen_claim",
@@ -117,7 +117,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T081806Z_f06842",
+        "cycle_id": "20261213T091958Z_284baa",
         "check": "oracle_seen_claim",
         "evidence": []
       },
@@ -126,9 +126,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
     },
     {
-      "id": "les_Z_f06842_pilot",
-      "ts": "2026-12-13T08:22:20Z",
-      "cycle_id": "20261213T081806Z_f06842",
+      "id": "les_Z_284baa_pilot",
+      "ts": "2026-12-13T09:25:35Z",
+      "cycle_id": "20261213T091958Z_284baa",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -151,7 +151,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261213T081806Z_f06842",
+        "cycle_id": "20261213T091958Z_284baa",
         "check": "pilot",
         "evidence": []
       },
@@ -160,9 +160,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
     },
     {
-      "id": "les_Z_d29e73_conjecture",
-      "ts": "2026-12-13T08:30:38Z",
-      "cycle_id": "20261213T082720Z_d29e73",
+      "id": "les_Z_7e612e_conjecture",
+      "ts": "2026-12-13T09:38:04Z",
+      "cycle_id": "20261213T093323Z_7e612e",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -176,7 +176,7 @@
       "genome_prior": {},
       "catalog_hint": {
         "oeis_idle": "beyond_bfile",
-        "target": "oc_A298794_0"
+        "target": "oc_A162533_0"
       },
       "proposal_fingerprint": "",
       "tags": [
@@ -189,7 +189,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261213T082720Z_d29e73",
+        "cycle_id": "20261213T093323Z_7e612e",
         "check": "conjecture",
         "evidence": []
       },
@@ -198,9 +198,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_d29e73_binomial_identities",
-      "ts": "2026-12-13T08:30:43Z",
-      "cycle_id": "20261213T082720Z_d29e73",
+      "id": "les_Z_7e612e_binomial_identities",
+      "ts": "2026-12-13T09:38:11Z",
+      "cycle_id": "20261213T093323Z_7e612e",
       "type": "skip",
       "decision": "skip",
       "check": "oracle_seen_claim",
@@ -223,7 +223,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T082720Z_d29e73",
+        "cycle_id": "20261213T093323Z_7e612e",
         "check": "oracle_seen_claim",
         "evidence": []
       },
@@ -232,9 +232,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
     },
     {
-      "id": "les_Z_d29e73_vandermonde",
-      "ts": "2026-12-13T08:30:44Z",
-      "cycle_id": "20261213T082720Z_d29e73",
+      "id": "les_Z_7e612e_vandermonde",
+      "ts": "2026-12-13T09:38:11Z",
+      "cycle_id": "20261213T093323Z_7e612e",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -258,7 +258,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T082720Z_d29e73",
+        "cycle_id": "20261213T093323Z_7e612e",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -267,9 +267,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_d29e73_pilot",
-      "ts": "2026-12-13T08:31:02Z",
-      "cycle_id": "20261213T082720Z_d29e73",
+      "id": "les_Z_7e612e_pilot",
+      "ts": "2026-12-13T09:38:30Z",
+      "cycle_id": "20261213T093323Z_7e612e",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -292,7 +292,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261213T082720Z_d29e73",
+        "cycle_id": "20261213T093323Z_7e612e",
         "check": "pilot",
         "evidence": []
       },
@@ -301,9 +301,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
     },
     {
-      "id": "les_Z_e45f92_conjecture",
-      "ts": "2026-12-13T08:39:37Z",
-      "cycle_id": "20261213T083612Z_e45f92",
+      "id": "les_Z_2eaccf_conjecture",
+      "ts": "2026-12-13T09:49:13Z",
+      "cycle_id": "20261213T094439Z_2eaccf",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -317,7 +317,7 @@
       "genome_prior": {},
       "catalog_hint": {
         "oeis_idle": "beyond_bfile",
-        "target": "oc_A298793_0"
+        "target": "oc_A308758_0"
       },
       "proposal_fingerprint": "",
       "tags": [
@@ -330,7 +330,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261213T083612Z_e45f92",
+        "cycle_id": "20261213T094439Z_2eaccf",
         "check": "conjecture",
         "evidence": []
       },
@@ -339,9 +339,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_e45f92_binomial_identities",
-      "ts": "2026-12-13T08:39:42Z",
-      "cycle_id": "20261213T083612Z_e45f92",
+      "id": "les_Z_2eaccf_binomial_identities",
+      "ts": "2026-12-13T09:49:18Z",
+      "cycle_id": "20261213T094439Z_2eaccf",
       "type": "skip",
       "decision": "skip",
       "check": "oracle_seen_claim",
@@ -364,7 +364,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T083612Z_e45f92",
+        "cycle_id": "20261213T094439Z_2eaccf",
         "check": "oracle_seen_claim",
         "evidence": []
       },
@@ -373,9 +373,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `binomial_identities` contradicts decision=skip"
     },
     {
-      "id": "les_Z_e45f92_vandermonde",
-      "ts": "2026-12-13T08:39:42Z",
-      "cycle_id": "20261213T083612Z_e45f92",
+      "id": "les_Z_2eaccf_vandermonde",
+      "ts": "2026-12-13T09:49:19Z",
+      "cycle_id": "20261213T094439Z_2eaccf",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -399,7 +399,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261213T083612Z_e45f92",
+        "cycle_id": "20261213T094439Z_2eaccf",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -408,9 +408,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_e45f92_pilot",
-      "ts": "2026-12-13T08:40:00Z",
-      "cycle_id": "20261213T083612Z_e45f92",
+      "id": "les_Z_2eaccf_pilot",
+      "ts": "2026-12-13T09:49:38Z",
+      "cycle_id": "20261213T094439Z_2eaccf",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -433,7 +433,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261213T083612Z_e45f92",
+        "cycle_id": "20261213T094439Z_2eaccf",
         "check": "pilot",
         "evidence": []
       },
