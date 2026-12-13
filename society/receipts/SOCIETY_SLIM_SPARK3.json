@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-13T06:45:13Z",
+  "when": "2026-12-13T07:43:01Z",
   "mile": "spark3-port",
   "cycle_count": 894,
   "fitness_latest": {
@@ -655,7 +655,7 @@
   },
   "benches": {
     "ok_all": true,
-    "aggregate_score": 0.9206
+    "aggregate_score": 0.9191
   },
   "novelty_gate": {
     "hits": 14,
@@ -675,7 +675,7 @@
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261213T062816Z_80f65c"
+    "cycle_id": "20261213T073425Z_4ea23c"
   },
   "oracle": {
     "passes": 641,
