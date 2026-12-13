@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-13T02:45:21Z",
+  "ts": "2026-12-13T05:20:50Z",
   "version": 1,
-  "latest_cycle_id": "20261213T023719Z_ebddbb",
+  "latest_cycle_id": "20261213T044827Z_653adc",
   "latest_revision_count": 0,
   "total_revisions": 4,
   "latest_revisions": [],
   "latest_inputs": {
     "pattern_kinds": [
-      "pulsemesh_ops_health",
+      "pulsemesh_goes_live",
       "global_weather_spread",
-      "pulsemesh_goes_live"
+      "pulsemesh_ops_health"
     ],
     "n_residual_conflicts": 24,
     "oracle_easy_pad_kills": 32,
-    "fitness_delta": 0.016700000000000048,
+    "fitness_delta": -0.000500000000000056,
     "kp": null
   },
   "examples": [
