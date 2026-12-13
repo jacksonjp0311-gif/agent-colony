@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T07:34:41Z",
+ "ts": "2026-12-13T08:36:30Z",
  "mode": "live",
  "n_authored": 110,
  "n_candidates": 0,
@@ -20,7 +20,7 @@
   "sieve_grace_hours": 0.25,
   "max_per_run": 60
  },
- "cycle_id": "20261213T073425Z_4ea23c",
+ "cycle_id": "20261213T083612Z_e45f92",
  "applied": {
   "applied": 0
  },
