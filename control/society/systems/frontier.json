@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T01:22:21Z",
+  "updated_at": "2026-12-13T02:26:56Z",
   "label": "bounded evidence, not proof",
   "proof": false,
   "targets": {
     "goldbach_even": {
       "family": "goldbach",
       "status": "open",
-      "verified_hi": 1085490883,
+      "verified_hi": 1087090883,
       "literature": "Published computations report verification far beyond this range (e.g. Oliveira e Silva, Herzog & Pardi, to 4·10^18).",
       "window": 1600000,
       "result": null
@@ -23,7 +23,7 @@
     "legendre_square_gap": {
       "family": "legendre",
       "status": "open",
-      "verified_hi": 6364607,
+      "verified_hi": 6380607,
       "literature": "Implied far beyond this range by published prime-gap computations; open in general.",
       "window": 16000,
       "result": null
@@ -39,7 +39,7 @@
     "erdos_straus": {
       "family": "erdos_straus",
       "status": "open",
-      "verified_hi": 2371323,
+      "verified_hi": 2373823,
       "literature": "Published computer searches reach far beyond this range; open in general.",
       "window": 2500,
       "result": null
@@ -272,12 +272,12 @@
   },
   "reviews": [],
   "last": {
-    "target": "collatz_descent",
-    "lo": 1260600001,
-    "hi": 1263800000,
+    "target": "legendre_square_gap",
+    "lo": 6364608,
+    "hi": 6380607,
     "outcome": "extended",
-    "verified_hi": 1263800000,
-    "cycle_id": "20261213T011926Z_69fff1"
+    "verified_hi": 6380607,
+    "cycle_id": "20261213T022431Z_6e4497"
   },
   "note": "Frontier evidence is bounded evidence, not proof; it is never scored as a proof."
 }
