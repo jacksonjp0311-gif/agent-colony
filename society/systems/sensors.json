@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-14T19:37:04Z",
-  "cycle_id": "20261214T193632Z_c06308",
+  "ts": "2026-12-14T20:44:09Z",
+  "cycle_id": "20261214T204336Z_8877e7",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
-      "fft_signal": 11
+      "fft_signal": 14
     },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.848,
-      "slope": 0.000645,
-      "min": 0.8285,
+      "last": 0.847,
+      "slope": 8.4e-05,
+      "min": 0.8457,
       "max": 0.8484
     },
     "novelty": {
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0027,
+    "aggregate_range": 0.0024,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.78,
+      "ratio": 0.817,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.769,
+      "ratio": 0.801,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.834,
+      "ratio": 0.815,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.809,
+      "ratio": 0.942,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.7,
+      "ratio": 0.891,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 981675715,
+      "goldbach_even": 984875715,
       "collatz_descent": 1110200000,
-      "legendre_square_gap": 5596607,
-      "lehmer_totient": 538200001,
+      "legendre_square_gap": 5612607,
+      "lehmer_totient": 539800001,
       "erdos_straus": 2268243,
       "twin_primes_hl": 1386200000,
       "oeis_A104062_next": 518690000001
@@ -231,7 +231,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4500,
+        "challenged": 4497,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -239,7 +239,7 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 112,
+        "challenged": 115,
         "blocked": 0
       }
     },
@@ -273,18 +273,18 @@
     "last": [
       [
         null,
+        "2026-12-14T20:11:32Z"
+      ],
+      [
+        "success",
         "2026-12-14T19:09:03Z"
       ],
       [
         "success",
         "2026-12-14T16:22:49Z"
-      ],
-      [
-        "success",
-        "2026-12-14T16:19:41Z"
       ]
     ],
-    "fetched_at": "2026-12-14T19:13:05Z"
+    "fetched_at": "2026-12-14T20:17:37Z"
   },
   "feeds": {
     "by_source": {
@@ -303,41 +303,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 6,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 3,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 4,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-14T19:12:57Z"
+      "ts": "2026-12-14T20:17:37Z"
     },
     "health": {
       "arxiv": {
