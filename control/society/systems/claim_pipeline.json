@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:47:56Z",
-  "updated_cycle": "20261214T144542Z_9b5ba9",
+  "updated_at": "2026-12-14T16:34:54Z",
+  "updated_cycle": "20261214T163237Z_5c2a0d",
   "n_claims": 2,
   "n_proposed": 0,
   "recent_claims": [
@@ -19,8 +19,8 @@
       "bench_hint": "lemma_microbench hard:vandermonde*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.8706 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-14T14:47:56Z",
+      "note": "lemma score=0.8722 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-14T16:34:54Z",
       "not_discovery": true
     },
     {
@@ -32,31 +32,13 @@
         "arxiv_id": "2612.19029",
         "doi": "",
         "url": "https://arxiv.org/abs/2612.19029",
-        "source": "arxiv",
-        "why_believe": {
-          "components": [],
-          "ranges_tested": {},
-          "challenger": "Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 89624506858778) in 0.00s",
-          "challenger_blocked": false,
-          "seed": 89624506858778,
-          "text": "Believe `fft_signal`: components (none); ranges tested {}; Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 89624506858778) in 0.00s.",
-          "generated_by": "colony.challenger",
-          "free_text_from_feeds": false,
-          "theme_id": "fft_signal",
-          "bench_hint": "fft_microbench"
-        },
-        "bus_receipt": {
-          "msg_id": "msg_68285b7d0d",
-          "channel": "science",
-          "cycle_id": "20261214T144542Z_9b5ba9",
-          "claim_id": "cl_fft_signal_261219029"
-        }
+        "source": "arxiv"
       },
       "bench_hint": "fft_microbench",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "fft ok=True score=1.0 | bus_receipt=science:msg_68285b7d0d | oracle=KILL kills=['held_out:no_theme_held_out_window', 'collective_kill'] bus_ok=True | novelty_gate novel=False | oracle_blocked_propose",
-      "ts": "2026-12-14T14:47:56Z",
+      "note": "fft ok=True score=1.0 | recovery_identical_kills",
+      "ts": "2026-12-14T16:34:54Z",
       "not_discovery": true
     }
   ],
