@@ -1,9 +1,11 @@
 {
-  "ts": "2026-12-13T22:05:30Z",
-  "cycle_id": "20261213T220456Z_25611c",
+  "ts": "2026-12-14T14:46:09Z",
+  "cycle_id": "20261214T144542Z_9b5ba9",
   "lemma_streaks": {
     "revert_streaks": [],
-    "oracle_kills_by_theme": {},
+    "oracle_kills_by_theme": {
+      "fft_signal": 2
+    },
     "recent": {
       "stem_ideal_gas_isochoric": {
         "last": "skip",
@@ -17,28 +19,28 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8574,
-      "slope": 0.0,
-      "min": 0.8574,
+      "last": 0.8509,
+      "slope": -0.000483,
+      "min": 0.85,
       "max": 0.8574
     },
     "novelty": {
-      "last": 0.75,
-      "slope": 0.0,
-      "min": 0.75,
+      "last": 0.6,
+      "slope": -0.01049,
+      "min": 0.6,
       "max": 0.75
     },
     "kill_rate": {
-      "last": 0.3917,
-      "slope": 0.0,
+      "last": 0.3931,
+      "slope": 7.6e-05,
       "min": 0.3917,
-      "max": 0.3917
+      "max": 0.3931
     },
     "kill_rate_term": {
-      "last": 0.9025,
-      "slope": 0.0,
+      "last": 0.9038,
+      "slope": 7.2e-05,
       "min": 0.9025,
-      "max": 0.9025
+      "max": 0.9038
     },
     "lesson_uptake": {
       "last": 0.9,
@@ -49,7 +51,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0,
+    "aggregate_range": 0.0074,
     "novelty_max": 0.75,
     "window": 6,
     "reason": "moving"
@@ -201,10 +203,10 @@
     "verified": {
       "goldbach_even": 1099890883,
       "collatz_descent": 1289400000,
-      "legendre_square_gap": 6492607,
-      "lehmer_totient": 627800001,
+      "legendre_square_gap": 6508607,
+      "lehmer_totient": 629400001,
       "erdos_straus": 2398335,
-      "twin_primes_hl": 1610200000,
+      "twin_primes_hl": 1614200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -216,7 +218,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4624,
+        "challenged": 4622,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -224,12 +226,12 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 100,
+        "challenged": 102,
         "blocked": 0
       }
     },
-    "post_challenger_oracle_kill_rate": 0.345,
-    "post_challenger_oracle_judged": 371,
+    "post_challenger_oracle_kill_rate": 0.3485,
+    "post_challenger_oracle_judged": 373,
     "pre_challenger_oracle_kill_rate": 0.1488,
     "pre_challenger_oracle_judged": 215,
     "post_challenger_frontier_recheck_fail_rate": 0.0,

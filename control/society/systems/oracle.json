@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-11-12T23:26:43Z",
+  "updated_at": "2026-12-14T14:47:55Z",
   "passes": 528,
-  "kills": 340,
+  "kills": 343,
   "easy_pad_kills": 32,
-  "kill_rate": 0.3917,
+  "kill_rate": 0.3938,
   "kill_rate_scope": "full_log",
   "recent_window": {
     "rows": 60,
@@ -20,6 +20,7 @@
     "authored_sieve_residue_bal_g6_6_6_w2"
   ],
   "unique_mutations_kill": [
+    "fft_signal",
     "oc_A026772_0",
     "oc_A165064_0",
     "oc_A229019_0",
@@ -54,16 +55,31 @@
     },
     "stem_mutations": [
       "energy_work",
+      "stem_elastic_collision",
+      "stem_kepler_third_law",
+      "stem_shm_energy",
+      "stem_resistor_power_balance",
+      "stem_isothermal_work",
+      "stem_snell_least_time",
+      "stem_rc_discharge",
+      "stem_thin_lens_matrix",
+      "stem_velocity_addition",
+      "stem_wheatstone_balance",
+      "stem_ideal_gas_isochoric",
+      "stem_malus_law",
+      "stem_radioactive_decay",
+      "stem_bernoulli_pressure",
+      "stem_capacitance_series",
+      "stem_doppler_stationary",
       "stem_easy_pad_units"
     ],
     "note": "Widen Oracle mutate distribution. Fail kills keep. Not discovery."
   },
   "latest": {
-    "ts": "2026-11-12T23:26:43Z",
+    "ts": "2026-12-14T14:47:55Z",
     "passed": false,
     "kills": [
-      "stripped:stripped_not_useful_fail",
-      "held_out:held_out_fail",
+      "held_out:no_theme_held_out_window",
       "collective_kill"
     ],
     "hear": {
@@ -73,33 +89,26 @@
       "attack_weight": 0.35,
       "support_weight": 0.55,
       "msg_ids": [
-        "msg_fdafb500ea",
-        "msg_34f997a6f4",
-        "msg_64ef3b8786"
+        "msg_838675266f",
+        "msg_df89a0a7aa",
+        "msg_cf59310d46"
       ],
-      "propose": "PROPOSE for Oracle HEAR: `oc_A229019_0` kind=oeis_conjecture. Conjecture: all terms are positive. Not discovery. cycle=20261112T232548Z_58f73d.",
-      "attack": "WEIGH: `oc_A229019_0` (oeis_conjecture) \u2014 require held-out harder + stripped baseline fail + CAS probe. No Oracle pass \u2192 no keep."
+      "propose": "PROPOSE for Oracle HEAR: `fft_signal` kind=claim_theme. CLAIM CANDIDATE (not discovered): paper themes around `fft_signal` from `Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "attack": "WEIGH: `fft_signal` (claim_theme) \u2014 require held-out harder + stripped baseline fail + CAS probe. No Oracle pass \u2192 no keep."
     },
     "sense": {
       "stripped": {
-        "already_enabled": false,
-        "in_catalog": false,
-        "hard_pass": 162,
-        "hard_n": 162,
-        "score": 0.8817,
-        "stripped_fails_usefulness": false,
-        "ok_for_oracle": false,
-        "reason": "stripped_not_useful_fail"
+        "stripped_fails_usefulness": true,
+        "reason": "claim_or_bench_path",
+        "ok_for_oracle": true,
+        "kind_path": "claim_theme"
       },
       "held_out": {
         "survives": false,
         "ok_for_oracle": false,
-        "hard_pass": 162,
-        "hard_n": 162,
-        "ok": true,
-        "score": 0.882,
-        "shifted_window": null,
-        "reason": "held_out_fail"
+        "reason": "no_theme_held_out_window",
+        "theme_window": null,
+        "mutation": "fft_signal"
       },
       "cas": {
         "cas_ok": true,
@@ -122,8 +131,7 @@
         ]
       },
       "kills": [
-        "stripped:stripped_not_useful_fail",
-        "held_out:held_out_fail"
+        "held_out:no_theme_held_out_window"
       ],
       "sense_pass": false
     },
@@ -171,16 +179,16 @@
         }
       },
       "still_candidate_until_authorize": true,
-      "mutation": "oc_A229019_0",
-      "kind": "oeis_conjecture",
+      "mutation": "fft_signal",
+      "kind": "claim_theme",
       "note": "Collective keep weight only if Oracle SENSE passes. Durable accepted still needs human authorize P\u22650.70 selective."
     },
     "fitness_credit": false,
-    "mutation": "oc_A229019_0",
-    "kind": "oeis_conjecture",
-    "source": "stall_perturb",
-    "cycle_id": "20261112T232548Z_58f73d",
-    "note": "Oracle FAIL kills keep. kills=['stripped:stripped_not_useful_fail', 'held_out:held_out_fail', 'collective_kill']. No fitness credit.",
+    "mutation": "fft_signal",
+    "kind": "claim_theme",
+    "source": "claim_pipeline",
+    "cycle_id": "20261214T144542Z_9b5ba9",
+    "note": "Oracle FAIL kills keep. kills=['held_out:no_theme_held_out_window', 'collective_kill']. No fitness credit.",
     "not_agi": true,
     "not_discovery": true
   },
