@@ -1,18 +1,20 @@
 {
-  "ts": "2026-12-13T23:59:24Z",
-  "cycle_id": "20261213T235842Z_a9b545",
+  "ts": "2026-12-14T15:39:26Z",
+  "cycle_id": "20261214T153844Z_28611e",
   "lemma_streaks": {
     "revert_streaks": [],
-    "oracle_kills_by_theme": {},
+    "oracle_kills_by_theme": {
+      "fft_signal": 2
+    },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8471,
-      "slope": -0.000258,
-      "min": 0.8466,
-      "max": 0.8498
+      "last": 0.846,
+      "slope": -0.000786,
+      "min": 0.8285,
+      "max": 0.8488
     },
     "novelty": {
       "last": 0.4667,
@@ -41,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0018,
+    "aggregate_range": 0.0191,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.213,
+      "ratio": 1.112,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.229,
+      "ratio": 1.124,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.228,
+      "ratio": 1.112,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.181,
+      "ratio": 1.067,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.198,
+      "ratio": 1.163,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 975275715,
+      "goldbach_even": 978475715,
       "collatz_descent": 1103800000,
-      "legendre_square_gap": 5564607,
-      "lehmer_totient": 535000001,
+      "legendre_square_gap": 5580607,
+      "lehmer_totient": 536600001,
       "erdos_straus": 2263243,
       "twin_primes_hl": 1378200000,
       "oeis_A104062_next": 518690000001
@@ -229,7 +231,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4511,
+        "challenged": 4509,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -237,7 +239,7 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 101,
+        "challenged": 103,
         "blocked": 0
       }
     },
@@ -266,34 +268,34 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.9091,
+    "success_rate": 0.7273,
     "completed": 11,
     "last": [
       [
         null,
-        "2026-12-13T21:49:49Z"
+        "2026-12-14T14:33:13Z"
       ],
       [
         "success",
-        "2026-12-13T20:28:43Z"
+        "2026-12-13T22:52:05Z"
       ],
       [
-        "success",
-        "2026-12-13T19:27:26Z"
+        "skipped",
+        "2026-12-13T22:52:02Z"
       ]
     ],
-    "fetched_at": "2026-12-13T21:54:19Z"
+    "fetched_at": "2026-12-14T14:37:59Z"
   },
   "feeds": {
     "by_source": {
-      "arxiv": 459,
+      "arxiv": 465,
       "oeis": 5,
       "crossref": 213,
       "wikipedia": 22,
       "oeis_conj": 250
     },
     "by_kind": {
-      "paper": 672,
+      "paper": 678,
       "sequence": 5,
       "summary": 22,
       "conj_sequence": 250
@@ -301,63 +303,69 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 8,
+          "new": 6,
+          "ok": true
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 7,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 1,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-13T21:54:18Z"
+      "ts": "2026-12-14T14:37:49Z"
     },
     "health": {
       "arxiv": {
         "fail": 20,
-        "ok": 169
+        "ok": 170
       },
       "crossref": {
         "fail": 0,
-        "ok": 173
+        "ok": 174
       },
       "oeis": {
         "fail": 0,
-        "ok": 173
+        "ok": 174
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 169
+        "ok": 170
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 173
+        "ok": 174
       }
     }
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
+    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
+    "ci_health: success_rate 0.7273 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }

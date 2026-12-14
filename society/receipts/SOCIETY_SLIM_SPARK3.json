@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-14T00:11:18Z",
+  "when": "2026-12-14T15:51:11Z",
   "mile": "spark3-port",
   "cycle_count": 894,
   "fitness_latest": {
@@ -665,7 +665,7 @@
     "action_changed": true,
     "code_touched": true,
     "bus_metrics": {
-      "reply_rate": 0.9286,
+      "reply_rate": 0.963,
       "peer_cite_rate": 1.0,
       "action_changed_from_message": 1.0,
       "reply_quality": 0.9114
@@ -675,7 +675,7 @@
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261213T235842Z_a9b545"
+    "cycle_id": "20261214T153844Z_28611e"
   },
   "oracle": {
     "passes": 641,
