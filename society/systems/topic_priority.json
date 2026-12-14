@@ -66,12 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "`meta-learning`",
+      "topic": "$k$-jacobsthal",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "ai-powered",
+      "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-14T15:45:07Z",
-  "updated_cycle": "20261214T153844Z_28611e",
+  "updated_at": "2026-12-14T17:20:43Z",
+  "updated_cycle": "20261214T171554Z_54a282",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
