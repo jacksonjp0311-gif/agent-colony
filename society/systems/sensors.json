@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-14T22:01:48Z",
-  "cycle_id": "20261214T220105Z_07411c",
+  "ts": "2026-12-14T23:25:24Z",
+  "cycle_id": "20261214T232433Z_1074a3",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
-      "fft_signal": 17
+      "fft_signal": 20
     },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8461,
-      "slope": 4e-06,
-      "min": 0.8457,
+      "last": 0.8456,
+      "slope": -0.000174,
+      "min": 0.8456,
       "max": 0.8484
     },
     "novelty": {
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0017,
+    "aggregate_range": 0.0015,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.363,
-      "drift": false
+      "ratio": 1.508,
+      "drift": true
     },
     "fft_stress_microbench": {
-      "ratio": 1.354,
+      "ratio": 1.496,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.341,
+      "ratio": 1.422,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.248,
+      "ratio": 1.404,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.274,
+      "ratio": 1.425,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 984875715,
+      "goldbach_even": 988075715,
       "collatz_descent": 1113400000,
-      "legendre_square_gap": 5612607,
-      "lehmer_totient": 539800001,
+      "legendre_square_gap": 5628607,
+      "lehmer_totient": 541400001,
       "erdos_straus": 2273243,
       "twin_primes_hl": 1390200000,
       "oeis_A104062_next": 518690000001
@@ -231,7 +231,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4494,
+        "challenged": 4491,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -239,7 +239,7 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 118,
+        "challenged": 121,
         "blocked": 0
       }
     },
@@ -273,18 +273,18 @@
     "last": [
       [
         null,
+        "2026-12-14T22:43:31Z"
+      ],
+      [
+        "success",
         "2026-12-14T21:21:15Z"
       ],
       [
         "success",
         "2026-12-14T20:11:32Z"
-      ],
-      [
-        "success",
-        "2026-12-14T19:09:03Z"
       ]
     ],
-    "fetched_at": "2026-12-14T21:26:50Z"
+    "fetched_at": "2026-12-14T22:47:35Z"
   },
   "feeds": {
     "by_source": {
@@ -332,7 +332,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-14T21:26:50Z"
+      "ts": "2026-12-14T22:47:34Z"
     },
     "health": {
       "arxiv": {
@@ -359,6 +359,7 @@
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
+    "bench_timing_drift: fft_microbench",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
     "ci_health: success_rate 0.6364 → be conservative"
   ],
