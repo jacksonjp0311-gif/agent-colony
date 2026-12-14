@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:34:06Z",
-  "updated_cycle": "20261214T182943Z_eba377",
+  "updated_at": "2026-12-14T19:39:59Z",
+  "updated_cycle": "20261214T193632Z_c06308",
   "n_claims": 2,
   "n_proposed": 0,
   "recent_claims": [
@@ -19,8 +19,8 @@
       "bench_hint": "lemma_microbench hard:vandermonde*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.868 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-14T18:34:06Z",
+      "note": "lemma score=0.8742 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-14T19:39:59Z",
       "not_discovery": true
     },
     {
@@ -36,27 +36,27 @@
         "why_believe": {
           "components": [],
           "ranges_tested": {},
-          "challenger": "Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 235492145846192) in 0.00s",
+          "challenger": "Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 3342020600462) in 0.00s",
           "challenger_blocked": false,
-          "seed": 235492145846192,
-          "text": "Believe `fft_signal`: components (none); ranges tested {}; Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 235492145846192) in 0.00s.",
+          "seed": 3342020600462,
+          "text": "Believe `fft_signal`: components (none); ranges tested {}; Challenger not broken: 0 probes (boundary 0, far 0, sample 0, edge 0; seed 3342020600462) in 0.00s.",
           "generated_by": "colony.challenger",
           "free_text_from_feeds": false,
           "theme_id": "fft_signal",
           "bench_hint": "fft_microbench"
         },
         "bus_receipt": {
-          "msg_id": "msg_2fde3b87ae",
+          "msg_id": "msg_4371900bcb",
           "channel": "science",
-          "cycle_id": "20261214T182943Z_eba377",
+          "cycle_id": "20261214T193632Z_c06308",
           "claim_id": "cl_fft_signal_261219029"
         }
       },
       "bench_hint": "fft_microbench",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "fft ok=True score=1.0 | bus_receipt=science:msg_2fde3b87ae | oracle_prescreen_drop held_out:no_theme_held_out_window (not an Oracle verdict)",
-      "ts": "2026-12-14T18:34:06Z",
+      "note": "fft ok=True score=1.0 | bus_receipt=science:msg_4371900bcb | oracle_prescreen_drop held_out:no_theme_held_out_window (not an Oracle verdict)",
+      "ts": "2026-12-14T19:39:59Z",
       "not_discovery": true
     }
   ],
