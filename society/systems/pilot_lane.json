@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mile": "proposal-pilot-sandbox",
-  "updated_at": "2026-12-15T10:33:26Z",
-  "when_et": "2026-12-15 10:33 AM ET",
+  "updated_at": "2026-12-15T11:43:50Z",
+  "when_et": "2026-12-15 11:43 AM ET",
   "pilots": [
     {
       "id": "pilot_test_gather_filter_5c80956e",
@@ -148,5 +148,5 @@
   ],
   "note": "Pilots are reversible sandbox artifacts. Standing promotion needs James selective authorize. Charters/growth may inform only.",
   "last_proposed": "pilot_autonomy_demo_078ddff6",
-  "last_cycle": "20261215T102852Z_c3c3a8"
+  "last_cycle": "20261215T113918Z_fb9bfd"
 }
