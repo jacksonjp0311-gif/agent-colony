@@ -1,19 +1,24 @@
 {
-  "last_attempt_at": "2026-12-15T03:55:24Z",
+  "last_attempt_at": "2026-12-15T05:09:10Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-15T03:55:24Z",
+  "last_ok_at": "2026-12-15T05:09:10Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
-      "abstract_snippet": "Insurance AI raises questions about consent, discrimination, explainability, and institutional responsibility. This paper develops five ethical standards through Kantian, utilitarian, and Rawlsian perspectives and connects empirical evidence to proposed decisions and accountable roles. A retrospective automobile-insurance audit examines 10,301 deduplicated records, including 3,091 held-out records",
-      "url": "https://arxiv.org/abs/2612.20338",
-      "arxiv_id": "2612.20338",
+      "title": "White-Box Model Serving at Scale",
+      "abstract_snippet": "Language models are powerful yet opaque. White-box methods for interpretability, safety monitoring, and activation steering open this black box by inspecting and modifying internal activations during inference. These methods need to scale to frontier models with hundreds of billions of parameters. However, production serving engines such as vLLM and SGLang struggle to support such white-box method",
+      "url": "https://arxiv.org/abs/2612.21589",
+      "arxiv_id": "2612.21589",
       "doi": "",
       "authors": [
-        "Michelle L. Wu"
+        "Zikai Wang",
+        "Jaden Fiotto-Kaufman",
+        "Adam Belfki",
+        "Emma Bortz",
+        "Cheng Tan",
+        "David Bau"
       ],
       "year": 2026,
       "tags": [
@@ -23,20 +28,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T03:55:25Z"
+      "fetched_at": "2026-12-15T05:09:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Transformers Learn to Optimize In-Context Harnesses",
-      "abstract_snippet": "Automated harness optimization improves frozen language models by revising the program around the model from execution feedback. Can a Transformer learn such a revision rule? We study in-context harnesses (ICHs): the harness is the set of demonstrations placed before each query of a frozen in-context learner, the executor. A Transformer proposer writes each new context from the previous contexts a",
-      "url": "https://arxiv.org/abs/2612.20328",
-      "arxiv_id": "2612.20328",
+      "title": "Eight-cycles in folded cubes and double generalized Petersen graphs",
+      "abstract_snippet": "For integers $\\ell,λ,m$, a graph is $[\\ell,λ,m]$-cycle regular if every path on $\\ell+1$ vertices belongs to exactly $λ$ cycles of length $m$. Klobas and Krnc [Discrete Appl. Math. 364 (2025) 74--98] conjectured that for $n\\geq9$ every edge of the folded cube $FQ_{n}$ belongs to $27n^{3}-160n^{2}+291n-158$ cycles of length $8$. We prove this conjecture by lifting $FQ_n$ to the hypercube $Q_{n}$. T",
+      "url": "https://arxiv.org/abs/2612.21582",
+      "arxiv_id": "2612.21582",
       "doi": "",
       "authors": [
-        "Wei Huang",
-        "Mingyuan Bai",
-        "Atsushi Nitanda",
-        "Taiji Suzuki"
+        "Martin Knor",
+        "Riste Škrekovski"
       ],
       "year": 2026,
       "tags": [
@@ -46,17 +49,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T03:55:25Z"
+      "fetched_at": "2026-12-15T05:09:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Too Safe to Learn: Preference Identification through Strategic Interaction",
-      "abstract_snippet": "An agent can learn what a partner wants by committing to a course of action, a \\emph{probe}, and observing the response. The response also carries the risk: probes that tell partners apart can be unsafe with some of them, so demanding safety with every possible partner can make learning slow or impossible. We allow a small expected number of unsafe probes, whoever the partner is, and ask how fast ",
-      "url": "https://arxiv.org/abs/2612.20325",
-      "arxiv_id": "2612.20325",
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "abstract_snippet": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing substantial time and token overhead. While this design can leverage powerful serving models to maintain high-quality long-t",
+      "url": "https://arxiv.org/abs/2612.21580",
+      "arxiv_id": "2612.21580",
       "doi": "",
       "authors": [
-        "Zhengye Han"
+        "Kuai Yu",
+        "Shengwen Liang"
       ],
       "year": 2026,
       "tags": [
@@ -66,22 +70,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T03:55:25Z"
+      "fetched_at": "2026-12-15T05:09:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse",
-      "abstract_snippet": "On-policy distillation (OPD) is an effective way to transfer the capabilities of a large language model to a smaller one: the student model is trained on its own rollouts, with the teacher scoring every token. Existing OPD methods sample a fresh batch of rollouts for every update and use it only once. As a result, sampling and teacher scoring take most of the training time. Does a rollout have to ",
-      "url": "https://arxiv.org/abs/2612.20324",
-      "arxiv_id": "2612.20324",
+      "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
+      "abstract_snippet": "Looped transformers reuse the same layers but cache separate keys and values for each loop. One way to compress these caches is to store a shared reference, or anchor, and encode each remaining loop as a residual relative to that anchor. At fixed storage, lowering anchor precision frees bits for a residual but changes the residuals of every loop that uses the anchor. We introduce LoopDelta to choo",
+      "url": "https://arxiv.org/abs/2612.21564",
+      "arxiv_id": "2612.21564",
       "doi": "",
       "authors": [
-        "Yu Fei",
-        "Simin Fan",
-        "Genglin Liu",
-        "Feng Yao",
-        "Jingbo Shang",
-        "Sameer Singh"
+        "Yihan Xia",
+        "Deen Ma",
+        "Yuekun Tang",
+        "Zibin Lin",
+        "Shengli Zhang",
+        "Qing Yang"
       ],
       "year": 2026,
       "tags": [
@@ -91,17 +95,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T03:55:25Z"
+      "fetched_at": "2026-12-15T05:09:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Generation in the Limit as a Criterion of Scientific Success",
-      "abstract_snippet": "Generative models are judged to be learning, rather than reproducing their training data, when their outputs are valid and novel; Kleinberg and Mullainathan's generation in the limit idealizes this standard for the task of learning a formal language. We ask what it amounts to as a criterion of success for generative AI in science. In the topological framework of formal learning theory, generation ",
-      "url": "https://arxiv.org/abs/2612.20321",
-      "arxiv_id": "2612.20321",
+      "title": "Zero-forcing polynomials of complements of subcubic graphs and of graphs built by unions and joins",
+      "abstract_snippet": "We prove that the zero-forcing polynomial of the complement of every subcubic graph is unimodal. The proof compares triples and quadruples of initially white vertices by counting incidences with pairs in a family of neighborhoods. Log-concavity can fail in this class at every order from 36 onward. Separately, an exact computation shows that 17 is the smallest order of a non-unimodal example obtain",
+      "url": "https://arxiv.org/abs/2612.21558",
+      "arxiv_id": "2612.21558",
       "doi": "",
       "authors": [
-        "Brett Mullins"
+        "Anirudh Kishore"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +115,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T03:55:25Z"
+      "fetched_at": "2026-12-15T05:09:11Z"
     }
   ]
 }
