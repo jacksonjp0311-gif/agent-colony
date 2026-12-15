@@ -1,20 +1,20 @@
 {
-  "ts": "2026-12-15T00:39:06Z",
-  "cycle_id": "20261215T003834Z_79d20b",
+  "ts": "2026-12-15T01:49:16Z",
+  "cycle_id": "20261215T014841Z_3f9c92",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
-      "fft_signal": 23
+      "fft_signal": 26
     },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8471,
-      "slope": -0.000656,
+      "last": 0.847,
+      "slope": -0.000111,
       "min": 0.8293,
-      "max": 0.8478
+      "max": 0.8473
     },
     "novelty": {
       "last": 0.4667,
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0178,
+    "aggregate_range": 0.018,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -195,29 +195,29 @@
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.716,
+      "ratio": 0.717,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.733,
+      "ratio": 0.714,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.836,
+      "ratio": 0.835,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.778,
+      "ratio": 0.773,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 988075715,
+      "goldbach_even": 991275715,
       "collatz_descent": 1116600000,
-      "legendre_square_gap": 5628607,
-      "lehmer_totient": 541400001,
+      "legendre_square_gap": 5644607,
+      "lehmer_totient": 543000001,
       "erdos_straus": 2278243,
       "twin_primes_hl": 1394200000,
       "oeis_A104062_next": 518690000001
@@ -231,7 +231,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4488,
+        "challenged": 4485,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -239,7 +239,7 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 124,
+        "challenged": 127,
         "blocked": 0
       }
     },
@@ -268,23 +268,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.7273,
+    "success_rate": 0.8182,
     "completed": 11,
     "last": [
       [
         null,
+        "2026-12-15T01:12:57Z"
+      ],
+      [
+        "success",
         "2026-12-15T00:06:07Z"
       ],
       [
         "success",
         "2026-12-14T22:43:31Z"
-      ],
-      [
-        "success",
-        "2026-12-14T21:21:15Z"
       ]
     ],
-    "fetched_at": "2026-12-15T00:11:23Z"
+    "fetched_at": "2026-12-15T01:18:40Z"
   },
   "feeds": {
     "by_source": {
@@ -303,41 +303,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 2,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 4,
-          "new": 2,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 10,
-          "new": 2,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-15T00:11:14Z"
+      "ts": "2026-12-15T01:18:39Z"
     },
     "health": {
       "arxiv": {
@@ -364,8 +359,7 @@
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.7273 → be conservative"
+    "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
