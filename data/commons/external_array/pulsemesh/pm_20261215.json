@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-15T09:24:31Z",
+  "ts": "2026-12-15T10:33:42Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.250537678036224,
+      "latest": -6.272426954017368,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-15T09:17:00Z",
-          "v": -8.228263339914276
+          "t": "2026-12-15T10:27:00Z",
+          "v": -8.217350137138425
         },
         {
-          "t": "2026-12-15T09:17:00Z",
-          "v": -6.245883802648337
+          "t": "2026-12-15T10:27:00Z",
+          "v": -6.273282108211489
         },
         {
-          "t": "2026-12-15T09:18:00Z",
-          "v": -8.22556783501905
+          "t": "2026-12-15T10:28:00Z",
+          "v": -8.195786177403644
         },
         {
-          "t": "2026-12-15T09:18:00Z",
-          "v": -6.24545919668033
+          "t": "2026-12-15T10:28:00Z",
+          "v": -6.272600846870445
         },
         {
-          "t": "2026-12-15T09:19:00Z",
-          "v": -8.160831784239123
+          "t": "2026-12-15T10:29:00Z",
+          "v": -8.25339711554125
         },
         {
-          "t": "2026-12-15T09:19:00Z",
-          "v": -6.247092651635101
+          "t": "2026-12-15T10:29:00Z",
+          "v": -6.271259824137971
         },
         {
-          "t": "2026-12-15T09:20:00Z",
-          "v": -8.182241859868586
+          "t": "2026-12-15T10:30:00Z",
+          "v": -8.168041804470187
         },
         {
-          "t": "2026-12-15T09:20:00Z",
-          "v": -6.250537678036224
+          "t": "2026-12-15T10:30:00Z",
+          "v": -6.272426954017368
         }
       ],
       "live": true,
-      "ts": "2026-12-15T09:24:31Z"
+      "ts": "2026-12-15T10:33:41Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
+      "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 15.5,
+      "latest": 15.7,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,7 +95,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-15T09:24:31Z"
+      "ts": "2026-12-15T10:33:41Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -155,7 +155,7 @@
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08&endtime=2026-12-15&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-15T09:24:31Z"
+      "ts": "2026-12-15T10:33:42Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.08642578125,
-          "disk_free_percent": 60.68468835778366,
-          "process_count": 181,
-          "uptime_hours": 0.6771416666666666,
-          "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
-          "node": "ip-10-0-137-25",
+          "load1": 0.81884765625,
+          "disk_free_percent": 58.292109154029944,
+          "process_count": 161,
+          "uptime_hours": 0.6217333333333332,
+          "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "node": "runnervm5g69j",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.08642578125,
+      "latest_load1": 0.81884765625,
       "live": true,
-      "ts": "2026-12-15T09:24:31Z"
+      "ts": "2026-12-15T10:33:42Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 1.9350389998180617,
-      "mean_ms": 2.2241077500666506,
+      "latest_ms": 6.057115999738016,
+      "mean_ms": 6.238557749838947,
       "items": [
         {
           "probe": 0,
-          "ms": 1.9890470002792426
+          "ms": 6.1442379997060925
         },
         {
           "probe": 1,
-          "ms": 2.6804939998328337
+          "ms": 6.805917000292538
         },
         {
           "probe": 2,
-          "ms": 2.2918510003364645
+          "ms": 5.946959999619139
         },
         {
           "probe": 3,
-          "ms": 1.9350389998180617
+          "ms": 6.057115999738016
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-15T09:24:31Z"
+      "ts": "2026-12-15T10:33:42Z"
     }
   },
   "feed_health": {
@@ -216,7 +216,7 @@
     },
     "openmeteo_series": {
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
+      "note": "mem_ttl:ok",
       "count": 48
     },
     "usgs_quakes": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.08642578125 tcp_probe mean_ms=2.2241077500666506 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.81884765625 tcp_probe mean_ms=6.238557749838947 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.08642578125,
-        "probe_ms": 2.2241077500666506,
+        "load1": 0.81884765625,
+        "probe_ms": 6.238557749838947,
         "probe_ok": true
       },
       "domains": [

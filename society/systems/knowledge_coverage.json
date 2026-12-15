@@ -64,13 +64,13 @@
       "reads": 79
     },
     "neural_architecture": {
-      "cards_formed": 19,
+      "cards_formed": 21,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 115,
+      "concepts": 120,
       "distinct_concepts": 12,
-      "papers": 158,
-      "reads": 79
+      "papers": 166,
+      "reads": 80
     },
     "open_endedness": {
       "cards_formed": 125,
@@ -109,22 +109,22 @@
       "reads": 79
     },
     "self_learning_loops": {
-      "cards_formed": 14,
+      "cards_formed": 15,
       "cards_kept": 1,
       "cards_tested": 2,
       "concepts": 37,
       "distinct_concepts": 7,
-      "papers": 67,
-      "reads": 79
+      "papers": 68,
+      "reads": 80
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 22,
+      "cards_formed": 24,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 25,
+      "concepts": 28,
       "distinct_concepts": 2,
-      "papers": 30,
-      "reads": 79
+      "papers": 33,
+      "reads": 80
     }
   },
   "fields_with_papers": 14,
@@ -186,7 +186,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 92
+      "n_papers": 95
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -219,7 +219,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 36
+      "n_papers": 39
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -277,11 +277,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 290,
+    "cards_formed": 295,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 614,
-    "papers": 1202,
-    "reads": 1186
+    "concepts": 622,
+    "papers": 1214,
+    "reads": 1189
   }
 }
