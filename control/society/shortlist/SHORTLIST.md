@@ -1,4 +1,4 @@
-# Proposal shortlist — 2026-12-15 07:38 AM ET
+# Proposal shortlist — 2026-12-15 09:37 AM ET
 
 View only: nothing here is authorized. Only James authorizes.
 
@@ -45,8 +45,8 @@ Excluded (reason: count): hearing: 2, no_oracle_pass_in_own_cycle: 17, novelty_k
 
 ## Frontier conjectures (self-chosen; LIVE)
 
-Mode `live`. Last cycle: 14 tested, 6 survived held-out, 8 falsified, 5 machine-checked, 0 surprises; dropped 11 duplicates, 22 trivial rewrites. OEIS index: available. Pre-registration Brier: 0.0777.
-Totals: tested 37001, survived 12904, surprises 249, false surprises (failed later re-test) 0.
+Mode `live`. Last cycle: 15 tested, 4 survived held-out, 11 falsified, 1 machine-checked, 0 surprises; dropped 11 duplicates, 79 trivial rewrites. OEIS index: available. Pre-registration Brier: 0.0777.
+Totals: tested 37045, survived 12921, surprises 249, false surprises (failed later re-test) 0.
 Reference check (Stage 2, `live`): last cycle 0 explained by a reference, 0 with no reference found.
 
 | Statement | Label | Reference check | OEIS | Hunt v |
