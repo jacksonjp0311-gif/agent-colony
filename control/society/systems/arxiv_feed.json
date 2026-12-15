@@ -1,24 +1,22 @@
 {
-  "last_attempt_at": "2026-12-15T05:09:10Z",
+  "last_attempt_at": "2026-12-15T06:16:55Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-15T05:09:10Z",
+  "last_ok_at": "2026-12-15T06:16:55Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "White-Box Model Serving at Scale",
-      "abstract_snippet": "Language models are powerful yet opaque. White-box methods for interpretability, safety monitoring, and activation steering open this black box by inspecting and modifying internal activations during inference. These methods need to scale to frontier models with hundreds of billions of parameters. However, production serving engines such as vLLM and SGLang struggle to support such white-box method",
-      "url": "https://arxiv.org/abs/2612.21589",
-      "arxiv_id": "2612.21589",
+      "title": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift",
+      "abstract_snippet": "In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated classification with changing class proportions and approximately stable class-conditional distributions. Built on a shar",
+      "url": "https://arxiv.org/abs/2612.22223",
+      "arxiv_id": "2612.22223",
       "doi": "",
       "authors": [
-        "Zikai Wang",
-        "Jaden Fiotto-Kaufman",
-        "Adam Belfki",
-        "Emma Bortz",
-        "Cheng Tan",
-        "David Bau"
+        "Junhao Xu",
+        "Zhengwei Ni",
+        "Zhengguo Sheng",
+        "Victor C. M. Leung"
       ],
       "year": 2026,
       "tags": [
@@ -28,18 +26,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T05:09:11Z"
+      "fetched_at": "2026-12-15T06:16:55Z"
     },
     {
       "source": "arxiv",
-      "title": "Eight-cycles in folded cubes and double generalized Petersen graphs",
-      "abstract_snippet": "For integers $\\ell,λ,m$, a graph is $[\\ell,λ,m]$-cycle regular if every path on $\\ell+1$ vertices belongs to exactly $λ$ cycles of length $m$. Klobas and Krnc [Discrete Appl. Math. 364 (2025) 74--98] conjectured that for $n\\geq9$ every edge of the folded cube $FQ_{n}$ belongs to $27n^{3}-160n^{2}+291n-158$ cycles of length $8$. We prove this conjecture by lifting $FQ_n$ to the hypercube $Q_{n}$. T",
-      "url": "https://arxiv.org/abs/2612.21582",
-      "arxiv_id": "2612.21582",
+      "title": "The Round Complexity of Exact Sampling with Interval Weights",
+      "abstract_snippet": "An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round comp",
+      "url": "https://arxiv.org/abs/2612.22215",
+      "arxiv_id": "2612.22215",
       "doi": "",
       "authors": [
-        "Martin Knor",
-        "Riste Škrekovski"
+        "Jinyuan Zhang"
       ],
       "year": 2026,
       "tags": [
@@ -49,18 +46,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T05:09:11Z"
+      "fetched_at": "2026-12-15T06:16:55Z"
     },
     {
       "source": "arxiv",
-      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
-      "abstract_snippet": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing substantial time and token overhead. While this design can leverage powerful serving models to maintain high-quality long-t",
-      "url": "https://arxiv.org/abs/2612.21580",
-      "arxiv_id": "2612.21580",
+      "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
+      "abstract_snippet": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and singular covariance. An orthogonal activation projection identifies the nonlinear and random-weight cont",
+      "url": "https://arxiv.org/abs/2612.22212",
+      "arxiv_id": "2612.22212",
       "doi": "",
       "authors": [
-        "Kuai Yu",
-        "Shengwen Liang"
+        "Mohammed El-Amine Azz",
+        "Emilio Porcu",
+        "Antonello Maruotti",
+        "Marcos López de Prado"
       ],
       "year": 2026,
       "tags": [
@@ -70,22 +69,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T05:09:11Z"
+      "fetched_at": "2026-12-15T06:16:55Z"
     },
     {
       "source": "arxiv",
-      "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
-      "abstract_snippet": "Looped transformers reuse the same layers but cache separate keys and values for each loop. One way to compress these caches is to store a shared reference, or anchor, and encode each remaining loop as a residual relative to that anchor. At fixed storage, lowering anchor precision frees bits for a residual but changes the residuals of every loop that uses the anchor. We introduce LoopDelta to choo",
-      "url": "https://arxiv.org/abs/2612.21564",
-      "arxiv_id": "2612.21564",
+      "title": "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree",
+      "abstract_snippet": "A total coloring of a graph assigns colors to its vertices and edges so that adjacent vertices, adjacent edges, and each edge and its ends receive different colors. The Total Coloring Conjecture of Behzad and Vizing asserts that every simple graph of maximum degree \\(Δ\\) has a total coloring with \\(Δ+2\\) colors. It is known for \\(Δ\\le5\\), and for larger \\(Δ\\) the results confirming it for general ",
+      "url": "https://arxiv.org/abs/2612.22204",
+      "arxiv_id": "2612.22204",
       "doi": "",
       "authors": [
-        "Yihan Xia",
-        "Deen Ma",
-        "Yuekun Tang",
-        "Zibin Lin",
-        "Shengli Zhang",
-        "Qing Yang"
+        "Guantao Chen",
+        "Frederic Folz",
+        "Songling Shan"
       ],
       "year": 2026,
       "tags": [
@@ -95,17 +91,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T05:09:11Z"
+      "fetched_at": "2026-12-15T06:16:55Z"
     },
     {
       "source": "arxiv",
-      "title": "Zero-forcing polynomials of complements of subcubic graphs and of graphs built by unions and joins",
-      "abstract_snippet": "We prove that the zero-forcing polynomial of the complement of every subcubic graph is unimodal. The proof compares triples and quadruples of initially white vertices by counting incidences with pairs in a family of neighborhoods. Log-concavity can fail in this class at every order from 36 onward. Separately, an exact computation shows that 17 is the smallest order of a non-unimodal example obtain",
-      "url": "https://arxiv.org/abs/2612.21558",
-      "arxiv_id": "2612.21558",
+      "title": "Random Sums in Finite Abelian Groups",
+      "abstract_snippet": "Let $G$ be a finite abelian group of order $n$, and let $(x_1,\\dots,x_n)$ be a uniformly random ordering of its elements. Let $N$ denote the number of distinct partial sums \\[ x_1,\\quad x_1+x_2,\\quad \\dots,\\quad x_1+\\cdots+x_n. \\] Lev proved that \\[ \\mathbb E(N)&gt;e^{-1}n \\] and conjectured that \\[ \\mathbb E(N)=(1-e^{-1}+o(1))n \\] as $n\\to\\infty$. We obtain new bounds on $\\mathbb E(N)$, proving t",
+      "url": "https://arxiv.org/abs/2612.22191",
+      "arxiv_id": "2612.22191",
       "doi": "",
       "authors": [
-        "Anirudh Kishore"
+        "D. Berend",
+        "S. Mamana",
+        "T. J. Robinson"
       ],
       "year": 2026,
       "tags": [
@@ -115,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T05:09:11Z"
+      "fetched_at": "2026-12-15T06:16:55Z"
     }
   ]
 }
