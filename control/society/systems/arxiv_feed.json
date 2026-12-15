@@ -1,9 +1,9 @@
 {
-  "last_attempt_at": "2026-12-14T22:48:53Z",
+  "last_attempt_at": "2026-12-15T00:11:48Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-14T22:48:53Z",
+  "last_ok_at": "2026-12-15T00:11:48Z",
   "hits": [
     {
       "source": "arxiv",
@@ -26,7 +26,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-14T22:48:54Z"
+      "fetched_at": "2026-12-15T00:11:48Z"
     },
     {
       "source": "arxiv",
@@ -50,7 +50,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-14T22:48:54Z"
+      "fetched_at": "2026-12-15T00:11:48Z"
     },
     {
       "source": "arxiv",
@@ -72,7 +72,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-14T22:48:54Z"
+      "fetched_at": "2026-12-15T00:11:48Z"
     },
     {
       "source": "arxiv",
@@ -95,7 +95,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-14T22:48:54Z"
+      "fetched_at": "2026-12-15T00:11:48Z"
     },
     {
       "source": "arxiv",
@@ -118,7 +118,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-14T22:48:54Z"
+      "fetched_at": "2026-12-15T00:11:48Z"
     }
   ]
 }

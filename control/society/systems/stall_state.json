@@ -1908,14 +1908,17 @@
     "20261214T213650Z_ce7850",
     "20261214T224753Z_67c759",
     "20261214T225408Z_f1095f",
-    "20261214T225950Z_9daf74"
+    "20261214T225950Z_9daf74",
+    "20261215T001055Z_8de673",
+    "20261215T001633Z_c923b1",
+    "20261215T002153Z_e86ecf"
   ],
   "proposal_parks": {
     "254f76bd3854": {
       "title": "blocked repeat: Chain+seek `lemma_hard_combinatorics` from invariant priors",
       "action": "seek_enable:lemma_hard_combinatorics",
       "blocks": [
-        "20261208T183253Z_dc2e64",
+        "20261214T224753Z_67c759",
         "20261208T192100Z_e55e7d",
         "20261210T033113Z_5170a2",
         "20261210T033620Z_e6e509",
@@ -1945,18 +1948,6 @@
   },
   "pass_history": [
     {
-      "cycle_id": "20261212T230204Z_64a20c",
-      "pass_total": 528
-    },
-    {
-      "cycle_id": "20261212T230626Z_ff2d28",
-      "pass_total": 528
-    },
-    {
-      "cycle_id": "20261212T235459Z_c1ccc6",
-      "pass_total": 528
-    },
-    {
       "cycle_id": "20261212T235928Z_bffc7f",
       "pass_total": 528
     },
@@ -2262,23 +2253,23 @@
     },
     {
       "cycle_id": "20261214T225950Z_9daf74",
+      "pass_total": 528
+    },
+    {
+      "cycle_id": "20261215T001055Z_8de673",
+      "pass_total": 528
+    },
+    {
+      "cycle_id": "20261215T001633Z_c923b1",
+      "pass_total": 528
+    },
+    {
+      "cycle_id": "20261215T002153Z_e86ecf",
       "pass_total": 528
     }
   ],
   "kill_history": [
     {
-      "cycle_id": "20261212T230204Z_64a20c",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261212T230626Z_ff2d28",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261212T235459Z_c1ccc6",
-      "kills": []
-    },
-    {
       "cycle_id": "20261212T235928Z_bffc7f",
       "kills": []
     },
@@ -2600,45 +2591,21 @@
     {
       "cycle_id": "20261214T225950Z_9daf74",
       "kills": []
+    },
+    {
+      "cycle_id": "20261215T001055Z_8de673",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261215T001633Z_c923b1",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261215T002153Z_e86ecf",
+      "kills": []
     }
   ],
   "turns": [
-    {
-      "cycle_id": "20261210T082743Z_175c2a",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261210T093354Z_e1007b",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261210T093354Z_e1007b",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261210T093943Z_f45d6d",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261210T093943Z_f45d6d",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261210T094455Z_8d9009",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
     {
       "cycle_id": "20261210T094455Z_8d9009",
       "kind": "claim_theme",
@@ -4999,6 +4966,42 @@
     },
     {
       "cycle_id": "20261214T225950Z_9daf74",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261215T001055Z_8de673",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261215T001055Z_8de673",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261215T001633Z_c923b1",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261215T001633Z_c923b1",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261215T002153Z_e86ecf",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261215T002153Z_e86ecf",
       "kind": "claim_theme",
       "name": "vandermonde",
       "outcome": "skip"
