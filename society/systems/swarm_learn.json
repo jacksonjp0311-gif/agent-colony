@@ -1,5 +1,5 @@
 {
-  "abstained_count": 1040,
+  "abstained_count": 1043,
   "adopted_count": 8,
   "applied_count": 33,
   "applied_to_live_oracle": false,
@@ -8469,7 +8469,7 @@
         "margin": 69,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8479,7 +8479,7 @@
         "margin": 62,
         "predicted": "set_knob:direction=up:name=unused_menu_cycles:value=28",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8489,7 +8489,7 @@
         "margin": 173,
         "predicted": "add_skip_rule:cycles=12:target_kind=empty_label",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8499,7 +8499,7 @@
         "margin": 245,
         "predicted": "add_park_rule:cycles=12:target_kind=proof_chain_parked",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8509,7 +8509,7 @@
         "margin": 260,
         "predicted": "add_triviality_candidate:applied_to_live_oracle=False:direction=tighten:kind=triviality_pattern:pattern=textbook identity restated:pattern_type=literal:routed_to=checker_lane",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8519,7 +8519,7 @@
         "margin": 155,
         "predicted": "add_skip_rule:cycles=8:target_kind=already_held_range",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8529,7 +8529,7 @@
         "margin": 246,
         "predicted": "set_knob:direction=up:name=perturb_cooldown_cycles:value=7",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8539,7 +8539,7 @@
         "margin": 178,
         "predicted": "set_knob:direction=down:name=step_size",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8549,7 +8549,7 @@
         "margin": 212,
         "predicted": "set_knob:direction=up:name=evaluation_window",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8559,7 +8559,7 @@
         "margin": 374,
         "predicted": "set_knob:direction=up:name=perturb_zero_pick_cycles:value=2",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8569,7 +8569,7 @@
         "margin": 197,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8579,17 +8579,17 @@
         "margin": 237,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:12:32f409bae2595f60",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:12:b7c2bb584daa7c2f",
         "index": 12,
         "margin": 320,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8599,7 +8599,7 @@
         "margin": 358,
         "predicted": "mark_ceiling:depth=1200:reason=evaluator_cap:target=held-at-cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8609,7 +8609,7 @@
         "margin": 190,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8619,7 +8619,7 @@
         "margin": 212,
         "predicted": "set_knob:direction=up:name=unused_menu_cycles:value=28",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8629,7 +8629,7 @@
         "margin": 317,
         "predicted": "add_skip_rule:cycles=12:target_kind=empty_label",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8639,7 +8639,7 @@
         "margin": 272,
         "predicted": "add_park_rule:cycles=12:target_kind=proof_chain_parked",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8649,7 +8649,7 @@
         "margin": 335,
         "predicted": "add_triviality_candidate:applied_to_live_oracle=False:direction=tighten:kind=triviality_pattern:pattern=textbook identity restated:pattern_type=literal:routed_to=checker_lane",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8659,7 +8659,7 @@
         "margin": 219,
         "predicted": "add_skip_rule:cycles=8:target_kind=already_held_range",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8669,7 +8669,7 @@
         "margin": 241,
         "predicted": "set_knob:direction=up:name=perturb_cooldown_cycles:value=7",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8679,7 +8679,7 @@
         "margin": 179,
         "predicted": "set_knob:direction=down:name=step_size",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8689,7 +8689,7 @@
         "margin": 260,
         "predicted": "set_knob:direction=up:name=evaluation_window",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8699,7 +8699,7 @@
         "margin": 409,
         "predicted": "set_knob:direction=up:name=perturb_zero_pick_cycles:value=2",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8709,7 +8709,7 @@
         "margin": 206,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8719,17 +8719,17 @@
         "margin": 263,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:26:fd033acb7d0a458e",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:26:2daa1879a1822769",
         "index": 26,
         "margin": 354,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8739,7 +8739,7 @@
         "margin": 372,
         "predicted": "mark_ceiling:depth=1200:reason=evaluator_cap:target=held-at-cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8749,7 +8749,7 @@
         "margin": 226,
         "predicted": "add_skip_rule:cycles=8:target_kind=already_held_range",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8759,7 +8759,7 @@
         "margin": 247,
         "predicted": "add_skip_rule:cycles=8:target_kind=already_held_range",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8769,7 +8769,7 @@
         "margin": 173,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8779,7 +8779,7 @@
         "margin": 187,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8789,7 +8789,7 @@
         "margin": 226,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8799,7 +8799,7 @@
         "margin": 257,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8809,7 +8809,7 @@
         "margin": 37,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8819,7 +8819,7 @@
         "margin": 63,
         "predicted": "add_family_rotation:family=algebraic",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8829,7 +8829,7 @@
         "margin": 151,
         "predicted": "set_knob:direction=up:name=fast_term_cap",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8839,17 +8839,17 @@
         "margin": 78,
         "predicted": "add_family_rotation:family=algebraic",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:38:724c65b255d8f108",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:38:0a81b9c3cc62c217",
         "index": 38,
         "margin": 1,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": false,
@@ -8857,9 +8857,9 @@
         "id": "replay:39:a8d8d99cbce2cc42",
         "index": 39,
         "margin": 12,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8869,7 +8869,7 @@
         "margin": 0,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8879,7 +8879,7 @@
         "margin": 2,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8889,7 +8889,7 @@
         "margin": 10,
         "predicted": "set_knob:direction=down:name=step_size",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8899,7 +8899,7 @@
         "margin": 2,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8909,7 +8909,7 @@
         "margin": 12,
         "predicted": "set_knob:direction=up:name=evaluation_window",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8919,27 +8919,27 @@
         "margin": 4,
         "predicted": "set_knob:direction=up:name=park_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:46:0dbbb2f218da0b2a",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:46:176fbe6f7046ffaf",
         "index": 46,
         "margin": 3,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:47:fd51ed48541b6d1a",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:47:1f587354ec9b0d42",
         "index": 47,
         "margin": 8,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8949,17 +8949,17 @@
         "margin": 205,
         "predicted": "set_knob:direction=up:name=unused_menu_cycles:value=28",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:49:91d3a55b068c61ed",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:49:c0f06c3bb1aa9e9d",
         "index": 49,
         "margin": 13,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8969,7 +8969,7 @@
         "margin": 223,
         "predicted": "set_knob:direction=up:name=unused_menu_cycles:value=28",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8979,7 +8979,7 @@
         "margin": 9,
         "predicted": "set_knob:direction=down:name=step_size",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8989,7 +8989,7 @@
         "margin": 1,
         "predicted": "set_knob:direction=down:name=step_size",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -8999,7 +8999,7 @@
         "margin": 3,
         "predicted": "set_knob:direction=up:name=evaluation_window",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -9009,7 +9009,7 @@
         "margin": 9,
         "predicted": "set_knob:direction=up:name=evaluation_window",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -9019,47 +9019,47 @@
         "margin": 65,
         "predicted": "set_knob:direction=up:name=deep_digits",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:56:ed11f645e19e0eda",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:56:dda68eaf61eb3def",
         "index": 56,
         "margin": 23,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:57:53c576d00aa52042",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:57:504f019591c3f7de",
         "index": 57,
         "margin": 26,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:58:6fd1f62e15533d25",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:58:ad7138c1a77aca0a",
         "index": 58,
         "margin": 23,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
-        "expected": "set_knob:direction=up:name=gf_term_cap:value=7165",
-        "id": "replay:59:da2359fec059b684",
+        "expected": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "id": "replay:59:938a77ebfa2f375b",
         "index": 59,
         "margin": 27,
-        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7165",
+        "predicted": "set_knob:direction=up:name=gf_term_cap:value=7535",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -9069,7 +9069,7 @@
         "margin": 10,
         "predicted": "set_knob:direction=up:name=perturb_max_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -9079,7 +9079,7 @@
         "margin": 10,
         "predicted": "set_knob:direction=up:name=perturb_max_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       },
       {
         "correct": true,
@@ -9089,80 +9089,11 @@
         "margin": 0,
         "predicted": "set_knob:direction=up:name=perturb_max_cycles:value=13",
         "source": "replay",
-        "ts": "2026-12-15T19:07:41Z"
+        "ts": "2026-12-15T20:39:07Z"
       }
     ]
   },
   "curve": [
-    {
-      "abstained_count": 843,
-      "adopt_rate_permille": 533,
-      "adopted_count": 8,
-      "applied_count": 33,
-      "applied_to_live_oracle": false,
-      "cycle_id": "20261211T154753Z_3bda8f",
-      "library_size": 112,
-      "replay_abstained": 23,
-      "replay_accuracy_permille": 967,
-      "replay_correct": 60,
-      "replay_lower_permille": 889,
-      "replay_n": 62,
-      "reverted_count": 7,
-      "time_to_fix": {
-        "by_kind": {
-          "no_progress_perturb": 899
-        },
-        "mean": 899,
-        "n": 1
-      },
-      "ts": "2026-12-11T15:54:31Z"
-    },
-    {
-      "abstained_count": 844,
-      "adopt_rate_permille": 533,
-      "adopted_count": 8,
-      "applied_count": 33,
-      "applied_to_live_oracle": false,
-      "cycle_id": "20261211T155818Z_0d3334",
-      "library_size": 112,
-      "replay_abstained": 23,
-      "replay_accuracy_permille": 967,
-      "replay_correct": 60,
-      "replay_lower_permille": 889,
-      "replay_n": 62,
-      "reverted_count": 7,
-      "time_to_fix": {
-        "by_kind": {
-          "no_progress_perturb": 899
-        },
-        "mean": 899,
-        "n": 1
-      },
-      "ts": "2026-12-11T16:04:58Z"
-    },
-    {
-      "abstained_count": 845,
-      "adopt_rate_permille": 533,
-      "adopted_count": 8,
-      "applied_count": 33,
-      "applied_to_live_oracle": false,
-      "cycle_id": "20261211T164222Z_2353da",
-      "library_size": 42,
-      "replay_abstained": 3,
-      "replay_accuracy_permille": 1000,
-      "replay_correct": 38,
-      "replay_lower_permille": 908,
-      "replay_n": 38,
-      "reverted_count": 7,
-      "time_to_fix": {
-        "by_kind": {
-          "no_progress_perturb": 899
-        },
-        "mean": 899,
-        "n": 1
-      },
-      "ts": "2026-12-11T16:47:48Z"
-    },
     {
       "abstained_count": 846,
       "adopt_rate_permille": 533,
@@ -13693,13 +13624,79 @@
         "n": 1
       },
       "ts": "2026-12-15T19:08:51Z"
+    },
+    {
+      "abstained_count": 1041,
+      "adopt_rate_permille": 533,
+      "adopted_count": 8,
+      "applied_count": 33,
+      "applied_to_live_oracle": false,
+      "cycle_id": "20261215T194847Z_eac499",
+      "library_size": 42,
+      "replay_abstained": 3,
+      "replay_accuracy_permille": 1000,
+      "replay_correct": 38,
+      "replay_lower_permille": 908,
+      "replay_n": 38,
+      "reverted_count": 7,
+      "time_to_fix": {
+        "by_kind": {
+          "no_progress_perturb": 899
+        },
+        "mean": 899,
+        "n": 1
+      },
+      "ts": "2026-12-15T20:11:24Z"
+    },
+    {
+      "abstained_count": 1042,
+      "adopt_rate_permille": 533,
+      "adopted_count": 8,
+      "applied_count": 33,
+      "applied_to_live_oracle": false,
+      "cycle_id": "20261215T201628Z_0a8e2e",
+      "library_size": 119,
+      "replay_abstained": 25,
+      "replay_accuracy_permille": 984,
+      "replay_correct": 62,
+      "replay_lower_permille": 915,
+      "replay_n": 63,
+      "reverted_count": 7,
+      "time_to_fix": {
+        "by_kind": {
+          "no_progress_perturb": 899
+        },
+        "mean": 899,
+        "n": 1
+      },
+      "ts": "2026-12-15T20:28:52Z"
+    },
+    {
+      "abstained_count": 1043,
+      "adopt_rate_permille": 533,
+      "adopted_count": 8,
+      "applied_count": 33,
+      "applied_to_live_oracle": false,
+      "cycle_id": "20261215T203306Z_2ccc1d",
+      "library_size": 119,
+      "replay_abstained": 25,
+      "replay_accuracy_permille": 984,
+      "replay_correct": 62,
+      "replay_lower_permille": 915,
+      "replay_n": 63,
+      "reverted_count": 7,
+      "time_to_fix": {
+        "by_kind": {
+          "no_progress_perturb": 899
+        },
+        "mean": 899,
+        "n": 1
+      },
+      "ts": "2026-12-15T20:40:08Z"
     }
   ],
-  "cycle_index": 1519,
+  "cycle_index": 1522,
   "cycles": [
-    "20261211T154753Z_3bda8f",
-    "20261211T155818Z_0d3334",
-    "20261211T164222Z_2353da",
     "20261211T165109Z_2b86a0",
     "20261211T165919Z_e09f45",
     "20261211T174302Z_03406d",
@@ -13896,216 +13893,12 @@
     "20261215T174853Z_f16ac1",
     "20261215T183620Z_118b2d",
     "20261215T184951Z_ef1b5e",
-    "20261215T190113Z_8d137d"
+    "20261215T190113Z_8d137d",
+    "20261215T194847Z_eac499",
+    "20261215T201628Z_0a8e2e",
+    "20261215T203306Z_2ccc1d"
   ],
   "evidence": [
-    {
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "bucket": 0,
-      "bucket_n": 19,
-      "cycle_id": "20261211T155818Z_0d3334",
-      "event": "abstain",
-      "id": "c96a4721b5ae45a4",
-      "lower_permille": 153,
-      "margin": 0,
-      "n_vetoes": 0,
-      "n_votes": 3,
-      "reason": "wilson_abstain",
-      "runner_up": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "park_cycles",
-          "op": "set_knob",
-          "value": 13
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=park_cycles:value=13",
-        "label": "high_revert_rate",
-        "lower_permille": 188,
-        "margin": 23,
-        "method": "",
-        "ok": true,
-        "prototype_key": "seed:pr6:hist-dead-end-park",
-        "reason": "ok",
-        "role": "archivist",
-        "score": -76,
-        "symptom": "failure_class:high_revert_rate high revert rate",
-        "veto": false
-      },
-      "shadow_id": "3d807d6e3b0d4010",
-      "source": "shadow",
-      "tallies": {
-        "set_knob:direction=up:name=gf_term_cap:value=6055": 1,
-        "set_knob:direction=up:name=park_cycles:value=13": 1,
-        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
-      },
-      "ts": "2026-12-11T16:04:56Z",
-      "wilson_gate": 700,
-      "winner": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "gf_term_cap",
-          "op": "set_knob",
-          "value": 6055
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=6055",
-        "label": "depth_at_physical_cap",
-        "lower_permille": 153,
-        "margin": 0,
-        "method": "",
-        "ok": true,
-        "prototype_key": "heal:adopt:3bef4888535f47c5:gf_term_cap",
-        "reason": "ok",
-        "role": "surveyor",
-        "score": 77,
-        "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_reason:ref_limited depth at physical cap",
-        "veto": false
-      }
-    },
-    {
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "bucket": 16,
-      "bucket_n": 9,
-      "cycle_id": "20261211T164222Z_2353da",
-      "event": "abstain",
-      "id": "122fc52fc5764649",
-      "lower_permille": 188,
-      "margin": 23,
-      "n_vetoes": 0,
-      "n_votes": 3,
-      "reason": "wilson_abstain",
-      "runner_up": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "gf_term_cap",
-          "op": "set_knob",
-          "value": 6055
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=6055",
-        "label": "depth_at_physical_cap",
-        "lower_permille": 95,
-        "margin": 0,
-        "method": "",
-        "ok": true,
-        "prototype_key": "seed:pr7:depth-at-cap-gf",
-        "reason": "ok",
-        "role": "surveyor",
-        "score": -44,
-        "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited cap_reason:term_cap depth at physical cap",
-        "veto": false
-      },
-      "shadow_id": "efae2c23174a472a",
-      "source": "shadow",
-      "tallies": {
-        "set_knob:direction=up:name=gf_term_cap:value=6055": 1,
-        "set_knob:direction=up:name=park_cycles:value=13": 1,
-        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
-      },
-      "ts": "2026-12-11T16:47:48Z",
-      "wilson_gate": 700,
-      "winner": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "perturb_epsilon",
-          "op": "set_knob",
-          "value": 0.33
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.33",
-        "label": "high_revert_rate",
-        "lower_permille": 188,
-        "margin": 23,
-        "method": "",
-        "ok": true,
-        "prototype_key": "seed:pr6:hist-dead-end-park",
-        "reason": "ok",
-        "role": "improver",
-        "score": -32,
-        "symptom": "failure_class:high_revert_rate high revert rate",
-        "veto": false
-      }
-    },
-    {
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "bucket": 0,
-      "bucket_n": 19,
-      "cycle_id": "20261211T165109Z_2b86a0",
-      "event": "abstain",
-      "id": "667adf0c9c564597",
-      "lower_permille": 153,
-      "margin": 0,
-      "n_vetoes": 0,
-      "n_votes": 3,
-      "reason": "wilson_abstain",
-      "runner_up": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "park_cycles",
-          "op": "set_knob",
-          "value": 13
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=park_cycles:value=13",
-        "label": "high_revert_rate",
-        "lower_permille": 188,
-        "margin": 23,
-        "method": "",
-        "ok": true,
-        "prototype_key": "seed:pr6:hist-dead-end-park",
-        "reason": "ok",
-        "role": "archivist",
-        "score": -76,
-        "symptom": "failure_class:high_revert_rate high revert rate",
-        "veto": false
-      },
-      "shadow_id": "d97d6f353a3648ad",
-      "source": "shadow",
-      "tallies": {
-        "set_knob:direction=up:name=gf_term_cap:value=6055": 1,
-        "set_knob:direction=up:name=park_cycles:value=13": 1,
-        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
-      },
-      "ts": "2026-12-11T16:56:20Z",
-      "wilson_gate": 700,
-      "winner": {
-        "abstained": true,
-        "accepted": false,
-        "action": {
-          "direction": "up",
-          "name": "gf_term_cap",
-          "op": "set_knob",
-          "value": 6055
-        },
-        "card_id": "",
-        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=6055",
-        "label": "depth_at_physical_cap",
-        "lower_permille": 153,
-        "margin": 0,
-        "method": "",
-        "ok": true,
-        "prototype_key": "heal:adopt:3bef4888535f47c5:gf_term_cap",
-        "reason": "ok",
-        "role": "surveyor",
-        "score": 77,
-        "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_reason:ref_limited depth at physical cap",
-        "veto": false
-      }
-    },
     {
       "applied_to_live_oracle": false,
       "authorized": false,
@@ -27499,6 +27292,212 @@
         "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_reason:ref_limited depth at physical cap",
         "veto": false
       }
+    },
+    {
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "bucket": 0,
+      "bucket_n": 27,
+      "cycle_id": "20261215T194847Z_eac499",
+      "event": "abstain",
+      "id": "0dec681a884f4a33",
+      "lower_permille": 131,
+      "margin": 0,
+      "n_vetoes": 0,
+      "n_votes": 3,
+      "reason": "wilson_abstain",
+      "runner_up": {
+        "abstained": true,
+        "accepted": false,
+        "action": {
+          "direction": "up",
+          "name": "perturb_epsilon",
+          "op": "set_knob",
+          "value": 0.33
+        },
+        "card_id": "",
+        "fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.33",
+        "label": "high_revert_rate",
+        "lower_permille": 236,
+        "margin": 23,
+        "method": "",
+        "ok": true,
+        "prototype_key": "seed:pr6:hist-dead-end-park",
+        "reason": "ok",
+        "role": "improver",
+        "score": -32,
+        "symptom": "failure_class:high_revert_rate high revert rate",
+        "veto": false
+      },
+      "shadow_id": "32c7849155b74b05",
+      "source": "shadow",
+      "tallies": {
+        "set_knob:direction=up:name=gf_term_cap:value=7535": 1,
+        "set_knob:direction=up:name=park_cycles:value=13": 1,
+        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
+      },
+      "ts": "2026-12-15T20:11:23Z",
+      "wilson_gate": 700,
+      "winner": {
+        "abstained": true,
+        "accepted": false,
+        "action": {
+          "direction": "up",
+          "name": "gf_term_cap",
+          "op": "set_knob",
+          "value": 7535
+        },
+        "card_id": "",
+        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "label": "depth_at_physical_cap",
+        "lower_permille": 131,
+        "margin": 0,
+        "method": "",
+        "ok": true,
+        "prototype_key": "seed:pr7:depth-at-cap-gf",
+        "reason": "ok",
+        "role": "surveyor",
+        "score": -17,
+        "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited depth at physical cap",
+        "veto": false
+      }
+    },
+    {
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "bucket": 0,
+      "bucket_n": 29,
+      "cycle_id": "20261215T201628Z_0a8e2e",
+      "event": "abstain",
+      "id": "366f590ec0994a31",
+      "lower_permille": 172,
+      "margin": 0,
+      "n_vetoes": 0,
+      "n_votes": 3,
+      "reason": "wilson_abstain",
+      "runner_up": {
+        "abstained": false,
+        "accepted": true,
+        "action": {
+          "cycles": 8,
+          "op": "add_skip_rule",
+          "target_kind": "already_held_range"
+        },
+        "card_id": "",
+        "fingerprint": "add_skip_rule:cycles=8:target_kind=already_held_range",
+        "label": "perturb_ended_no_oracle",
+        "lower_permille": 728,
+        "margin": 91,
+        "method": "",
+        "ok": true,
+        "prototype_key": "seed:pr4:hist-no-candidates-skip",
+        "reason": "ok",
+        "role": "archivist",
+        "score": 93,
+        "symptom": "failure_class:perturb_ended_no_oracle exit_reason:timeout perturb ended no oracle",
+        "veto": false
+      },
+      "shadow_id": "9df62775e3654f21",
+      "source": "shadow",
+      "tallies": {
+        "add_skip_rule:cycles=8:target_kind=already_held_range": 1,
+        "set_knob:direction=up:name=gf_term_cap:value=7535": 1,
+        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
+      },
+      "ts": "2026-12-15T20:28:49Z",
+      "wilson_gate": 700,
+      "winner": {
+        "abstained": true,
+        "accepted": false,
+        "action": {
+          "direction": "up",
+          "name": "gf_term_cap",
+          "op": "set_knob",
+          "value": 7535
+        },
+        "card_id": "",
+        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "label": "depth_at_physical_cap",
+        "lower_permille": 172,
+        "margin": 0,
+        "method": "",
+        "ok": true,
+        "prototype_key": "heal:adopt:50817d2546154dae:gf_term_cap",
+        "reason": "ok",
+        "role": "surveyor",
+        "score": 118,
+        "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited cap_reason:time_cap depth at physical cap",
+        "veto": false
+      }
+    },
+    {
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "bucket": 0,
+      "bucket_n": 29,
+      "cycle_id": "20261215T203306Z_2ccc1d",
+      "event": "abstain",
+      "id": "7eb407f0115341c7",
+      "lower_permille": 172,
+      "margin": 0,
+      "n_vetoes": 0,
+      "n_votes": 3,
+      "reason": "wilson_abstain",
+      "runner_up": {
+        "abstained": true,
+        "accepted": false,
+        "action": {
+          "direction": "up",
+          "name": "park_cycles",
+          "op": "set_knob",
+          "value": 13
+        },
+        "card_id": "",
+        "fingerprint": "set_knob:direction=up:name=park_cycles:value=13",
+        "label": "high_revert_rate",
+        "lower_permille": 387,
+        "margin": 23,
+        "method": "",
+        "ok": true,
+        "prototype_key": "seed:pr6:hist-dead-end-park",
+        "reason": "ok",
+        "role": "archivist",
+        "score": -76,
+        "symptom": "failure_class:high_revert_rate high revert rate",
+        "veto": false
+      },
+      "shadow_id": "f02481ddb0f84a82",
+      "source": "shadow",
+      "tallies": {
+        "set_knob:direction=up:name=gf_term_cap:value=7535": 1,
+        "set_knob:direction=up:name=park_cycles:value=13": 1,
+        "set_knob:direction=up:name=perturb_epsilon:value=0.33": 1
+      },
+      "ts": "2026-12-15T20:40:05Z",
+      "wilson_gate": 700,
+      "winner": {
+        "abstained": true,
+        "accepted": false,
+        "action": {
+          "direction": "up",
+          "name": "gf_term_cap",
+          "op": "set_knob",
+          "value": 7535
+        },
+        "card_id": "",
+        "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+        "label": "depth_at_physical_cap",
+        "lower_permille": 172,
+        "margin": 0,
+        "method": "",
+        "ok": true,
+        "prototype_key": "heal:adopt:3bef4888535f47c5:gf_term_cap",
+        "reason": "ok",
+        "role": "surveyor",
+        "score": 90,
+        "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited depth at physical cap",
+        "veto": false
+      }
     }
   ],
   "first_adopted": {
@@ -27571,14 +27570,14 @@
     "n": 63
   },
   "library_persisted": true,
-  "library_records": 125,
+  "library_records": 126,
   "library_size": 119,
   "outcome_grading": {
-    "abstain": 309,
+    "abstain": 312,
     "correct": 205,
     "graded": 465,
     "new_units": 0,
-    "predictions": 774,
+    "predictions": 777,
     "rule": "outcome_v1",
     "units": 41,
     "units_correct": 19,
@@ -27589,12 +27588,12 @@
   "pending_defer_ledger": {
     "set_knob:direction=up:name=park_cycles:value=13@978ff1f115aa95ee3792b771ba249b6045eeaa7b64288f5ace690ac7b4746b4d": 3
   },
-  "proposals_count": 4315,
+  "proposals_count": 4324,
   "replay_calibrated": {
     "correct": 62,
     "n": 63,
     "source": "replay",
-    "updated_at": "2026-12-15T19:07:41Z"
+    "updated_at": "2026-12-15T20:39:07Z"
   },
   "retired_actions": {},
   "retired_rules": {},
@@ -27708,83 +27707,83 @@
   ],
   "seeded": true,
   "seen_heal_ids": [
-    "fd8d02e33a614d69",
     "54bc86fe03e24d7b",
-    "d4709cb76d3a4b32",
-    "128361acc0a14add",
-    "6a5379586d884836",
-    "da1d244fe42c46b7",
-    "c0fc48644cc6447d",
-    "550f1e34348e40e2",
-    "49d5163b999948bc",
-    "83b241f06724425c",
-    "4a5d3c5ba1ff4d85",
-    "be97525be3344e5a",
-    "3bef4888535f47c5",
-    "9996cd2bd3374f43",
-    "1f26168288f243f9",
-    "47eb9e8f768d4998",
+    "8f83ffa55a8046db",
+    "8eb3b767975841a4",
     "728f3a6e34b44ffd",
+    "b635d23cf20d4fd3",
+    "1c04a73361a64541",
+    "6fca46ef412e4bd6",
+    "9d63f2503af94e2d",
+    "69b34c5245c64823",
+    "3762588daef94d89",
+    "c861ebffed944d4e",
+    "e0aae6080e724ac6",
+    "49d5163b999948bc",
+    "39c274caa1c744e6",
+    "4ff67b9cfb504a71",
+    "6a5379586d884836",
+    "6f0dbdfa38bf49e6",
+    "34e2fa097eec44c4",
+    "b8f2068eb4ba45c8",
+    "d486e3cc660d4011",
+    "0b0cdff584f74433",
+    "9fc601e9b28d4c5c",
+    "1f26168288f243f9",
+    "3048c8fb45ec4fc9",
+    "128361acc0a14add",
+    "9dcc70f17d044f0a",
+    "22f2129d49d44758",
+    "cb312bc4472446a2",
+    "044a5e6e01e649d8",
+    "da1d244fe42c46b7",
+    "dad56c561bfc4f09",
+    "6ce0dbb600f54203",
+    "77e3cc40e9264a85",
+    "85ad1296957b44af",
+    "918f19ec064c4629",
+    "9996cd2bd3374f43",
     "5dce90840d8f4327",
     "7c13ec23f2784573",
-    "9d63f2503af94e2d",
-    "6fca46ef412e4bd6",
-    "6ce0dbb600f54203",
-    "34e2fa097eec44c4",
-    "dad56c561bfc4f09",
-    "9fc601e9b28d4c5c",
-    "3048c8fb45ec4fc9",
-    "6fd9516ba00747cb",
-    "1407d390f64a4914",
-    "4ff67b9cfb504a71",
-    "b635d23cf20d4fd3",
-    "50817d2546154dae",
-    "f16248580677496b",
-    "1c04a73361a64541",
-    "3762588daef94d89",
-    "e0aae6080e724ac6",
-    "02e606cb4909444a",
-    "4de5a6d6e816480c",
-    "8f83ffa55a8046db",
-    "8424eedf33d24bb9",
-    "fcb18cc1fdc14ce5",
+    "550f1e34348e40e2",
     "d4c497ce424446f7",
+    "17fa44d3329f40f4",
+    "e4f8a00ed4d142d5",
+    "1407d390f64a4914",
+    "8424eedf33d24bb9",
+    "b31dc34be6334b1a",
+    "fd8d02e33a614d69",
+    "d9d96dc1876a47d7",
+    "fcb18cc1fdc14ce5",
+    "117844a4de8c4164",
+    "03a7641682aa4609",
+    "4a5d3c5ba1ff4d85",
+    "1cbfd35c05c849a8",
+    "4de5a6d6e816480c",
+    "f16248580677496b",
+    "6d22560aedf9441e",
+    "b7f1eae0b0d34e79",
+    "47eb9e8f768d4998",
+    "7fca7eaf026d45cf",
+    "97acef1651ca4696",
+    "49a82b2c25cd4426",
+    "0e6b625c8a5a4859",
+    "36064ea1d567413c",
+    "a1867c2263714c30",
+    "ed78eed42edd4984",
+    "d4709cb76d3a4b32",
+    "1881f46f9b4d44c2",
+    "2e240afe7549460f",
+    "c0fc48644cc6447d",
+    "6fd9516ba00747cb",
+    "3bef4888535f47c5",
     "68e04a4a3627418e",
     "f031050a96374c1f",
-    "85ad1296957b44af",
-    "39c274caa1c744e6",
-    "1cbfd35c05c849a8",
-    "0b0cdff584f74433",
-    "49a82b2c25cd4426",
-    "918f19ec064c4629",
-    "9dcc70f17d044f0a",
-    "0e6b625c8a5a4859",
-    "77e3cc40e9264a85",
-    "b8f2068eb4ba45c8",
-    "d9d96dc1876a47d7",
     "ad930af06fb241ab",
-    "36064ea1d567413c",
-    "69b34c5245c64823",
-    "c861ebffed944d4e",
-    "a1867c2263714c30",
-    "7fca7eaf026d45cf",
-    "6d22560aedf9441e",
-    "17fa44d3329f40f4",
-    "ed78eed42edd4984",
-    "03a7641682aa4609",
-    "97acef1651ca4696",
-    "044a5e6e01e649d8",
-    "d486e3cc660d4011",
-    "e4f8a00ed4d142d5",
-    "b31dc34be6334b1a",
-    "22f2129d49d44758",
-    "6f0dbdfa38bf49e6",
-    "cb312bc4472446a2",
-    "2e240afe7549460f",
-    "8eb3b767975841a4",
-    "1881f46f9b4d44c2",
-    "b7f1eae0b0d34e79",
-    "117844a4de8c4164"
+    "be97525be3344e5a",
+    "02e606cb4909444a",
+    "50817d2546154dae",
+    "83b241f06724425c"
   ],
   "seen_shadow_ids": [
     "386dd29e5bf946f7",
@@ -31178,66 +31177,63 @@
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 5685
+        "value": 7535
       },
-      "correct": false,
-      "cycle_id": "20261208T093905Z_5401a9",
-      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=5685",
-      "id": "d42b27dfa8db4023",
+      "correct": null,
+      "cycle_id": "20261215T194847Z_eac499",
+      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+      "id": "32c7849155b74b05",
       "label": "depth_at_physical_cap",
       "margin": 0,
-      "matched": false,
-      "resolved": true,
-      "resolved_at": "2026-12-10T19:39:46Z",
-      "resolved_by": "0e6b625c8a5a4859",
-      "resolved_source": "self_heal",
+      "matched": null,
+      "resolved": false,
+      "resolved_by": null,
+      "resolved_source": null,
       "source": "shadow",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited cap_reason:term_cap depth at physical cap",
-      "ts": "2026-12-08T09:44:08Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited depth at physical cap",
+      "ts": "2026-12-15T20:11:23Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 5685
+        "value": 7535
       },
-      "correct": false,
-      "cycle_id": "20261208T095527Z_63fd18",
-      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=5685",
-      "id": "616b516c13df4d39",
+      "correct": null,
+      "cycle_id": "20261215T201628Z_0a8e2e",
+      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+      "id": "9df62775e3654f21",
       "label": "depth_at_physical_cap",
       "margin": 0,
-      "matched": false,
-      "resolved": true,
-      "resolved_at": "2026-12-10T19:39:46Z",
-      "resolved_by": "0e6b625c8a5a4859",
-      "resolved_source": "self_heal",
+      "matched": null,
+      "resolved": false,
+      "resolved_by": null,
+      "resolved_source": null,
       "source": "shadow",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited cap_reason:term_cap depth at physical cap",
-      "ts": "2026-12-08T09:59:58Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited cap_reason:time_cap depth at physical cap",
+      "ts": "2026-12-15T20:28:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 5685
+        "value": 7535
       },
-      "correct": false,
-      "cycle_id": "20261208T103759Z_1065fd",
-      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=5685",
-      "id": "f241737966be4866",
+      "correct": null,
+      "cycle_id": "20261215T203306Z_2ccc1d",
+      "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=7535",
+      "id": "f02481ddb0f84a82",
       "label": "depth_at_physical_cap",
       "margin": 0,
-      "matched": false,
-      "resolved": true,
-      "resolved_at": "2026-12-10T19:39:46Z",
-      "resolved_by": "0e6b625c8a5a4859",
-      "resolved_source": "self_heal",
+      "matched": null,
+      "resolved": false,
+      "resolved_by": null,
+      "resolved_source": null,
       "source": "shadow",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_reason:ref_limited depth at physical cap",
-      "ts": "2026-12-08T10:45:38Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:ref_limited depth at physical cap",
+      "ts": "2026-12-15T20:40:05Z"
     },
     {
       "action": {
