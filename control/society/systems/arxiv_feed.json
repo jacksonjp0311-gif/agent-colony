@@ -1,22 +1,20 @@
 {
-  "last_attempt_at": "2026-12-15T06:16:55Z",
+  "last_attempt_at": "2026-12-15T07:31:33Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-15T06:16:55Z",
+  "last_ok_at": "2026-12-15T07:31:33Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift",
-      "abstract_snippet": "In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated classification with changing class proportions and approximately stable class-conditional distributions. Built on a shar",
-      "url": "https://arxiv.org/abs/2612.22223",
-      "arxiv_id": "2612.22223",
+      "title": "Polynomial-Size Multicut-Mimicking Networks and Polynomial Kernels for Edge Multiway Cut and Edge Multicut",
+      "abstract_snippet": "A multicut-mimicking network preserves the minimum number of edges needed to separate any prescribed set of terminal pairs in a graph. Wahlström (2022) asked whether such networks of size polynomial in the total terminal degree $κ$ exist and can be constructed efficiently. We answer both questions affirmatively. For every undirected unweighted graph, we construct in deterministic polynomial time a",
+      "url": "https://arxiv.org/abs/2612.22821",
+      "arxiv_id": "2612.22821",
       "doi": "",
       "authors": [
-        "Junhao Xu",
-        "Zhengwei Ni",
-        "Zhengguo Sheng",
-        "Victor C. M. Leung"
+        "Zimo Sheng",
+        "Mingyu Xiao"
       ],
       "year": 2026,
       "tags": [
@@ -26,17 +24,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T06:16:55Z"
+      "fetched_at": "2026-12-15T07:31:35Z"
     },
     {
       "source": "arxiv",
-      "title": "The Round Complexity of Exact Sampling with Interval Weights",
-      "abstract_snippet": "An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round comp",
-      "url": "https://arxiv.org/abs/2612.22215",
-      "arxiv_id": "2612.22215",
+      "title": "A countable graph without an unfriendly partition",
+      "abstract_snippet": "An unfriendly partition of a graph is a partition of its vertex set into two classes such that every vertex has at least as many neighbours in the other class as in its own. Every finite graph has such a partition, and Cowan and Emerson conjectured that every infinite graph has one too. Shelah and Milner refuted this for uncountable graphs, but the countable case, known as the Unfriendly Partition",
+      "url": "https://arxiv.org/abs/2612.22819",
+      "arxiv_id": "2612.22819",
       "doi": "",
       "authors": [
-        "Jinyuan Zhang"
+        "Jan Ouborny"
       ],
       "year": 2026,
       "tags": [
@@ -46,20 +44,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T06:16:55Z"
+      "fetched_at": "2026-12-15T07:31:35Z"
     },
     {
       "source": "arxiv",
-      "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
-      "abstract_snippet": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and singular covariance. An orthogonal activation projection identifies the nonlinear and random-weight cont",
-      "url": "https://arxiv.org/abs/2612.22212",
-      "arxiv_id": "2612.22212",
+      "title": "Subdivided acyclic digraphs have linear oriented Ramsey numbers",
+      "abstract_snippet": "For an acyclic oriented graph $H$, the oriented Ramsey number ${\\vec r}(H)$ is the least integer $N$ such that every tournament on $N$ vertices contains a copy of $H$. We prove that if $H$ is obtained from an acyclic digraph, possibly with parallel arcs, by replacing each arc with a directed path of length at least two, with all internal vertices new and pairwise distinct, then ${\\vec r}(H)\\le 546",
+      "url": "https://arxiv.org/abs/2612.22807",
+      "arxiv_id": "2612.22807",
       "doi": "",
       "authors": [
-        "Mohammed El-Amine Azz",
-        "Emilio Porcu",
-        "Antonello Maruotti",
-        "Marcos López de Prado"
+        "Jiangdong Ai",
+        "Yongtang Shi",
+        "Raphael Yuster"
       ],
       "year": 2026,
       "tags": [
@@ -69,19 +66,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T06:16:55Z"
+      "fetched_at": "2026-12-15T07:31:35Z"
     },
     {
       "source": "arxiv",
-      "title": "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree",
-      "abstract_snippet": "A total coloring of a graph assigns colors to its vertices and edges so that adjacent vertices, adjacent edges, and each edge and its ends receive different colors. The Total Coloring Conjecture of Behzad and Vizing asserts that every simple graph of maximum degree \\(Δ\\) has a total coloring with \\(Δ+2\\) colors. It is known for \\(Δ\\le5\\), and for larger \\(Δ\\) the results confirming it for general ",
-      "url": "https://arxiv.org/abs/2612.22204",
-      "arxiv_id": "2612.22204",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "abstract_snippet": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of P",
+      "url": "https://arxiv.org/abs/2612.22806",
+      "arxiv_id": "2612.22806",
       "doi": "",
       "authors": [
-        "Guantao Chen",
-        "Frederic Folz",
-        "Songling Shan"
+        "Juan Diego Toscano",
+        "Qile Jiang",
+        "George Em Karniadakis"
       ],
       "year": 2026,
       "tags": [
@@ -91,19 +88,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T06:16:55Z"
+      "fetched_at": "2026-12-15T07:31:35Z"
     },
     {
       "source": "arxiv",
-      "title": "Random Sums in Finite Abelian Groups",
-      "abstract_snippet": "Let $G$ be a finite abelian group of order $n$, and let $(x_1,\\dots,x_n)$ be a uniformly random ordering of its elements. Let $N$ denote the number of distinct partial sums \\[ x_1,\\quad x_1+x_2,\\quad \\dots,\\quad x_1+\\cdots+x_n. \\] Lev proved that \\[ \\mathbb E(N)&gt;e^{-1}n \\] and conjectured that \\[ \\mathbb E(N)=(1-e^{-1}+o(1))n \\] as $n\\to\\infty$. We obtain new bounds on $\\mathbb E(N)$, proving t",
-      "url": "https://arxiv.org/abs/2612.22191",
-      "arxiv_id": "2612.22191",
+      "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+      "abstract_snippet": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additional facilities to leverage past search information in decision-making. Rather than ",
+      "url": "https://arxiv.org/abs/2612.22803",
+      "arxiv_id": "2612.22803",
       "doi": "",
       "authors": [
-        "D. Berend",
-        "S. Mamana",
-        "T. J. Robinson"
+        "Fred Glover",
+        "Gary Kochenberger",
+        "Haibo Wang"
       ],
       "year": 2026,
       "tags": [
@@ -113,7 +110,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T06:16:55Z"
+      "fetched_at": "2026-12-15T07:31:35Z"
     }
   ]
 }
