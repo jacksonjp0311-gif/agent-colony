@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-15T12:51:26Z",
-  "cycle_id": "20261215T125043Z_c92a3a",
+  "ts": "2026-12-15T15:02:18Z",
+  "cycle_id": "20261215T150126Z_4143f8",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
@@ -11,9 +11,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8472,
-      "slope": 0.001714,
-      "min": 0.8121,
+      "last": 0.8466,
+      "slope": 0.000622,
+      "min": 0.83,
       "max": 0.8476
     },
     "novelty": {
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0002,
+    "aggregate_range": 0.0007,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.013,
+      "ratio": 1.351,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.102,
+      "ratio": 1.371,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.148,
+      "ratio": 1.275,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.04,
+      "ratio": 1.318,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.027,
+      "ratio": 1.289,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1004075715,
+      "goldbach_even": 1007275715,
       "collatz_descent": 1132600000,
-      "legendre_square_gap": 5708607,
-      "lehmer_totient": 549400001,
+      "legendre_square_gap": 5724607,
+      "lehmer_totient": 551000001,
       "erdos_straus": 2297735,
       "twin_primes_hl": 1414200000,
       "oeis_A104062_next": 518690000001
@@ -268,34 +268,34 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.8182,
+    "success_rate": 0.9091,
     "completed": 11,
     "last": [
       [
         null,
+        "2026-12-15T14:11:33Z"
+      ],
+      [
+        "success",
         "2026-12-15T12:16:46Z"
       ],
       [
         "success",
         "2026-12-15T11:05:41Z"
-      ],
-      [
-        "success",
-        "2026-12-15T09:54:45Z"
       ]
     ],
-    "fetched_at": "2026-12-15T12:21:09Z"
+    "fetched_at": "2026-12-15T14:22:27Z"
   },
   "feeds": {
     "by_source": {
-      "arxiv": 485,
+      "arxiv": 491,
       "oeis": 5,
       "crossref": 217,
       "wikipedia": 22,
       "oeis_conj": 253
     },
     "by_kind": {
-      "paper": 702,
+      "paper": 708,
       "sequence": 5,
       "summary": 22,
       "conj_sequence": 253
@@ -303,57 +303,62 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 8,
+          "new": 6,
+          "ok": true
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 9,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-15T12:21:09Z"
+      "ts": "2026-12-15T14:22:14Z"
     },
     "health": {
       "arxiv": {
         "fail": 20,
-        "ok": 174
+        "ok": 175
       },
       "crossref": {
         "fail": 0,
-        "ok": 178
+        "ok": 179
       },
       "oeis": {
         "fail": 0,
-        "ok": 178
+        "ok": 179
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 174
+        "ok": 175
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 178
+        "ok": 179
       }
     }
   },

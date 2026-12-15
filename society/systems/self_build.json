@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1192,
+ "cycle_index": 1195,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261215T125043Z_c92a3a",
+  "cycle_id": "20261215T150126Z_4143f8",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,13 +509,13 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 145,
-     "duplicate": 10,
-     "trivial_formal": 1,
-     "trivial_shuffle_null": 1,
-     "trivial_idle_part": 4,
-     "trivial_implied_parts": 41,
-     "trivial_shared_operand": 0,
+     "fitted": 160,
+     "duplicate": 5,
+     "trivial_formal": 2,
+     "trivial_shuffle_null": 2,
+     "trivial_idle_part": 6,
+     "trivial_implied_parts": 63,
+     "trivial_shared_operand": 1,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
      "trivial_parity_rules": 0,
@@ -523,20 +523,23 @@
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 0,
-     "loose_inequality": 1,
+     "expected_by_closure": 1,
+     "loose_inequality": 0,
      "tested": 12,
-     "survived": 2,
-     "falsified": 10,
-     "machine_checked": 0,
+     "survived": 3,
+     "falsified": 9,
+     "machine_checked": 1,
      "surprises": 0,
      "known_result": 0,
      "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
+     "no_reference_found": 1,
+     "explained_by_known_check": 1,
      "trivial_known_in_principle(definition_parity)": 2,
-     "trivial_confirmed on range": 6
+     "trivial_confirmed on range": 1,
+     "trivial_known_in_principle(compositional)": 1
     }
    },
    {
@@ -559,10 +562,10 @@
    }
   ],
   "actions": 1,
-  "cpu_s": 29.197
+  "cpu_s": 36.189
  },
  "last_skip": {
-  "cycle_id": "20261215T125043Z_c92a3a",
+  "cycle_id": "20261215T150126Z_4143f8",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
