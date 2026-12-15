@@ -1,22 +1,20 @@
 {
-  "last_attempt_at": "2026-12-15T01:49:13Z",
+  "last_attempt_at": "2026-12-15T03:13:11Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-15T01:49:13Z",
+  "last_ok_at": "2026-12-15T03:13:11Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "EigenMark : Robust and Undetectable Image Watermarking",
-      "abstract_snippet": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contr",
-      "url": "https://arxiv.org/abs/2612.19030",
-      "arxiv_id": "2612.19030",
+      "title": "$q$-Analogs of $t\\frac12$-designs",
+      "abstract_snippet": "$t\\frac12$-Designs were introduced by Neumaier as a class of incidence structures between $t$-designs and $(t+1)$-designs. In this paper, we introduce $q$-analogs of $t\\frac12$-designs and show that all $q$-analogs of $t\\frac12$-designs are precisely the subspace $(t+1)$-designs for $2\\le t&lt;k\\le v$. For $t=1$, we characterize spreads as $q$-analogs of $1\\frac{1}{2}$-designs. We prove that polar",
+      "url": "https://arxiv.org/abs/2612.19735",
+      "arxiv_id": "2612.19735",
       "doi": "",
       "authors": [
-        "Syamantak Kumar",
-        "Brian Jiang",
-        "Noah Golowich",
-        "Purnamrita Sarkar"
+        "Yakun Wu",
+        "Junling Zhou"
       ],
       "year": 2026,
       "tags": [
@@ -26,21 +24,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T01:49:13Z"
+      "fetched_at": "2026-12-15T03:13:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-      "abstract_snippet": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferent",
-      "url": "https://arxiv.org/abs/2612.19029",
-      "arxiv_id": "2612.19029",
+      "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+      "abstract_snippet": "An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the input; with weights fixed, tool-call traces are the safest input for two Llama models and the most damaging for Qwen2.5-3B. We run one probe forward that applies INT4 to the live input",
+      "url": "https://arxiv.org/abs/2612.19731",
+      "arxiv_id": "2612.19731",
       "doi": "",
       "authors": [
-        "Daniel Sanchez",
-        "Tolga Birdal",
-        "Stefanos Zafeiriou",
-        "Simone Foti",
-        "Massimiliano Esposito"
+        "Dev Patel",
+        "Shis Maheta",
+        "Krrish Bhagat",
+        "Meet Purohit"
       ],
       "year": 2026,
       "tags": [
@@ -50,19 +47,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T01:49:13Z"
+      "fetched_at": "2026-12-15T03:13:11Z"
     },
     {
       "source": "arxiv",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "abstract_snippet": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is s",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "arxiv_id": "2612.19018",
+      "title": "A proof of the Ma--Mattiolo--Steffen--Wolf conjecture",
+      "abstract_snippet": "For integers $r\\ge k\\ge 0$, let $m(k,r)$ be the maximum integer $s$ such that every $k$-edge-connected $r$-graph has $s$ pairwise edge-disjoint perfect matchings. Thomassen (J. Combin. Theory Ser. B, 141 (2020), 343-351) asked whether $m(r,r)=r-2$. Mattiolo and Steffen (J. Graph Theory, 99 (2022), 107-116) and Ma, Mattiolo, Steffen and Wolf (SIAM J. Discrete Math., 37 (2023), 1548-1565) proved tha",
+      "url": "https://arxiv.org/abs/2612.19724",
+      "arxiv_id": "2612.19724",
       "doi": "",
       "authors": [
-        "João Viterbo Vieira",
-        "José P. Carvalho",
-        "A. Pedro Aguiar"
+        "Jingchao Lai",
+        "Weigen Yan"
       ],
       "year": 2026,
       "tags": [
@@ -72,20 +68,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T01:49:13Z"
+      "fetched_at": "2026-12-15T03:13:11Z"
     },
     {
       "source": "arxiv",
-      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
-      "abstract_snippet": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of bac",
-      "url": "https://arxiv.org/abs/2612.19015",
-      "arxiv_id": "2612.19015",
+      "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+      "abstract_snippet": "Multi-asset scenario generators can match marginal and correlation summaries yet misrepresent joint downside events. We propose a validation-selected, base-generator-agnostic corrective transport for finite scenario samples. In training-reference probability-integral-transform (PIT)/logit coordinates, a low-capacity rectified flow learns from tail-biased source--target pairs, while a chronological",
+      "url": "https://arxiv.org/abs/2612.19719",
+      "arxiv_id": "2612.19719",
       "doi": "",
       "authors": [
-        "Jianyao Yin",
-        "Luca Arnaboldi",
-        "Pascal Berrang",
-        "Mark Ryan"
+        "Yanhui Ren",
+        "Ximan Sun",
+        "Zhiyuan Julian Su"
       ],
       "year": 2026,
       "tags": [
@@ -95,20 +90,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T01:49:13Z"
+      "fetched_at": "2026-12-15T03:13:11Z"
     },
     {
       "source": "arxiv",
-      "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
-      "abstract_snippet": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with the",
-      "url": "https://arxiv.org/abs/2612.18998",
-      "arxiv_id": "2612.18998",
+      "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+      "abstract_snippet": "Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet",
+      "url": "https://arxiv.org/abs/2612.19717",
+      "arxiv_id": "2612.19717",
       "doi": "",
       "authors": [
-        "Lidiia Shchichko",
-        "Satyaveer S. Chauhan",
-        "Erick Delage",
-        "Roussos Dimitrakopoulos"
+        "Wenqi Jia",
+        "Sian Jin",
+        "Sheng Di",
+        "Miao Yin"
       ],
       "year": 2026,
       "tags": [
@@ -118,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T01:49:13Z"
+      "fetched_at": "2026-12-15T03:13:11Z"
     }
   ]
 }

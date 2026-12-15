@@ -61,7 +61,7 @@
    "credit": 0.0
   },
   "oc_A026923_0": {
-   "attempts": 14,
+   "attempts": 15,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -433,7 +433,7 @@
    "credit": 0.0
   },
   "oc_A027174_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 7460,
    "credit": 0.0
@@ -499,7 +499,7 @@
    "credit": 0.0
   },
   "oc_A027175_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 7369,
    "credit": 0.0
@@ -607,7 +607,7 @@
    "credit": 0.0
   },
   "oc_A005558_0": {
-   "attempts": 15,
+   "attempts": 16,
    "status": "holds_on_range",
    "tested_hi": 11237,
    "credit": 0.0
@@ -733,7 +733,7 @@
    "credit": 0.0
   },
   "oc_A000781_0": {
-   "attempts": 15,
+   "attempts": 16,
    "status": "holds_on_range",
    "tested_hi": 7311,
    "credit": 0.0322
@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 660,
+   "attempts": 662,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 630,
+   "attempts": 633,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -1363,7 +1363,7 @@
    "credit": 0.0
   },
   "oc_A298267_0": {
-   "attempts": 13,
+   "attempts": 14,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0151
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 639,
+   "attempts": 641,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 611,
+   "attempts": 612,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3223,7 +3223,7 @@
    "credit": 0.0
   },
   "oc_A295321_0": {
-   "attempts": 12,
+   "attempts": 13,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0301
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 3592,
+   "attempts": 3604,
    "credit": 25.5243
   },
   "gf": {
-   "attempts": 1558,
+   "attempts": 1561,
    "credit": 5.0834
   },
   "only_prime": {

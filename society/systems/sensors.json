@@ -1,20 +1,20 @@
 {
-  "ts": "2026-12-15T01:49:16Z",
-  "cycle_id": "20261215T014841Z_3f9c92",
+  "ts": "2026-12-15T03:13:15Z",
+  "cycle_id": "20261215T031240Z_81973c",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
-      "fft_signal": 26
+      "fft_signal": 27
     },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.847,
-      "slope": -0.000111,
+      "last": 0.8479,
+      "slope": 0.000359,
       "min": 0.8293,
-      "max": 0.8473
+      "max": 0.8479
     },
     "novelty": {
       "last": 0.4667,
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.018,
+    "aggregate_range": 0.0009,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,23 +191,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.718,
+      "ratio": 0.792,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.717,
+      "ratio": 0.777,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.714,
+      "ratio": 0.785,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.835,
+      "ratio": 0.877,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.773,
+      "ratio": 0.805,
       "drift": false
     }
   },
@@ -215,11 +215,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 991275715,
-      "collatz_descent": 1116600000,
+      "collatz_descent": 1119800000,
       "legendre_square_gap": 5644607,
       "lehmer_totient": 543000001,
-      "erdos_straus": 2278243,
-      "twin_primes_hl": 1394200000,
+      "erdos_straus": 2283243,
+      "twin_primes_hl": 1398200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -231,7 +231,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4485,
+        "challenged": 4484,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -239,7 +239,7 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 127,
+        "challenged": 128,
         "blocked": 0
       }
     },
@@ -273,18 +273,18 @@
     "last": [
       [
         null,
+        "2026-12-15T02:34:22Z"
+      ],
+      [
+        "cancelled",
         "2026-12-15T01:12:57Z"
       ],
       [
         "success",
         "2026-12-15T00:06:07Z"
-      ],
-      [
-        "success",
-        "2026-12-14T22:43:31Z"
       ]
     ],
-    "fetched_at": "2026-12-15T01:18:40Z"
+    "fetched_at": "2026-12-15T02:39:27Z"
   },
   "feeds": {
     "by_source": {
@@ -332,7 +332,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-15T01:18:39Z"
+      "ts": "2026-12-15T02:39:27Z"
     },
     "health": {
       "arxiv": {
