@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-15T08:08:18Z",
+  "ts": "2026-12-15T09:24:31Z",
   "version": 2,
   "mile": "spark3-port",
   "feeds": {
@@ -10,21 +10,21 @@
       "count": 2,
       "items": [
         {
-          "title": "Quenched linear response for random LSV maps with summable and nonsummable decay of correlations",
-          "id": "http://arxiv.org/abs/2612.22817v1",
-          "published": "2026-12-14T18:02:27Z",
-          "summary": "We establish quenched linear response for random compositions of intermittent Liverani--Saussol--Vaienti maps whose parameters lie in a compact subinterval of $(0,1)$, without assuming any mixing properties of the base dynamics. We prove that the random equivariant densities are ",
+          "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+          "id": "http://arxiv.org/abs/2612.22959v1",
+          "published": "2026-12-14T18:59:36Z",
+          "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end ",
           "source": "arxiv"
         },
         {
-          "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-          "id": "http://arxiv.org/abs/2612.22815v1",
+          "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+          "id": "http://arxiv.org/abs/2612.22952v1",
           "published": "",
           "summary": "",
           "source": "arxiv"
         }
       ],
-      "ts": "2026-12-15T08:08:02Z"
+      "ts": "2026-12-15T09:23:39Z"
     },
     "nasa_donki_solar": {
       "feed": "nasa_donki_solar",
@@ -32,7 +32,7 @@
       "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "count": 0,
       "items": [],
-      "ts": "2026-12-15T08:08:14Z"
+      "ts": "2026-12-15T09:23:51Z"
     },
     "noaa_space_weather": {
       "feed": "noaa_space_weather",
@@ -43,12 +43,12 @@
       "count": 0,
       "latest_kp": null,
       "items": [],
-      "ts": "2026-12-15T08:08:14Z"
+      "ts": "2026-12-15T09:23:51Z"
     },
     "global_weather": {
       "feed": "global_weather",
       "ok": true,
-      "note": "NYC:ok; London:ok; Tokyo:ok; Sydney:ok",
+      "note": "cached_last_good_after:NYC:HTTPError: HTTP Error 429: Too Many Requests",
       "count": 4,
       "items": [
         {
@@ -92,59 +92,59 @@
           "source": "open_meteo"
         }
       ],
-      "live": true,
-      "cached": false,
-      "ts": "2026-12-15T08:08:18Z"
+      "live": false,
+      "cached": true,
+      "ts": "2026-12-15T09:24:31Z"
     },
     "pulsemesh_goes_xray": {
       "feed": "pulsemesh_goes_xray",
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.085963769310578,
+      "latest": -6.250537678036224,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-15T08:02:00Z",
-          "v": -7.760452598501883
+          "t": "2026-12-15T09:17:00Z",
+          "v": -8.228263339914276
         },
         {
-          "t": "2026-12-15T08:02:00Z",
-          "v": -6.079349989398143
+          "t": "2026-12-15T09:17:00Z",
+          "v": -6.245883802648337
         },
         {
-          "t": "2026-12-15T08:03:00Z",
-          "v": -7.7565485644841115
+          "t": "2026-12-15T09:18:00Z",
+          "v": -8.22556783501905
         },
         {
-          "t": "2026-12-15T08:03:00Z",
-          "v": -6.081374608107228
+          "t": "2026-12-15T09:18:00Z",
+          "v": -6.24545919668033
         },
         {
-          "t": "2026-12-15T08:04:00Z",
-          "v": -7.753796904723059
+          "t": "2026-12-15T09:19:00Z",
+          "v": -8.160831784239123
         },
         {
-          "t": "2026-12-15T08:04:00Z",
-          "v": -6.084251243911952
+          "t": "2026-12-15T09:19:00Z",
+          "v": -6.247092651635101
         },
         {
-          "t": "2026-12-15T08:05:00Z",
-          "v": -7.742916888506663
+          "t": "2026-12-15T09:20:00Z",
+          "v": -8.182241859868586
         },
         {
-          "t": "2026-12-15T08:05:00Z",
-          "v": -6.085963769310578
+          "t": "2026-12-15T09:20:00Z",
+          "v": -6.250537678036224
         }
       ],
       "live": true,
-      "ts": "2026-12-15T08:08:18Z"
+      "ts": "2026-12-15T09:24:31Z"
     },
     "pulsemesh_openmeteo": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
-      "note": "mem_ttl:ok",
+      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
       "count": 48,
       "latest": 15.5,
       "unit": "°C",
@@ -188,7 +188,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-15T08:08:18Z"
+      "ts": "2026-12-15T09:24:31Z"
     },
     "pulsemesh_usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -248,7 +248,7 @@
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08&endtime=2026-12-15&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-15T08:08:18Z"
+      "ts": "2026-12-15T09:24:31Z"
     },
     "pulsemesh_system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -257,48 +257,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.77490234375,
-          "disk_free_percent": 58.24435577226071,
-          "process_count": 160,
-          "uptime_hours": 0.8261861111111111,
-          "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
-          "node": "runnervm5g69j",
+          "load1": 0.08642578125,
+          "disk_free_percent": 60.68468835778366,
+          "process_count": 181,
+          "uptime_hours": 0.6771333333333333,
+          "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+          "node": "ip-10-0-137-25",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.77490234375,
+      "latest_load1": 0.08642578125,
       "live": true,
-      "ts": "2026-12-15T08:08:18Z"
+      "ts": "2026-12-15T09:24:31Z"
     },
     "pulsemesh_tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 6.042916999831505,
-      "mean_ms": 6.049671750020025,
+      "latest_ms": 2.341675000025134,
+      "mean_ms": 1.9693617499569882,
       "items": [
         {
           "probe": 0,
-          "ms": 6.021926999892457
+          "ms": 1.799202999791305
         },
         {
           "probe": 1,
-          "ms": 6.165636000332597
+          "ms": 1.9123209999634128
         },
         {
           "probe": 2,
-          "ms": 5.96820700002354
+          "ms": 1.824248000048101
         },
         {
           "probe": 3,
-          "ms": 6.042916999831505
+          "ms": 2.341675000025134
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-15T08:08:18Z"
+      "ts": "2026-12-15T09:24:31Z"
     }
   },
   "pulsemesh_health": {
@@ -309,7 +309,7 @@
     },
     "pulsemesh_openmeteo": {
       "ok": true,
-      "note": "mem_ttl:ok",
+      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
       "count": 48
     },
     "pulsemesh_usgs_quakes": {
@@ -363,9 +363,9 @@
     },
     {
       "kind": "pulsemesh_goes_live",
-      "summary": "PulseMesh GOES X-ray live latest=-6.085963769310578. Space-weather debate input — not novel physics.",
+      "summary": "PulseMesh GOES X-ray live latest=-6.250537678036224. Space-weather debate input — not novel physics.",
       "signals": {
-        "goes_latest": -6.085963769310578
+        "goes_latest": -6.250537678036224
       },
       "domains": [
         "cosmos",
@@ -376,10 +376,10 @@
     },
     {
       "kind": "pulsemesh_ops_health",
-      "summary": "PulseMesh system_stat/tcp_probe: load1=0.77490234375 probe_ms=6.049671750020025. Ops health for actuation — not consciousness.",
+      "summary": "PulseMesh system_stat/tcp_probe: load1=0.08642578125 probe_ms=1.9693617499569882. Ops health for actuation — not consciousness.",
       "signals": {
-        "load1": 0.77490234375,
-        "probe_ms": 6.049671750020025
+        "load1": 0.08642578125,
+        "probe_ms": 1.9693617499569882
       },
       "domains": [
         "government",

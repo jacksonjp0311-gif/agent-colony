@@ -1,20 +1,23 @@
 {
-  "last_attempt_at": "2026-12-15T08:03:29Z",
+  "last_attempt_at": "2026-12-15T09:19:03Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-15T08:03:29Z",
+  "last_ok_at": "2026-12-15T09:19:03Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Polynomial-Size Multicut-Mimicking Networks and Polynomial Kernels for Edge Multiway Cut and Edge Multicut",
-      "abstract_snippet": "A multicut-mimicking network preserves the minimum number of edges needed to separate any prescribed set of terminal pairs in a graph. Wahlström (2022) asked whether such networks of size polynomial in the total terminal degree $κ$ exist and can be constructed efficiently. We answer both questions affirmatively. For every undirected unweighted graph, we construct in deterministic polynomial time a",
-      "url": "https://arxiv.org/abs/2612.22821",
-      "arxiv_id": "2612.22821",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "abstract_snippet": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained ",
+      "url": "https://arxiv.org/abs/2612.22962",
+      "arxiv_id": "2612.22962",
       "doi": "",
       "authors": [
-        "Zimo Sheng",
-        "Mingyu Xiao"
+        "Sangli Teng",
+        "Huixuan Cheng",
+        "Andy Yat Ho Liu",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
       ],
       "year": 2026,
       "tags": [
@@ -24,17 +27,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T08:03:29Z"
+      "fetched_at": "2026-12-15T09:19:03Z"
     },
     {
       "source": "arxiv",
-      "title": "A countable graph without an unfriendly partition",
-      "abstract_snippet": "An unfriendly partition of a graph is a partition of its vertex set into two classes such that every vertex has at least as many neighbours in the other class as in its own. Every finite graph has such a partition, and Cowan and Emerson conjectured that every infinite graph has one too. Shelah and Milner refuted this for uncountable graphs, but the countable case, known as the Unfriendly Partition",
-      "url": "https://arxiv.org/abs/2612.22819",
-      "arxiv_id": "2612.22819",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "abstract_snippet": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input es",
+      "url": "https://arxiv.org/abs/2612.22960",
+      "arxiv_id": "2612.22960",
       "doi": "",
       "authors": [
-        "Jan Ouborny"
+        "Ibrahim Engin Taze",
+        "Martin Masanes Didyk",
+        "Yashar Eftekhar Azam"
       ],
       "year": 2026,
       "tags": [
@@ -44,19 +49,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T08:03:29Z"
+      "fetched_at": "2026-12-15T09:19:03Z"
     },
     {
       "source": "arxiv",
-      "title": "Subdivided acyclic digraphs have linear oriented Ramsey numbers",
-      "abstract_snippet": "For an acyclic oriented graph $H$, the oriented Ramsey number ${\\vec r}(H)$ is the least integer $N$ such that every tournament on $N$ vertices contains a copy of $H$. We prove that if $H$ is obtained from an acyclic digraph, possibly with parallel arcs, by replacing each arc with a directed path of length at least two, with all internal vertices new and pairwise distinct, then ${\\vec r}(H)\\le 546",
-      "url": "https://arxiv.org/abs/2612.22807",
-      "arxiv_id": "2612.22807",
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "abstract_snippet": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model ",
+      "url": "https://arxiv.org/abs/2612.22953",
+      "arxiv_id": "2612.22953",
       "doi": "",
       "authors": [
-        "Jiangdong Ai",
-        "Yongtang Shi",
-        "Raphael Yuster"
+        "Bihe Zhao",
+        "Xun Wang",
+        "Franziska Boenisch",
+        "Adam Dziedzic"
       ],
       "year": 2026,
       "tags": [
@@ -66,19 +72,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T08:03:29Z"
+      "fetched_at": "2026-12-15T09:19:03Z"
     },
     {
       "source": "arxiv",
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-      "abstract_snippet": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of P",
-      "url": "https://arxiv.org/abs/2612.22806",
-      "arxiv_id": "2612.22806",
+      "title": "Maximal curves of large genus and Hermitian quotients",
+      "abstract_snippet": "Let $q$ be a prime power. For $q\\ge125$ we prove that every maximal curve over $\\mathbb{F}_{q^2}$ of genus greater than $g_*(q)=\\frac{1}{2}(q^{5/3}-2q+q^{2/3})$ is a Galois quotient of the Hermitian curve $\\mathcal{H}_q$. When $q$ is a cube this threshold is sharp, since the Giulietti-Korchmáros curve has genus $g_*(q)$ and admits no covering by $\\mathcal{H}_q$. We show that it is the unique maxim",
+      "url": "https://arxiv.org/abs/2612.22937",
+      "arxiv_id": "2612.22937",
       "doi": "",
       "authors": [
-        "Juan Diego Toscano",
-        "Qile Jiang",
-        "George Em Karniadakis"
+        "Liming Ma",
+        "Yipeng Wang"
       ],
       "year": 2026,
       "tags": [
@@ -88,19 +93,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T08:03:29Z"
+      "fetched_at": "2026-12-15T09:19:03Z"
     },
     {
       "source": "arxiv",
-      "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
-      "abstract_snippet": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additional facilities to leverage past search information in decision-making. Rather than ",
-      "url": "https://arxiv.org/abs/2612.22803",
-      "arxiv_id": "2612.22803",
+      "title": "The minimax regret of convex bandits on an interval",
+      "abstract_snippet": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses",
+      "url": "https://arxiv.org/abs/2612.22929",
+      "arxiv_id": "2612.22929",
       "doi": "",
       "authors": [
-        "Fred Glover",
-        "Gary Kochenberger",
-        "Haibo Wang"
+        "Andrew Gao",
+        "William Gao"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +114,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-15T08:03:29Z"
+      "fetched_at": "2026-12-15T09:19:03Z"
     }
   ]
 }
