@@ -71,7 +71,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "agent-based",
+      "topic": "apéry-beukers",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-16T21:52:30Z",
-  "updated_cycle": "20261216T214757Z_7a5ee2",
+  "updated_at": "2026-12-16T23:05:41Z",
+  "updated_cycle": "20261216T230137Z_3c0685",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
