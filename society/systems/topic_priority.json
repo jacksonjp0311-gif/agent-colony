@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "adamw--sgd",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "agent-based",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-16T17:55:33Z",
-  "updated_cycle": "20261216T174515Z_e3f2fa",
+  "updated_at": "2026-12-16T20:40:43Z",
+  "updated_cycle": "20261216T201919Z_bf6430",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
