@@ -71,12 +71,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "adamw--sgd",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "breakpoint-driven",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-16T15:14:13Z",
-  "updated_cycle": "20261216T150641Z_5dd036",
+  "updated_at": "2026-12-16T16:29:17Z",
+  "updated_cycle": "20261216T162351Z_4ec1b4",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

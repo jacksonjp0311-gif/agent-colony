@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-16T15:15:16Z",
+  "ts": "2026-12-16T16:30:06Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.52269308385599,
+      "latest": -6.39424996073615,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-16T15:09:00Z",
-          "v": -8.074317829328532
+          "t": "2026-12-16T16:24:00Z",
+          "v": -8.348561100776323
         },
         {
-          "t": "2026-12-16T15:09:00Z",
-          "v": -6.583152169166109
+          "t": "2026-12-16T16:24:00Z",
+          "v": -6.4349424721080855
         },
         {
-          "t": "2026-12-16T15:10:00Z",
-          "v": -8.072774297034504
+          "t": "2026-12-16T16:25:00Z",
+          "v": -8.124149441289125
         },
         {
-          "t": "2026-12-16T15:10:00Z",
-          "v": -6.566750264740755
+          "t": "2026-12-16T16:25:00Z",
+          "v": -6.425569994513129
         },
         {
-          "t": "2026-12-16T15:11:00Z",
-          "v": -8.000942478172089
+          "t": "2026-12-16T16:26:00Z",
+          "v": -8.094103709416608
         },
         {
-          "t": "2026-12-16T15:11:00Z",
-          "v": -6.5480919053853395
+          "t": "2026-12-16T16:26:00Z",
+          "v": -6.4102099954465235
         },
         {
-          "t": "2026-12-16T15:12:00Z",
-          "v": -7.976273259544479
+          "t": "2026-12-16T16:27:00Z",
+          "v": -8.076888670051742
         },
         {
-          "t": "2026-12-16T15:12:00Z",
-          "v": -6.52269308385599
+          "t": "2026-12-16T16:27:00Z",
+          "v": -6.39424996073615
         }
       ],
       "live": true,
-      "ts": "2026-12-16T15:15:16Z"
+      "ts": "2026-12-16T16:30:06Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 1.2,
+      "latest": 1.5,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,7 +95,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-16T15:15:16Z"
+      "ts": "2026-12-16T16:30:06Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -155,7 +155,7 @@
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-09&endtime=2026-12-16&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-16T15:15:16Z"
+      "ts": "2026-12-16T16:30:06Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -165,9 +165,9 @@
       "items": [
         {
           "load1": 0.76318359375,
-          "disk_free_percent": 58.23246895924478,
-          "process_count": 150,
-          "uptime_hours": 2.0967972222222224,
+          "disk_free_percent": 58.232352680949376,
+          "process_count": 149,
+          "uptime_hours": 0.6609361111111111,
           "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
           "node": "runnervm5g69j",
           "source": "system_stat"
@@ -175,37 +175,37 @@
       ],
       "latest_load1": 0.76318359375,
       "live": true,
-      "ts": "2026-12-16T15:15:16Z"
+      "ts": "2026-12-16T16:30:06Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 7.889394000812899,
-      "mean_ms": 7.921320250261488,
+      "latest_ms": 9.105292999720405,
+      "mean_ms": 8.743281749957532,
       "items": [
         {
           "probe": 0,
-          "ms": 9.985673999835853
+          "ms": 10.546311000325659
         },
         {
           "probe": 1,
-          "ms": 7.502543000555306
+          "ms": 9.523114999865356
         },
         {
           "probe": 2,
-          "ms": 6.307669999841892
+          "ms": 5.798407999918709
         },
         {
           "probe": 3,
-          "ms": 7.889394000812899
+          "ms": 9.105292999720405
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-16T15:15:16Z"
+      "ts": "2026-12-16T16:30:06Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.76318359375 tcp_probe mean_ms=7.921320250261488 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.76318359375 tcp_probe mean_ms=8.743281749957532 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
         "load1": 0.76318359375,
-        "probe_ms": 7.921320250261488,
+        "probe_ms": 8.743281749957532,
         "probe_ok": true
       },
       "domains": [

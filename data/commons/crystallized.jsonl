@@ -57,3 +57,4 @@
 {"key": "colony:perturb_max_cycles:up:10", "fingerprint": "perturb_max_cycles:up:10", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-14T15:46:14.868282+00:00"}
 {"key": "colony:perturb_max_cycles:up:11", "fingerprint": "perturb_max_cycles:up:11", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-15T04:25:14.041243+00:00"}
 {"key": "colony:perturb_max_cycles:up:12", "fingerprint": "perturb_max_cycles:up:12", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-15T17:56:04.397188+00:00"}
+{"key": "colony:perturb_max_cycles:up:13", "fingerprint": "perturb_max_cycles:up:13", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-16T16:30:14.151765+00:00"}
