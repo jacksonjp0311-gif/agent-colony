@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-15T23:00:20Z",
-  "cycle_id": "20261215T225944Z_114b57",
+  "ts": "2026-12-16T00:22:05Z",
+  "cycle_id": "20261216T002128Z_59e28e",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
@@ -11,10 +11,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8119,
-      "slope": -0.002012,
+      "last": 0.848,
+      "slope": -0.001205,
       "min": 0.8119,
-      "max": 0.8492
+      "max": 0.849
     },
     "novelty": {
       "last": 0.4667,
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0356,
+    "aggregate_range": 0.0362,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.708,
+      "ratio": 0.758,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.699,
+      "ratio": 0.744,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.682,
+      "ratio": 0.733,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.857,
+      "ratio": 0.879,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.765,
+      "ratio": 0.795,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1013675715,
+      "goldbach_even": 1016875715,
       "collatz_descent": 1142200000,
-      "legendre_square_gap": 5756607,
-      "lehmer_totient": 554200001,
+      "legendre_square_gap": 5772607,
+      "lehmer_totient": 555800001,
       "erdos_straus": 2305235,
       "twin_primes_hl": 1426200000,
       "oeis_A104062_next": 518690000001
@@ -273,29 +273,29 @@
     "last": [
       [
         null,
+        "2026-12-15T23:41:27Z"
+      ],
+      [
+        "success",
         "2026-12-15T22:25:49Z"
       ],
       [
         "success",
         "2026-12-15T21:13:55Z"
-      ],
-      [
-        "success",
-        "2026-12-15T19:35:58Z"
       ]
     ],
-    "fetched_at": "2026-12-15T22:31:43Z"
+    "fetched_at": "2026-12-15T23:46:50Z"
   },
   "feeds": {
     "by_source": {
-      "arxiv": 493,
+      "arxiv": 495,
       "oeis": 5,
       "crossref": 219,
       "wikipedia": 22,
       "oeis_conj": 253
     },
     "by_kind": {
-      "paper": 712,
+      "paper": 714,
       "sequence": 5,
       "summary": 22,
       "conj_sequence": 253
@@ -303,45 +303,42 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 8,
+          "new": 2,
+          "ok": true
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 5,
-          "new": 2,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 10,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 1,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-15T22:31:36Z"
+      "ts": "2026-12-15T23:46:46Z"
     },
     "health": {
       "arxiv": {
         "fail": 21,
-        "ok": 176
+        "ok": 177
       },
       "crossref": {
         "fail": 0,

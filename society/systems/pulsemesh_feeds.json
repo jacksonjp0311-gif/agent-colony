@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-15T23:10:05Z",
+  "ts": "2026-12-16T00:37:14Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.48330155228227,
+      "latest": -6.50205422738296,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-15T23:03:00Z",
+          "t": "2026-12-16T00:30:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-15T23:03:00Z",
-          "v": -6.490539916701253
+          "t": "2026-12-16T00:30:00Z",
+          "v": -6.493893693713769
         },
         {
-          "t": "2026-12-15T23:04:00Z",
+          "t": "2026-12-16T00:31:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-15T23:04:00Z",
-          "v": -6.48963844816535
+          "t": "2026-12-16T00:31:00Z",
+          "v": -6.4950491071331315
         },
         {
-          "t": "2026-12-15T23:05:00Z",
+          "t": "2026-12-16T00:32:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-15T23:05:00Z",
-          "v": -6.486552491332904
+          "t": "2026-12-16T00:32:00Z",
+          "v": -6.495742210139114
         },
         {
-          "t": "2026-12-15T23:06:00Z",
+          "t": "2026-12-16T00:33:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-15T23:06:00Z",
-          "v": -6.48330155228227
+          "t": "2026-12-16T00:33:00Z",
+          "v": -6.50205422738296
         }
       ],
       "live": true,
-      "ts": "2026-12-15T23:10:05Z"
+      "ts": "2026-12-16T00:37:14Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 15.3,
+      "latest": 1.5,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -61,101 +61,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-12-14T00:00",
-          "v": 10.4
+          "t": "2026-12-15T00:00",
+          "v": 15.5
         },
         {
-          "t": "2026-12-14T01:00",
-          "v": 10.2
+          "t": "2026-12-15T01:00",
+          "v": 15.1
         },
         {
-          "t": "2026-12-14T02:00",
-          "v": 9.3
+          "t": "2026-12-15T02:00",
+          "v": 15.6
         },
         {
-          "t": "2026-12-14T03:00",
-          "v": 9.5
+          "t": "2026-12-15T03:00",
+          "v": 16.1
         },
         {
-          "t": "2026-12-14T04:00",
-          "v": 8.7
+          "t": "2026-12-15T04:00",
+          "v": 17.0
         },
         {
-          "t": "2026-12-14T05:00",
-          "v": 9.1
+          "t": "2026-12-15T05:00",
+          "v": 17.0
         },
         {
-          "t": "2026-12-14T06:00",
-          "v": 9.2
+          "t": "2026-12-15T06:00",
+          "v": 16.9
         },
         {
-          "t": "2026-12-14T07:00",
-          "v": 9.1
+          "t": "2026-12-15T07:00",
+          "v": 17.1
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-15T23:10:05Z"
+      "ts": "2026-12-16T00:37:14Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 3.1,
+      "latest": 2.5,
       "items": [
         {
-          "mag": 3.1,
-          "place": "152 km W of Ferndale, California",
-          "time": 1797290866582,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.5,
-          "place": "292 km E of Levuka, Fiji",
-          "time": 1797290175360,
+          "mag": 2.5,
+          "place": "10 km ESE of Willow, Alaska",
+          "time": 1797377835375,
           "source": "usgs"
         },
         {
           "mag": 2.7,
-          "place": "58 km ESE of King Salmon, Alaska",
-          "time": 1797288811189,
+          "place": "100 km SE of Ugashik, Alaska",
+          "time": 1797376153772,
           "source": "usgs"
         },
         {
           "mag": 2.5,
-          "place": "55 km E of Pedro Bay, Alaska",
-          "time": 1797288507609,
+          "place": "79 km WSW of Karluk, Alaska",
+          "time": 1797373987280,
           "source": "usgs"
         },
         {
-          "mag": 4.6,
-          "place": "271 km ESE of Attu Station, Alaska",
-          "time": 1797285264490,
+          "mag": 3.3,
+          "place": "224 km SE of Chiniak, Alaska",
+          "time": 1797373638835,
           "source": "usgs"
         },
         {
-          "mag": 3.2,
-          "place": "Rat Islands, Aleutian Islands, Alaska",
-          "time": 1797284369787,
+          "mag": 3.91,
+          "place": "6 km WSW of Kahaluu-Keauhou, Hawaii",
+          "time": 1797373493860,
           "source": "usgs"
         },
         {
           "mag": 2.9,
-          "place": "22 km N of Pilot Point, Alaska",
-          "time": 1797283099580,
+          "place": "116 km SE of Chignik, Alaska",
+          "time": 1797372197263,
           "source": "usgs"
         },
         {
-          "mag": 4.8,
-          "place": "Mid-Indian Ridge",
-          "time": 1797282205171,
+          "mag": 3.9,
+          "place": "131 km SE of Chignik, Alaska",
+          "time": 1797372035629,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.6,
+          "place": "181 km SW of Nikolski, Alaska",
+          "time": 1797367855151,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-08&endtime=2026-12-15&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-15T23:10:05Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-09&endtime=2026-12-16&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-12-16T00:37:14Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.7158203125,
-          "disk_free_percent": 60.7147621532753,
-          "process_count": 178,
-          "uptime_hours": 0.7501944444444444,
+          "load1": 0.7197265625,
+          "disk_free_percent": 60.71159621241423,
+          "process_count": 179,
+          "uptime_hours": 0.9586166666666667,
           "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
-          "node": "ip-10-0-143-86",
+          "node": "ip-10-0-137-226",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.7158203125,
+      "latest_load1": 0.7197265625,
       "live": true,
-      "ts": "2026-12-15T23:10:05Z"
+      "ts": "2026-12-16T00:37:14Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 6.333018000077573,
-      "mean_ms": 6.306347500071752,
+      "latest_ms": 6.072088000109943,
+      "mean_ms": 6.4279219999434645,
       "items": [
         {
           "probe": 0,
-          "ms": 6.043283000053634
+          "ms": 6.778265999855648
         },
         {
           "probe": 1,
-          "ms": 6.381495999903564
+          "ms": 6.059655999706592
         },
         {
           "probe": 2,
-          "ms": 6.467593000252236
+          "ms": 6.801678000101674
         },
         {
           "probe": 3,
-          "ms": 6.333018000077573
+          "ms": 6.072088000109943
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-15T23:10:05Z"
+      "ts": "2026-12-16T00:37:14Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.7158203125 tcp_probe mean_ms=6.306347500071752 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.7197265625 tcp_probe mean_ms=6.4279219999434645 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.7158203125,
-        "probe_ms": 6.306347500071752,
+        "load1": 0.7197265625,
+        "probe_ms": 6.4279219999434645,
         "probe_ok": true
       },
       "domains": [
