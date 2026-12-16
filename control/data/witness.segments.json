@@ -48,21 +48,21 @@
       "status": "closed"
     },
     {
-      "bytes": 1872644,
+      "bytes": 2074045,
       "id": 5,
       "kind": "file",
-      "last_line_sha256": "90c434bf2c162bb36e2ee5967377e4a8ff178cd9100556fdf2851422d7800bb8",
-      "lines": 2338,
+      "last_line_sha256": "84ffb51e72c2a49361420ecc06276a35410036fed0e4165f383b7adbf9fcbfac",
+      "lines": 2590,
       "path": "witness/witness-0005.jsonl",
       "prev_sha256": "c3471e16c8822721dd48766c8d9977e3bbedfb5483683e56afd00d49a68ebfd9",
-      "sha256": "05a35c6c027b605b6180747a7eea58c7405e1028439ad45e4dc5bf4409d0b146",
+      "sha256": "47fcce2385035e6cc59f4b9b5235b480c01449bf77305d3c56dd3032878193d2",
       "status": "active"
     }
   ],
   "threshold_bytes": 41943040,
   "total": {
-    "bytes": 182949728,
-    "lines": 233249,
+    "bytes": 183151129,
+    "lines": 233501,
     "segments": 5
   },
   "version": 2
