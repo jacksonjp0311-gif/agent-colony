@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-16T07:06:35Z",
-  "cycle_id": "20261216T070600Z_7cb9fb",
+  "ts": "2026-12-16T08:07:25Z",
+  "cycle_id": "20261216T080651Z_db751f",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
@@ -11,10 +11,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8119,
-      "slope": -0.003197,
+      "last": 0.8488,
+      "slope": -0.001272,
       "min": 0.811,
-      "max": 0.8479
+      "max": 0.8492
     },
     "novelty": {
       "last": 0.4667,
@@ -24,13 +24,13 @@
     },
     "kill_rate": {
       "last": 0.3803,
-      "slope": -4.5e-05,
+      "slope": -1.5e-05,
       "min": 0.3803,
       "max": 0.3807
     },
     "kill_rate_term": {
       "last": 0.8923,
-      "slope": -3.4e-05,
+      "slope": -1.2e-05,
       "min": 0.8923,
       "max": 0.8926
     },
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0358,
+    "aggregate_range": 0.0373,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.688,
+      "ratio": 0.738,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.68,
+      "ratio": 0.762,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.704,
+      "ratio": 0.795,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.828,
+      "ratio": 0.768,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.754,
+      "ratio": 0.703,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1023275715,
+      "goldbach_even": 1026475715,
       "collatz_descent": 1151800000,
-      "legendre_square_gap": 5804607,
-      "lehmer_totient": 559000001,
+      "legendre_square_gap": 5820607,
+      "lehmer_totient": 560600001,
       "erdos_straus": 2312735,
       "twin_primes_hl": 1438200000,
       "oeis_A104062_next": 518690000001
@@ -273,18 +273,18 @@
     "last": [
       [
         null,
+        "2026-12-16T07:39:34Z"
+      ],
+      [
+        "success",
         "2026-12-16T06:36:07Z"
       ],
       [
         "cancelled",
         "2026-12-16T05:20:29Z"
-      ],
-      [
-        "success",
-        "2026-12-16T03:55:28Z"
       ]
     ],
-    "fetched_at": "2026-12-16T06:41:13Z"
+    "fetched_at": "2026-12-16T07:43:23Z"
   },
   "feeds": {
     "by_source": {
@@ -312,31 +312,27 @@
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 5,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 9,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 1,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-16T06:41:05Z"
+      "ts": "2026-12-16T07:43:23Z"
     },
     "health": {
       "arxiv": {
