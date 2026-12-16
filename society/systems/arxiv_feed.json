@@ -1,23 +1,23 @@
 {
-  "last_attempt_at": "2026-12-16T01:56:25Z",
+  "last_attempt_at": "2026-12-16T03:13:29Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-16T01:56:25Z",
+  "last_ok_at": "2026-12-16T03:13:29Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-      "abstract_snippet": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained ",
-      "url": "https://arxiv.org/abs/2612.22962",
-      "arxiv_id": "2612.22962",
+      "title": "Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models",
+      "abstract_snippet": "Computed torque control improves tracking by accounting for multibody dynamics, yet most robots rely on position control because real transmissions, including gear reductions, introduce backlash, vibration, and friction that break the linear current-to-torque relation. Moreover, joint torque sensors add cost, reduce joint stiffness, and are infeasible for complex mechanisms, and many actuators exp",
+      "url": "https://arxiv.org/abs/2612.23672",
+      "arxiv_id": "2612.23672",
       "doi": "",
       "authors": [
-        "Sangli Teng",
-        "Huixuan Cheng",
-        "Andy Yat Ho Liu",
-        "Qiayuan Liao",
-        "Koushil Sreenath"
+        "Da Long",
+        "Zhiyang Dou",
+        "Peter Yichen Chen",
+        "Wojciech Matusik",
+        "Chao Liu"
       ],
       "year": 2026,
       "tags": [
@@ -27,19 +27,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T01:56:25Z"
+      "fetched_at": "2026-12-16T03:13:29Z"
     },
     {
       "source": "arxiv",
-      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-      "abstract_snippet": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input es",
-      "url": "https://arxiv.org/abs/2612.22960",
-      "arxiv_id": "2612.22960",
+      "title": "StrWAEs to Invariant Representations",
+      "abstract_snippet": "Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to capture invariance of latent variables to nuisance information has been attempted through adding ad hoc penalties to the loss function mostly in the variational autoencoder (VAE) context, often based on h",
+      "url": "https://arxiv.org/abs/2612.23671",
+      "arxiv_id": "2612.23671",
       "doi": "",
       "authors": [
-        "Ibrahim Engin Taze",
-        "Martin Masanes Didyk",
-        "Yashar Eftekhar Azam"
+        "Hyunjong Lee",
+        "Yedarm Seong",
+        "Sungdong Lee",
+        "Joong-Ho Won"
       ],
       "year": 2026,
       "tags": [
@@ -49,20 +50,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T01:56:25Z"
+      "fetched_at": "2026-12-16T03:13:29Z"
     },
     {
       "source": "arxiv",
-      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-      "abstract_snippet": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model ",
-      "url": "https://arxiv.org/abs/2612.22953",
-      "arxiv_id": "2612.22953",
+      "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
+      "abstract_snippet": "A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage leakage, where a feature postdates the claimed prediction stag",
+      "url": "https://arxiv.org/abs/2612.23670",
+      "arxiv_id": "2612.23670",
       "doi": "",
       "authors": [
-        "Bihe Zhao",
-        "Xun Wang",
-        "Franziska Boenisch",
-        "Adam Dziedzic"
+        "Jeffery Wu"
       ],
       "year": 2026,
       "tags": [
@@ -72,18 +70,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T01:56:25Z"
+      "fetched_at": "2026-12-16T03:13:29Z"
     },
     {
       "source": "arxiv",
-      "title": "Maximal curves of large genus and Hermitian quotients",
-      "abstract_snippet": "Let $q$ be a prime power. For $q\\ge125$ we prove that every maximal curve over $\\mathbb{F}_{q^2}$ of genus greater than $g_*(q)=\\frac{1}{2}(q^{5/3}-2q+q^{2/3})$ is a Galois quotient of the Hermitian curve $\\mathcal{H}_q$. When $q$ is a cube this threshold is sharp, since the Giulietti-Korchmáros curve has genus $g_*(q)$ and admits no covering by $\\mathcal{H}_q$. We show that it is the unique maxim",
-      "url": "https://arxiv.org/abs/2612.22937",
-      "arxiv_id": "2612.22937",
+      "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+      "abstract_snippet": "Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples, but only over exchangeable units, which in physical-design data are neither samples nor tool runs. Samples form exact-duplicate clusters: on CircuitNet-N14, sample-level calibration of a high-capacit",
+      "url": "https://arxiv.org/abs/2612.23665",
+      "arxiv_id": "2612.23665",
       "doi": "",
       "authors": [
-        "Liming Ma",
-        "Yipeng Wang"
+        "Jeffery Wu"
       ],
       "year": 2026,
       "tags": [
@@ -93,18 +90,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T01:56:25Z"
+      "fetched_at": "2026-12-16T03:13:29Z"
     },
     {
       "source": "arxiv",
-      "title": "The minimax regret of convex bandits on an interval",
-      "abstract_snippet": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses",
-      "url": "https://arxiv.org/abs/2612.22929",
-      "arxiv_id": "2612.22929",
+      "title": "InDIM: Compact Encoders for Indian Languages",
+      "abstract_snippet": "Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies. We present InDIM-small, a 32M-parameter encoder for 12 Indian languages and English. It pairs a 128K-piece Unigram tokenizer, built for native, romanized and code-mixed text, w",
+      "url": "https://arxiv.org/abs/2612.23664",
+      "arxiv_id": "2612.23664",
       "doi": "",
       "authors": [
-        "Andrew Gao",
-        "William Gao"
+        "Sudalai Rajkumar",
+        "Sairaam Varadarajan"
       ],
       "year": 2026,
       "tags": [
@@ -114,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T01:56:25Z"
+      "fetched_at": "2026-12-16T03:13:29Z"
     }
   ]
 }
