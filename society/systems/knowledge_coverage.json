@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 223,
-      "reads": 163
+      "papers": 227,
+      "reads": 164
     },
     "meta_learning": {
       "cards_formed": 17,
@@ -60,8 +60,8 @@
       "cards_tested": 0,
       "concepts": 16,
       "distinct_concepts": 5,
-      "papers": 37,
-      "reads": 81
+      "papers": 38,
+      "reads": 82
     },
     "neural_architecture": {
       "cards_formed": 21,
@@ -73,7 +73,7 @@
       "reads": 82
     },
     "open_endedness": {
-      "cards_formed": 128,
+      "cards_formed": 132,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 129,
@@ -100,13 +100,13 @@
       "reads": 82
     },
     "recursive_self_improvement": {
-      "cards_formed": 12,
+      "cards_formed": 13,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 11,
+      "concepts": 13,
       "distinct_concepts": 7,
-      "papers": 112,
-      "reads": 81
+      "papers": 120,
+      "reads": 82
     },
     "self_learning_loops": {
       "cards_formed": 15,
@@ -246,7 +246,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 32
+      "n_papers": 33
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -278,11 +278,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 307,
+    "cards_formed": 312,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 654,
-    "papers": 1277,
-    "reads": 1228
+    "concepts": 656,
+    "papers": 1290,
+    "reads": 1231
   }
 }
