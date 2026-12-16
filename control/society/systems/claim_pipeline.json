@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T04:15:40Z",
-  "updated_cycle": "20261216T041235Z_063057",
-  "n_claims": 2,
+  "updated_at": "2026-12-16T05:39:47Z",
+  "updated_cycle": "20261216T053650Z_c2b50b",
+  "n_claims": 1,
   "n_proposed": 0,
   "recent_claims": [
     {
@@ -19,26 +19,8 @@
       "bench_hint": "lemma_microbench hard:vandermonde*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.8679 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-16T04:15:40Z",
-      "not_discovery": true
-    },
-    {
-      "claim_id": "cl_fibonacci_identities_261224870",
-      "theme_id": "fibonacci_identities",
-      "text": "CLAIM CANDIDATE (not discovered): paper themes around `fibonacci_identities` from `Infinitude of non-Wall-Sun-Sun primes` may relate to lemma_microbench hard:fibonacci*|cassini. Raw scrape \u2260 discovery. Needs hard check + authorize.",
-      "provenance": {
-        "title": "Infinitude of non-Wall-Sun-Sun primes",
-        "arxiv_id": "2612.24870",
-        "doi": "",
-        "url": "https://arxiv.org/abs/2612.24870",
-        "source": "arxiv"
-      },
-      "bench_hint": "lemma_microbench hard:fibonacci*|cassini",
-      "status": "rejected_raw",
-      "hard_ok": false,
-      "note": "lemma score=0.868 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | skip_seen_claim:fibonacci_identities:2612.24870",
-      "ts": "2026-12-16T04:15:40Z",
+      "note": "lemma score=0.867 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-16T05:39:47Z",
       "not_discovery": true
     }
   ],
