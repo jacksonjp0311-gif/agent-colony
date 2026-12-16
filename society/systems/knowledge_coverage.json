@@ -4,10 +4,10 @@
       "cards_formed": 5,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 20,
-      "distinct_concepts": 3,
-      "papers": 127,
-      "reads": 81
+      "concepts": 21,
+      "distinct_concepts": 4,
+      "papers": 135,
+      "reads": 82
     },
     "cognitive_science": {
       "cards_formed": 11,
@@ -73,22 +73,22 @@
       "reads": 82
     },
     "open_endedness": {
-      "cards_formed": 125,
+      "cards_formed": 128,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 121,
-      "distinct_concepts": 2,
-      "papers": 122,
-      "reads": 81
+      "concepts": 129,
+      "distinct_concepts": 3,
+      "papers": 130,
+      "reads": 82
     },
     "optimization_search": {
-      "cards_formed": 56,
+      "cards_formed": 59,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 110,
-      "distinct_concepts": 6,
-      "papers": 102,
-      "reads": 81
+      "concepts": 119,
+      "distinct_concepts": 7,
+      "papers": 110,
+      "reads": 82
     },
     "physics_complex_systems": {
       "cards_formed": 4,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 129
+      "n_papers": 136
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -181,12 +181,13 @@
         }
       ],
       "fields": [
+        "automated_reasoning",
         "neural_architecture",
         "physics_complex_systems",
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 96
+      "n_papers": 97
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -277,11 +278,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 301,
+    "cards_formed": 307,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 636,
-    "papers": 1253,
-    "reads": 1225
+    "concepts": 654,
+    "papers": 1277,
+    "reads": 1228
   }
 }

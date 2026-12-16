@@ -1,21 +1,19 @@
 {
-  "last_attempt_at": "2026-12-16T04:32:06Z",
+  "last_attempt_at": "2026-12-16T05:55:43Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-16T04:32:06Z",
+  "last_ok_at": "2026-12-16T05:55:43Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "On the sum of a prime and a square-free number coprime to integers with at most five prime factors",
-      "abstract_snippet": "Representing an integer as a prime plus a square-free number is a provable relaxation of Goldbach's conjecture which can be sharpened by requiring the square-free summand to be coprime to a fixed integer $k$. We prove, for any odd $k &gt; 1$ with at most five prime factors, that every $n\\geq 108$ is a sum of a prime and a square-free number coprime to $k$. We also prove the corresponding result fo",
-      "url": "https://arxiv.org/abs/2612.24886",
-      "arxiv_id": "2612.24886",
+      "title": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
+      "abstract_snippet": "A min-plus evaluation tree propagates unit leaf values towards the root, taking the minimum or sum at each internal vertex. On a complete rooted $q$-ary tree of depth $N$, we enumerate these operator assignments up to permutations of sibling subtrees, fixing the root value at $q^{N}-(q-1)j$. The normalized defect $j$ thus measures the distance from the all-sum maximum in units of the loss caused b",
+      "url": "https://arxiv.org/abs/2612.25142",
+      "arxiv_id": "2612.25142",
       "doi": "",
       "authors": [
-        "Wilkie Hoare",
-        "Ethan Simpson Lee",
-        "Andrew Pearce-Crump"
+        "J. R. G. Mendonça"
       ],
       "year": 2026,
       "tags": [
@@ -25,17 +23,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T04:32:06Z"
+      "fetched_at": "2026-12-16T05:55:43Z"
     },
     {
       "source": "arxiv",
-      "title": "Graph operations preserving property (P)",
-      "abstract_snippet": "Let $G$ be a graph on $n$ vertices. We say that $G$ has property (P) if there exists a real symmetric nonsingular matrix $A$ whose underlying graph is $G$ and $\\det A(i)=0$ for every $i\\in \\{1,\\ldots,n\\}$, where $A(i)$ denotes the principal submatrix of $A$ obtained by deleting the $i^{\\text{th}}$ row and column. Recent research has been focused on characterizing graphs having property (P), identi",
-      "url": "https://arxiv.org/abs/2612.24884",
-      "arxiv_id": "2612.24884",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "abstract_snippet": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weig",
+      "url": "https://arxiv.org/abs/2612.25139",
+      "arxiv_id": "2612.25139",
       "doi": "",
       "authors": [
-        "Pavankumar Raickwade"
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo",
+        "Gertjan J. Burghouts",
+        "Cees G. M. Snoek"
       ],
       "year": 2026,
       "tags": [
@@ -45,22 +47,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T04:32:06Z"
+      "fetched_at": "2026-12-16T05:55:43Z"
     },
     {
       "source": "arxiv",
-      "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
-      "abstract_snippet": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnosti",
-      "url": "https://arxiv.org/abs/2612.24876",
-      "arxiv_id": "2612.24876",
+      "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
+      "abstract_snippet": "We show that if $H$ is a graph of maximum degree $Δ$ and every edge of $H$ is contained in at most $Δ^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{Δ^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $Δ\\to \\infty$.",
+      "url": "https://arxiv.org/abs/2612.25134",
+      "arxiv_id": "2612.25134",
       "doi": "",
       "authors": [
-        "Haoyang Zeng",
-        "Qichen Li",
-        "Kimia Ramezan",
-        "Shenghan Wen",
-        "Nona Rajabi",
-        "Robert J. Thomas"
+        "Sean Jaffe",
+        "Daniel Naylor"
       ],
       "year": 2026,
       "tags": [
@@ -70,18 +68,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T04:32:06Z"
+      "fetched_at": "2026-12-16T05:55:43Z"
     },
     {
       "source": "arxiv",
-      "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
-      "abstract_snippet": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic pred",
-      "url": "https://arxiv.org/abs/2612.24874",
-      "arxiv_id": "2612.24874",
+      "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "abstract_snippet": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GN",
+      "url": "https://arxiv.org/abs/2612.25133",
+      "arxiv_id": "2612.25133",
       "doi": "",
       "authors": [
-        "Carmen Wang",
-        "Xin Gao"
+        "Benjamin Huth",
+        "Daniel Murnane"
       ],
       "year": 2026,
       "tags": [
@@ -91,17 +89,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T04:32:06Z"
+      "fetched_at": "2026-12-16T05:55:43Z"
     },
     {
       "source": "arxiv",
-      "title": "Infinitude of non-Wall-Sun-Sun primes",
-      "abstract_snippet": "A prime $p$ is called a Wall-Sun-Sun prime (also called a Fibonacci-Wieferich prime) if $p^2$ divides $F_{p-\\left(\\frac{p}{5}\\right)}$ where $F_n$ is the $n$-th Fibonacci number and $\\left(\\frac{p}{5}\\right)$ is the Legendre symbol. We prove that there are infinitely many non-Wall-Sun-Sun primes. The proof uses the same method introduced by Matsusaka and reconstructed by Bachmann.",
-      "url": "https://arxiv.org/abs/2612.24870",
-      "arxiv_id": "2612.24870",
+      "title": "A tight lower bound for the Ramsey number $r(4,t)$",
+      "abstract_snippet": "We prove that $r(4,t)=Ω(t^3/(\\log t)^2)$, as conjectured by Mattheus and Verstraëte. This matches the classical upper bound of Ajtai, Komlós and Szemerédi up to a constant factor. Our proof is based on counting independent sets in a random $K_4$-free graph on the points of the dual split Cayley hexagon.",
+      "url": "https://arxiv.org/abs/2612.25127",
+      "arxiv_id": "2612.25127",
       "doi": "",
       "authors": [
-        "Yuta Nishibuchi"
+        "Chong Shangguan"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +109,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-16T04:32:06Z"
+      "fetched_at": "2026-12-16T05:55:43Z"
     }
   ]
 }
