@@ -4,67 +4,10 @@
   "flag_threshold": 0.75,
   "note": "Shadow only. Live novelty (novelty_gate.textbook_reuse_score) is unchanged.",
   "totals": {
-    "n": 369,
-    "ok": 369
+    "n": 370,
+    "ok": 370
   },
   "rows": [
-    {
-      "ts": "2026-11-09T17:09:34Z",
-      "cycle_id": "20261109T170835Z_658fcd",
-      "mutation": "vandermonde",
-      "mode": "report_only",
-      "live_textbook_reuse": 0.3333,
-      "live_novel": false,
-      "status": "ok",
-      "terms": [
-        "binomial",
-        "claim",
-        "candidate",
-        "not",
-        "discovered",
-        "paper",
-        "themes",
-        "around",
-        "from",
-        "attention",
-        "all",
-        "you"
-      ],
-      "shadow_textbook_reuse": 0.25,
-      "matches": [
-        {
-          "anum": "A136377",
-          "name_sha256": "450b16b39aa2d808",
-          "coverage": 0.25,
-          "bm25": -16.145
-        },
-        {
-          "anum": "A111771",
-          "name_sha256": "3da765457824d8f4",
-          "coverage": 0.25,
-          "bm25": -13.561
-        },
-        {
-          "anum": "A098912",
-          "name_sha256": "31ab216a923db5c6",
-          "coverage": 0.25,
-          "bm25": -11.429
-        },
-        {
-          "anum": "A374337",
-          "name_sha256": "af923a172f9ba19b",
-          "coverage": 0.25,
-          "bm25": -11.163
-        },
-        {
-          "anum": "A374339",
-          "name_sha256": "f5b4650bf0c4e5af",
-          "coverage": 0.25,
-          "bm25": -11.031
-        }
-      ],
-      "would_flag": false
-    },
     {
       "ts": "2026-11-09T17:09:35Z",
       "cycle_id": "20261109T170835Z_658fcd",
@@ -3418,6 +3361,63 @@
           "name_sha256": "16a8f63aebc41d00",
           "coverage": 0.1667,
           "bm25": -12.839
+        }
+      ],
+      "would_flag": false
+    },
+    {
+      "ts": "2026-12-16T04:05:43Z",
+      "cycle_id": "20261216T040210Z_c16e50",
+      "mutation": "fibonacci_identities",
+      "mode": "report_only",
+      "live_textbook_reuse": 0.3333,
+      "live_novel": false,
+      "status": "ok",
+      "terms": [
+        "fibonacci",
+        "identities",
+        "claim",
+        "candidate",
+        "not",
+        "discovered",
+        "paper",
+        "themes",
+        "around",
+        "from",
+        "infinitude",
+        "non"
+      ],
+      "shadow_textbook_reuse": 0.25,
+      "matches": [
+        {
+          "anum": "A249031",
+          "name_sha256": "2f0585f7ae32fb55",
+          "coverage": 0.25,
+          "bm25": -16.058
+        },
+        {
+          "anum": "A257110",
+          "name_sha256": "e561b974833d6cc6",
+          "coverage": 0.25,
+          "bm25": -14.797
+        },
+        {
+          "anum": "A102364",
+          "name_sha256": "6fd4111530d2f446",
+          "coverage": 0.25,
+          "bm25": -11.693
+        },
+        {
+          "anum": "A007560",
+          "name_sha256": "44cbdbb04466f514",
+          "coverage": 0.1667,
+          "bm25": -15.549
+        },
+        {
+          "anum": "A139587",
+          "name_sha256": "836a79674cb6d32b",
+          "coverage": 0.1667,
+          "bm25": -15.03
         }
       ],
       "would_flag": false

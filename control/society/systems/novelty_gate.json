@@ -1,25 +1,23 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:47:56Z",
-  "hits": 3,
-  "kills": 2,
+  "updated_at": "2026-12-16T04:05:43Z",
+  "hits": 2,
+  "kills": 3,
   "rows": 30,
-  "kill_rows": 27,
+  "kill_rows": 28,
   "counting": "per_target_latest",
   "latest": {
-    "ts": "2026-12-14T14:47:56Z",
-    "cycle_id": "20261214T144542Z_9b5ba9",
-    "mutation": "fft_signal",
+    "ts": "2026-12-16T04:05:43Z",
+    "cycle_id": "20261216T040210Z_c16e50",
+    "mutation": "fibonacci_identities",
     "kind": "claim_theme",
     "novel_to_commons": false,
     "kills": [
-      "already_in_lesson_ledger_or_history",
       "stripped_baseline_does_not_fail_usefulness",
-      "held_out:hard_tier_green_and_hard_enable",
-      "oracle_kill:['held_out:no_theme_held_out_window', 'collective_kill']"
+      "held_out:hard_tier_green_and_hard_enable"
     ],
-    "textbook_reuse": 0.0,
-    "in_ledger": true,
+    "textbook_reuse": 0.3333,
+    "in_ledger": false,
     "own_authoring_record_only": false,
     "oracle_used": "caller_verdict",
     "stripped": {
@@ -28,7 +26,7 @@
       "hard_pass": 195,
       "hard_n": 195,
       "stripped_fails_usefulness": false,
-      "score": 0.8706,
+      "score": 0.8684,
       "impl_id": "lemma_impl_v2_basic10_hard195"
     },
     "held_out": {

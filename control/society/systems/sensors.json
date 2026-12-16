@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-16T02:48:20Z",
-  "cycle_id": "20261216T024747Z_210806",
+  "ts": "2026-12-16T04:13:09Z",
+  "cycle_id": "20261216T041235Z_063057",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
@@ -19,27 +19,27 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8501,
-      "slope": 0.0,
-      "min": 0.8501,
+      "last": 0.84,
+      "slope": -0.000706,
+      "min": 0.84,
       "max": 0.8501
     },
     "novelty": {
-      "last": 0.6,
-      "slope": 0.0,
-      "min": 0.6,
+      "last": 0.4,
+      "slope": -0.013986,
+      "min": 0.4,
       "max": 0.6
     },
     "kill_rate": {
-      "last": 0.3938,
-      "slope": 0.0,
-      "min": 0.3938,
+      "last": 0.3933,
+      "slope": -3.5e-05,
+      "min": 0.3933,
       "max": 0.3938
     },
     "kill_rate_term": {
-      "last": 0.9044,
-      "slope": 0.0,
-      "min": 0.9044,
+      "last": 0.904,
+      "slope": -2.8e-05,
+      "min": 0.904,
       "max": 0.9044
     },
     "lesson_uptake": {
@@ -51,7 +51,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0,
+    "aggregate_range": 0.0101,
     "novelty_max": 0.6,
     "window": 6,
     "reason": "moving"
@@ -201,11 +201,11 @@
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1120690883,
-      "collatz_descent": 1331000000,
+      "goldbach_even": 1122290883,
+      "collatz_descent": 1334200000,
       "legendre_square_gap": 6716607,
       "lehmer_totient": 650200001,
-      "erdos_straus": 2430835,
+      "erdos_straus": 2433335,
       "twin_primes_hl": 1666200000,
       "oeis_A104062_next": 518690000001
     },
@@ -218,7 +218,7 @@
     "self_reject_rate": 0.0,
     "by_kind": {
       "frontier": {
-        "challenged": 4621,
+        "challenged": 4620,
         "blocked": 0
       },
       "lemma_mutation": {
@@ -226,12 +226,12 @@
         "blocked": 0
       },
       "claim": {
-        "challenged": 103,
+        "challenged": 104,
         "blocked": 0
       }
     },
-    "post_challenger_oracle_kill_rate": 0.3503,
-    "post_challenger_oracle_judged": 374,
+    "post_challenger_oracle_kill_rate": 0.3493,
+    "post_challenger_oracle_judged": 375,
     "pre_challenger_oracle_kill_rate": 0.1488,
     "pre_challenger_oracle_judged": 215,
     "post_challenger_frontier_recheck_fail_rate": 0.0,
