@@ -17,7 +17,7 @@
     "quarantine_fail_threshold": 2,
     "step_size": 0.05,
     "evaluation_window": 7,
-    "gf_term_cap": 6795,
+    "gf_term_cap": 7165,
     "deep_term_cap": 20000,
     "fast_term_cap": 20000,
     "deep_digits": 12000,
@@ -27,131 +27,256 @@
     "retry_policy_cycles": 3,
     "routing_explore_weight": 0.3
   },
-  "trial": null,
-  "metrics": [
-    {
-      "cycle_id": "20261216T040927Z_7cee87",
-      "new_oracle_targets": 1,
-      "new_depth": 5,
-      "oracle_passes": 642,
-      "oracle_pass_delta": 1,
-      "score": 9.0,
-      "ts": "2026-12-16T04:29:56Z",
-      "env_fingerprint": "d40489e39ade9ec249eddc3f33d3eafaea8241e7b1439301aabd9581aff3ba6c",
-      "environment": {
-        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
-        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
-        "knobs": {
-          "park_cycles": 12,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 12,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 26,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.05,
-          "evaluation_window": 7,
-          "gf_term_cap": 6795,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
+  "trial": {
+    "knob": "gf_term_cap",
+    "from": 6795,
+    "to": 7165,
+    "direction": "up",
+    "reason": "depth_at_physical_cap",
+    "finding": {
+      "kind": "depth_at_physical_cap",
+      "evidence": {
+        "recent": [
+          {
+            "id": "oc_A245088_0",
+            "anum": "A245088",
+            "cap_reason": "ref_limited",
+            "cap_value": 201,
+            "verified_depth": 201,
+            "cycle_id": "20261217T043506Z_63e4ab"
+          },
+          {
+            "id": "oc_A176479_0",
+            "anum": "A176479",
+            "cap_reason": "ref_limited",
+            "cap_value": 1026,
+            "verified_depth": 1026,
+            "cycle_id": "20261217T043506Z_63e4ab"
+          },
+          {
+            "id": "oc_A126931_0",
+            "anum": "A126931",
+            "cap_reason": "ref_limited",
+            "cap_value": 299,
+            "verified_depth": 299,
+            "cycle_id": "20261217T043506Z_63e4ab"
+          }
+        ],
+        "suggest": []
+      },
+      "suggest": []
+    },
+    "replay": {
+      "accepted": true,
+      "reasons": [],
+      "simulated": false,
+      "note": "online trial will decide"
+    },
+    "window": 7,
+    "baseline_score": 40.0,
+    "baseline_metrics": [
+      {
+        "cycle_id": "20261217T010048Z_034ffa",
+        "new_oracle_targets": 0,
+        "new_depth": 6,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 6.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T012014Z_4f2fc6",
+        "new_oracle_targets": 0,
+        "new_depth": 7,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 7.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T014248Z_b22caf",
+        "new_oracle_targets": 0,
+        "new_depth": 5,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 5.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T025424Z_30682f",
+        "new_oracle_targets": 0,
+        "new_depth": 6,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 6.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T031551Z_d00f61",
+        "new_oracle_targets": 0,
+        "new_depth": 4,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 4.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T033318Z_d84fad",
+        "new_oracle_targets": 0,
+        "new_depth": 5,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 5.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      },
+      {
+        "cycle_id": "20261217T043506Z_63e4ab",
+        "new_oracle_targets": 0,
+        "new_depth": 7,
+        "oracle_pass_delta": 0,
+        "oracle_passes": 642,
+        "score": 7.0,
+        "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173"
+      }
+    ],
+    "trial_metrics": [
+      {
+        "cycle_id": "20261217T045203Z_126377",
+        "new_oracle_targets": 0,
+        "new_depth": 7,
+        "oracle_passes": 642,
+        "oracle_pass_delta": 0,
+        "score": 7.0,
+        "ts": "2026-12-17T05:13:47Z",
+        "env_fingerprint": "00a8aec5bf5aa00e0962e6e88611bdd604843ec8878c67863f3335fb2d9c40b8",
+        "environment": {
+          "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+          "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+          "knobs": {
+            "park_cycles": 12,
+            "block_streak_to_park": 2,
+            "stall_cycles": 6,
+            "stall_dead_end_cycles": 3,
+            "perturb_max_cycles": 14,
+            "perturb_epsilon": 0.3,
+            "perturb_wide_epsilon": 0.5,
+            "perturb_min_targets": 2,
+            "perturb_cooldown_cycles": 6,
+            "perturb_zero_pick_cycles": 1,
+            "unused_menu_cycles": 26,
+            "family_rotation_penalty": 0.85,
+            "quarantine_cycles": 6,
+            "quarantine_fail_threshold": 2,
+            "step_size": 0.05,
+            "evaluation_window": 7,
+            "gf_term_cap": 7165,
+            "deep_term_cap": 20000,
+            "fast_term_cap": 20000,
+            "deep_digits": 12000,
+            "deep_seconds": 16.0,
+            "desk_budget": 2,
+            "curriculum_pace": 0.5,
+            "retry_policy_cycles": 3,
+            "routing_explore_weight": 0.3
+          }
+        }
+      },
+      {
+        "cycle_id": "20261217T051513Z_ca9712",
+        "new_oracle_targets": 0,
+        "new_depth": 8,
+        "oracle_passes": 642,
+        "oracle_pass_delta": 0,
+        "score": 8.0,
+        "ts": "2026-12-17T05:53:04Z",
+        "env_fingerprint": "00a8aec5bf5aa00e0962e6e88611bdd604843ec8878c67863f3335fb2d9c40b8",
+        "environment": {
+          "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+          "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+          "knobs": {
+            "park_cycles": 12,
+            "block_streak_to_park": 2,
+            "stall_cycles": 6,
+            "stall_dead_end_cycles": 3,
+            "perturb_max_cycles": 14,
+            "perturb_epsilon": 0.3,
+            "perturb_wide_epsilon": 0.5,
+            "perturb_min_targets": 2,
+            "perturb_cooldown_cycles": 6,
+            "perturb_zero_pick_cycles": 1,
+            "unused_menu_cycles": 26,
+            "family_rotation_penalty": 0.85,
+            "quarantine_cycles": 6,
+            "quarantine_fail_threshold": 2,
+            "step_size": 0.05,
+            "evaluation_window": 7,
+            "gf_term_cap": 7165,
+            "deep_term_cap": 20000,
+            "fast_term_cap": 20000,
+            "deep_digits": 12000,
+            "deep_seconds": 16.0,
+            "desk_budget": 2,
+            "curriculum_pace": 0.5,
+            "retry_policy_cycles": 3,
+            "routing_explore_weight": 0.3
+          }
         }
       }
-    },
-    {
-      "cycle_id": "20261216T043124Z_4061d3",
-      "new_oracle_targets": 0,
-      "new_depth": 2,
-      "oracle_passes": 642,
-      "oracle_pass_delta": 0,
-      "score": 2.0,
-      "ts": "2026-12-16T04:41:38Z",
-      "env_fingerprint": "d40489e39ade9ec249eddc3f33d3eafaea8241e7b1439301aabd9581aff3ba6c",
-      "environment": {
-        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
-        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
-        "knobs": {
-          "park_cycles": 12,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 12,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 26,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.05,
-          "evaluation_window": 7,
-          "gf_term_cap": 6795,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
-        }
+    ],
+    "started_cycle": "20261217T043506Z_63e4ab",
+    "started_index": 1527,
+    "applied_to_live_oracle": false,
+    "authorized": false,
+    "environment_fingerprint": "d57700bf4763c3ab1aef4fa530f0516d4b72e30ff3fc94f6a13b3dfd9a6f2608",
+    "environment": {
+      "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+      "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+      "knobs": {
+        "park_cycles": 12,
+        "block_streak_to_park": 2,
+        "stall_cycles": 6,
+        "stall_dead_end_cycles": 3,
+        "perturb_max_cycles": 14,
+        "perturb_epsilon": 0.3,
+        "perturb_wide_epsilon": 0.5,
+        "perturb_min_targets": 2,
+        "perturb_cooldown_cycles": 6,
+        "perturb_zero_pick_cycles": 1,
+        "unused_menu_cycles": 26,
+        "family_rotation_penalty": 0.85,
+        "quarantine_cycles": 6,
+        "quarantine_fail_threshold": 2,
+        "step_size": 0.05,
+        "evaluation_window": 7,
+        "deep_term_cap": 20000,
+        "fast_term_cap": 20000,
+        "deep_digits": 12000,
+        "deep_seconds": 16.0,
+        "desk_budget": 2,
+        "curriculum_pace": 0.5,
+        "retry_policy_cycles": 3,
+        "routing_explore_weight": 0.3
       }
     },
-    {
-      "cycle_id": "20261216T044309Z_ea1eac",
+    "evidence_id": "4829f123e8e548a0",
+    "apply_cycle_metrics": {
+      "cycle_id": "20261217T043506Z_63e4ab",
       "new_oracle_targets": 0,
       "new_depth": 3,
       "oracle_passes": 642,
       "oracle_pass_delta": 0,
       "score": 3.0,
-      "ts": "2026-12-16T04:53:25Z",
-      "env_fingerprint": "d40489e39ade9ec249eddc3f33d3eafaea8241e7b1439301aabd9581aff3ba6c",
-      "environment": {
-        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
-        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
-        "knobs": {
-          "park_cycles": 12,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 12,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 26,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.05,
-          "evaluation_window": 7,
-          "gf_term_cap": 6795,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
-        }
-      }
+      "source": "apply_cycle_surplus",
+      "ts": "2026-12-17T04:50:37Z"
     },
+    "baseline_score_original": 37.0,
+    "baseline_corrected": true,
+    "baseline_correction_reason": "new_depth counted same-depth beyond=true holds; recomputed from tested_hi advances",
+    "baseline_correction_evidence_id": "0c4a1c58bd7e494a",
+    "activity_score": 15.0,
+    "baseline_activity_score": 40.0
+  },
+  "metrics": [
     {
       "cycle_id": "20261216T053221Z_25b175",
       "new_oracle_targets": 0,
@@ -1996,41 +2121,134 @@
           "routing_explore_weight": 0.3
         }
       }
+    },
+    {
+      "cycle_id": "20261217T043506Z_63e4ab",
+      "new_oracle_targets": 0,
+      "new_depth": 4,
+      "oracle_passes": 642,
+      "oracle_pass_delta": 0,
+      "score": 4.0,
+      "ts": "2026-12-17T04:45:26Z",
+      "env_fingerprint": "a73e4c5249dea4403684833950722b4934d943ec109fddd4626a9a8fe849b173",
+      "environment": {
+        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+        "knobs": {
+          "park_cycles": 12,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 14,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 26,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.05,
+          "evaluation_window": 7,
+          "gf_term_cap": 6795,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
+    },
+    {
+      "cycle_id": "20261217T045203Z_126377",
+      "new_oracle_targets": 0,
+      "new_depth": 7,
+      "oracle_passes": 642,
+      "oracle_pass_delta": 0,
+      "score": 7.0,
+      "ts": "2026-12-17T05:13:47Z",
+      "env_fingerprint": "00a8aec5bf5aa00e0962e6e88611bdd604843ec8878c67863f3335fb2d9c40b8",
+      "environment": {
+        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+        "knobs": {
+          "park_cycles": 12,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 14,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 26,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.05,
+          "evaluation_window": 7,
+          "gf_term_cap": 7165,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
+    },
+    {
+      "cycle_id": "20261217T051513Z_ca9712",
+      "new_oracle_targets": 0,
+      "new_depth": 8,
+      "oracle_passes": 642,
+      "oracle_pass_delta": 0,
+      "score": 8.0,
+      "ts": "2026-12-17T05:53:04Z",
+      "env_fingerprint": "00a8aec5bf5aa00e0962e6e88611bdd604843ec8878c67863f3335fb2d9c40b8",
+      "environment": {
+        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+        "knobs": {
+          "park_cycles": 12,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 14,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 26,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.05,
+          "evaluation_window": 7,
+          "gf_term_cap": 7165,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
     }
   ],
   "quarantine": {},
   "failures": [],
   "evidence": [
-    {
-      "event": "target_retired",
-      "cycle_id": "20261116T073404Z_c1df68",
-      "target": "oc_A126089_0",
-      "reason": "compute_bound",
-      "detail": "time_cap_at_deep_seconds_ceiling",
-      "knobs": {
-        "deep_seconds": 16.0
-      },
-      "trial_evidence_id": null,
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "id": "a529fe1b314d450f",
-      "ts": "2026-11-16T07:36:24Z"
-    },
-    {
-      "event": "target_retired",
-      "cycle_id": "20261116T073404Z_c1df68",
-      "target": "oc_A116406_0",
-      "reason": "compute_bound",
-      "detail": "time_cap_at_deep_seconds_ceiling",
-      "knobs": {
-        "deep_seconds": 16.0
-      },
-      "trial_evidence_id": null,
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "id": "df0a73765fba4a6e",
-      "ts": "2026-11-16T07:36:24Z"
-    },
     {
       "event": "trial_start",
       "cycle_id": "20261116T073404Z_c1df68",
@@ -34500,16 +34718,102 @@
       "ts": "2026-12-17T03:43:28Z",
       "applied_to_live_oracle": false,
       "authorized": false
+    },
+    {
+      "event": "trial_start",
+      "cycle_id": "20261217T043506Z_63e4ab",
+      "knob": "gf_term_cap",
+      "from": 6795,
+      "to": 7165,
+      "direction": "up",
+      "reason": "depth_at_physical_cap",
+      "baseline_score": 37.0,
+      "window": 7,
+      "replay": {
+        "accepted": true,
+        "reasons": [],
+        "simulated": false,
+        "note": "online trial will decide"
+      },
+      "exploratory": false,
+      "predicted_targets": [],
+      "pre_trial_depths": {},
+      "environment_fingerprint": "d57700bf4763c3ab1aef4fa530f0516d4b72e30ff3fc94f6a13b3dfd9a6f2608",
+      "environment": {
+        "code": "16acb8ec09fcad4bd749c26bf72ba533337c196b933c2c4cd2dc40c2099195b5",
+        "tree": "9e0bf9911bbe3f33fa657cf016872a895772309ad00f7ecf03e17b16db65572d",
+        "knobs": {
+          "park_cycles": 12,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 14,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 26,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.05,
+          "evaluation_window": 7,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      },
+      "id": "4829f123e8e548a0",
+      "ts": "2026-12-17T04:47:09Z",
+      "applied_to_live_oracle": false,
+      "authorized": false
+    },
+    {
+      "event": "trial_baseline_corrected",
+      "cycle_id": "20261217T045203Z_126377",
+      "knob": "gf_term_cap",
+      "from": 6795,
+      "to": 7165,
+      "reason": "new_depth counted same-depth beyond=true holds; recomputed from tested_hi advances",
+      "old_baseline_score": 37.0,
+      "baseline_score": 40.0,
+      "old_new_depth": [
+        6,
+        7,
+        5,
+        6,
+        4,
+        5,
+        4
+      ],
+      "new_depth": [
+        6,
+        7,
+        5,
+        6,
+        4,
+        5,
+        7
+      ],
+      "window": 7,
+      "started_cycle": "20261217T043506Z_63e4ab",
+      "id": "0c4a1c58bd7e494a",
+      "ts": "2026-12-17T05:10:17Z",
+      "applied_to_live_oracle": false,
+      "authorized": false
     }
   ],
   "adopted_count": 36,
   "reverted_count": 45,
   "inconclusive_count": 6,
-  "cycle_index": 1526,
+  "cycle_index": 1529,
   "cycles": [
-    "20261215T112810Z_471c6d",
-    "20261215T113918Z_fb9bfd",
-    "20261215T122809Z_a75df4",
     "20261215T124007Z_e3adc3",
     "20261215T125043Z_c92a3a",
     "20261215T143052Z_b51470",
@@ -34586,7 +34890,10 @@
     "20261217T014248Z_b22caf",
     "20261217T025424Z_30682f",
     "20261217T031551Z_d00f61",
-    "20261217T033318Z_d84fad"
+    "20261217T033318Z_d84fad",
+    "20261217T043506Z_63e4ab",
+    "20261217T045203Z_126377",
+    "20261217T051513Z_ca9712"
   ],
   "last_self_change": {
     "event": "adopt",
@@ -34992,10 +35299,8 @@
     },
     "gf_term_cap": {
       "direction": "up",
-      "cycle_index": 1507,
-      "cycle_id": "20261216T172944Z_fb4bf9",
-      "closed_index": 1514,
-      "closed_cycle": "20261216T214757Z_7a5ee2"
+      "cycle_index": 1527,
+      "cycle_id": "20261217T043506Z_63e4ab"
     },
     "deep_seconds": {
       "direction": "up",
@@ -35044,11 +35349,8 @@
       "cycle_id": "20261216T235540Z_6ffc82"
     }
   },
-  "trial_skip": {
-    "cycle_id": "20261217T033318Z_d84fad",
-    "reason": "self_build_turn"
-  },
-  "cycles_dropped": 1447,
+  "trial_skip": null,
+  "cycles_dropped": 1450,
   "retired_cap_knobs": {
     "fast_term_cap": {
       "value": 20000,
@@ -35109,8 +35411,6 @@
     0,
     []
   ],
-  "build_turn": {
-    "cycle_id": "20261217T033318Z_d84fad"
-  },
-  "last_propose_cycle": "20261216T235540Z_6ffc82"
+  "build_turn": null,
+  "last_propose_cycle": "20261217T043506Z_63e4ab"
 }
