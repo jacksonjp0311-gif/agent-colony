@@ -2713,3 +2713,12 @@
 {"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 0, "posture": "steady"}
 {"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 54, "cycles_since_keep": 0, "posture": "moving"}
 {"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 90, "cycles_since_keep": 0, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 0, "posture": "steady"}
+{"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 56, "cycles_since_keep": 0, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 45, "kept": 36, "holes": 0, "agreed": 0, "bias": 83, "cycles_since_keep": 0, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 1534, "posture": "steady"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 54, "cycles_since_keep": 1534, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 69, "cycles_since_keep": 1534, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 1535, "posture": "steady"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 54, "cycles_since_keep": 1535, "posture": "moving"}
+{"source": "colony", "adopted": 36, "reverted": 46, "kept": 36, "holes": 0, "agreed": 0, "bias": 69, "cycles_since_keep": 1535, "posture": "moving"}

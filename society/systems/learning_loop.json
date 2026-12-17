@@ -5267,6 +5267,52 @@
           "treatment": 2333791.0
         }
       }
+    },
+    {
+      "action": {
+        "direction": "up",
+        "name": "gf_term_cap",
+        "op": "set_knob",
+        "value": 6795
+      },
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "baseline_score": 40.0,
+      "card_id": "",
+      "concept": "",
+      "cycle_id": "20261217T092139Z_f99dde",
+      "event": "labeled_example",
+      "family": "set_knob:gf_term_cap",
+      "field": "",
+      "id": "d82ad76a991d4193",
+      "knob": "gf_term_cap",
+      "method": "",
+      "outcome": "reverted",
+      "self_heal_helped": false,
+      "source": "self_heal",
+      "source_id": "d82ad76a991d4193",
+      "sources": [
+        "self_heal"
+      ],
+      "strictly_better": false,
+      "trial_score": 39.0,
+      "ts": "2026-12-17T09:27:29Z",
+      "twin": {
+        "compared": true,
+        "fitness": {
+          "control": 0.84,
+          "treatment": 0.8469
+        },
+        "oracle_passes": {
+          "control": 529.0,
+          "treatment": 642.0
+        },
+        "reason": "oracle_passes",
+        "verified_depth_sum": {
+          "control": 555009.0,
+          "treatment": 2333791.0
+        }
+      }
     }
   ],
   "families": {
@@ -5302,10 +5348,10 @@
     },
     "set_knob:gf_term_cap": {
       "inconclusive": 3,
-      "keep_rate_permille": 322,
+      "keep_rate_permille": 312,
       "kept": 10,
-      "n": 31,
-      "reverted": 14,
+      "n": 32,
+      "reverted": 15,
       "voided": 7
     },
     "set_knob:park_cycles": {
@@ -5358,7 +5404,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261217T073841Z_e68712",
+  "last_cycle": "20261217T093503Z_4d099f",
   "last_hive_deferral": {
     "action": {
       "cycles": 8,
@@ -5380,7 +5426,7 @@
   "n_inconclusive": 6,
   "n_kept": 36,
   "n_proposed": 13,
-  "n_reverted": 45,
+  "n_reverted": 46,
   "n_twin_held": 0,
   "n_voided": 28,
   "note": "Method-card trials judged by self-heal windows and the twin control. Kept only if strictly better on both. Not AGI.",
@@ -5599,7 +5645,7 @@
     "pending": 199,
     "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-17T07:52:15Z",
+    "ts": "2026-12-17T09:48:15Z",
     "unlabeled": 0
   },
   "twin_pending": [],

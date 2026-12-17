@@ -67,10 +67,10 @@
       "cards_formed": 21,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 125,
+      "concepts": 131,
       "distinct_concepts": 12,
-      "papers": 177,
-      "reads": 85
+      "papers": 185,
+      "reads": 86
     },
     "open_endedness": {
       "cards_formed": 132,
@@ -109,13 +109,13 @@
       "reads": 85
     },
     "self_learning_loops": {
-      "cards_formed": 16,
+      "cards_formed": 17,
       "cards_kept": 1,
       "cards_tested": 2,
       "concepts": 39,
       "distinct_concepts": 7,
-      "papers": 71,
-      "reads": 85
+      "papers": 72,
+      "reads": 86
     },
     "swarm_collective_intelligence": {
       "cards_formed": 25,
@@ -124,7 +124,7 @@
       "concepts": 28,
       "distinct_concepts": 2,
       "papers": 33,
-      "reads": 85
+      "reads": 86
     }
   },
   "fields_with_papers": 14,
@@ -187,7 +187,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 101
+      "n_papers": 107
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -278,11 +278,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 313,
+    "cards_formed": 314,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 666,
-    "papers": 1339,
-    "reads": 1276
+    "concepts": 672,
+    "papers": 1348,
+    "reads": 1279
   }
 }

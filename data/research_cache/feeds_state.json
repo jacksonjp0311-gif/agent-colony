@@ -1,15 +1,39 @@
 {
   "ci_health": {
-    "completed": 11,
-    "fetched_at": "2026-12-17T06:28:44Z",
+    "completed": 10,
+    "fetched_at": "2026-12-17T08:30:17Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-17T08:27:50Z",
+        "id": 50010290857,
+        "name": "Colony evolve",
+        "status": "pending",
+        "updated_at": "2026-12-17T08:27:51Z"
+      },
+      {
+        "conclusion": "success",
+        "created_at": "2026-12-17T08:25:33Z",
+        "id": 50009917049,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-17T08:27:48Z"
+      },
+      {
+        "conclusion": null,
+        "created_at": "2026-12-17T08:25:28Z",
+        "id": 50009903603,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-17T08:27:46Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-17T06:10:25Z",
         "id": 49989675023,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-17T06:26:21Z"
+        "status": "completed",
+        "updated_at": "2026-12-17T08:25:31Z"
       },
       {
         "conclusion": "success",
@@ -74,54 +98,30 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-16T21:14:58Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-16T17:58:05Z",
-        "id": 49865745245,
-        "name": "Colony new-data deep",
-        "status": "completed",
-        "updated_at": "2026-12-16T18:32:27Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-16T16:57:12Z",
-        "id": 49852687025,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-16T18:32:27Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-16T15:48:22Z",
-        "id": 49837503740,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-16T16:57:16Z"
       }
     ],
-    "success_rate": 0.6364
+    "success_rate": 0.7
   },
   "health": {
     "arxiv": {
       "fail": 21,
-      "ok": 183
+      "ok": 184
     },
     "crossref": {
       "fail": 0,
-      "ok": 187
+      "ok": 188
     },
     "oeis": {
       "fail": 0,
-      "ok": 187
+      "ok": 188
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 183
+      "ok": 184
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 187
+      "ok": 188
     }
   },
   "last_error": {
@@ -129,45 +129,50 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-17T04:28:12Z",
-    "crossref": "2026-12-17T02:45:27Z",
-    "oeis": "2026-12-17T02:45:22Z",
-    "oeis_conj": "2026-12-17T02:45:23Z",
-    "wikipedia": "2026-12-17T02:45:28Z"
+    "arxiv": "2026-12-17T08:30:07Z",
+    "crossref": "2026-12-17T08:30:15Z",
+    "oeis": "2026-12-17T08:30:09Z",
+    "oeis_conj": "2026-12-17T08:30:10Z",
+    "wikipedia": "2026-12-17T08:30:16Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
-        "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "error": "",
+        "fetched": 8,
+        "new": 6,
+        "ok": true
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "error": "",
+        "fetched": 1,
+        "new": 1,
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 4,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-17T06:28:43Z"
+    "ts": "2026-12-17T08:30:04Z"
   },
-  "runs": 767
+  "runs": 768
 }
