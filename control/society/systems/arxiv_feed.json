@@ -1,19 +1,20 @@
 {
-  "last_attempt_at": "2026-12-17T00:53:28Z",
+  "last_attempt_at": "2026-12-17T02:46:07Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-17T00:53:28Z",
+  "last_ok_at": "2026-12-17T02:46:07Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees",
-      "abstract_snippet": "A min-plus evaluation tree propagates unit leaf values towards the root, taking the minimum or sum at each internal vertex. On a complete rooted $q$-ary tree of depth $N$, we enumerate these operator assignments up to permutations of sibling subtrees, fixing the root value at $q^{N}-(q-1)j$. The normalized defect $j$ thus measures the distance from the all-sum maximum in units of the loss caused b",
-      "url": "https://arxiv.org/abs/2612.25142",
-      "arxiv_id": "2612.25142",
+      "title": "Learning Robust Allocations from Incomplete Payoff Matrices",
+      "abstract_snippet": "Organizations allocate resources among actions before knowing the scenario that determines their payoffs. A robust allocation maximizes the worst-case expected payoff over an ambiguity set of scenario distributions. We study how to learn such an allocation from incomplete and noisy observations of the action-scenario payoff matrix. Our procedure learns a common action subspace to pool evaluations ",
+      "url": "https://arxiv.org/abs/2612.25824",
+      "arxiv_id": "2612.25824",
       "doi": "",
       "authors": [
-        "J. R. G. Mendonça"
+        "Li Chen",
+        "Zhongyuan Lyu"
       ],
       "year": 2026,
       "tags": [
@@ -23,21 +24,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T00:53:29Z"
+      "fetched_at": "2026-12-17T02:46:07Z"
     },
     {
       "source": "arxiv",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "abstract_snippet": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weig",
-      "url": "https://arxiv.org/abs/2612.25139",
-      "arxiv_id": "2612.25139",
+      "title": "Optimal Edge-Differentially Private Triangle Counting in Fully Dynamic Graph Streams",
+      "abstract_snippet": "We study triangle counting in fully dynamic graph streams with edge-differential privacy. Given a stream of $T$ edge insertions and deletions on $n$ nodes, the algorithm must estimate the triangle count at every timestep. We investigate event-level and item-level edge privacy, which protect a single update and all updates to an edge, respectively. Prior work gave tight bounds on additive error onl",
+      "url": "https://arxiv.org/abs/2612.25823",
+      "arxiv_id": "2612.25823",
       "doi": "",
       "authors": [
-        "Walter Simoncini",
-        "Dheeraj Varghese",
-        "Pedro M. P. Curvo",
-        "Gertjan J. Burghouts",
-        "Cees G. M. Snoek"
+        "Sofya Raskhodnikova",
+        "Satchit Sivakumar",
+        "Connor Wagaman",
+        "Anatoly Zavyalov"
       ],
       "year": 2026,
       "tags": [
@@ -47,18 +47,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T00:53:29Z"
+      "fetched_at": "2026-12-17T02:46:07Z"
     },
     {
       "source": "arxiv",
-      "title": "The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree",
-      "abstract_snippet": "We show that if $H$ is a graph of maximum degree $Δ$ and every edge of $H$ is contained in at most $Δ^{o(1)}$ triangles, then the $r$-colour Ramsey number $R_r(H)$ satisfies \\[ R_r(H) \\le 2^{Δ^{1 + o(1)}}|H| ,\\] where the $o(1)$ tends to $0$ as $Δ\\to \\infty$.",
-      "url": "https://arxiv.org/abs/2612.25134",
-      "arxiv_id": "2612.25134",
+      "title": "A 17/13-Approximation for the Subcubic Graphic TSP",
+      "abstract_snippet": "In the graphic traveling salesman problem we are given a connected graph and the goal is to find a minimum-length closed walk visiting every vertex. We give a polynomial-time algorithm that finds such a closed walk of length at most $\\frac{17}{13}\\approx 1.308$ times the optimum in a connected graph with maximum degree three, attaining an approximation ratio below the integrality gap $\\frac43$ of ",
+      "url": "https://arxiv.org/abs/2612.25813",
+      "arxiv_id": "2612.25813",
       "doi": "",
       "authors": [
-        "Sean Jaffe",
-        "Daniel Naylor"
+        "Michael Wigal",
+        "Youngho Yoo"
       ],
       "year": 2026,
       "tags": [
@@ -68,18 +68,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T00:53:29Z"
+      "fetched_at": "2026-12-17T02:46:07Z"
     },
     {
       "source": "arxiv",
-      "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "abstract_snippet": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GN",
-      "url": "https://arxiv.org/abs/2612.25133",
-      "arxiv_id": "2612.25133",
+      "title": "A proof of Lovász's conjecture on minimal bricks",
+      "abstract_snippet": "A $3$-connected graph is a brick if the deletion of any two distinct vertices leaves a graph with a perfect matching. A brick $G$ is minimal if $G-e$ is not a brick for any edge $e$ of $G$. Lovász conjectured that every minimal brick has two adjacent vertices of degree three. We confirm the conjecture in this paper.",
+      "url": "https://arxiv.org/abs/2612.25806",
+      "arxiv_id": "2612.25806",
       "doi": "",
       "authors": [
-        "Benjamin Huth",
-        "Daniel Murnane"
+        "Guantao Chen",
+        "Xing Feng",
+        "Fuliang Lu"
       ],
       "year": 2026,
       "tags": [
@@ -89,17 +90,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T00:53:29Z"
+      "fetched_at": "2026-12-17T02:46:07Z"
     },
     {
       "source": "arxiv",
-      "title": "A tight lower bound for the Ramsey number $r(4,t)$",
-      "abstract_snippet": "We prove that $r(4,t)=Ω(t^3/(\\log t)^2)$, as conjectured by Mattheus and Verstraëte. This matches the classical upper bound of Ajtai, Komlós and Szemerédi up to a constant factor. Our proof is based on counting independent sets in a random $K_4$-free graph on the points of the dual split Cayley hexagon.",
-      "url": "https://arxiv.org/abs/2612.25127",
-      "arxiv_id": "2612.25127",
+      "title": "A stable algorithm for smoothness-regularized non-parametric regression",
+      "abstract_snippet": "Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect to integrated squared derivatives, can be reduced to a finite-dimensional problem. Furthermore, the solution is then computable in closed form by solving a linear system. Previous work has suggested u",
+      "url": "https://arxiv.org/abs/2612.25804",
+      "arxiv_id": "2612.25804",
       "doi": "",
       "authors": [
-        "Chong Shangguan"
+        "Jiaping Liu",
+        "Daniel J. McDonald"
       ],
       "year": 2026,
       "tags": [
@@ -109,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T00:53:29Z"
+      "fetched_at": "2026-12-17T02:46:07Z"
     }
   ]
 }
