@@ -9,7 +9,7 @@ decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
-- Kept: **35**
+- Kept: **36**
 - Reverted (including twin-not-better): **45**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
@@ -24,7 +24,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | --- | --- | ---: | ---: | ---: | ---: |
 | `mc_407ba78c887c` | Spend a bounded share of attention on less-used desks and targets. | 1 | 0 | 1 | 0‰ |
 | `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 1 | 0 | 1 | 0‰ |
-| `mc_ce948e178945` | Stop a perturbation run sooner when it stops paying (early stopping). | 4 | 4 | 0 | 1000‰ |
+| `mc_ce948e178945` | Stop a perturbation run sooner when it stops paying (early stopping). | 5 | 5 | 0 | 1000‰ |
 | `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 3 | 2 | 1 | 666‰ |
 
 ## Per op family
@@ -39,14 +39,13 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
-| `set_knob:perturb_max_cycles` | 4 | 4 | 0 | 1000‰ |
+| `set_knob:perturb_max_cycles` | 5 | 5 | 0 | 1000‰ |
 | `set_knob:routing_explore_weight` | 1 | 0 | 1 | 0‰ |
 | `set_knob:step_size` | 15 | 3 | 7 | 200‰ |
 | `set_knob:unused_menu_cycles` | 3 | 2 | 1 | 666‰ |
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261212T220526Z_16c037` (baseline 19.0, trial 9.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261213T043911Z_5b77d7` (baseline 18.0, trial 28.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261213T115234Z_e1cdbf` (baseline 19.0, trial 25.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261213T173556Z_41855a` (baseline 18.0, trial 17.0)
@@ -58,24 +57,25 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261215T224638Z_1eb938` (baseline 41.0, trial 15.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261216T162351Z_4ec1b4` (baseline 19.0, trial 52.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261216T214757Z_7a5ee2` (baseline 45.0, trial 31.0)
+- `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T033318Z_d84fad` (baseline 21.0, trial 42.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1309 papers across 14/14 fields, 663 concepts, 313 cards formed, 4 tested, 2 kept.
+knowledge: 1320 papers across 14/14 fields, 665 concepts, 313 cards formed, 4 tested, 2 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 135 | 21 | 5 | 0 | 0 |
 | cognitive_science | 27 | 12 | 11 | 1 | 1 |
 | consciousness_self_models | 38 | 27 | 3 | 0 | 0 |
-| learning_theory | 61 | 65 | 2 | 0 | 0 |
-| mathematics | 230 | 1 | 1 | 0 | 0 |
+| learning_theory | 63 | 67 | 2 | 0 | 0 |
+| mathematics | 238 | 1 | 1 | 0 | 0 |
 | meta_learning | 68 | 48 | 17 | 0 | 0 |
 | multi_agent_systems | 38 | 16 | 4 | 0 | 0 |
 | neural_architecture | 177 | 125 | 21 | 0 | 0 |
 | open_endedness | 130 | 129 | 132 | 0 | 0 |
 | optimization_search | 110 | 119 | 59 | 1 | 0 |
-| physics_complex_systems | 71 | 20 | 4 | 0 | 0 |
+| physics_complex_systems | 72 | 20 | 4 | 0 | 0 |
 | recursive_self_improvement | 120 | 13 | 13 | 0 | 0 |
 | self_learning_loops | 71 | 39 | 16 | 2 | 1 |
 | swarm_collective_intelligence | 33 | 28 | 25 | 0 | 0 |

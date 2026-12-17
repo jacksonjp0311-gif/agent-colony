@@ -71,7 +71,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "agent-based",
+      "topic": "adamw--sgd",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-17T02:01:32Z",
-  "updated_cycle": "20261217T014248Z_b22caf",
+  "updated_at": "2026-12-17T03:41:57Z",
+  "updated_cycle": "20261217T033318Z_d84fad",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
