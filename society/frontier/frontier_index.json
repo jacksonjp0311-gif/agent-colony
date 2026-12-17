@@ -16,14 +16,11 @@
    "done_for_sha": "e917a47a97e47f19",
    "item": "gb_u_odd:terms",
    "last": {
-    "cpu_s": 0.587,
-    "ns": [
-     20001,
-     21000
-    ],
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:22:51Z",
-    "why": null
+    "cpu_s": null,
+    "ns": null,
+    "status": "frontier unknown",
+    "ts": "2026-12-17T13:04:24Z",
+    "why": "b-file unavailable now"
    },
    "n_pub_terms": 20000,
    "name": "From Goldbach conjecture: number of decompositions of 2n into an unordered sum of two odd primes.",
@@ -36,7 +33,7 @@
    "stats": {
     "beyond": 2000,
     "cpu_s": 1.229,
-    "tries": 2
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:22:21Z",
@@ -50,10 +47,10 @@
     "overlap": 60
    },
    "anum": "A006577",
-   "checked": "2026-11-17T12:58:31Z",
+   "checked": "2026-12-17T13:04:24Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.0122204580000016
+    "cpu_s": 0.012165627999820572
    },
    "done_for_sha": "45d02dc2e7bbc236",
    "item": "col_steps:terms",
@@ -64,7 +61,7 @@
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:58:31Z",
+    "ts": "2026-12-17T13:04:24Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -76,9 +73,9 @@
    "sha256": "45d02dc2e7bbc236",
    "source": "https://oeis.org/A006577/b006577.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.059,
-    "tries": 2
+    "beyond": 3000,
+    "cpu_s": 0.079,
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:57:14Z",
@@ -460,14 +457,11 @@
    "done_for_sha": "7587365638dd226b",
    "item": "gb_o_all:terms",
    "last": {
-    "cpu_s": 0.245,
-    "ns": [
-     10001,
-     11000
-    ],
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:54:31Z",
-    "why": null
+    "cpu_s": null,
+    "ns": null,
+    "status": "frontier unknown",
+    "ts": "2026-12-17T13:04:24Z",
+    "why": "b-file unavailable now"
    },
    "n_pub_terms": 10000,
    "name": "Number of times that i and 2n-i are both prime, for i = 1, ..., 2n-1.",
@@ -480,7 +474,7 @@
    "stats": {
     "beyond": 2000,
     "cpu_s": 0.621,
-    "tries": 2
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:49:50Z",
@@ -502,14 +496,11 @@
    "done_for_sha": "72ce0134afaabba4",
    "item": "gb_close:terms",
    "last": {
-    "cpu_s": 0.059,
-    "ns": [
-     10001,
-     11000
-    ],
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:58:35Z",
-    "why": null
+    "cpu_s": null,
+    "ns": null,
+    "status": "frontier unknown",
+    "ts": "2026-12-17T13:04:24Z",
+    "why": "b-file unavailable now"
    },
    "n_pub_terms": 9999,
    "name": "For n >= 2, a(n) = smallest number m >= 0 such that n-m and n+m are both primes, or -1 if no such m exists.",
@@ -522,7 +513,7 @@
    "stats": {
     "beyond": 2000,
     "cpu_s": 0.15,
-    "tries": 2
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:55:38Z",

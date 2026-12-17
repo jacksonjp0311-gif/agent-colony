@@ -5,7 +5,7 @@ Every term here was computed past the OEIS b-file of its entry and recomputed by
 | OEIS | name | index range | first new term | last new term | methods (A / B) | frontier source | checked | CPU s | how sure it is unpublished |
 |---|---|---|---|---|---|---|---|---|---|
 | A002375 | From Goldbach conjecture: number of decompositions of 2n into an unord | 20001..21000 | a(20001) = 593 | a(21000) = 984 | numpy FFT convolution of the prime indicator (floating point, rounded) / direct integer enumeration over an independent odd-only sieve | https://oeis.org/A002375/b002375.txt (k <= 20000) | 2026-11-17T12:22:51Z | 0.587 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
-| A006577 | Number of halving and tripling steps to reach 1 in '3x+1' problem, or  | 10001..11000 | a(10001) = 179 | a(11000) = 42 | memoized iteration (stops at the first smaller value) / naive bit-level iteration with the (3x+1)/2 shortcut | https://oeis.org/A006577/b006577.txt (k <= 10000) | 2026-11-17T12:58:31Z | 0.02 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
+| A006577 | Number of halving and tripling steps to reach 1 in '3x+1' problem, or  | 10001..11000 | a(10001) = 179 | a(11000) = 42 | memoized iteration (stops at the first smaller value) / naive bit-level iteration with the (3x+1)/2 shortcut | https://oeis.org/A006577/b006577.txt (k <= 10000) | 2026-12-17T13:04:24Z | 0.02 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
 | A006666 | Number of halving steps to reach 1 in '3x+1' problem, or -1 if this ne | 10001..11000 | a(10001) = 115 | a(11000) = 31 | memoized iteration (stops at the first smaller value) / naive bit-level iteration with the (3x+1)/2 shortcut | https://oeis.org/A006666/b006666.txt (k <= 10000) | 2026-11-17T13:18:12Z | 0.02 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
 | A006667 | Number of tripling steps to reach 1 from n in '3x+1' problem, or -1 if | 10001..11000 | a(10001) = 64 | a(11000) = 11 | memoized iteration (stops at the first smaller value) / naive bit-level iteration with the (3x+1)/2 shortcut | https://oeis.org/A006667/b006667.txt (k <= 10000) | 2026-10-18T12:58:56Z | 0.039 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
 | A025586 | Largest value in '3x+1' trajectory of n. | 10001..11000 | a(10001) = 250504 | a(11000) = 20896 | memoized iteration (stops at the first smaller value) / naive bit-level iteration with the (3x+1)/2 shortcut | https://oeis.org/A025586/b025586.txt (k <= 10000) | 2026-11-17T13:18:14Z | 0.02 | beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere |
@@ -38,8 +38,8 @@ Full values: `society/frontier/data/<A-number>_beyond.txt` (b-file format).
 
 | OEIS | menu item | published frontier (b-file k max) | status | tries | new terms | CPU s |
 |---|---|---|---|---|---|---|
-| A002375 | gb_u_odd:terms | 20000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 1.229 |
-| A006577 | col_steps:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.059 |
+| A002375 | gb_u_odd:terms | 20000 | frontier unknown | 3 | 2000 | 1.229 |
+| A006577 | col_steps:terms | 10000 | computed beyond published frontier (verified 2 ways) | 3 | 3000 | 0.079 |
 | A006666 | col_even:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.04 |
 | A006667 | col_odd:terms | 10000 | frontier unknown | 2 | 1000 | 0.039 |
 | A006877 | col_steps:recpos | 148 | published records reach n ~ 14727207461063895712; beyond the CPU budget | 1 | 0 | 0.0 |
@@ -49,8 +49,8 @@ Full values: `society/frontier/data/<A-number>_beyond.txt` (b-file format).
 | A025586 | col_max:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.04 |
 | A033958 | col_odd:recpos | 71 | published records reach n ~ 166763117680; beyond the CPU budget | 1 | 0 | 0.0 |
 | A033959 | col_odd:recval | 57 | matches published | 2 | 0 | 0.608 |
-| A035026 | gb_o_all:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.621 |
-| A047160 | gb_close:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.15 |
+| A035026 | gb_o_all:terms | 10000 | frontier unknown | 3 | 2000 | 0.621 |
+| A047160 | gb_close:terms | 10000 | frontier unknown | 3 | 2000 | 0.15 |
 | A053033 | gb_u_all:recpos | 266 | published records reach n ~ 9699691; beyond the CPU budget | 1 | 0 | 0.0 |
 | A102419 | col_stop:terms | 10000 | computed beyond published frontier (verified 2 ways) | 2 | 2000 | 0.04 |
 | A155764 | gb_close:recval | 64 | matches published | 3 | 0 | 1.014 |

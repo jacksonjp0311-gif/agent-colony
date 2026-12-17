@@ -106,41 +106,6 @@
    "ts": "2026-11-17T12:54:31Z"
   },
   {
-   "anum": "A006577",
-   "bfile_sha256": "45d02dc2e7bbc236",
-   "checked": "2026-11-17T12:58:31Z",
-   "cpu_s": 0.02,
-   "cycle_id": "20261117T125508Z_49719d",
-   "d": 0,
-   "data_file": "society/frontier/data/A006577_beyond.txt",
-   "first": [
-    10001,
-    179
-   ],
-   "frontier_k_max": 10000,
-   "frontier_source": "https://oeis.org/A006577/b006577.txt",
-   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
-   "item": "col_steps:terms",
-   "k_range": [
-    10001,
-    11000
-   ],
-   "label": "computed beyond published frontier (verified 2 ways)",
-   "last": [
-    11000,
-    42
-   ],
-   "linked_k_max": 10000,
-   "methods": [
-    "memoized iteration (stops at the first smaller value)",
-    "naive bit-level iteration with the (3x+1)/2 shortcut"
-   ],
-   "n_terms": 1000,
-   "name": "Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.",
-   "op": "terms",
-   "ts": "2026-11-17T12:58:31Z"
-  },
-  {
    "anum": "A047160",
    "bfile_sha256": "72ce0134afaabba4",
    "checked": "2026-11-17T12:58:35Z",
@@ -279,6 +244,41 @@
    "name": "\"Dropping time\" in 3x+1 problem starting at n (number of steps to reach a lower number than starting value); a(1) = 0 by convention. Also called glide(n).",
    "op": "terms",
    "ts": "2026-11-17T13:18:18Z"
+  },
+  {
+   "anum": "A006577",
+   "bfile_sha256": "45d02dc2e7bbc236",
+   "checked": "2026-12-17T13:04:24Z",
+   "cpu_s": 0.02,
+   "cycle_id": "20261217T121124Z_f61249",
+   "d": 0,
+   "data_file": "society/frontier/data/A006577_beyond.txt",
+   "first": [
+    10001,
+    179
+   ],
+   "frontier_k_max": 10000,
+   "frontier_source": "https://oeis.org/A006577/b006577.txt",
+   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
+   "item": "col_steps:terms",
+   "k_range": [
+    10001,
+    11000
+   ],
+   "label": "computed beyond published frontier (verified 2 ways)",
+   "last": [
+    11000,
+    42
+   ],
+   "linked_k_max": 10000,
+   "methods": [
+    "memoized iteration (stops at the first smaller value)",
+    "naive bit-level iteration with the (3x+1)/2 shortcut"
+   ],
+   "n_terms": 1000,
+   "name": "Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.",
+   "op": "terms",
+   "ts": "2026-12-17T13:04:24Z"
   }
  ]
 }
