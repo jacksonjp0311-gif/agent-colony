@@ -213,18 +213,18 @@
     "overlap": 38
    },
    "anum": "A006878",
-   "checked": "2026-11-17T13:26:18Z",
+   "checked": "2026-12-17T16:23:05Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.22171467600003325
+    "cpu_s": 0.16072273600002518
    },
    "done_for_sha": "1aebb537ac7cbb02",
    "item": "col_steps:recval",
    "last": {
-    "cpu_s": 0.222,
+    "cpu_s": 0.161,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:26:18Z",
+    "ts": "2026-12-17T16:23:05Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
    "n_pub_terms": 148,
@@ -237,8 +237,8 @@
    "source": "https://oeis.org/A006878/b006878.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 0.609,
-    "tries": 4
+    "cpu_s": 0.77,
+    "tries": 5
    },
    "status": "matched",
    "ts": "2026-10-18T12:57:20Z",
@@ -292,19 +292,19 @@
     "overlap": 22
    },
    "anum": "A006885",
-   "checked": "2026-11-17T13:22:05Z",
+   "checked": "2026-12-17T16:22:57Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.22171528000001217
+    "cpu_s": 0.1674448140000777
    },
    "done_for_sha": "7007b273e50fc2d5",
    "item": "col_max:recval",
    "last": {
-    "cpu_s": null,
+    "cpu_s": 0.167,
     "ns": null,
-    "status": "frontier unknown",
-    "ts": "2026-12-17T15:38:51Z",
-    "why": "b-file unavailable now"
+    "status": "matches published",
+    "ts": "2026-12-17T16:22:57Z",
+    "why": "no record beyond the published ones up to n = 200000"
    },
    "n_pub_terms": 97,
    "name": "Record highest point of trajectory before reaching 1 in '3x+1' problem, corresponding to starting values in A006884.",
@@ -316,8 +316,8 @@
    "source": "https://oeis.org/A006885/b006885.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 0.409,
-    "tries": 3
+    "cpu_s": 0.576,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T13:03:29Z",
@@ -615,32 +615,32 @@
     "overlap": 28
    },
    "anum": "A155764",
-   "checked": "2026-11-17T13:22:09Z",
+   "checked": "2026-12-17T16:23:01Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.4026098470000079
+    "cpu_s": 0.28963433299998087
    },
-   "done_for_sha": "64b088f1a0d94825",
+   "done_for_sha": "ef56658d4072a010",
    "item": "gb_close:recval",
    "last": {
-    "cpu_s": 0.403,
+    "cpu_s": 0.29,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:22:09Z",
+    "ts": "2026-12-17T16:23:01Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
-   "n_pub_terms": 64,
+   "n_pub_terms": 90,
    "name": "Records in A047160.",
    "probe_cpu_s": 0.0379,
-   "pub_k_max": 64,
+   "pub_k_max": 90,
    "pub_k_min": 1,
    "pub_last": 8370,
-   "sha256": "64b088f1a0d94825",
+   "sha256": "ef56658d4072a010",
    "source": "https://oeis.org/A155764/b155764.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 1.014,
-    "tries": 3
+    "cpu_s": 1.304,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T12:55:44Z",

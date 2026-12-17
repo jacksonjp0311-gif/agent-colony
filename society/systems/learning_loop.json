@@ -21,9 +21,9 @@
     },
     "mc_ce948e178945": {
       "keep_rate_permille": 1000,
-      "kept": 5,
+      "kept": 6,
       "method": "Stop a perturbation run sooner when it stops paying (early stopping).",
-      "n": 5,
+      "n": 6,
       "reverted": 0,
       "voided": 0
     },
@@ -5313,6 +5313,52 @@
           "treatment": 2333791.0
         }
       }
+    },
+    {
+      "action": {
+        "direction": "up",
+        "name": "perturb_max_cycles",
+        "op": "set_knob",
+        "value": 15
+      },
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "baseline_score": 19.0,
+      "card_id": "mc_ce948e178945",
+      "concept": "",
+      "cycle_id": "20261217T163353Z_5607b6",
+      "event": "labeled_example",
+      "family": "set_knob:perturb_max_cycles",
+      "field": "",
+      "id": "87037cb9a1a04009",
+      "knob": "perturb_max_cycles",
+      "method": "Stop a perturbation run sooner when it stops paying (early stopping).",
+      "outcome": "kept",
+      "self_heal_helped": true,
+      "source": "self_heal",
+      "source_id": "87037cb9a1a04009",
+      "sources": [
+        "self_heal"
+      ],
+      "strictly_better": true,
+      "trial_score": 52.0,
+      "ts": "2026-12-17T16:42:59Z",
+      "twin": {
+        "compared": true,
+        "fitness": {
+          "control": 0.84,
+          "treatment": 0.849
+        },
+        "oracle_passes": {
+          "control": 529.0,
+          "treatment": 642.0
+        },
+        "reason": "oracle_passes",
+        "verified_depth_sum": {
+          "control": 555009.0,
+          "treatment": 2333796.0
+        }
+      }
     }
   ],
   "families": {
@@ -5377,8 +5423,8 @@
     },
     "set_knob:perturb_max_cycles": {
       "keep_rate_permille": 1000,
-      "kept": 5,
-      "n": 5,
+      "kept": 6,
+      "n": 6,
       "reverted": 0,
       "voided": 0
     },
@@ -5404,7 +5450,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261217T152157Z_4c798a",
+  "last_cycle": "20261217T163353Z_5607b6",
   "last_hive_deferral": {
     "action": {
       "cycles": 8,
@@ -5424,7 +5470,7 @@
     "ts": "2026-12-12T13:09:26Z"
   },
   "n_inconclusive": 6,
-  "n_kept": 36,
+  "n_kept": 37,
   "n_proposed": 13,
   "n_reverted": 46,
   "n_twin_held": 0,
@@ -5645,7 +5691,7 @@
     "pending": 199,
     "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-17T15:40:11Z",
+    "ts": "2026-12-17T16:47:10Z",
     "unlabeled": 0
   },
   "twin_pending": [],

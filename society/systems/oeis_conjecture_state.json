@@ -805,7 +805,7 @@
    "credit": 0.05
   },
   "oc_A322599_0": {
-   "attempts": 17,
+   "attempts": 18,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -955,7 +955,7 @@
    "credit": 0.0
   },
   "oc_A296516_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 753,
+   "attempts": 755,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1081,7 +1081,7 @@
    "credit": 0.0205
   },
   "oc_A094213_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 4608,
    "credit": 0.0512
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 720,
+   "attempts": 722,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -2731,7 +2731,7 @@
    "credit": 0.0
   },
   "oc_A390791_0": {
-   "attempts": 16,
+   "attempts": 17,
    "status": "holds_on_range",
    "tested_hi": 9472,
    "credit": 0.05
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 731,
+   "attempts": 732,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2827,9 +2827,9 @@
    "credit": 0.0
   },
   "oc_A270530_0": {
-   "attempts": 15,
+   "attempts": 16,
    "status": "holds_on_range",
-   "tested_hi": 900,
+   "tested_hi": 902,
    "credit": 0.0
   },
   "oc_A270661_0": {
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 702,
+   "attempts": 704,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3169,7 +3169,7 @@
    "credit": 0.0
   },
   "oc_A295293_0": {
-   "attempts": 13,
+   "attempts": 14,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0151
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 4004,
+   "attempts": 4012,
    "credit": 25.5255
   },
   "gf": {
-   "attempts": 1801,
+   "attempts": 1806,
    "credit": 5.0834
   },
   "only_prime": {

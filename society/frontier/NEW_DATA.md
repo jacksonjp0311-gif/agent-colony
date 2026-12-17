@@ -43,9 +43,9 @@ Full values: `society/frontier/data/<A-number>_beyond.txt` (b-file format).
 | A006666 | col_even:terms | 10000 | computed beyond published frontier (verified 2 ways) | 3 | 3000 | 0.056 |
 | A006667 | col_odd:terms | 10000 | frontier unknown | 3 | 1000 | 0.039 |
 | A006877 | col_steps:recpos | 148 | published records reach n ~ 14727207461063895712; beyond the CPU budget | 1 | 0 | 0.0 |
-| A006878 | col_steps:recval | 148 | matches published | 4 | 0 | 0.609 |
+| A006878 | col_steps:recval | 148 | matches published | 5 | 0 | 0.77 |
 | A006884 | col_max:recpos | 98 | published records reach n ~ 2358909599867980429760; beyond the CPU budget | 1 | 0 | 0.0 |
-| A006885 | col_max:recval | 97 | frontier unknown | 3 | 0 | 0.409 |
+| A006885 | col_max:recval | 97 | matches published | 4 | 0 | 0.576 |
 | A025586 | col_max:terms | 10000 | computed beyond published frontier (verified 2 ways) | 3 | 3000 | 0.055 |
 | A033958 | col_odd:recpos | 71 | published records reach n ~ 166763117680; beyond the CPU budget | 1 | 0 | 0.0 |
 | A033959 | col_odd:recval | 57 | matches published | 3 | 0 | 0.775 |
@@ -53,5 +53,5 @@ Full values: `society/frontier/data/<A-number>_beyond.txt` (b-file format).
 | A047160 | gb_close:terms | 10000 | computed beyond published frontier (verified 2 ways) | 5 | 3000 | 0.196 |
 | A053033 | gb_u_all:recpos | 266 | published records reach n ~ 9699691; beyond the CPU budget | 1 | 0 | 0.0 |
 | A102419 | col_stop:terms | 10000 | frontier unknown | 3 | 2000 | 0.04 |
-| A155764 | gb_close:recval | 64 | matches published | 3 | 0 | 1.014 |
+| A155764 | gb_close:recval | 90 | matches published | 4 | 0 | 1.304 |
 | A155765 | gb_close:recpos | 61 | published records reach n ~ 2117398595; beyond the CPU budget | 1 | 0 | 0.0 |
