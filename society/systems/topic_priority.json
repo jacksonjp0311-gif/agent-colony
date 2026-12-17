@@ -66,11 +66,6 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00373-026-03079-9>",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -81,7 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "breakpoint-driven",
+      "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-17T05:48:28Z",
-  "updated_cycle": "20261217T051513Z_ca9712",
+  "updated_at": "2026-12-17T07:45:50Z",
+  "updated_cycle": "20261217T073841Z_e68712",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 238,
-      "reads": 169
+      "papers": 243,
+      "reads": 170
     },
     "meta_learning": {
       "cards_formed": 17,
@@ -61,7 +61,7 @@
       "concepts": 16,
       "distinct_concepts": 5,
       "papers": 38,
-      "reads": 84
+      "reads": 85
     },
     "neural_architecture": {
       "cards_formed": 21,
@@ -105,8 +105,8 @@
       "cards_tested": 0,
       "concepts": 13,
       "distinct_concepts": 7,
-      "papers": 120,
-      "reads": 84
+      "papers": 126,
+      "reads": 85
     },
     "self_learning_loops": {
       "cards_formed": 16,
@@ -282,7 +282,7 @@
     "cards_kept": 2,
     "cards_tested": 4,
     "concepts": 666,
-    "papers": 1328,
-    "reads": 1273
+    "papers": 1339,
+    "reads": 1276
   }
 }

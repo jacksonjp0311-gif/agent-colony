@@ -1,21 +1,20 @@
 {
-  "last_attempt_at": "2026-12-17T05:15:53Z",
+  "last_attempt_at": "2026-12-17T07:39:31Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-17T05:15:53Z",
+  "last_ok_at": "2026-12-17T07:39:31Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Partitions of Digraphs with Prescribed Connectivity",
-      "abstract_snippet": "We prove that for all integers $t\\ge2$ and positive integers $k_1,\\ldots,k_t,\\ell$, every strongly $100(\\ell+\\sum_{i=1}^t k_i)$-connected digraph $D$ in which every vertex has at most $\\ell-1$ non-neighbours admits a partition $V(D)=V_1\\mathbin{\\dot\\cup}\\cdots\\mathbin{\\dot\\cup}V_t$ such that each induced subdigraph $D[V_i]$ is strongly $k_i$-connected and the spanning subdigraph consisting of all ",
-      "url": "https://arxiv.org/abs/2612.26954",
-      "arxiv_id": "2612.26954",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "abstract_snippet": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation ",
+      "url": "https://arxiv.org/abs/2612.27220",
+      "arxiv_id": "2612.27220",
       "doi": "",
       "authors": [
-        "Yumeng Jian",
-        "Yunshu Gao",
-        "Jia Zhou"
+        "Or Tal",
+        "Yossi Adi"
       ],
       "year": 2026,
       "tags": [
@@ -25,19 +24,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T05:15:53Z"
+      "fetched_at": "2026-12-17T07:39:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Sharp Four-Sided Hermitian Extremal Cases on Directed 4-Cycles and Unequal Blow-Ups",
-      "abstract_snippet": "We study the effect of replacing an empty pair or a digon by a single arc on the largest Hermitian eigenvalues of a digraph and its arc-complement. On a directed four-cycle, fix one diagonal and a unit phase \\(ζ\\ne1\\). The two eigenvalues are nondecreasing for both admissible states of the chosen diagonal, every state of the other diagonal and both output orientations if and only if \\(\\lvert\\opera",
-      "url": "https://arxiv.org/abs/2612.26951",
-      "arxiv_id": "2612.26951",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "abstract_snippet": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
+      "url": "https://arxiv.org/abs/2612.27215",
+      "arxiv_id": "2612.27215",
       "doi": "",
       "authors": [
-        "Xianhao Meng",
-        "Jiaqi Zhang",
-        "Zhiyuan Zhang"
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour",
+        "Liyuan Zhu"
       ],
       "year": 2026,
       "tags": [
@@ -47,19 +49,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T05:15:53Z"
+      "fetched_at": "2026-12-17T07:39:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-      "abstract_snippet": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this ",
-      "url": "https://arxiv.org/abs/2612.26944",
-      "arxiv_id": "2612.26944",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "abstract_snippet": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t",
+      "url": "https://arxiv.org/abs/2612.27214",
+      "arxiv_id": "2612.27214",
       "doi": "",
       "authors": [
-        "Zhonghao Liu",
-        "Kangjie Feng",
-        "Mohammad Shikh-Bahaei"
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan",
+        "Kaijian Zou"
       ],
       "year": 2026,
       "tags": [
@@ -69,17 +74,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T05:15:53Z"
+      "fetched_at": "2026-12-17T07:39:31Z"
     },
     {
       "source": "arxiv",
-      "title": "$3t-2$ colours suffice",
-      "abstract_snippet": "We prove that if a graph $G$ has no $K_{t+1}$ minor for an integer $t \\geq 1$, then $χ(G)\\le 3t-2$. The proof was obtained by GPT-6.3 Astra and builds on an argument of Reed and Seymour for fractional colouring.",
-      "url": "https://arxiv.org/abs/2612.26943",
-      "arxiv_id": "2612.26943",
+      "title": "Efficiency of the Pairing Heap",
+      "abstract_snippet": "The pairing heap is a \"self-adjusting\" implementation of a heap (priority queue) that is widely used in practice for its simplicity and efficiency, but the exact amortized complexity of decrease-key has remained open for four decades. We prove an amortized bound of $O(\\log\\log n)$ time per decrease-key, $O(\\log n)$ time per delete-min, and $O(1)$ per insert/meld. Thus, with regard to Fredman's low",
+      "url": "https://arxiv.org/abs/2612.27212",
+      "arxiv_id": "2612.27212",
       "doi": "",
       "authors": [
-        "Sergey Norin"
+        "Xiaoyang Xu",
+        "Robert E. Tarjan"
       ],
       "year": 2026,
       "tags": [
@@ -89,18 +95,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T05:15:53Z"
+      "fetched_at": "2026-12-17T07:39:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Endpoint weak-type bounds for the discrete spherical maximal function",
-      "abstract_snippet": "For every integer $d\\ge5$, we prove that the discrete spherical maximal operator on $\\Z^d$, with the supremum taken over all positive integral squared radii, is of weak type $(p_d,p_d)$ at $p_d=d/(d-2)$. This extends Ionescu's endpoint estimate for characteristic functions to all $f\\in\\ell^{p_d}(\\Z^d)$ and completes the classification of diagonal $\\ell^u$ bounds begun by Magyar, Stein and Wainger.",
-      "url": "https://arxiv.org/abs/2612.26937",
-      "arxiv_id": "2612.26937",
+      "title": "Constant-Factor Approximation for Generalized Max-Min Degree Arborescence in Quasi-Polynomial Time",
+      "abstract_snippet": "We give a constant-factor approximation for max--min degree arborescence (MMDA) in expected $n^{O(\\log n)}$ time, improving the $(\\log\\log n)^{O(1)}$-approximation of Bamas and Rohwedder. In MMDA, a special case of the Santa Claus problem, we seek vertex-disjoint arborescences rooted at prescribed sources in an $n$-vertex directed graph. We maximize the minimum out-degree among selected vertices t",
+      "url": "https://arxiv.org/abs/2612.27203",
+      "arxiv_id": "2612.27203",
       "doi": "",
       "authors": [
-        "Xudong Lai",
-        "Siyu Liu"
+        "Wenzheng Li"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +115,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T05:15:53Z"
+      "fetched_at": "2026-12-17T07:39:31Z"
     }
   ]
 }
