@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.023,
-   "cycle_id": "20261216T155859Z_45203a",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.022,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-16T16:03:02Z"
-  },
-  {
-   "cpu_s": 0.023,
-   "cycle_id": "20261216T160342Z_29966d",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.022,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-16T16:07:59Z"
-  },
-  {
-   "cpu_s": 0.047,
-   "cycle_id": "20261216T170344Z_e1b42a",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-16T17:09:23Z"
-  },
-  {
    "cpu_s": 0.029,
    "cycle_id": "20261216T171009Z_095292",
    "discovered": [],
@@ -1018,115 +964,255 @@
     "searches": []
    },
    "ts": "2026-12-17T13:54:47Z"
+  },
+  {
+   "cpu_s": 0.732,
+   "cycle_id": "20261217T160748Z_98abe9",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_cls4_1:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls4_1:recval",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls4_1:terms",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 6,
+   "oeis_index": "available",
+   "pushed": [
+    {
+     "anum": "A047160",
+     "checked": "2026-12-17T16:12:12Z",
+     "cpu_a": 0.01,
+     "cpu_b": 0.042,
+     "cpu_s": 0.052,
+     "d": 0,
+     "first_disagreement": null,
+     "frontier_n": 10000,
+     "item": "gb_close:terms",
+     "linked_k_max": 10000,
+     "methods": [
+      "sieve scan downward from n",
+      "Miller-Rabin scan outward from n"
+     ],
+     "n_values": 1000,
+     "ns": [
+      10001,
+      11000
+     ],
+     "op": "terms",
+     "pub_k_max": 10000,
+     "sha256": "72ce0134afaabba4",
+     "source": "https://oeis.org/A047160/b047160.txt",
+     "status": "computed beyond published frontier (verified 2 ways)",
+     "ts": "2026-12-17T16:12:12Z"
+    },
+    {
+     "anum": "A002375",
+     "checked": "2026-12-17T16:12:16Z",
+     "cpu_a": 0.009,
+     "cpu_b": 0.389,
+     "cpu_s": 0.397,
+     "d": 0,
+     "first_disagreement": null,
+     "frontier_n": 20000,
+     "item": "gb_u_odd:terms",
+     "linked_k_max": 20000,
+     "methods": [
+      "numpy FFT convolution of the prime indicator (floating point, rounded)",
+      "direct integer enumeration over an independent odd-only sieve"
+     ],
+     "n_values": 1000,
+     "ns": [
+      20001,
+      21000
+     ],
+     "op": "terms",
+     "pub_k_max": 20000,
+     "sha256": "e917a47a97e47f19",
+     "source": "https://oeis.org/A002375/b002375.txt",
+     "status": "computed beyond published frontier (verified 2 ways)",
+     "ts": "2026-12-17T16:12:16Z"
+    },
+    {
+     "anum": "A033959",
+     "cpu_s": 0.177,
+     "item": "col_odd:recval",
+     "n_values": 0,
+     "status": "matches published",
+     "ts": "2026-12-17T16:12:20Z",
+     "why": "no record beyond the published ones up to n = 200000"
+    },
+    {
+     "anum": "A006885",
+     "item": "col_max:recval",
+     "n_values": 0,
+     "status": "frontier unknown",
+     "ts": "2026-12-17T16:12:20Z",
+     "why": "b-file unavailable now"
+    }
+   ],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.016,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-17T16:12:20Z"
+  },
+  {
+   "cpu_s": 6.512,
+   "cycle_id": "20261217T161258Z_993a8a",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_min_cls4_1:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls4_1:recval",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls4_3:terms",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 6,
+   "oeis_index": "available",
+   "pushed": [
+    {
+     "anum": "A006878",
+     "cpu_s": 0.178,
+     "item": "col_steps:recval",
+     "n_values": 0,
+     "status": "matches published",
+     "ts": "2026-12-17T16:17:03Z",
+     "why": "no record beyond the published ones up to n = 200000"
+    },
+    {
+     "anum": "A006885",
+     "cpu_s": 0.169,
+     "item": "col_max:recval",
+     "n_values": 0,
+     "status": "matches published",
+     "ts": "2026-12-17T16:17:07Z",
+     "why": "no record beyond the published ones up to n = 200000"
+    },
+    {
+     "anum": "A155764",
+     "cpu_s": 0.32,
+     "item": "gb_close:recval",
+     "n_values": 0,
+     "status": "matches published",
+     "ts": "2026-12-17T16:17:11Z",
+     "why": "no record beyond the published ones up to n = 200000"
+    }
+   ],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.016,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-17T16:17:11Z"
+  },
+  {
+   "cpu_s": 0.045,
+   "cycle_id": "20261217T161746Z_a63dec",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_cls4_3:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls4_3:recval",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls4_3:terms",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 4,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.015,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-17T16:21:52Z"
   }
  ],
  "last": {
-  "cpu_s": 0.755,
-  "cycle_id": "20261217T135026Z_e0c41f",
+  "cpu_s": 0.045,
+  "cycle_id": "20261217T161746Z_a63dec",
   "discovered": [
    {
     "anum": null,
-    "item": "gb_min:recval",
+    "item": "gb_cls4_3:recpos",
+    "status": "not_in_oeis",
+    "why": "not found in the local OEIS index (frontier unknown)"
+   },
+   {
+    "anum": null,
+    "item": "gb_cls4_3:recval",
     "status": "no_alignment",
     "why": "OEIS terms differ beyond the probe"
    },
    {
     "anum": null,
-    "item": "col_even:recval",
-    "status": "not_in_oeis",
-    "why": "not found in the local OEIS index (frontier unknown)"
-   },
-   {
-    "anum": null,
-    "item": "gb_cls4_1:terms",
+    "item": "gb_min_cls4_3:terms",
     "status": "not_in_oeis",
     "why": "not found in the local OEIS index (frontier unknown)"
    }
   ],
   "mode": "live",
-  "net_requests": 6,
+  "net_requests": 4,
   "oeis_index": "available",
-  "pushed": [
-   {
-    "anum": "A006667",
-    "checked": "2026-12-17T13:54:43Z",
-    "cpu_a": 0.016,
-    "cpu_b": 0.01,
-    "cpu_s": 0.027,
-    "d": 0,
-    "first_disagreement": null,
-    "frontier_n": 10000,
-    "item": "col_odd:terms",
-    "linked_k_max": 10000,
-    "methods": [
-     "memoized iteration (stops at the first smaller value)",
-     "naive bit-level iteration with the (3x+1)/2 shortcut"
-    ],
-    "n_values": 1000,
-    "ns": [
-     10001,
-     11000
-    ],
-    "op": "terms",
-    "pub_k_max": 10000,
-    "sha256": "23235908a8daf58b",
-    "source": "https://oeis.org/A006667/b006667.txt",
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-12-17T13:54:43Z"
-   },
-   {
-    "anum": "A035026",
-    "checked": "2026-12-17T13:54:47Z",
-    "cpu_a": 0.003,
-    "cpu_b": 0.315,
-    "cpu_s": 0.318,
-    "d": 0,
-    "first_disagreement": null,
-    "frontier_n": 10000,
-    "item": "gb_o_all:terms",
-    "linked_k_max": 10000,
-    "methods": [
-     "numpy FFT convolution of the prime indicator (floating point, rounded)",
-     "direct integer enumeration over an independent odd-only sieve"
-    ],
-    "n_values": 1000,
-    "ns": [
-     10001,
-     11000
-    ],
-    "op": "terms",
-    "pub_k_max": 10000,
-    "sha256": "7587365638dd226b",
-    "source": "https://oeis.org/A035026/b035026.txt",
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-12-17T13:54:47Z"
-   },
-   {
-    "anum": "A047160",
-    "item": "gb_close:terms",
-    "n_values": 0,
-    "status": "frontier unknown",
-    "ts": "2026-12-17T13:54:47Z",
-    "why": "b-file unavailable now"
-   },
-   {
-    "anum": "A002375",
-    "item": "gb_u_odd:terms",
-    "n_values": 0,
-    "status": "frontier unknown",
-    "ts": "2026-12-17T13:54:47Z",
-    "why": "b-file unavailable now"
-   }
-  ],
+  "pushed": [],
   "sparse": {
    "candidates_seen": 470,
-   "cpu_s": 0.025,
+   "cpu_s": 0.015,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": []
   },
-  "ts": "2026-12-17T13:54:47Z"
+  "ts": "2026-12-17T16:21:52Z"
  },
  "mode": "live",
  "sparse": {
@@ -4154,13 +4240,13 @@
   "gb_cls4_1:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:17:13Z",
+   "ts": "2026-12-17T16:12:10Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls4_1:recval": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:20:44Z",
+   "ts": "2026-12-17T16:12:10Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls4_1:terms": {
@@ -4190,19 +4276,19 @@
   "gb_cls4_3:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:41:53Z",
+   "ts": "2026-12-17T16:21:45Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls4_3:recval": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-17T13:45:53Z",
+   "ts": "2026-12-17T16:21:45Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_cls4_3:terms": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:41:53Z",
+   "ts": "2026-12-17T16:17:00Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls4_3_c:recpos": {
@@ -4388,19 +4474,19 @@
   "gb_min_cls4_1:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:20:48Z",
+   "ts": "2026-12-17T16:16:57Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_1:recval": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:41:53Z",
+   "ts": "2026-12-17T16:17:00Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_1:terms": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:20:44Z",
+   "ts": "2026-12-17T16:12:10Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_1_c:recpos": {
@@ -4436,7 +4522,7 @@
   "gb_min_cls4_3:terms": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T13:45:59Z",
+   "ts": "2026-12-17T16:21:52Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_3_c:recpos": {

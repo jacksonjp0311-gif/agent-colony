@@ -8,19 +8,22 @@
     "overlap": 60
    },
    "anum": "A002375",
-   "checked": "2026-11-17T12:45:45Z",
+   "checked": "2026-12-17T16:12:16Z",
    "cost": {
     "N": 21000,
-    "cpu_s": 0.011120576000010374
+    "cpu_s": 0.0087295349999863
    },
    "done_for_sha": "e917a47a97e47f19",
    "item": "gb_u_odd:terms",
    "last": {
-    "cpu_s": null,
-    "ns": null,
-    "status": "frontier unknown",
-    "ts": "2026-12-17T13:54:47Z",
-    "why": "b-file unavailable now"
+    "cpu_s": 0.397,
+    "ns": [
+     20001,
+     21000
+    ],
+    "status": "computed beyond published frontier (verified 2 ways)",
+    "ts": "2026-12-17T16:12:16Z",
+    "why": null
    },
    "n_pub_terms": 20000,
    "name": "From Goldbach conjecture: number of decompositions of 2n into an unordered sum of two odd primes.",
@@ -31,9 +34,9 @@
    "sha256": "e917a47a97e47f19",
    "source": "https://oeis.org/A002375/b002375.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 1.113,
-    "tries": 3
+    "beyond": 3000,
+    "cpu_s": 1.51,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T12:22:21Z",
@@ -210,18 +213,18 @@
     "overlap": 38
    },
    "anum": "A006878",
-   "checked": "2026-11-17T13:41:55Z",
+   "checked": "2026-12-17T16:17:03Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.34128141200000073
+    "cpu_s": 0.1778571919999763
    },
    "done_for_sha": "1aebb537ac7cbb02",
    "item": "col_steps:recval",
    "last": {
-    "cpu_s": 0.341,
+    "cpu_s": 0.178,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:41:55Z",
+    "ts": "2026-12-17T16:17:03Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
    "n_pub_terms": 148,
@@ -234,8 +237,8 @@
    "source": "https://oeis.org/A006878/b006878.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 0.728,
-    "tries": 2
+    "cpu_s": 0.906,
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:57:20Z",
@@ -289,18 +292,18 @@
     "overlap": 22
    },
    "anum": "A006885",
-   "checked": "2026-11-17T13:20:59Z",
+   "checked": "2026-12-17T16:17:07Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.33436164599999074
+    "cpu_s": 0.1693811769999911
    },
    "done_for_sha": "7007b273e50fc2d5",
    "item": "col_max:recval",
    "last": {
-    "cpu_s": 0.334,
+    "cpu_s": 0.169,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:20:59Z",
+    "ts": "2026-12-17T16:17:07Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
    "n_pub_terms": 97,
@@ -313,8 +316,8 @@
    "source": "https://oeis.org/A006885/b006885.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 0.521,
-    "tries": 2
+    "cpu_s": 0.69,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T13:03:29Z",
@@ -410,18 +413,18 @@
     "overlap": 32
    },
    "anum": "A033959",
-   "checked": "2026-11-17T13:20:55Z",
+   "checked": "2026-12-17T16:12:20Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.3450514229999726
+    "cpu_s": 0.1771710609999957
    },
    "done_for_sha": "131a4c0d0740e5db",
    "item": "col_odd:recval",
    "last": {
-    "cpu_s": 0.345,
+    "cpu_s": 0.177,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:20:55Z",
+    "ts": "2026-12-17T16:12:20Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
    "n_pub_terms": 57,
@@ -434,8 +437,8 @@
    "source": "https://oeis.org/A033959/b033959.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 0.73,
-    "tries": 2
+    "cpu_s": 0.907,
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:58:52Z",
@@ -491,19 +494,22 @@
     "overlap": 59
    },
    "anum": "A047160",
-   "checked": "2026-11-17T13:17:23Z",
+   "checked": "2026-12-17T16:12:12Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.025994928999999445
+    "cpu_s": 0.01032177400000478
    },
    "done_for_sha": "72ce0134afaabba4",
    "item": "gb_close:terms",
    "last": {
-    "cpu_s": null,
-    "ns": null,
-    "status": "frontier unknown",
-    "ts": "2026-12-17T13:54:47Z",
-    "why": "b-file unavailable now"
+    "cpu_s": 0.052,
+    "ns": [
+     10001,
+     11000
+    ],
+    "status": "computed beyond published frontier (verified 2 ways)",
+    "ts": "2026-12-17T16:12:12Z",
+    "why": null
    },
    "n_pub_terms": 9999,
    "name": "For n >= 2, a(n) = smallest number m >= 0 such that n-m and n+m are both primes, or -1 if no such m exists.",
@@ -514,9 +520,9 @@
    "sha256": "72ce0134afaabba4",
    "source": "https://oeis.org/A047160/b047160.txt",
    "stats": {
-    "beyond": 1000,
-    "cpu_s": 0.091,
-    "tries": 3
+    "beyond": 2000,
+    "cpu_s": 0.143,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T12:55:38Z",
@@ -612,32 +618,32 @@
     "overlap": 28
    },
    "anum": "A155764",
-   "checked": "2026-11-17T13:41:59Z",
+   "checked": "2026-12-17T16:17:11Z",
    "cost": {
     "N": 200000,
-    "cpu_s": 0.6035134480000011
+    "cpu_s": 0.31984949199994617
    },
-   "done_for_sha": "64b088f1a0d94825",
+   "done_for_sha": "ef56658d4072a010",
    "item": "gb_close:recval",
    "last": {
-    "cpu_s": 0.604,
+    "cpu_s": 0.32,
     "ns": null,
     "status": "matches published",
-    "ts": "2026-11-17T13:41:59Z",
+    "ts": "2026-12-17T16:17:11Z",
     "why": "no record beyond the published ones up to n = 200000"
    },
-   "n_pub_terms": 64,
+   "n_pub_terms": 90,
    "name": "Records in A047160.",
    "probe_cpu_s": 0.0379,
-   "pub_k_max": 64,
+   "pub_k_max": 90,
    "pub_k_min": 1,
    "pub_last": 8370,
-   "sha256": "64b088f1a0d94825",
+   "sha256": "ef56658d4072a010",
    "source": "https://oeis.org/A155764/b155764.txt",
    "stats": {
     "beyond": 0,
-    "cpu_s": 1.215,
-    "tries": 3
+    "cpu_s": 1.535,
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T12:55:44Z",

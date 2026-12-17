@@ -1,76 +1,6 @@
 {
  "claims": [
   {
-   "anum": "A047160",
-   "bfile_sha256": "72ce0134afaabba4",
-   "checked": "2026-10-18T12:55:48Z",
-   "cpu_s": 0.091,
-   "cycle_id": "20261018T125426Z_5c71ab",
-   "d": 0,
-   "data_file": "society/frontier/data/A047160_beyond.txt",
-   "first": [
-    10001,
-    60
-   ],
-   "frontier_k_max": 10000,
-   "frontier_source": "https://oeis.org/A047160/b047160.txt",
-   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
-   "item": "gb_close:terms",
-   "k_range": [
-    10001,
-    11000
-   ],
-   "label": "computed beyond published frontier (verified 2 ways)",
-   "last": [
-    11000,
-    27
-   ],
-   "linked_k_max": 10000,
-   "methods": [
-    "sieve scan downward from n",
-    "Miller-Rabin scan outward from n"
-   ],
-   "n_terms": 1000,
-   "name": "For n >= 2, a(n) = smallest number m >= 0 such that n-m and n+m are both primes, or -1 if no such m exists.",
-   "op": "terms",
-   "ts": "2026-10-18T12:55:48Z"
-  },
-  {
-   "anum": "A002375",
-   "bfile_sha256": "e917a47a97e47f19",
-   "checked": "2026-11-17T12:45:45Z",
-   "cpu_s": 0.471,
-   "cycle_id": "20261117T124152Z_26bf27",
-   "d": 0,
-   "data_file": "control/society/frontier/data/A002375_beyond.txt",
-   "first": [
-    20001,
-    593
-   ],
-   "frontier_k_max": 20000,
-   "frontier_source": "https://oeis.org/A002375/b002375.txt",
-   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
-   "item": "gb_u_odd:terms",
-   "k_range": [
-    20001,
-    21000
-   ],
-   "label": "computed beyond published frontier (verified 2 ways)",
-   "last": [
-    21000,
-    984
-   ],
-   "linked_k_max": 20000,
-   "methods": [
-    "numpy FFT convolution of the prime indicator (floating point, rounded)",
-    "direct integer enumeration over an independent odd-only sieve"
-   ],
-   "n_terms": 1000,
-   "name": "From Goldbach conjecture: number of decompositions of 2n into an unordered sum of two odd primes.",
-   "op": "terms",
-   "ts": "2026-11-17T12:45:45Z"
-  },
-  {
    "anum": "A006577",
    "bfile_sha256": "45d02dc2e7bbc236",
    "checked": "2026-11-17T13:20:51Z",
@@ -279,6 +209,76 @@
    "name": "Number of times that i and 2n-i are both prime, for i = 1, ..., 2n-1.",
    "op": "terms",
    "ts": "2026-12-17T13:54:47Z"
+  },
+  {
+   "anum": "A047160",
+   "bfile_sha256": "72ce0134afaabba4",
+   "checked": "2026-12-17T16:12:12Z",
+   "cpu_s": 0.052,
+   "cycle_id": "20261217T160748Z_98abe9",
+   "d": 0,
+   "data_file": "control/society/frontier/data/A047160_beyond.txt",
+   "first": [
+    10001,
+    60
+   ],
+   "frontier_k_max": 10000,
+   "frontier_source": "https://oeis.org/A047160/b047160.txt",
+   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
+   "item": "gb_close:terms",
+   "k_range": [
+    10001,
+    11000
+   ],
+   "label": "computed beyond published frontier (verified 2 ways)",
+   "last": [
+    11000,
+    27
+   ],
+   "linked_k_max": 10000,
+   "methods": [
+    "sieve scan downward from n",
+    "Miller-Rabin scan outward from n"
+   ],
+   "n_terms": 1000,
+   "name": "For n >= 2, a(n) = smallest number m >= 0 such that n-m and n+m are both primes, or -1 if no such m exists.",
+   "op": "terms",
+   "ts": "2026-12-17T16:12:12Z"
+  },
+  {
+   "anum": "A002375",
+   "bfile_sha256": "e917a47a97e47f19",
+   "checked": "2026-12-17T16:12:16Z",
+   "cpu_s": 0.397,
+   "cycle_id": "20261217T160748Z_98abe9",
+   "d": 0,
+   "data_file": "control/society/frontier/data/A002375_beyond.txt",
+   "first": [
+    20001,
+    593
+   ],
+   "frontier_k_max": 20000,
+   "frontier_source": "https://oeis.org/A002375/b002375.txt",
+   "how_sure": "beyond the OEIS b-file and every table linked from the entry on the date checked; other sources (papers, personal sites) not checked; easy extension (under 5 CPU-seconds): the b-file is short, not the edge of what is known, so these values are very likely computed elsewhere",
+   "item": "gb_u_odd:terms",
+   "k_range": [
+    20001,
+    21000
+   ],
+   "label": "computed beyond published frontier (verified 2 ways)",
+   "last": [
+    21000,
+    984
+   ],
+   "linked_k_max": 20000,
+   "methods": [
+    "numpy FFT convolution of the prime indicator (floating point, rounded)",
+    "direct integer enumeration over an independent odd-only sieve"
+   ],
+   "n_terms": 1000,
+   "name": "From Goldbach conjecture: number of decompositions of 2n into an unordered sum of two odd primes.",
+   "op": "terms",
+   "ts": "2026-12-17T16:12:16Z"
   }
  ]
 }
