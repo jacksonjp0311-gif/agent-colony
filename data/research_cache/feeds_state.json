@@ -1,15 +1,15 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-17T16:08:15Z",
+    "completed": 11,
+    "fetched_at": "2026-12-17T17:16:56Z",
     "runs": [
       {
         "conclusion": null,
         "created_at": "2026-12-17T16:07:46Z",
         "id": 50096623902,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-17T16:07:51Z"
+        "status": "in_progress",
+        "updated_at": "2026-12-17T17:13:35Z"
       },
       {
         "conclusion": "success",
@@ -20,12 +20,12 @@
         "updated_at": "2026-12-17T16:07:22Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-17T16:04:31Z",
         "id": 50095931836,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-17T16:06:26Z"
+        "status": "completed",
+        "updated_at": "2026-12-17T17:10:43Z"
       },
       {
         "conclusion": "cancelled",
@@ -100,7 +100,7 @@
         "updated_at": "2026-12-17T04:22:54Z"
       }
     ],
-    "success_rate": 0.9
+    "success_rate": 0.9091
   },
   "health": {
     "arxiv": {
@@ -167,7 +167,7 @@
         "skipped": "ttl"
       }
     },
-    "ts": "2026-12-17T16:08:15Z"
+    "ts": "2026-12-17T17:16:56Z"
   },
-  "runs": 772
+  "runs": 773
 }
