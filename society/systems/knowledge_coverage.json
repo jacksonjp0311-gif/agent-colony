@@ -16,7 +16,7 @@
       "concepts": 12,
       "distinct_concepts": 4,
       "papers": 28,
-      "reads": 86
+      "reads": 87
     },
     "consciousness_self_models": {
       "cards_formed": 3,
@@ -25,7 +25,7 @@
       "concepts": 29,
       "distinct_concepts": 6,
       "papers": 41,
-      "reads": 86
+      "reads": 87
     },
     "learning_theory": {
       "cards_formed": 2,
@@ -52,7 +52,7 @@
       "concepts": 49,
       "distinct_concepts": 6,
       "papers": 71,
-      "reads": 87
+      "reads": 88
     },
     "multi_agent_systems": {
       "cards_formed": 4,
@@ -283,6 +283,6 @@
     "cards_tested": 4,
     "concepts": 691,
     "papers": 1374,
-    "reads": 1294
+    "reads": 1297
   }
 }
