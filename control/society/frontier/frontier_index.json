@@ -16,14 +16,11 @@
    "done_for_sha": "e917a47a97e47f19",
    "item": "gb_u_odd:terms",
    "last": {
-    "cpu_s": 0.471,
-    "ns": [
-     20001,
-     21000
-    ],
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:45:45Z",
-    "why": null
+    "cpu_s": null,
+    "ns": null,
+    "status": "frontier unknown",
+    "ts": "2026-12-17T13:54:47Z",
+    "why": "b-file unavailable now"
    },
    "n_pub_terms": 20000,
    "name": "From Goldbach conjecture: number of decompositions of 2n into an unordered sum of two odd primes.",
@@ -36,7 +33,7 @@
    "stats": {
     "beyond": 2000,
     "cpu_s": 1.113,
-    "tries": 2
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:22:21Z",
@@ -50,7 +47,7 @@
     "overlap": 60
    },
    "anum": "A006577",
-   "checked": "2026-11-17T13:20:51Z",
+   "checked": "2026-12-17T13:49:44Z",
    "cost": {
     "N": 11000,
     "cpu_s": 0.01751025400000117
@@ -58,14 +55,11 @@
    "done_for_sha": "45d02dc2e7bbc236",
    "item": "col_steps:terms",
    "last": {
-    "cpu_s": 0.028,
-    "ns": [
-     10001,
-     11000
-    ],
-    "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T13:20:51Z",
-    "why": null
+    "cpu_s": null,
+    "ns": null,
+    "status": "frontier unknown",
+    "ts": "2026-12-17T13:49:44Z",
+    "why": "entry links not fetched (a longer linked table may exist)"
    },
    "n_pub_terms": 10000,
    "name": "Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.",
@@ -78,7 +72,7 @@
    "stats": {
     "beyond": 2000,
     "cpu_s": 0.067,
-    "tries": 3
+    "tries": 4
    },
    "status": "matched",
    "ts": "2026-10-18T12:57:14Z",
@@ -92,21 +86,21 @@
     "overlap": 60
    },
    "anum": "A006666",
-   "checked": "2026-11-17T13:14:03Z",
+   "checked": "2026-12-17T13:44:40Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.02059331899999961
+    "cpu_s": 0.01648934199999985
    },
    "done_for_sha": "b4541b86d1985fa2",
    "item": "col_even:terms",
    "last": {
-    "cpu_s": 0.031,
+    "cpu_s": 0.027,
     "ns": [
      10001,
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T13:14:03Z",
+    "ts": "2026-12-17T13:44:40Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -118,9 +112,9 @@
    "sha256": "b4541b86d1985fa2",
    "source": "https://oeis.org/A006666/b006666.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.051,
-    "tries": 2
+    "beyond": 3000,
+    "cpu_s": 0.078,
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T13:02:18Z",
@@ -134,21 +128,21 @@
     "overlap": 60
    },
    "anum": "A006667",
-   "checked": "2026-11-17T13:17:15Z",
+   "checked": "2026-12-17T13:54:43Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.018872874999999567
+    "cpu_s": 0.016345505999993293
    },
    "done_for_sha": "23235908a8daf58b",
    "item": "col_odd:terms",
    "last": {
-    "cpu_s": 0.03,
+    "cpu_s": 0.027,
     "ns": [
      10001,
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T13:17:15Z",
+    "ts": "2026-12-17T13:54:43Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -160,9 +154,9 @@
    "sha256": "23235908a8daf58b",
    "source": "https://oeis.org/A006667/b006667.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.069,
-    "tries": 2
+    "beyond": 3000,
+    "cpu_s": 0.096,
+    "tries": 5
    },
    "status": "matched",
    "ts": "2026-10-18T12:58:46Z",
@@ -334,21 +328,21 @@
     "overlap": 60
    },
    "anum": "A025586",
-   "checked": "2026-11-17T13:17:17Z",
+   "checked": "2026-12-17T13:49:38Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.01748747600004208
+    "cpu_s": 0.01628409600004943
    },
    "done_for_sha": "9778c2d36745e53e",
    "item": "col_max:terms",
    "last": {
-    "cpu_s": 0.028,
+    "cpu_s": 0.027,
     "ns": [
      10001,
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T13:17:17Z",
+    "ts": "2026-12-17T13:49:38Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -360,9 +354,9 @@
    "sha256": "9778c2d36745e53e",
    "source": "https://oeis.org/A025586/b025586.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.048,
-    "tries": 3
+    "beyond": 3000,
+    "cpu_s": 0.075,
+    "tries": 5
    },
    "status": "matched",
    "ts": "2026-10-18T13:03:23Z",
@@ -455,21 +449,21 @@
     "overlap": 60
    },
    "anum": "A035026",
-   "checked": "2026-11-17T12:51:05Z",
+   "checked": "2026-12-17T13:54:47Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.0026967579999563895
+    "cpu_s": 0.003469931999916298
    },
    "done_for_sha": "7587365638dd226b",
    "item": "gb_o_all:terms",
    "last": {
-    "cpu_s": 0.247,
+    "cpu_s": 0.318,
     "ns": [
      10001,
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T12:51:05Z",
+    "ts": "2026-12-17T13:54:47Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -481,9 +475,9 @@
    "sha256": "7587365638dd226b",
    "source": "https://oeis.org/A035026/b035026.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.623,
-    "tries": 2
+    "beyond": 3000,
+    "cpu_s": 0.941,
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:49:50Z",
@@ -508,8 +502,8 @@
     "cpu_s": null,
     "ns": null,
     "status": "frontier unknown",
-    "ts": "2026-11-17T13:17:23Z",
-    "why": "entry links not fetched (a longer linked table may exist)"
+    "ts": "2026-12-17T13:54:47Z",
+    "why": "b-file unavailable now"
    },
    "n_pub_terms": 9999,
    "name": "For n >= 2, a(n) = smallest number m >= 0 such that n-m and n+m are both primes, or -1 if no such m exists.",
@@ -522,7 +516,7 @@
    "stats": {
     "beyond": 1000,
     "cpu_s": 0.091,
-    "tries": 2
+    "tries": 3
    },
    "status": "matched",
    "ts": "2026-10-18T12:55:38Z",
@@ -576,21 +570,21 @@
     "overlap": 60
    },
    "anum": "A102419",
-   "checked": "2026-11-17T13:17:21Z",
+   "checked": "2026-12-17T13:49:42Z",
    "cost": {
     "N": 11000,
-    "cpu_s": 0.017574928999977146
+    "cpu_s": 0.016429857000048287
    },
    "done_for_sha": "2e4226aa560903dd",
    "item": "col_stop:terms",
    "last": {
-    "cpu_s": 0.028,
+    "cpu_s": 0.027,
     "ns": [
      10001,
      11000
     ],
     "status": "computed beyond published frontier (verified 2 ways)",
-    "ts": "2026-11-17T13:17:21Z",
+    "ts": "2026-12-17T13:49:42Z",
     "why": null
    },
    "n_pub_terms": 10000,
@@ -602,9 +596,9 @@
    "sha256": "2e4226aa560903dd",
    "source": "https://oeis.org/A102419/b102419.txt",
    "stats": {
-    "beyond": 2000,
-    "cpu_s": 0.048,
-    "tries": 3
+    "beyond": 3000,
+    "cpu_s": 0.075,
+    "tries": 5
    },
    "status": "matched",
    "ts": "2026-10-18T13:04:39Z",
