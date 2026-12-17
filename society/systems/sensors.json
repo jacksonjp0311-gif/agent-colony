@@ -1,18 +1,18 @@
 {
-  "ts": "2026-12-17T19:43:46Z",
-  "cycle_id": "20261217T194253Z_693a32",
+  "ts": "2026-12-17T22:54:53Z",
+  "cycle_id": "20261217T225359Z_0a0793",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {
-      "fft_signal": 8
+      "fft_signal": 6
     },
     "recent": {}
   },
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8455,
-      "slope": -0.000269,
+      "last": 0.8466,
+      "slope": -0.000292,
       "min": 0.8455,
       "max": 0.8498
     },
@@ -43,7 +43,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0035,
+    "aggregate_range": 0.0016,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -191,33 +191,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.623,
-      "drift": true
+      "ratio": 1.368,
+      "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.821,
-      "drift": true
+      "ratio": 1.366,
+      "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.692,
-      "drift": true
+      "ratio": 1.34,
+      "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.625,
-      "drift": true
+      "ratio": 1.351,
+      "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.652,
-      "drift": true
+      "ratio": 1.37,
+      "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1058475715,
+      "goldbach_even": 1061675715,
       "collatz_descent": 1187000000,
-      "legendre_square_gap": 5980607,
-      "lehmer_totient": 576600001,
+      "legendre_square_gap": 5996607,
+      "lehmer_totient": 578200001,
       "erdos_straus": 2344575,
       "twin_primes_hl": 1482200000,
       "oeis_A104062_next": 518690000001
@@ -268,23 +268,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.9091,
+    "success_rate": 0.8182,
     "completed": 11,
     "last": [
       [
         null,
+        "2026-12-17T20:29:39Z"
+      ],
+      [
+        "cancelled",
         "2026-12-17T18:48:44Z"
       ],
       [
         "success",
         "2026-12-17T16:07:46Z"
-      ],
-      [
-        "success",
-        "2026-12-17T16:05:42Z"
       ]
     ],
-    "fetched_at": "2026-12-17T18:53:16Z"
+    "fetched_at": "2026-12-17T20:34:49Z"
   },
   "feeds": {
     "by_source": {
@@ -303,41 +303,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 7,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-17T18:53:08Z"
+      "ts": "2026-12-17T20:34:49Z"
     },
     "health": {
       "arxiv": {
@@ -364,7 +359,6 @@
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "bench_timing_drift: fft_microbench, fft_stress_microbench, autodiff_microbench, lemma_microbench, kinematics_microbench",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
