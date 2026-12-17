@@ -1,20 +1,21 @@
 {
-  "last_attempt_at": "2026-12-17T02:46:07Z",
+  "last_attempt_at": "2026-12-17T04:28:14Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-17T02:46:07Z",
+  "last_ok_at": "2026-12-17T04:28:14Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Learning Robust Allocations from Incomplete Payoff Matrices",
-      "abstract_snippet": "Organizations allocate resources among actions before knowing the scenario that determines their payoffs. A robust allocation maximizes the worst-case expected payoff over an ambiguity set of scenario distributions. We study how to learn such an allocation from incomplete and noisy observations of the action-scenario payoff matrix. Our procedure learns a common action subspace to pool evaluations ",
-      "url": "https://arxiv.org/abs/2612.25824",
-      "arxiv_id": "2612.25824",
+      "title": "Partitions of Digraphs with Prescribed Connectivity",
+      "abstract_snippet": "We prove that for all integers $t\\ge2$ and positive integers $k_1,\\ldots,k_t,\\ell$, every strongly $100(\\ell+\\sum_{i=1}^t k_i)$-connected digraph $D$ in which every vertex has at most $\\ell-1$ non-neighbours admits a partition $V(D)=V_1\\mathbin{\\dot\\cup}\\cdots\\mathbin{\\dot\\cup}V_t$ such that each induced subdigraph $D[V_i]$ is strongly $k_i$-connected and the spanning subdigraph consisting of all ",
+      "url": "https://arxiv.org/abs/2612.26954",
+      "arxiv_id": "2612.26954",
       "doi": "",
       "authors": [
-        "Li Chen",
-        "Zhongyuan Lyu"
+        "Yumeng Jian",
+        "Yunshu Gao",
+        "Jia Zhou"
       ],
       "year": 2026,
       "tags": [
@@ -24,20 +25,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T02:46:07Z"
+      "fetched_at": "2026-12-17T04:28:19Z"
     },
     {
       "source": "arxiv",
-      "title": "Optimal Edge-Differentially Private Triangle Counting in Fully Dynamic Graph Streams",
-      "abstract_snippet": "We study triangle counting in fully dynamic graph streams with edge-differential privacy. Given a stream of $T$ edge insertions and deletions on $n$ nodes, the algorithm must estimate the triangle count at every timestep. We investigate event-level and item-level edge privacy, which protect a single update and all updates to an edge, respectively. Prior work gave tight bounds on additive error onl",
-      "url": "https://arxiv.org/abs/2612.25823",
-      "arxiv_id": "2612.25823",
+      "title": "Sharp Four-Sided Hermitian Extremal Cases on Directed 4-Cycles and Unequal Blow-Ups",
+      "abstract_snippet": "We study the effect of replacing an empty pair or a digon by a single arc on the largest Hermitian eigenvalues of a digraph and its arc-complement. On a directed four-cycle, fix one diagonal and a unit phase \\(ζ\\ne1\\). The two eigenvalues are nondecreasing for both admissible states of the chosen diagonal, every state of the other diagonal and both output orientations if and only if \\(\\lvert\\opera",
+      "url": "https://arxiv.org/abs/2612.26951",
+      "arxiv_id": "2612.26951",
       "doi": "",
       "authors": [
-        "Sofya Raskhodnikova",
-        "Satchit Sivakumar",
-        "Connor Wagaman",
-        "Anatoly Zavyalov"
+        "Xianhao Meng",
+        "Jiaqi Zhang",
+        "Zhiyuan Zhang"
       ],
       "year": 2026,
       "tags": [
@@ -47,18 +47,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T02:46:07Z"
+      "fetched_at": "2026-12-17T04:28:19Z"
     },
     {
       "source": "arxiv",
-      "title": "A 17/13-Approximation for the Subcubic Graphic TSP",
-      "abstract_snippet": "In the graphic traveling salesman problem we are given a connected graph and the goal is to find a minimum-length closed walk visiting every vertex. We give a polynomial-time algorithm that finds such a closed walk of length at most $\\frac{17}{13}\\approx 1.308$ times the optimum in a connected graph with maximum degree three, attaining an approximation ratio below the integrality gap $\\frac43$ of ",
-      "url": "https://arxiv.org/abs/2612.25813",
-      "arxiv_id": "2612.25813",
+      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+      "abstract_snippet": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this ",
+      "url": "https://arxiv.org/abs/2612.26944",
+      "arxiv_id": "2612.26944",
       "doi": "",
       "authors": [
-        "Michael Wigal",
-        "Youngho Yoo"
+        "Zhonghao Liu",
+        "Kangjie Feng",
+        "Mohammad Shikh-Bahaei"
       ],
       "year": 2026,
       "tags": [
@@ -68,19 +69,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T02:46:07Z"
+      "fetched_at": "2026-12-17T04:28:19Z"
     },
     {
       "source": "arxiv",
-      "title": "A proof of Lovász's conjecture on minimal bricks",
-      "abstract_snippet": "A $3$-connected graph is a brick if the deletion of any two distinct vertices leaves a graph with a perfect matching. A brick $G$ is minimal if $G-e$ is not a brick for any edge $e$ of $G$. Lovász conjectured that every minimal brick has two adjacent vertices of degree three. We confirm the conjecture in this paper.",
-      "url": "https://arxiv.org/abs/2612.25806",
-      "arxiv_id": "2612.25806",
+      "title": "$3t-2$ colours suffice",
+      "abstract_snippet": "We prove that if a graph $G$ has no $K_{t+1}$ minor for an integer $t \\geq 1$, then $χ(G)\\le 3t-2$. The proof was obtained by GPT-6.3 Astra and builds on an argument of Reed and Seymour for fractional colouring.",
+      "url": "https://arxiv.org/abs/2612.26943",
+      "arxiv_id": "2612.26943",
       "doi": "",
       "authors": [
-        "Guantao Chen",
-        "Xing Feng",
-        "Fuliang Lu"
+        "Sergey Norin"
       ],
       "year": 2026,
       "tags": [
@@ -90,18 +89,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T02:46:07Z"
+      "fetched_at": "2026-12-17T04:28:19Z"
     },
     {
       "source": "arxiv",
-      "title": "A stable algorithm for smoothness-regularized non-parametric regression",
-      "abstract_snippet": "Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect to integrated squared derivatives, can be reduced to a finite-dimensional problem. Furthermore, the solution is then computable in closed form by solving a linear system. Previous work has suggested u",
-      "url": "https://arxiv.org/abs/2612.25804",
-      "arxiv_id": "2612.25804",
+      "title": "Endpoint weak-type bounds for the discrete spherical maximal function",
+      "abstract_snippet": "For every integer $d\\ge5$, we prove that the discrete spherical maximal operator on $\\Z^d$, with the supremum taken over all positive integral squared radii, is of weak type $(p_d,p_d)$ at $p_d=d/(d-2)$. This extends Ionescu's endpoint estimate for characteristic functions to all $f\\in\\ell^{p_d}(\\Z^d)$ and completes the classification of diagonal $\\ell^u$ bounds begun by Magyar, Stein and Wainger.",
+      "url": "https://arxiv.org/abs/2612.26937",
+      "arxiv_id": "2612.26937",
       "doi": "",
       "authors": [
-        "Jiaping Liu",
-        "Daniel J. McDonald"
+        "Xudong Lai",
+        "Siyu Liu"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +110,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-17T02:46:07Z"
+      "fetched_at": "2026-12-17T04:28:19Z"
     }
   ]
 }
