@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.025,
-   "cycle_id": "20261216T234731Z_c62bcb",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.024,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-16T23:51:37Z"
-  },
-  {
-   "cpu_s": 0.025,
-   "cycle_id": "20261216T235217Z_233b7f",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.024,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-16T23:56:22Z"
-  },
-  {
-   "cpu_s": 0.038,
-   "cycle_id": "20261217T005238Z_dc985d",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.024,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-17T00:57:02Z"
-  },
-  {
    "cpu_s": 0.024,
    "cycle_id": "20261217T005739Z_5f0d7a",
    "discovered": [],
@@ -1403,44 +1349,155 @@
     "searches": []
    },
    "ts": "2026-12-17T23:56:38Z"
+  },
+  {
+   "cpu_s": 41.653,
+   "cycle_id": "20261218T010943Z_071024",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_min_cls4_3_c:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls4_3_c:recval",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls3_1_c:terms",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 6,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.03,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T01:15:47Z"
+  },
+  {
+   "cpu_s": 0.145,
+   "cycle_id": "20261218T011631Z_553b9c",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_cls3_1_c:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls3_1_c:recval",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls3_1_c:terms",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.029,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T01:20:58Z"
+  },
+  {
+   "cpu_s": 120.694,
+   "cycle_id": "20261218T012142Z_ac9a26",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_min_cls3_1_c:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls3_1_c:recval",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls3_2_c:terms",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 6,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.028,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T01:28:20Z"
   }
  ],
  "last": {
-  "cpu_s": 0.074,
-  "cycle_id": "20261217T235212Z_c1d60a",
+  "cpu_s": 120.694,
+  "cycle_id": "20261218T012142Z_ac9a26",
   "discovered": [
    {
     "anum": null,
-    "item": "gb_cls4_3_c:recpos",
+    "item": "gb_min_cls3_1_c:recpos",
     "status": "not_in_oeis",
     "why": "not found in the local OEIS index (frontier unknown)"
    },
    {
     "anum": null,
-    "item": "gb_cls4_3_c:recval",
+    "item": "gb_min_cls3_1_c:recval",
+    "status": "not_in_oeis",
+    "why": "not found in the local OEIS index (frontier unknown)"
+   },
+   {
+    "anum": null,
+    "item": "gb_cls3_2_c:terms",
     "status": "no_alignment",
     "why": "OEIS terms differ beyond the probe"
-   },
-   {
-    "anum": null,
-    "item": "gb_min_cls4_3_c:terms",
-    "status": "not_in_oeis",
-    "why": "not found in the local OEIS index (frontier unknown)"
    }
   ],
   "mode": "live",
-  "net_requests": 0,
+  "net_requests": 6,
   "oeis_index": "available",
   "pushed": [],
   "sparse": {
    "candidates_seen": 470,
-   "cpu_s": 0.022,
+   "cpu_s": 0.028,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": []
   },
-  "ts": "2026-12-17T23:56:38Z"
+  "ts": "2026-12-18T01:28:20Z"
  },
  "mode": "live",
  "sparse": {
@@ -4414,19 +4471,19 @@
   "gb_cls3_1_c:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:28:54Z",
+   "ts": "2026-12-18T01:20:58Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls3_1_c:recval": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-17T16:32:01Z",
+   "ts": "2026-12-18T01:20:58Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_cls3_1_c:terms": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-17T16:28:44Z",
+   "ts": "2026-12-18T01:15:37Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_cls3_2:recpos": {
@@ -4462,7 +4519,7 @@
   "gb_cls3_2_c:terms": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-17T16:36:15Z",
+   "ts": "2026-12-18T01:28:10Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_cls4_1:recpos": {
@@ -4648,19 +4705,19 @@
   "gb_min_cls3_1_c:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:32:34Z",
+   "ts": "2026-12-18T01:27:10Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls3_1_c:recval": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:36:15Z",
+   "ts": "2026-12-18T01:28:10Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls3_1_c:terms": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:32:01Z",
+   "ts": "2026-12-18T01:20:58Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls3_2:recpos": {
@@ -4756,13 +4813,13 @@
   "gb_min_cls4_3_c:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:03:14Z",
+   "ts": "2026-12-18T01:15:16Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_3_c:recval": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T16:28:44Z",
+   "ts": "2026-12-18T01:15:37Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls4_3_c:terms": {
