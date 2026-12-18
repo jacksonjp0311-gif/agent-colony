@@ -67,10 +67,10 @@
       "cards_formed": 21,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 131,
+      "concepts": 137,
       "distinct_concepts": 12,
-      "papers": 185,
-      "reads": 87
+      "papers": 193,
+      "reads": 88
     },
     "open_endedness": {
       "cards_formed": 140,
@@ -109,22 +109,22 @@
       "reads": 87
     },
     "self_learning_loops": {
-      "cards_formed": 17,
+      "cards_formed": 18,
       "cards_kept": 1,
       "cards_tested": 2,
-      "concepts": 39,
-      "distinct_concepts": 7,
-      "papers": 72,
-      "reads": 87
+      "concepts": 46,
+      "distinct_concepts": 8,
+      "papers": 77,
+      "reads": 88
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 25,
+      "cards_formed": 26,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 28,
+      "concepts": 29,
       "distinct_concepts": 2,
-      "papers": 33,
-      "reads": 87
+      "papers": 34,
+      "reads": 88
     }
   },
   "fields_with_papers": 14,
@@ -187,7 +187,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 107
+      "n_papers": 113
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -217,10 +217,11 @@
         "optimization_search",
         "physics_complex_systems",
         "recursive_self_improvement",
+        "self_learning_loops",
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 39
+      "n_papers": 41
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -246,7 +247,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 35
+      "n_papers": 40
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -278,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 324,
+    "cards_formed": 326,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 691,
-    "papers": 1382,
-    "reads": 1306
+    "concepts": 705,
+    "papers": 1396,
+    "reads": 1309
   }
 }
