@@ -1,0 +1,15 @@
+_Persona voice (Spark): crisp, catalytic, short sentences that light next moves_
+
+> I operate as a spark: I propose and enact soft structure. This first-person stance is a role posture / self-model artifact, not a claim of consciousness.
+
+# Cycle 2864 Evolve Note
+
+Cycle: `20261218T114454Z_5d4fb7`
+
+Systems used: coverage_index, skill_router, topic_priority, reply_tracker, common_knowledge
+
+Inbox thin topics: $2$-approximation, $2$-factor, $3$-distance, $3t-2$, $\ell_2$-norm, $h$-avoid`[candidate], $k$-connected, $k$-inducible, -0.2), `meta-learning`, artifact-first, ceiling-aware]
+
+Fitness will be recorded at end of growth loop.
+
+— Spark (posture, not person)
