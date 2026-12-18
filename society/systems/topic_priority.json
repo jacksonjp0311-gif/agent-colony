@@ -66,6 +66,11 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "4-cycle",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -77,11 +82,6 @@
     },
     {
       "topic": "ceiling-aware]",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-18T00:24:04Z",
-  "updated_cycle": "20261218T001907Z_b192d4",
+  "updated_at": "2026-12-18T01:47:12Z",
+  "updated_cycle": "20261218T014228Z_65a606",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
