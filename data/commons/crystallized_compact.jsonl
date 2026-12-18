@@ -59,3 +59,5 @@
 {"key": "colony:perturb_max_cycles:up:12", "fingerprint": "perturb_max_cycles:up:12", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-15T17:56:04.397188+00:00", "reactivated": true}
 {"key": "colony:perturb_max_cycles:up:13", "fingerprint": "perturb_max_cycles:up:13", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-16T16:30:14.151765+00:00", "reactivated": true}
 {"key": "colony:perturb_max_cycles:up:14", "fingerprint": "perturb_max_cycles:up:14", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-17T03:43:28.061799+00:00", "reactivated": true}
+{"key": "colony:dream:one-mind:61", "fingerprint": "dream:one-mind:61", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-12-17T16:20:38.641094+00:00", "reactivated": true}
+{"key": "colony:perturb_max_cycles:up:15", "fingerprint": "perturb_max_cycles:up:15", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-17T16:42:59.077502+00:00", "reactivated": true}
