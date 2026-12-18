@@ -43,22 +43,33 @@
       "status": "closed"
     },
     {
-      "bytes": 46460512,
+      "bytes": 46955041,
       "id": 4,
       "kind": "file",
-      "last_line_sha256": "516c4c63423e7c8e0f30ef6b7c863cea9adcc9e72389107b45a1cd09034a29ba",
-      "lines": 188,
+      "last_line_sha256": "1bfd028f85ee7bdf9d327fc541ab9c4c975ca0ac9f032b9653e7570873b670e3",
+      "lines": 190,
       "path": "fitness_history/fitness_history-0004.jsonl",
       "prev_sha256": "b59773eeeb766510a36dc8c7c332f410cc896eb9dc024a498ded88ef24f92eaf",
-      "sha256": "c1ff8f6ba5394a9e729ee08526828451d1c6321e2bed4def87204b8ba3cb1722",
+      "sha256": "49082725a86ab346bebfb9203d4167a3e7ee0f7c16bb357bffd3eb2f0a279a81",
+      "status": "closed"
+    },
+    {
+      "bytes": 250610,
+      "id": 5,
+      "kind": "file",
+      "last_line_sha256": "a740ecce07b455b99863bcf9dbf2bb44100e3b414fb7848da0ae189597c89ff0",
+      "lines": 1,
+      "path": "fitness_history/fitness_history-0005.jsonl",
+      "prev_sha256": "1bfd028f85ee7bdf9d327fc541ab9c4c975ca0ac9f032b9653e7570873b670e3",
+      "sha256": "a740ecce07b455b99863bcf9dbf2bb44100e3b414fb7848da0ae189597c89ff0",
       "status": "active"
     }
   ],
   "threshold_bytes": 47185920,
   "total": {
-    "bytes": 187843847,
-    "lines": 1819,
-    "segments": 4
+    "bytes": 188588986,
+    "lines": 1822,
+    "segments": 5
   },
   "version": 2
 }
