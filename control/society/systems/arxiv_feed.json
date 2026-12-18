@@ -1,20 +1,23 @@
 {
-  "last_attempt_at": "2026-12-18T01:10:41Z",
+  "last_attempt_at": "2026-12-18T05:43:55Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-18T01:10:41Z",
+  "last_ok_at": "2026-12-18T05:43:55Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "abstract_snippet": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation ",
-      "url": "https://arxiv.org/abs/2612.27220",
-      "arxiv_id": "2612.27220",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "abstract_snippet": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+      "url": "https://arxiv.org/abs/2612.29447",
+      "arxiv_id": "2612.29447",
       "doi": "",
       "authors": [
-        "Or Tal",
-        "Yossi Adi"
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
       ],
       "year": 2026,
       "tags": [
@@ -24,22 +27,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-18T01:10:52Z"
+      "fetched_at": "2026-12-18T05:43:56Z"
     },
     {
       "source": "arxiv",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "abstract_snippet": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
-      "url": "https://arxiv.org/abs/2612.27215",
-      "arxiv_id": "2612.27215",
+      "title": "Joint Discrete Diffusion",
+      "abstract_snippet": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
+      "url": "https://arxiv.org/abs/2612.29437",
+      "arxiv_id": "2612.29437",
       "doi": "",
       "authors": [
-        "Chao Liu",
-        "Ying Shen",
-        "Shaowei Liu",
-        "Julius Berner",
-        "Amirmojtaba Sabour",
-        "Liyuan Zhu"
+        "Andreas Bjerregaard",
+        "Ole Winther"
       ],
       "year": 2026,
       "tags": [
@@ -49,22 +48,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-18T01:10:52Z"
+      "fetched_at": "2026-12-18T05:43:56Z"
     },
     {
       "source": "arxiv",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "abstract_snippet": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t",
-      "url": "https://arxiv.org/abs/2612.27214",
-      "arxiv_id": "2612.27214",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "abstract_snippet": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
+      "url": "https://arxiv.org/abs/2612.29435",
+      "arxiv_id": "2612.29435",
       "doi": "",
       "authors": [
-        "Mantas Mazeika",
-        "Addison J. Wu",
-        "Richard Ren",
-        "Matei Anghel",
-        "Zhengyang Shan",
-        "Kaijian Zou"
+        "Zehao Chen",
+        "Guojun Liu"
       ],
       "year": 2026,
       "tags": [
@@ -74,18 +69,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-18T01:10:52Z"
+      "fetched_at": "2026-12-18T05:43:56Z"
     },
     {
       "source": "arxiv",
-      "title": "Efficiency of the Pairing Heap",
-      "abstract_snippet": "The pairing heap is a \"self-adjusting\" implementation of a heap (priority queue) that is widely used in practice for its simplicity and efficiency, but the exact amortized complexity of decrease-key has remained open for four decades. We prove an amortized bound of $O(\\log\\log n)$ time per decrease-key, $O(\\log n)$ time per delete-min, and $O(1)$ per insert/meld. Thus, with regard to Fredman's low",
-      "url": "https://arxiv.org/abs/2612.27212",
-      "arxiv_id": "2612.27212",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "abstract_snippet": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
+      "url": "https://arxiv.org/abs/2612.29429",
+      "arxiv_id": "2612.29429",
       "doi": "",
       "authors": [
-        "Xiaoyang Xu",
-        "Robert E. Tarjan"
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
       ],
       "year": 2026,
       "tags": [
@@ -95,17 +91,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-18T01:10:52Z"
+      "fetched_at": "2026-12-18T05:43:56Z"
     },
     {
       "source": "arxiv",
-      "title": "Constant-Factor Approximation for Generalized Max-Min Degree Arborescence in Quasi-Polynomial Time",
-      "abstract_snippet": "We give a constant-factor approximation for max--min degree arborescence (MMDA) in expected $n^{O(\\log n)}$ time, improving the $(\\log\\log n)^{O(1)}$-approximation of Bamas and Rohwedder. In MMDA, a special case of the Santa Claus problem, we seek vertex-disjoint arborescences rooted at prescribed sources in an $n$-vertex directed graph. We maximize the minimum out-degree among selected vertices t",
-      "url": "https://arxiv.org/abs/2612.27203",
-      "arxiv_id": "2612.27203",
+      "title": "Spectral discriminants and webs",
+      "abstract_snippet": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is ",
+      "url": "https://arxiv.org/abs/2612.29423",
+      "arxiv_id": "2612.29423",
       "doi": "",
       "authors": [
-        "Wenzheng Li"
+        "Thomas Lam",
+        "Jian-Rong Li",
+        "Francesca Zaffalon"
       ],
       "year": 2026,
       "tags": [
@@ -115,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-18T01:10:52Z"
+      "fetched_at": "2026-12-18T05:43:56Z"
     }
   ]
 }
