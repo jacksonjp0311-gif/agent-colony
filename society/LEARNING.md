@@ -61,7 +61,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1431 papers across 14/14 fields, 721 concepts, 333 cards formed, 4 tested, 2 kept.
+knowledge: 1443 papers across 14/14 fields, 721 concepts, 335 cards formed, 4 tested, 2 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -69,14 +69,14 @@ knowledge: 1431 papers across 14/14 fields, 721 concepts, 333 cards formed, 4 te
 | cognitive_science | 29 | 12 | 11 | 1 | 1 |
 | consciousness_self_models | 42 | 29 | 3 | 0 | 0 |
 | learning_theory | 69 | 73 | 3 | 0 | 0 |
-| mathematics | 259 | 1 | 1 | 0 | 0 |
+| mathematics | 265 | 1 | 1 | 0 | 0 |
 | meta_learning | 73 | 50 | 17 | 0 | 0 |
-| multi_agent_systems | 38 | 16 | 4 | 0 | 0 |
+| multi_agent_systems | 39 | 16 | 4 | 0 | 0 |
 | neural_architecture | 193 | 137 | 21 | 0 | 0 |
-| open_endedness | 143 | 142 | 144 | 0 | 0 |
+| open_endedness | 143 | 142 | 145 | 0 | 0 |
 | optimization_search | 118 | 128 | 63 | 1 | 0 |
 | physics_complex_systems | 79 | 21 | 4 | 0 | 0 |
-| recursive_self_improvement | 126 | 13 | 13 | 0 | 0 |
+| recursive_self_improvement | 131 | 13 | 14 | 0 | 0 |
 | self_learning_loops | 77 | 46 | 18 | 2 | 1 |
 | swarm_collective_intelligence | 34 | 29 | 26 | 0 | 0 |
 
