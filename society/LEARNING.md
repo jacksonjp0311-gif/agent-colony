@@ -10,7 +10,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
 - Kept: **37**
-- Reverted (including twin-not-better): **46**
+- Reverted (including twin-not-better): **47**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
@@ -35,7 +35,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
 | `set_knob:evaluation_window` | 13 | 3 | 9 | 230‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
-| `set_knob:gf_term_cap` | 32 | 10 | 15 | 312‰ |
+| `set_knob:gf_term_cap` | 33 | 10 | 16 | 303‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
@@ -46,7 +46,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261213T173556Z_41855a` (baseline 18.0, trial 17.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261214T153844Z_28611e` (baseline 14.0, trial 45.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261214T192733Z_ee516f` (baseline 40.0, trial 21.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261215T041108Z_7799e2` (baseline 15.0, trial 41.0)
@@ -58,6 +57,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T033318Z_d84fad` (baseline 21.0, trial 42.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261217T092139Z_f99dde` (baseline 40.0, trial 39.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T163353Z_5607b6` (baseline 19.0, trial 52.0)
+- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261218T000210Z_939ef2` (baseline 36.0, trial 33.0)
 
 ## Reading breadth (knowledge library)
 
