@@ -24,105 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.03,
-   "cycle_id": "20261217T031551Z_d00f61",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-17T03:30:33Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
-   "cpu_s": 0.03,
-   "cycle_id": "20261217T033318Z_d84fad",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-17T03:48:19Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
-   "cpu_s": 0.023,
-   "cycle_id": "20261217T043506Z_63e4ab",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.021,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-17T04:49:39Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
    "cpu_s": 0.022,
    "cycle_id": "20261217T045203Z_126377",
    "discovered": [],
@@ -2125,44 +2026,156 @@
     "sparse_eligible": 0,
     "sparse_entries": 6
    }
+  },
+  {
+   "cpu_s": 0.667,
+   "cycle_id": "20261218T072040Z_509a18",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_cls6_5_c:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_cls6_5_c:recval",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls6_5_c:terms",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 1,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.028,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T07:32:24Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
+  },
+  {
+   "cpu_s": 122.792,
+   "cycle_id": "20261218T073616Z_2adbbc",
+   "discovered": [
+    {
+     "anum": null,
+     "item": "gb_min_cls6_5_c:recpos",
+     "status": "not_in_oeis",
+     "why": "not found in the local OEIS index (frontier unknown)"
+    },
+    {
+     "anum": null,
+     "item": "gb_min_cls6_5_c:recval",
+     "status": "no_alignment",
+     "why": "OEIS terms differ beyond the probe"
+    }
+   ],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.028,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T07:49:19Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
+  },
+  {
+   "cpu_s": 0.029,
+   "cycle_id": "20261218T075229Z_049922",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.028,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-18T08:03:12Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
   }
  ],
  "last": {
-  "cpu_s": 120.146,
-  "cycle_id": "20261218T062219Z_6b852b",
-  "discovered": [
-   {
-    "anum": null,
-    "item": "gb_min_cls6_1_c:recpos",
-    "status": "not_in_oeis",
-    "why": "not found in the local OEIS index (frontier unknown)"
-   },
-   {
-    "anum": null,
-    "item": "gb_min_cls6_1_c:recval",
-    "status": "not_in_oeis",
-    "why": "not found in the local OEIS index (frontier unknown)"
-   },
-   {
-    "anum": null,
-    "item": "gb_cls6_5_c:terms",
-    "status": "no_alignment",
-    "why": "OEIS terms differ beyond the probe"
-   }
-  ],
+  "cpu_s": 0.029,
+  "cycle_id": "20261218T075229Z_049922",
+  "discovered": [],
   "mode": "live",
-  "net_requests": 2,
+  "net_requests": 0,
   "oeis_index": "available",
   "pushed": [],
   "sparse": {
    "candidates_seen": 470,
-   "cpu_s": 0.027,
+   "cpu_s": 0.028,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": []
   },
-  "ts": "2026-12-18T06:34:52Z",
+  "ts": "2026-12-18T08:03:12Z",
   "work_sched": {
    "done": 12,
    "eligible": 0,
@@ -5331,13 +5344,13 @@
   "gb_cls6_5_c:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-17T18:45:22Z",
+   "ts": "2026-12-18T07:32:23Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_cls6_5_c:recval": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-18T01:27:38Z",
+   "ts": "2026-12-18T07:32:23Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_cls6_5_c:terms": {
@@ -5565,19 +5578,19 @@
   "gb_min_cls6_5_c:recpos": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-18T01:28:22Z",
+   "ts": "2026-12-18T07:48:17Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_min_cls6_5_c:recval": {
    "anum": null,
    "status": "no_alignment",
-   "ts": "2026-11-18T01:33:26Z",
+   "ts": "2026-12-18T07:49:19Z",
    "why": "OEIS terms differ beyond the probe"
   },
   "gb_min_cls6_5_c:terms": {
    "anum": null,
    "status": "not_in_oeis",
-   "ts": "2026-11-18T01:27:39Z",
+   "ts": "2026-12-18T07:32:24Z",
    "why": "not found in the local OEIS index (frontier unknown)"
   },
   "gb_o_all:recpos": {

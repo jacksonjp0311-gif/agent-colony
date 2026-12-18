@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "co-adapt",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-18T06:27:51Z",
-  "updated_cycle": "20261218T062219Z_6b852b",
+  "updated_at": "2026-12-18T07:58:10Z",
+  "updated_cycle": "20261218T075229Z_049922",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

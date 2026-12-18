@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1306,
+ "cycle_index": 1309,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261218T062219Z_6b852b",
+  "cycle_id": "20261218T075229Z_049922",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,15 +509,15 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 184,
-     "duplicate": 11,
-     "trivial_formal": 2,
+     "fitted": 150,
+     "duplicate": 7,
+     "trivial_formal": 1,
      "trivial_shuffle_null": 0,
-     "trivial_idle_part": 11,
-     "trivial_implied_parts": 65,
+     "trivial_idle_part": 2,
+     "trivial_implied_parts": 62,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
-     "trivial_case_split": 1,
+     "trivial_case_split": 0,
      "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
@@ -525,18 +525,19 @@
      "trivial_digit_rule": 0,
      "expected_by_closure": 4,
      "loose_inequality": 0,
-     "tested": 17,
-     "survived": 7,
-     "falsified": 10,
+     "tested": 21,
+     "survived": 5,
+     "falsified": 16,
      "machine_checked": 4,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 3,
+     "oeis_known": 0,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_confirmed on range": 4,
-     "trivial_known_in_principle(definition_parity)": 3
+     "no_reference_found": 1,
+     "explained_by_known_check": 1,
+     "trivial_confirmed on range": 5
     }
    },
    {
@@ -550,21 +551,23 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A188788_0"
+     "oc_A131607_0"
     ]
    },
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 0,
-    "skipped": "nothing_open"
+    "actions": 1,
+    "ids": [
+     "oc_A208995_0"
+    ]
    }
   ],
-  "actions": 2,
-  "cpu_s": 76.565
+  "actions": 3,
+  "cpu_s": 80.737
  },
  "last_skip": {
-  "cycle_id": "20261218T062219Z_6b852b",
+  "cycle_id": "20261218T075229Z_049922",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -624,7 +627,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261218T062219Z_6b852b",
+ "last_propose_cycle": "20261218T075229Z_049922",
  "operator_stats": {
   "add": {
    "tried": 7,
