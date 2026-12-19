@@ -24,117 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.145,
-   "cycle_id": "20261218T011631Z_553b9c",
-   "discovered": [
-    {
-     "anum": null,
-     "item": "gb_cls3_1_c:recpos",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    },
-    {
-     "anum": null,
-     "item": "gb_cls3_1_c:recval",
-     "status": "no_alignment",
-     "why": "OEIS terms differ beyond the probe"
-    },
-    {
-     "anum": null,
-     "item": "gb_min_cls3_1_c:terms",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    }
-   ],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-18T01:20:58Z"
-  },
-  {
-   "cpu_s": 120.694,
-   "cycle_id": "20261218T012142Z_ac9a26",
-   "discovered": [
-    {
-     "anum": null,
-     "item": "gb_min_cls3_1_c:recpos",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    },
-    {
-     "anum": null,
-     "item": "gb_min_cls3_1_c:recval",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    },
-    {
-     "anum": null,
-     "item": "gb_cls3_2_c:terms",
-     "status": "no_alignment",
-     "why": "OEIS terms differ beyond the probe"
-    }
-   ],
-   "mode": "live",
-   "net_requests": 6,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.028,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-18T01:28:20Z"
-  },
-  {
-   "cpu_s": 0.536,
-   "cycle_id": "20261218T054256Z_f373ee",
-   "discovered": [
-    {
-     "anum": null,
-     "item": "gb_cls3_2_c:recpos",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    },
-    {
-     "anum": null,
-     "item": "gb_cls3_2_c:recval",
-     "status": "no_alignment",
-     "why": "OEIS terms differ beyond the probe"
-    },
-    {
-     "anum": null,
-     "item": "gb_min_cls3_2_c:terms",
-     "status": "not_in_oeis",
-     "why": "not found in the local OEIS index (frontier unknown)"
-    }
-   ],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.022,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-18T05:47:40Z"
-  },
-  {
    "cpu_s": 94.691,
    "cycle_id": "20261218T054820Z_e09271",
    "discovered": [
@@ -906,11 +795,65 @@
     "searches": []
    },
    "ts": "2026-12-19T12:53:31Z"
+  },
+  {
+   "cpu_s": 0.035,
+   "cycle_id": "20261219T154412Z_c9af79",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.022,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-19T15:48:46Z"
+  },
+  {
+   "cpu_s": 0.022,
+   "cycle_id": "20261219T154927Z_ac7510",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.021,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-19T15:53:33Z"
+  },
+  {
+   "cpu_s": 0.022,
+   "cycle_id": "20261219T155415Z_6dc678",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 470,
+    "cpu_s": 0.022,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2026-12-19T15:58:25Z"
   }
  ],
  "last": {
   "cpu_s": 0.022,
-  "cycle_id": "20261219T124910Z_437f9e",
+  "cycle_id": "20261219T155415Z_6dc678",
   "discovered": [],
   "mode": "live",
   "net_requests": 0,
@@ -918,13 +861,13 @@
   "pushed": [],
   "sparse": {
    "candidates_seen": 470,
-   "cpu_s": 0.021,
+   "cpu_s": 0.022,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": []
   },
-  "ts": "2026-12-19T12:53:31Z"
+  "ts": "2026-12-19T15:58:25Z"
  },
  "mode": "live",
  "sparse": {
