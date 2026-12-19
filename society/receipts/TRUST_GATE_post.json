@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "when": "2026-12-19T08:47:01+0000",
+  "when": "2026-12-19T15:12:28+0000",
   "checks": [
     {
       "check": "ablation_switches_off",
@@ -11,7 +11,7 @@
       "check": "hard_benches_ok_all",
       "ok": true,
       "returncode": 0,
-      "aggregate_score": 0.9196,
+      "aggregate_score": 0.9032,
       "failing": []
     },
     {

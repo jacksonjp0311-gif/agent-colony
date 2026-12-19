@@ -1,15 +1,23 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-19T07:46:24Z",
+    "completed": 11,
+    "fetched_at": "2026-12-19T12:38:35Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-19T12:33:28Z",
+        "id": 50487885421,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-19T12:36:13Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-19T07:41:49Z",
         "id": 50461136133,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-19T07:41:50Z"
+        "status": "completed",
+        "updated_at": "2026-12-19T09:12:24Z"
       },
       {
         "conclusion": "skipped",
@@ -20,12 +28,12 @@
         "updated_at": "2026-12-19T07:41:48Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-19T07:41:36Z",
         "id": 50461116399,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-19T07:44:15Z"
+        "status": "completed",
+        "updated_at": "2026-12-19T09:09:54Z"
       },
       {
         "conclusion": "cancelled",
@@ -90,38 +98,30 @@
         "name": "Colony watch",
         "status": "completed",
         "updated_at": "2026-12-18T13:54:56Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-18T13:54:45Z",
-        "id": 50309553795,
-        "name": "Colony new-data deep",
-        "status": "completed",
-        "updated_at": "2026-12-18T13:54:59Z"
       }
     ],
-    "success_rate": 0.6
+    "success_rate": 0.7273
   },
   "health": {
     "arxiv": {
       "fail": 22,
-      "ok": 191
+      "ok": 192
     },
     "crossref": {
       "fail": 0,
-      "ok": 196
+      "ok": 197
     },
     "oeis": {
       "fail": 0,
-      "ok": 196
+      "ok": 197
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 192
+      "ok": 193
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 196
+      "ok": 197
     }
   },
   "last_error": {
@@ -129,18 +129,19 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-19T04:59:18Z",
-    "crossref": "2026-12-19T07:46:21Z",
-    "oeis": "2026-12-19T07:46:20Z",
-    "oeis_conj": "2026-12-19T07:46:20Z",
-    "wikipedia": "2026-12-19T07:46:23Z"
+    "arxiv": "2026-12-19T12:38:30Z",
+    "crossref": "2026-12-19T12:38:33Z",
+    "oeis": "2026-12-19T12:38:31Z",
+    "oeis_conj": "2026-12-19T12:38:32Z",
+    "wikipedia": "2026-12-19T12:38:35Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
+        "error": "",
+        "fetched": 8,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "ci_health": {
         "new": 0,
@@ -148,8 +149,8 @@
       },
       "crossref": {
         "error": "",
-        "fetched": 3,
-        "new": 3,
+        "fetched": 2,
+        "new": 2,
         "ok": true
       },
       "oeis": {
@@ -160,18 +161,18 @@
       },
       "oeis_conj": {
         "error": "",
-        "fetched": 9,
-        "new": 3,
+        "fetched": 10,
+        "new": 1,
         "ok": true
       },
       "wikipedia": {
         "error": "",
         "fetched": 1,
-        "new": 1,
+        "new": 0,
         "ok": true
       }
     },
-    "ts": "2026-12-19T07:46:18Z"
+    "ts": "2026-12-19T12:38:25Z"
   },
-  "runs": 789
+  "runs": 790
 }
