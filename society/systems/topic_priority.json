@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "<https://doi.org/10.34293/sijash.v13is2-mar.10235>",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
+      "topic": "allocation-sensitive",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-19T03:02:17Z",
-  "updated_cycle": "20261219T024623Z_068788",
+  "updated_at": "2026-12-19T04:20:58Z",
+  "updated_cycle": "20261219T041610Z_76ba53",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

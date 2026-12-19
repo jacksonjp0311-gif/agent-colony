@@ -1,15 +1,15 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-19T01:35:18Z",
+    "completed": 11,
+    "fetched_at": "2026-12-19T03:45:22Z",
     "runs": [
       {
         "conclusion": null,
         "created_at": "2026-12-19T01:33:27Z",
         "id": 50425987752,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-19T01:33:27Z"
+        "status": "in_progress",
+        "updated_at": "2026-12-19T03:42:42Z"
       },
       {
         "conclusion": "success",
@@ -20,12 +20,12 @@
         "updated_at": "2026-12-19T01:33:25Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-19T01:30:58Z",
         "id": 50425710689,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-19T01:33:10Z"
+        "status": "completed",
+        "updated_at": "2026-12-19T03:40:45Z"
       },
       {
         "conclusion": "success",
@@ -100,74 +100,79 @@
         "updated_at": "2026-12-18T09:49:55Z"
       }
     ],
-    "success_rate": 0.5
+    "success_rate": 0.5455
   },
   "health": {
     "arxiv": {
-      "fail": 21,
+      "fail": 22,
       "ok": 190
     },
     "crossref": {
       "fail": 0,
-      "ok": 194
+      "ok": 195
     },
     "oeis": {
       "fail": 0,
-      "ok": 194
+      "ok": 195
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 190
+      "ok": 191
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 194
+      "ok": 195
     }
   },
   "last_error": {
-    "arxiv": "math.CO:TimeoutError: The read operation timed out; math.NT:TimeoutError: The read operation timed out",
+    "arxiv": "cs.LG:TimeoutError: The read operation timed out; cs.MA:TimeoutError: The read operation timed out",
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
     "arxiv": "2026-12-18T22:17:06Z",
-    "crossref": "2026-12-18T22:17:09Z",
-    "oeis": "2026-12-18T22:17:07Z",
-    "oeis_conj": "2026-12-18T22:17:08Z",
-    "wikipedia": "2026-12-18T22:17:10Z"
+    "crossref": "2026-12-19T03:45:20Z",
+    "oeis": "2026-12-19T03:45:19Z",
+    "oeis_conj": "2026-12-19T03:45:20Z",
+    "wikipedia": "2026-12-19T03:45:22Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
+        "error": "cs.LG:TimeoutError: The read operation timed out; cs.MA:TimeoutError: The read operation timed out",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": false
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
+        "error": "",
+        "fetched": 5,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 4,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-19T01:35:17Z"
+    "ts": "2026-12-19T03:44:47Z"
   },
-  "runs": 785
+  "runs": 786
 }
