@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-19T05:34:10Z",
-  "cycle_id": "20261219T053311Z_91f517",
+  "ts": "2026-12-19T06:58:13Z",
+  "cycle_id": "20261219T065724Z_8d426f",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,9 +9,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8464,
-      "slope": -4.5e-05,
-      "min": 0.8464,
+      "last": 0.847,
+      "slope": -2.7e-05,
+      "min": 0.8463,
       "max": 0.8476
     },
     "novelty": {
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.274,
+      "ratio": 0.997,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.276,
+      "ratio": 0.921,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.296,
+      "ratio": 0.982,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.303,
+      "ratio": 0.93,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.282,
+      "ratio": 0.913,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1080819395,
-      "collatz_descent": 1206200000,
+      "collatz_descent": 1209400000,
       "legendre_square_gap": 6092607,
       "lehmer_totient": 587800001,
-      "erdos_straus": 2359575,
-      "twin_primes_hl": 1506200000,
+      "erdos_straus": 2362075,
+      "twin_primes_hl": 1510200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -271,18 +271,18 @@
     "last": [
       [
         null,
+        "2026-12-19T05:28:49Z"
+      ],
+      [
+        "success",
         "2026-12-19T04:54:57Z"
       ],
       [
         "success",
         "2026-12-19T01:33:27Z"
-      ],
-      [
-        "success",
-        "2026-12-19T01:31:03Z"
       ]
     ],
-    "fetched_at": "2026-12-19T04:59:18Z"
+    "fetched_at": "2026-12-19T06:18:53Z"
   },
   "feeds": {
     "by_source": {
@@ -301,10 +301,9 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
@@ -331,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-19T04:59:14Z"
+      "ts": "2026-12-19T06:18:52Z"
     },
     "health": {
       "arxiv": {
