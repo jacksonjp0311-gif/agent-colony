@@ -637,7 +637,7 @@
    "credit": 0.0
   },
   "oc_A308215_0": {
-   "attempts": 17,
+   "attempts": 18,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -673,7 +673,7 @@
    "credit": 0.0
   },
   "oc_A346074_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 2734,
    "credit": 0.0218
@@ -1093,7 +1093,7 @@
    "credit": 0.0009
   },
   "oc_A105872_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 1520,
    "credit": 0.0091
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 753,
+   "attempts": 754,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -2671,19 +2671,19 @@
    "credit": 0.05
   },
   "oc_A324036_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
   },
   "oc_A295292_0": {
-   "attempts": 16,
+   "attempts": 17,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
   },
   "oc_A309879_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -2743,19 +2743,19 @@
    "credit": 0.0
   },
   "oc_A328078_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 759,
+   "attempts": 762,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
   },
   "oc_A185087_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 1612,
    "credit": 0.0104
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 732,
+   "attempts": 735,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 4135,
+   "attempts": 4145,
    "credit": 25.5255
   },
   "gf": {
-   "attempts": 1877,
+   "attempts": 1882,
    "credit": 5.0834
   },
   "only_prime": {
