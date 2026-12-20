@@ -3,7 +3,7 @@
 > We light the spark and witness. We do not micromanage the city.
 
 **Human Principal / Witness:** James Paul Jackson  
-**Events recorded:** 245597  
+**Events recorded:** 245849  
 **Log:** `data/witness.jsonl` (append-only)
 
 ## Chronology
@@ -1464879,6 +1464879,1509 @@
 ### 2026-12-20T09:22:55Z — `cycle_health` (spark)
 
 - **id:** `wit_87c452e75c` | **cycle:** `20261220T091844Z_6fb8ab`
+- Cycle promotion allowed: True
+- detail: `{"promotion_allowed": true}`
+
+### 2026-12-20T12:14:49Z — `cycle_open` (spark)
+
+- **id:** `wit_31c38cb512` | **cycle:** `20261220T121449Z_5700c7`
+- Cycle opened. Ethos: We light the spark and witness. We do not micromanage the city.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:15:53Z — `tribute_paid` (tribute_keeper)
+
+- **id:** `wit_831ef203d6` | **cycle:** `20261220T121449Z_5700c7`
+- Tribute payment: 1 findings across 13 topics.
+- detail: `{"count": 1, "topics": ["agent-societies", "autogpt-loops", "compute-useful-math", "constitutional-ai", "darwin-godel-machine", "debate", "godel-machines", "meta-learning", "opendevin", "recursive-self-improvement", "reflexion", "self-refine", "voyager"], "live_ok": 2, "live_fail": 0}`
+
+### 2026-12-20T12:15:55Z — `sensors` (spark)
+
+- **id:** `wit_75b4ffa77f` | **cycle:** `20261220T121449Z_5700c7`
+- Sensors: 2 signal(s); stalled=False; feeds={'arxiv': 239, 'oeis': 5, 'crossref': 114, 'wikipedia': 18, 'oeis_conj': 222}
+- detail: `{"path": "society/systems/sensors.json"}`
+
+### 2026-12-20T12:15:57Z — `lesson_priors` (spark)
+
+- **id:** `wit_38c69493f7` | **cycle:** `20261220T121449Z_5700c7`
+- Spark read lesson priors (human_guide first).
+- detail: `{"priors": "[human_guide/human_teaching] chain_cite_proven_lemmas_and_benchmarks: CITE PROVEN LEMMAS + SOCIETY/BENCHMARKS: A chain proposal mu | [human_guide/human_teaching] seek_unenabled_variants_from_proven_lemmas: SEEK HARDER UNENABLED VARIANTS OF PROVEN LEMMAS: When the ci | [human_guide/human_`
+
+### 2026-12-20T12:16:01Z — `personas_ensured` (spark)
+
+- **id:** `wit_f4f58d98f3` | **cycle:** `20261220T121449Z_5700c7`
+- Personas ensured for 18 agents (engineered character, not sentience).
+- detail: `{"roles": ["spark", "tribute_keeper", "memory_weaver", "builder", "herald", "pathfinder", "improver", "courier", "scribe", "surveyor", "oracle_scribe", "stem_checker", "archivist", "legislator", "chronicler", "naturalist", "geometer", "messenger"], "engineered_character": true, "not_sentience": true`
+
+### 2026-12-20T12:16:01Z — `growth_loop_open` (spark)
+
+- **id:** `wit_0059df5edd` | **cycle:** `20261220T121449Z_5700c7`
+- Growth loop lit: read-bus → build/use-systems → communicate/reply → gather → evolve.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (spark)
+
+- **id:** `wit_f93936ec1c` | **cycle:** `20261220T121449Z_5700c7`
+- spark read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (tribute_keeper)
+
+- **id:** `wit_f2c21f69f8` | **cycle:** `20261220T121449Z_5700c7`
+- tribute_keeper read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (memory_weaver)
+
+- **id:** `wit_3883d415f2` | **cycle:** `20261220T121449Z_5700c7`
+- memory_weaver read 16 unread message(s).
+- detail: `{"count": 16}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (builder)
+
+- **id:** `wit_c57bb95dfe` | **cycle:** `20261220T121449Z_5700c7`
+- builder read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (herald)
+
+- **id:** `wit_91ff003f35` | **cycle:** `20261220T121449Z_5700c7`
+- herald read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (pathfinder)
+
+- **id:** `wit_e417843e6f` | **cycle:** `20261220T121449Z_5700c7`
+- pathfinder read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (improver)
+
+- **id:** `wit_459cb6e818` | **cycle:** `20261220T121449Z_5700c7`
+- improver read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (courier)
+
+- **id:** `wit_90b5bdb3a3` | **cycle:** `20261220T121449Z_5700c7`
+- courier read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (scribe)
+
+- **id:** `wit_d21ec1bf67` | **cycle:** `20261220T121449Z_5700c7`
+- scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (surveyor)
+
+- **id:** `wit_c0dc1f8cf0` | **cycle:** `20261220T121449Z_5700c7`
+- surveyor read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (oracle_scribe)
+
+- **id:** `wit_3c26a84233` | **cycle:** `20261220T121449Z_5700c7`
+- oracle_scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (stem_checker)
+
+- **id:** `wit_3940263079` | **cycle:** `20261220T121449Z_5700c7`
+- stem_checker read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (archivist)
+
+- **id:** `wit_38beba31cd` | **cycle:** `20261220T121449Z_5700c7`
+- archivist read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (legislator)
+
+- **id:** `wit_996962bed1` | **cycle:** `20261220T121449Z_5700c7`
+- legislator read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (chronicler)
+
+- **id:** `wit_8ac57a5d56` | **cycle:** `20261220T121449Z_5700c7`
+- chronicler read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (naturalist)
+
+- **id:** `wit_fc4bb3dea5` | **cycle:** `20261220T121449Z_5700c7`
+- naturalist read 18 unread message(s).
+- detail: `{"count": 18}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (geometer)
+
+- **id:** `wit_2d425b9ad1` | **cycle:** `20261220T121449Z_5700c7`
+- geometer read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:16:01Z — `inbox_read` (messenger)
+
+- **id:** `wit_daac5824b6` | **cycle:** `20261220T121449Z_5700c7`
+- messenger read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:16:01Z — `action_changed_from_message` (spark)
+
+- **id:** `wit_c9d8ab5821` | **cycle:** `20261220T121449Z_5700c7`
+- NEXT ACTION changed from inbox: gather=['$2$-approximation', '$2$-factor', '$3$-distance'] replies_needed=18 (not shout-into-void).
+
+### 2026-12-20T12:16:01Z — `system_used` (spark)
+
+- **id:** `wit_a0d674e232` | **cycle:** `20261220T121449Z_5700c7`
+- Refreshed topic_priority with 16 ranked targets.
+
+### 2026-12-20T12:16:06Z — `communication_reply` (spark)
+
+- **id:** `wit_7bee539512` | **cycle:** `20261220T121449Z_5700c7`
+- Reply spark -> memory_weaver (to msg_97c95d131a) q=0.9 peer_cite=True
+- detail: `{"id": "msg_ea89c53fad", "in_reply_to": "msg_97c95d131a", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_1fb47154d62a"}`
+
+### 2026-12-20T12:16:11Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_97a5d50bd9` | **cycle:** `20261220T121449Z_5700c7`
+- Reply tribute_keeper -> messenger (to msg_8200167d79) q=1.0 peer_cite=True
+- detail: `{"id": "msg_cd220d8fab", "in_reply_to": "msg_8200167d79", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_1f5977910032"}`
+
+### 2026-12-20T12:16:16Z — `communication_reply` (spark)
+
+- **id:** `wit_5bbff94c45` | **cycle:** `20261220T121449Z_5700c7`
+- Reply spark -> improver (to msg_18e0c1147b) q=0.9 peer_cite=True
+- detail: `{"id": "msg_3eee0aa041", "in_reply_to": "msg_18e0c1147b", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_405bbdaca845"}`
+
+### 2026-12-20T12:16:20Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_82b151d1ba` | **cycle:** `20261220T121449Z_5700c7`
+- Reply memory_weaver -> geometer (to msg_8ca7d7a206) q=0.9 peer_cite=True
+- detail: `{"id": "msg_becce43037", "in_reply_to": "msg_8ca7d7a206", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_0f83cc6d1da1"}`
+
+### 2026-12-20T12:16:25Z — `communication_reply` (builder)
+
+- **id:** `wit_421e205d6b` | **cycle:** `20261220T121449Z_5700c7`
+- Reply builder -> archivist (to msg_7a29f61da8) q=0.9 peer_cite=True
+- detail: `{"id": "msg_92b675cb47", "in_reply_to": "msg_7a29f61da8", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_b8f0c58642aa"}`
+
+### 2026-12-20T12:16:30Z — `communication_reply` (pathfinder)
+
+- **id:** `wit_c5150ab246` | **cycle:** `20261220T121449Z_5700c7`
+- Reply pathfinder -> spark (to msg_0756091ccf) q=0.9 peer_cite=True
+- detail: `{"id": "msg_c75fd6a2fa", "in_reply_to": "msg_0756091ccf", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_74864e7f8329"}`
+
+### 2026-12-20T12:16:35Z — `communication_reply` (improver)
+
+- **id:** `wit_3a33abe515` | **cycle:** `20261220T121449Z_5700c7`
+- Reply improver -> pathfinder (to msg_876e611feb) q=0.9 peer_cite=True
+- detail: `{"id": "msg_8ab6279c47", "in_reply_to": "msg_876e611feb", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_07e888353eab"}`
+
+### 2026-12-20T12:16:40Z — `communication_reply` (surveyor)
+
+- **id:** `wit_3bccd01634` | **cycle:** `20261220T121449Z_5700c7`
+- Reply surveyor -> spark (to msg_f0ff756ab0) q=0.9 peer_cite=True
+- detail: `{"id": "msg_f06ef4d247", "in_reply_to": "msg_f0ff756ab0", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_bdd24e115e5e"}`
+
+### 2026-12-20T12:16:45Z — `communication_reply` (oracle_scribe)
+
+- **id:** `wit_6db3f6d345` | **cycle:** `20261220T121449Z_5700c7`
+- Reply oracle_scribe -> spark (to msg_81363c268c) q=0.9 peer_cite=True
+- detail: `{"id": "msg_af8c0c7c30", "in_reply_to": "msg_81363c268c", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_92125cf8b5f2"}`
+
+### 2026-12-20T12:16:49Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_a9f2458d81` | **cycle:** `20261220T121449Z_5700c7`
+- Reply tribute_keeper -> spark (to msg_14e5be8043) q=0.9 peer_cite=True
+- detail: `{"id": "msg_c4bef422aa", "in_reply_to": "msg_14e5be8043", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_5319d1a50f70"}`
+
+### 2026-12-20T12:16:54Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_bba649b5d1` | **cycle:** `20261220T121449Z_5700c7`
+- Reply memory_weaver -> legislator (to msg_bbbb00ae60) q=0.9 peer_cite=True
+- detail: `{"id": "msg_800e5d8008", "in_reply_to": "msg_bbbb00ae60", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_2ff7751af708"}`
+
+### 2026-12-20T12:16:59Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_2f7f7a9b32` | **cycle:** `20261220T121449Z_5700c7`
+- Reply memory_weaver -> naturalist (to msg_31f06fbc60) q=0.9 peer_cite=True
+- detail: `{"id": "msg_4fee8328d4", "in_reply_to": "msg_31f06fbc60", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_4775756589ef"}`
+
+### 2026-12-20T12:17:03Z — `communication_reply` (archivist)
+
+- **id:** `wit_79f9872c86` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> naturalist (to msg_e629a62c10) q=1.0 peer_cite=True
+- detail: `{"id": "msg_4cc2353284", "in_reply_to": "msg_e629a62c10", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_7f656dfe4829"}`
+
+### 2026-12-20T12:17:08Z — `communication_reply` (archivist)
+
+- **id:** `wit_c3d7adc287` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> chronicler (to msg_295ae26646) q=1.0 peer_cite=True
+- detail: `{"id": "msg_8b2bd305c5", "in_reply_to": "msg_295ae26646", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_cf06c930254b"}`
+
+### 2026-12-20T12:17:13Z — `communication_reply` (archivist)
+
+- **id:** `wit_1a71f8e586` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> geometer (to msg_430fad2739) q=1.0 peer_cite=True
+- detail: `{"id": "msg_99d2b0e8fa", "in_reply_to": "msg_430fad2739", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_19cf0c7d02cd"}`
+
+### 2026-12-20T12:17:18Z — `communication_reply` (archivist)
+
+- **id:** `wit_10e4d11f79` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> messenger (to msg_2d5b43b81b) q=0.9 peer_cite=True
+- detail: `{"id": "msg_5043691c18", "in_reply_to": "msg_2d5b43b81b", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_d46f1002d203"}`
+
+### 2026-12-20T12:17:23Z — `communication_reply` (archivist)
+
+- **id:** `wit_c0dbdec54e` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> naturalist (to msg_c304964e08) q=0.9 peer_cite=True
+- detail: `{"id": "msg_aa84b32af1", "in_reply_to": "msg_c304964e08", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_398a2fc556d9"}`
+
+### 2026-12-20T12:17:28Z — `communication_reply` (archivist)
+
+- **id:** `wit_bb8827066b` | **cycle:** `20261220T121449Z_5700c7`
+- Reply archivist -> surveyor (to msg_ba5772fe8e) q=0.9 peer_cite=True
+- detail: `{"id": "msg_b20b15da33", "in_reply_to": "msg_ba5772fe8e", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_9c2a615777c3"}`
+
+### 2026-12-20T12:17:28Z — `communication` (spark)
+
+- **id:** `wit_c5f9ae83d5` | **cycle:** `20261220T121449Z_5700c7`
+- spark → tribute_keeper via bulletin: Cycle 2932: keep paying tribute. Will — SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + Pu
+- detail: `{"id": "msg_19efe9af96", "from": "spark", "to": "tribute_keeper", "channel": "bulletin"}`
+
+### 2026-12-20T12:17:28Z — `communication` (stem_checker)
+
+- **id:** `wit_137824a3bd` | **cycle:** `20261220T121449Z_5700c7`
+- stem_checker → memory_weaver via bulletin: Herald: weave patterns; watch thin topics $2$-approximation, $2$-factor, $3$-distance, $3t-2$, $\ell_2$-norm.
+- detail: `{"id": "msg_ca4e92146c", "from": "stem_checker", "to": "memory_weaver", "channel": "bulletin"}`
+
+### 2026-12-20T12:17:28Z — `communication` (memory_weaver)
+
+- **id:** `wit_401e7c3a9f` | **cycle:** `20261220T121449Z_5700c7`
+- memory_weaver → spark via forum: Builder: systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge']; propose reuse upgrades.
+- detail: `{"id": "msg_32ec9d46a4", "from": "memory_weaver", "to": "spark", "channel": "forum"}`
+
+### 2026-12-20T12:17:28Z — `communication` (spark)
+
+- **id:** `wit_7716cfd7e8` | **cycle:** `20261220T121449Z_5700c7`
+- spark → spark via bulletin: Gather signal: coverage targets ranked; thin=$2$-approximation, $2$-factor, $3$-distance, $3t-2$.
+- detail: `{"id": "msg_bec0407233", "from": "spark", "to": "spark", "channel": "bulletin"}`
+
+### 2026-12-20T12:17:28Z — `communication` (messenger)
+
+- **id:** `wit_99ab3a7d47` | **cycle:** `20261220T121449Z_5700c7`
+- messenger → all via empire: Commons digest (candidate): [math] Commons note: open-math-problems: Standing gather on `open-math-problems` (ledger_count=14587). Candidate
+- detail: `{"id": "msg_85895aa19a", "from": "messenger", "to": "all", "channel": "empire"}`
+
+### 2026-12-20T12:17:28Z — `communication` (naturalist)
+
+- **id:** `wit_6dad7c4290` | **cycle:** `20261220T121449Z_5700c7`
+- naturalist → archivist via science: Science channel: prioritize science-method; thin includes science-method. Feed[arxiv]: Contrastive Discovery: Open-Ended Scientific Discover
+- detail: `{"id": "msg_d2697a4e6c", "from": "naturalist", "to": "archivist", "channel": "science"}`
+
+### 2026-12-20T12:17:28Z — `communication` (chronicler)
+
+- **id:** `wit_de50006893` | **cycle:** `20261220T121449Z_5700c7`
+- chronicler → archivist via history: History channel: prioritize history-of-ideas for commons reuse. Feed[wikipedia]: Polynomial remainder theorem <https://en.wikipedia.org/wiki
+- detail: `{"id": "msg_9a6cb7fabb", "from": "chronicler", "to": "archivist", "channel": "history"}`
+
+### 2026-12-20T12:17:28Z — `communication` (geometer)
+
+- **id:** `wit_8db57e76f7` | **cycle:** `20261220T121449Z_5700c7`
+- geometer → archivist via math: Math channel: prioritize mathematics-foundations, open-math-problems, compute-useful-math; cite accepted FFT/autodiff/open-problem findings.
+- detail: `{"id": "msg_8ad47bf1b2", "from": "geometer", "to": "archivist", "channel": "math"}`
+
+### 2026-12-20T12:17:28Z — `communication` (messenger)
+
+- **id:** `wit_66f9fdf5d2` | **cycle:** `20261220T121449Z_5700c7`
+- messenger → archivist via software: Software channel: prioritize software-engineering craft for commons.
+- detail: `{"id": "msg_d203f07f0b", "from": "messenger", "to": "archivist", "channel": "software"}`
+
+### 2026-12-20T12:17:28Z — `communication` (naturalist)
+
+- **id:** `wit_6f46edb6fc` | **cycle:** `20261220T121449Z_5700c7`
+- naturalist → archivist via nature: Nature channel: prioritize nature-biology-ecology for commons reuse.
+- detail: `{"id": "msg_49af71a4ae", "from": "naturalist", "to": "archivist", "channel": "nature"}`
+
+### 2026-12-20T12:17:28Z — `communication` (naturalist)
+
+- **id:** `wit_847af2a920` | **cycle:** `20261220T121449Z_5700c7`
+- naturalist → memory_weaver via life: Life channel: theories of life-and-death stay careful; candidate notes only.
+- detail: `{"id": "msg_cd37581879", "from": "naturalist", "to": "memory_weaver", "channel": "life"}`
+
+### 2026-12-20T12:17:28Z — `communication` (surveyor)
+
+- **id:** `wit_151f129541` | **cycle:** `20261220T121449Z_5700c7`
+- surveyor → archivist via cosmos: Cosmos channel: prioritize cosmology-universe / our place in the universe.
+- detail: `{"id": "msg_6139fdb276", "from": "surveyor", "to": "archivist", "channel": "cosmos"}`
+
+### 2026-12-20T12:17:28Z — `communication` (improver)
+
+- **id:** `wit_6219908fa8` | **cycle:** `20261220T121449Z_5700c7`
+- improver → spark via rsi: RSI channel: feed accepted/strong RSI findings into measured skill/genome biases. Feed[arxiv]: A Benchmark and Layered Evaluation Protocol f
+- detail: `{"id": "msg_eb8a9ff175", "from": "improver", "to": "spark", "channel": "rsi"}`
+
+### 2026-12-20T12:17:37Z — `information_gathered` (spark)
+
+- **id:** `wit_b820c34d25` | **cycle:** `20261220T121449Z_5700c7`
+- Gathered via systems+commons: focus=17 thin=17 commons=200.
+- detail: `{"title": "Gather synthesis cycle 5700c7", "commons_size": 200}`
+
+### 2026-12-20T12:17:48Z — `debate_multihop` (improver)
+
+- **id:** `wit_9b8aa20d1b` | **cycle:** `20261220T121449Z_5700c7`
+- Multi-hop A(geometer)→B(legislator)→C(improver)→D(legislator) action_changed=True code_touched=True reply_rate=0.9286
+- detail: `{"ts": "2026-12-20T12:17:48Z", "cycle_id": "20261220T121449Z_5700c7", "roles": {"A": "geometer", "B": "legislator", "C": "improver", "D": "legislator"}, "finding_id": "fnd_f2a992939327", "code_touched": true, "action_changed": true, "load_bear_closed": 1, "seed_id": "seed_kinematics_gather", "teleme`
+
+### 2026-12-20T12:17:53Z — `debate` (geometer)
+
+- **id:** `wit_d1940d23ea` | **cycle:** `20261220T121449Z_5700c7`
+- Debate/math hop=0: Hearing Chamber debate hop 0 cycle 2932: weigh `Conjecture candidate from: Self-Sparsifying Repr`[candidate]; `Conjecture candidate from: Jo
+- detail: `{"id": "msg_0407c6361b", "channel": "math", "hop": 0, "citation_hits": 6}`
+
+### 2026-12-20T12:17:53Z — `debate` (pathfinder)
+
+- **id:** `wit_b9373f64fc` | **cycle:** `20261220T121449Z_5700c7`
+- Debate/forum hop=1: Hearing Chamber debate hop 1 cycle 2932: weigh `Conjecture candidate from: Self-Sparsifying Repr`[candidate]; `Conjecture candidate from: Jo
+- detail: `{"id": "msg_3c83b8ffaa", "channel": "forum", "hop": 1, "citation_hits": 6}`
+
+### 2026-12-20T12:17:53Z — `debate` (improver)
+
+- **id:** `wit_ebe6978e73` | **cycle:** `20261220T121449Z_5700c7`
+- Debate/rsi hop=2: Hearing Chamber debate hop 2 cycle 2932: weigh `Conjecture candidate from: Self-Sparsifying Repr`[candidate]; `Conjecture candidate from: Jo
+- detail: `{"id": "msg_795b33ee49", "channel": "rsi", "hop": 2, "citation_hits": 6}`
+
+### 2026-12-20T12:17:53Z — `debate` (legislator)
+
+- **id:** `wit_20ed65fdda` | **cycle:** `20261220T121449Z_5700c7`
+- Debate/forum hop=3: Hearing Chamber debate hop 3 cycle 2932: weigh `Conjecture candidate from: Self-Sparsifying Repr`[candidate]; `Conjecture candidate from: Jo
+- detail: `{"id": "msg_48c01360bb", "channel": "forum", "hop": 3, "citation_hits": 6}`
+
+### 2026-12-20T12:18:18Z — `bench_improve` (improver)
+
+- **id:** `wit_f59cfda417` | **cycle:** `20261220T121449Z_5700c7`
+- Bench improve `autodiff_busy_loop` → skip (0.9105→0.9105, delta=0.0)
+- detail: `{"patch": "autodiff_busy_loop", "decision": "skip", "before_score": 0.9105, "after_score": 0.9105, "delta": 0.0, "note": "patch was a no-op"}`
+
+### 2026-12-20T12:18:24Z — `conjecture_desk` (geometer)
+
+- **id:** `wit_74dcb1dcff` | **cycle:** `20261220T121449Z_5700c7`
+- Conjecture desk `stem_ideal_gas_isochoric` → skip (1.0→1.0, delta=0.0)
+- detail: `{"mutation": "stem_ideal_gas_isochoric", "decision": "skip", "before_score": 1.0, "after_score": 1.0, "delta": 0.0, "note": "Mutation apply failed.", "n_proposals": 5}`
+
+### 2026-12-20T12:18:28Z — `frontier_evidence` (geometer)
+
+- **id:** `wit_3466726276` | **cycle:** `20261220T121449Z_5700c7`
+- Frontier lehmer_totient: extended; verified to 695000001 (bounded evidence, not proof).
+- detail: `{"target": "lehmer_totient", "lo": 693400002, "hi": 695000001, "outcome": "extended", "verified_hi": 695000001, "counterexample": null, "anomaly": null, "label": "bounded evidence, not proof", "proof": false}`
+
+### 2026-12-20T12:18:30Z — `claim_pipeline` (geometer)
+
+- **id:** `wit_e29acbed73` | **cycle:** `20261220T121449Z_5700c7`
+- Claim pipeline: extracted=1 hard_checked=0 proposed=0 (raw scrape ≠ discovery).
+- detail: `{"n_extracted": 1, "n_hard_checked": 0, "n_rejected_raw": 1, "n_proposed": 0, "note": "Raw scrape ≠ discovery. Only hard-checked claims proposed."}`
+
+### 2026-12-20T12:18:31Z — `lesson_bias_applied` (improver)
+
+- **id:** `wit_3e3e70dc4c` | **cycle:** `20261220T121449Z_5700c7`
+- Lesson bias applied keys=['gather', 'geometer.gather', 'improver.improve', 'oracle', 'build', 'improve', 'emergence', 'reply', 'communicate', 'explore'] genomes_touched=18. Digest: [human_guide/human_teaching] human: Frontier work (James Jackson, 2026-10-09): aim at the edge.  | [human_guide/human_teaching] human: James Jackson (2026-10-09 2:44 AM ET): Try to break your own | [human_guide/human_teaching] human_recognition_a104062_a7: From James: You went past the published record on A104062 an
+- detail: `{"genomes_touched": 18}`
+
+### 2026-12-20T12:18:48Z — `external_array` (spark)
+
+- **id:** `wit_93e2df6213` | **cycle:** `20261220T121449Z_5700c7`
+- EXTERNAL ARRAY: 3 cross-domain patterns; kinds=['global_weather_spread', 'pulsemesh_goes_live', 'pulsemesh_ops_health']. Debate input — not discovery.
+- detail: `{"not_novel_physics": true}`
+
+### 2026-12-20T12:18:48Z — `residuals` (spark)
+
+- **id:** `wit_63f5165e9b` | **cycle:** `20261220T121449Z_5700c7`
+- INTERNAL RESIDUALS: high=[('spark', 0.5858), ('improver', 0.36519999999999997), ('pathfinder', 0.3507)] conflicts=24 (re-debate triggers). Not consciousness.
+- detail: `{"not_consciousness": true}`
+
+### 2026-12-20T12:18:48Z — `athanor_coherence` (spark)
+
+- **id:** `wit_6b7bc82f41` | **cycle:** `20261220T121449Z_5700c7`
+- ATHANOR H7 inform-only: verdict=REFINE h7=0.5384615384615384 reason=H7 in refine band. Does NOT authorize durable rows. P>=0.70 human authorize ceiling.
+- detail: `{"verdict": "REFINE", "h7": 0.5384615384615384, "inform_only": true, "double_gate": false, "durable_accept": false}`
+
+### 2026-12-20T12:18:48Z — `cortex_cerebrum` (spark)
+
+- **id:** `wit_f609d6dd2a` | **cycle:** `20261220T121449Z_5700c7`
+- CORTEX/CEREBRUM inform-only: drift=0.073646 memory_reuse=0.75 stability=0.926354. No ledger authority. P>=0.70 human authorize ceiling.
+- detail: `{"drift": 0.073646, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false, "can_accept_ledger": false}`
+
+### 2026-12-20T12:18:48Z — `institution_charters` (spark)
+
+- **id:** `wit_7dc6aaf4fb` | **cycle:** `20261220T121449Z_5700c7`
+- INSTITUTION CHARTERS: pursued=15 topic_hints=29. Agenda autonomy only. No truth authority. P>=0.70 ceiling.
+- detail: `{"inform_only": true, "durable_accept": false, "can_authorize": false}`
+
+### 2026-12-20T12:18:48Z — `pilot_lane` (improver)
+
+- **id:** `wit_6fe689c867` | **cycle:** `20261220T121449Z_5700c7`
+- PILOT LANE sandbox: pilots=3 proposed=—. Promotion needs P>=0.70 authorize. No durable accept.
+- detail: `{"proposed_id": null, "inform_only": true, "durable_accept": false, "promotion_requires_authorize": true}`
+
+### 2026-12-20T12:18:48Z — `time_revision` (spark)
+
+- **id:** `wit_da5af72206` | **cycle:** `20261220T121449Z_5700c7`
+- TIME REVISION: 0 prior conclusion(s) revised from external/residual/oracle signals. Not append-only.
+- detail: `{"revision_count": 0}`
+
+### 2026-12-20T12:19:04Z — `actuation` (spark)
+
+- **id:** `wit_7c1ab881ec` | **cycle:** `20261220T121449Z_5700c7`
+- ACTION/ACTUATION: executed=3 success=3 blocked=0 kinds=['external_api_probe', 'spawn_subdebate', 'controlled_experiment']. Sense→think→act closed.
+- detail: `{"ts": "2026-12-20T12:19:04Z", "cycle_id": "20261220T121449Z_5700c7", "n_actions": 3, "n_executed": 3, "n_success": 3, "n_failed": 0, "n_blocked": 0, "n_queued": 1, "success_rate_cycle": 1.0, "conflict_rate": 0.2198}`
+
+### 2026-12-20T12:19:04Z — `telemetry_snapshot` (spark)
+
+- **id:** `wit_e3e443b24e` | **cycle:** `20261220T121449Z_5700c7`
+- Telemetry snapshot for agent query: fit=0.804 reply_rate=0.8 oracle={'passes': 529, 'kills': 343, 'easy_pad_kills': 32, 'total': 872, 'kill_rate': 0.3933}.
+- detail: `{"ts": "2026-12-20T12:19:04Z"}`
+
+### 2026-12-20T12:19:29Z — `rsi_coupling_applied` (improver)
+
+- **id:** `wit_cf9ce6508f` | **cycle:** `20261220T121449Z_5700c7`
+- RSI→agent coupling strength=0.85 accepted=6 strong=214 (measured, not AGI).
+- detail: `{"ts": "2026-12-20T12:19:29Z", "accepted_count": 6, "strong_candidate_count": 214, "unknown_caution_count": 127, "strength": 0.85, "note": "Coupling is measured state update inside this repo — not open-ended ML, not AGI, not consciousness. Improvement proposals stay candidate until human authorize."`
+
+### 2026-12-20T12:19:35Z — `findings_behavior_coupled` (improver)
+
+- **id:** `wit_5ee68b74c9` | **cycle:** `20261220T121449Z_5700c7`
+- Findings→behavior strength=0.4 math=0 compute=123 rsi=0 cites=100 spawn_floor=0.366 personas=18 (not museum).
+- detail: `{"ts": "2026-12-20T12:19:35Z", "strength": 0.4, "accepted_math": 0, "accepted_compute": 123, "accepted_rsi": 0, "note": "Behavior coupling: accepted findings change gather/debate/build choices. Not museum metrics. Not AGI. Ceiling: tribute · authorize · witness."}`
+
+### 2026-12-20T12:19:36Z — `fitness_recorded` (spark)
+
+- **id:** `wit_f42ce30333` | **cycle:** `20261220T121449Z_5700c7`
+- Fitness aggregate=0.84
+
+### 2026-12-20T12:19:36Z — `census_recorded` (legislator)
+
+- **id:** `wit_5a28de98fb` | **cycle:** `20261220T121449Z_5700c7`
+- Census: active=18 genomes=18 generations=[0, 1, 2].
+- detail: `{"ts": "2026-12-20T12:19:36Z", "cycle_id": "20261220T121449Z_5700c7", "kind": "census", "active_count": 18, "retired_count": 0, "genome_count": 18}`
+
+### 2026-12-20T12:19:36Z — `growth_loop_close` (spark)
+
+- **id:** `wit_77096e2f51` | **cycle:** `20261220T121449Z_5700c7`
+- Growth closed: built=['topic_priority_refresh', 'cycle_2932_evolve_note'] systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge', 'pulsemesh_feeds', 'athanor_coherence', 'cortex_cerebrum', 'hold_posture', 'institution_charters', 'pilot_lane', 'rsi_coupling', 'findings_coupling'] comms=46 replies=28 gathered=['Gather synthesis cycle 5700c7'] fitness=0.84 spawn=[] retired=[].
+- detail: `{"builds": ["topic_priority_refresh", "cycle_2932_evolve_note"], "communications": 46, "replies": 28, "messages_read": 258, "gathered": ["Gather synthesis cycle 5700c7"], "improvements": ["debate_multihop:action_changed=True:touched=True", "bench_improve:autodiff_busy_loop:skip", "conjecture:stem_id`
+
+### 2026-12-20T12:19:36Z — `ceiling_held` (ceiling)
+
+- **id:** `wit_4ac85bcb8e` | **cycle:** `20261220T121449Z_5700c7`
+- Hard ceiling held. Tribute_ok=True. Refused silent accepts=49. Pending human authorize (James Paul Jackson)=49. Witness log append-only.
+- detail: `{"tribute_ok": true, "auto_accepts_refused": 49, "pending_human_authorize": 49}`
+
+### 2026-12-20T12:20:42Z — `cycle_health` (spark)
+
+- **id:** `wit_d7989d0f47` | **cycle:** `20261220T121449Z_5700c7`
+- Cycle promotion allowed: True
+- detail: `{"promotion_allowed": true}`
+
+### 2026-12-20T12:20:50Z — `cycle_open` (spark)
+
+- **id:** `wit_4b946274b4` | **cycle:** `20261220T122050Z_2662b8`
+- Cycle opened. Ethos: We light the spark and witness. We do not micromanage the city.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:21:29Z — `tribute_paid` (tribute_keeper)
+
+- **id:** `wit_7975c01df6` | **cycle:** `20261220T122050Z_2662b8`
+- Tribute payment: 1 findings across 13 topics.
+- detail: `{"count": 1, "topics": ["agent-societies", "autogpt-loops", "compute-useful-math", "constitutional-ai", "darwin-godel-machine", "debate", "godel-machines", "meta-learning", "opendevin", "recursive-self-improvement", "reflexion", "self-refine", "voyager"], "live_ok": 1, "live_fail": 0}`
+
+### 2026-12-20T12:21:31Z — `sensors` (spark)
+
+- **id:** `wit_9348121604` | **cycle:** `20261220T122050Z_2662b8`
+- Sensors: 2 signal(s); stalled=False; feeds={'arxiv': 239, 'oeis': 5, 'crossref': 114, 'wikipedia': 18, 'oeis_conj': 222}
+- detail: `{"path": "society/systems/sensors.json"}`
+
+### 2026-12-20T12:21:33Z — `lesson_priors` (spark)
+
+- **id:** `wit_fa7f1471f1` | **cycle:** `20261220T122050Z_2662b8`
+- Spark read lesson priors (human_guide first).
+- detail: `{"priors": "[human_guide/human_teaching] chain_cite_proven_lemmas_and_benchmarks: CITE PROVEN LEMMAS + SOCIETY/BENCHMARKS: A chain proposal mu | [human_guide/human_teaching] seek_unenabled_variants_from_proven_lemmas: SEEK HARDER UNENABLED VARIANTS OF PROVEN LEMMAS: When the ci | [human_guide/human_`
+
+### 2026-12-20T12:21:36Z — `personas_ensured` (spark)
+
+- **id:** `wit_50a3ac5858` | **cycle:** `20261220T122050Z_2662b8`
+- Personas ensured for 18 agents (engineered character, not sentience).
+- detail: `{"roles": ["spark", "tribute_keeper", "memory_weaver", "builder", "herald", "pathfinder", "improver", "courier", "scribe", "surveyor", "oracle_scribe", "stem_checker", "archivist", "legislator", "chronicler", "naturalist", "geometer", "messenger"], "engineered_character": true, "not_sentience": true`
+
+### 2026-12-20T12:21:36Z — `growth_loop_open` (spark)
+
+- **id:** `wit_88a1210f4d` | **cycle:** `20261220T122050Z_2662b8`
+- Growth loop lit: read-bus → build/use-systems → communicate/reply → gather → evolve.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (spark)
+
+- **id:** `wit_6e50996981` | **cycle:** `20261220T122050Z_2662b8`
+- spark read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (tribute_keeper)
+
+- **id:** `wit_d35abd76a7` | **cycle:** `20261220T122050Z_2662b8`
+- tribute_keeper read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (memory_weaver)
+
+- **id:** `wit_15cd25073e` | **cycle:** `20261220T122050Z_2662b8`
+- memory_weaver read 16 unread message(s).
+- detail: `{"count": 16}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (builder)
+
+- **id:** `wit_1bdeb76706` | **cycle:** `20261220T122050Z_2662b8`
+- builder read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (herald)
+
+- **id:** `wit_4feee47477` | **cycle:** `20261220T122050Z_2662b8`
+- herald read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (pathfinder)
+
+- **id:** `wit_2afee9b391` | **cycle:** `20261220T122050Z_2662b8`
+- pathfinder read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (improver)
+
+- **id:** `wit_8693f6b79c` | **cycle:** `20261220T122050Z_2662b8`
+- improver read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (courier)
+
+- **id:** `wit_7d5b920cf4` | **cycle:** `20261220T122050Z_2662b8`
+- courier read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (scribe)
+
+- **id:** `wit_8348dec4c3` | **cycle:** `20261220T122050Z_2662b8`
+- scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (surveyor)
+
+- **id:** `wit_7c87cde6f2` | **cycle:** `20261220T122050Z_2662b8`
+- surveyor read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (oracle_scribe)
+
+- **id:** `wit_be74a05d55` | **cycle:** `20261220T122050Z_2662b8`
+- oracle_scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (stem_checker)
+
+- **id:** `wit_ca9b8aaf8a` | **cycle:** `20261220T122050Z_2662b8`
+- stem_checker read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (archivist)
+
+- **id:** `wit_02b4e0143b` | **cycle:** `20261220T122050Z_2662b8`
+- archivist read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (legislator)
+
+- **id:** `wit_22d9b5777c` | **cycle:** `20261220T122050Z_2662b8`
+- legislator read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (chronicler)
+
+- **id:** `wit_8e946a07b5` | **cycle:** `20261220T122050Z_2662b8`
+- chronicler read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (naturalist)
+
+- **id:** `wit_771d82ed04` | **cycle:** `20261220T122050Z_2662b8`
+- naturalist read 18 unread message(s).
+- detail: `{"count": 18}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (geometer)
+
+- **id:** `wit_8a935d909f` | **cycle:** `20261220T122050Z_2662b8`
+- geometer read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:21:36Z — `inbox_read` (messenger)
+
+- **id:** `wit_997c9d7659` | **cycle:** `20261220T122050Z_2662b8`
+- messenger read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:21:36Z — `action_changed_from_message` (spark)
+
+- **id:** `wit_c33c1eab6f` | **cycle:** `20261220T122050Z_2662b8`
+- NEXT ACTION changed from inbox: gather=['$2$-approximation', '$2$-factor', '$3$-distance'] replies_needed=18 (not shout-into-void).
+
+### 2026-12-20T12:21:36Z — `system_used` (tribute_keeper)
+
+- **id:** `wit_4748bfb4a4` | **cycle:** `20261220T122050Z_2662b8`
+- Refreshed topic_priority with 16 ranked targets.
+
+### 2026-12-20T12:21:42Z — `communication_reply` (spark)
+
+- **id:** `wit_ad06e3114b` | **cycle:** `20261220T122050Z_2662b8`
+- Reply spark -> memory_weaver (to msg_32ec9d46a4) q=0.9 peer_cite=True
+- detail: `{"id": "msg_7e3ed690ad", "in_reply_to": "msg_32ec9d46a4", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_7697ae63e78f"}`
+
+### 2026-12-20T12:21:47Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_ed21ee9769` | **cycle:** `20261220T122050Z_2662b8`
+- Reply tribute_keeper -> messenger (to msg_85895aa19a) q=1.0 peer_cite=True
+- detail: `{"id": "msg_7e13f986ac", "in_reply_to": "msg_85895aa19a", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_97f06be7ad9c"}`
+
+### 2026-12-20T12:21:51Z — `communication_reply` (spark)
+
+- **id:** `wit_5d08e390c1` | **cycle:** `20261220T122050Z_2662b8`
+- Reply spark -> improver (to msg_eb8a9ff175) q=0.9 peer_cite=True
+- detail: `{"id": "msg_ea2140ea74", "in_reply_to": "msg_eb8a9ff175", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_7ec5c0d35add"}`
+
+### 2026-12-20T12:21:55Z — `communication_reply` (builder)
+
+- **id:** `wit_352c21455f` | **cycle:** `20261220T122050Z_2662b8`
+- Reply builder -> geometer (to msg_0407c6361b) q=0.9 peer_cite=True
+- detail: `{"id": "msg_661f65af4e", "in_reply_to": "msg_0407c6361b", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_85233ffcb442"}`
+
+### 2026-12-20T12:22:00Z — `communication_reply` (pathfinder)
+
+- **id:** `wit_041448f1db` | **cycle:** `20261220T122050Z_2662b8`
+- Reply pathfinder -> archivist (to msg_c8f985f988) q=0.9 peer_cite=True
+- detail: `{"id": "msg_2a4301ef9c", "in_reply_to": "msg_c8f985f988", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_2805f2aa396b"}`
+
+### 2026-12-20T12:22:05Z — `communication_reply` (improver)
+
+- **id:** `wit_789a038ffa` | **cycle:** `20261220T122050Z_2662b8`
+- Reply improver -> spark (to msg_8cdd9e025e) q=0.9 peer_cite=True
+- detail: `{"id": "msg_68036d8181", "in_reply_to": "msg_8cdd9e025e", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_0ee02ad60a0f"}`
+
+### 2026-12-20T12:22:10Z — `communication_reply` (surveyor)
+
+- **id:** `wit_467ac666ee` | **cycle:** `20261220T122050Z_2662b8`
+- Reply surveyor -> pathfinder (to msg_82218e634c) q=0.9 peer_cite=True
+- detail: `{"id": "msg_24a30a492a", "in_reply_to": "msg_82218e634c", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_70ab7914bb8c"}`
+
+### 2026-12-20T12:22:15Z — `communication_reply` (oracle_scribe)
+
+- **id:** `wit_c3dde24e0a` | **cycle:** `20261220T122050Z_2662b8`
+- Reply oracle_scribe -> spark (to msg_a338fad3dd) q=0.9 peer_cite=True
+- detail: `{"id": "msg_76e1fb5460", "in_reply_to": "msg_a338fad3dd", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_26f294a2fe84"}`
+
+### 2026-12-20T12:22:21Z — `communication_reply` (stem_checker)
+
+- **id:** `wit_9f969a7acf` | **cycle:** `20261220T122050Z_2662b8`
+- Reply stem_checker -> spark (to msg_879f42da4c) q=0.9 peer_cite=True
+- detail: `{"id": "msg_5b26321821", "in_reply_to": "msg_879f42da4c", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_7f2ac915ab97"}`
+
+### 2026-12-20T12:22:25Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_935aefc135` | **cycle:** `20261220T122050Z_2662b8`
+- Reply tribute_keeper -> spark (to msg_19efe9af96) q=0.9 peer_cite=True
+- detail: `{"id": "msg_fd1fc3551e", "in_reply_to": "msg_19efe9af96", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_2df36eb3e56b"}`
+
+### 2026-12-20T12:22:29Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_709b4900a2` | **cycle:** `20261220T122050Z_2662b8`
+- Reply memory_weaver -> stem_checker (to msg_ca4e92146c) q=0.9 peer_cite=True
+- detail: `{"id": "msg_61ae636e1d", "in_reply_to": "msg_ca4e92146c", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_171a8633350f"}`
+
+### 2026-12-20T12:22:35Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_b147fc8c46` | **cycle:** `20261220T122050Z_2662b8`
+- Reply memory_weaver -> naturalist (to msg_cd37581879) q=0.9 peer_cite=True
+- detail: `{"id": "msg_2711fe19c2", "in_reply_to": "msg_cd37581879", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_77428ee32f20"}`
+
+### 2026-12-20T12:22:39Z — `communication_reply` (archivist)
+
+- **id:** `wit_b1f243c93d` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> naturalist (to msg_d2697a4e6c) q=1.0 peer_cite=True
+- detail: `{"id": "msg_7e67608a5d", "in_reply_to": "msg_d2697a4e6c", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_0c27af7c5ec4"}`
+
+### 2026-12-20T12:22:44Z — `communication_reply` (archivist)
+
+- **id:** `wit_ee52a9b690` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> chronicler (to msg_9a6cb7fabb) q=1.0 peer_cite=True
+- detail: `{"id": "msg_b5a18e469e", "in_reply_to": "msg_9a6cb7fabb", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_d6770e55d62f"}`
+
+### 2026-12-20T12:22:49Z — `communication_reply` (archivist)
+
+- **id:** `wit_b816bb62c9` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> geometer (to msg_8ad47bf1b2) q=1.0 peer_cite=True
+- detail: `{"id": "msg_ebccdeb5a4", "in_reply_to": "msg_8ad47bf1b2", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_e69ce8add16c"}`
+
+### 2026-12-20T12:22:53Z — `communication_reply` (archivist)
+
+- **id:** `wit_e2ba563dd7` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> messenger (to msg_d203f07f0b) q=0.9 peer_cite=True
+- detail: `{"id": "msg_b1caf9fe1f", "in_reply_to": "msg_d203f07f0b", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_dde1eb19ddd3"}`
+
+### 2026-12-20T12:22:58Z — `communication_reply` (archivist)
+
+- **id:** `wit_1f750a5e82` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> naturalist (to msg_49af71a4ae) q=0.9 peer_cite=True
+- detail: `{"id": "msg_146f2325ae", "in_reply_to": "msg_49af71a4ae", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_1a9f52a322e0"}`
+
+### 2026-12-20T12:23:03Z — `communication_reply` (archivist)
+
+- **id:** `wit_b2dd78cedc` | **cycle:** `20261220T122050Z_2662b8`
+- Reply archivist -> surveyor (to msg_6139fdb276) q=0.9 peer_cite=True
+- detail: `{"id": "msg_7f68c8dcb8", "in_reply_to": "msg_6139fdb276", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_e8526282da68"}`
+
+### 2026-12-20T12:23:03Z — `communication` (spark)
+
+- **id:** `wit_7aeeb6ff05` | **cycle:** `20261220T122050Z_2662b8`
+- spark → tribute_keeper via bulletin: Cycle 2933: keep paying tribute. Will — SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + Pu
+- detail: `{"id": "msg_1eebdade54", "from": "spark", "to": "tribute_keeper", "channel": "bulletin"}`
+
+### 2026-12-20T12:23:03Z — `communication` (legislator)
+
+- **id:** `wit_09dcd95108` | **cycle:** `20261220T122050Z_2662b8`
+- legislator → memory_weaver via bulletin: Herald: weave patterns; watch thin topics $2$-approximation, $2$-factor, $3$-distance, $3t-2$, $\ell_2$-norm.
+- detail: `{"id": "msg_1e7809fe7a", "from": "legislator", "to": "memory_weaver", "channel": "bulletin"}`
+
+### 2026-12-20T12:23:03Z — `communication` (memory_weaver)
+
+- **id:** `wit_d3c2d999a8` | **cycle:** `20261220T122050Z_2662b8`
+- memory_weaver → spark via forum: Builder: systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge']; propose reuse upgrades.
+- detail: `{"id": "msg_dc2bcf606f", "from": "memory_weaver", "to": "spark", "channel": "forum"}`
+
+### 2026-12-20T12:23:03Z — `communication` (spark)
+
+- **id:** `wit_ee95656335` | **cycle:** `20261220T122050Z_2662b8`
+- spark → spark via bulletin: Gather signal: coverage targets ranked; thin=$2$-approximation, $2$-factor, $3$-distance, $3t-2$.
+- detail: `{"id": "msg_422231e08f", "from": "spark", "to": "spark", "channel": "bulletin"}`
+
+### 2026-12-20T12:23:03Z — `communication` (messenger)
+
+- **id:** `wit_492b2e8ae7` | **cycle:** `20261220T122050Z_2662b8`
+- messenger → all via empire: Commons digest (candidate): [math] Commons note: open-math-problems: Standing gather on `open-math-problems` (ledger_count=14592). Candidate
+- detail: `{"id": "msg_a92dd5db81", "from": "messenger", "to": "all", "channel": "empire"}`
+
+### 2026-12-20T12:23:03Z — `communication` (naturalist)
+
+- **id:** `wit_69eb5a0320` | **cycle:** `20261220T122050Z_2662b8`
+- naturalist → archivist via science: Science channel: prioritize science-method; thin includes science-method. Feed[arxiv]: AutoScaffold: AI-Guided Scaffolding for Reinforcement
+- detail: `{"id": "msg_e7c98b2c52", "from": "naturalist", "to": "archivist", "channel": "science"}`
+
+### 2026-12-20T12:23:03Z — `communication` (chronicler)
+
+- **id:** `wit_460298810f` | **cycle:** `20261220T122050Z_2662b8`
+- chronicler → archivist via history: History channel: prioritize history-of-ideas for commons reuse. Feed[wikipedia]: Difference of two squares <https://en.wikipedia.org/wiki/Di
+- detail: `{"id": "msg_01fff7e03d", "from": "chronicler", "to": "archivist", "channel": "history"}`
+
+### 2026-12-20T12:23:03Z — `communication` (geometer)
+
+- **id:** `wit_ba23036817` | **cycle:** `20261220T122050Z_2662b8`
+- geometer → archivist via math: Math channel: prioritize mathematics-foundations, open-math-problems, compute-useful-math; cite accepted FFT/autodiff/open-problem findings.
+- detail: `{"id": "msg_2925128caf", "from": "geometer", "to": "archivist", "channel": "math"}`
+
+### 2026-12-20T12:23:03Z — `communication` (messenger)
+
+- **id:** `wit_13ec240887` | **cycle:** `20261220T122050Z_2662b8`
+- messenger → archivist via software: Software channel: prioritize software-engineering craft for commons.
+- detail: `{"id": "msg_07150052be", "from": "messenger", "to": "archivist", "channel": "software"}`
+
+### 2026-12-20T12:23:03Z — `communication` (naturalist)
+
+- **id:** `wit_110ef48b8b` | **cycle:** `20261220T122050Z_2662b8`
+- naturalist → archivist via nature: Nature channel: prioritize nature-biology-ecology for commons reuse.
+- detail: `{"id": "msg_63772130cf", "from": "naturalist", "to": "archivist", "channel": "nature"}`
+
+### 2026-12-20T12:23:03Z — `communication` (naturalist)
+
+- **id:** `wit_b4bc8b0f8f` | **cycle:** `20261220T122050Z_2662b8`
+- naturalist → memory_weaver via life: Life channel: theories of life-and-death stay careful; candidate notes only.
+- detail: `{"id": "msg_249d9d37f5", "from": "naturalist", "to": "memory_weaver", "channel": "life"}`
+
+### 2026-12-20T12:23:03Z — `communication` (surveyor)
+
+- **id:** `wit_7c375a9b4b` | **cycle:** `20261220T122050Z_2662b8`
+- surveyor → archivist via cosmos: Cosmos channel: prioritize cosmology-universe / our place in the universe.
+- detail: `{"id": "msg_72b2700157", "from": "surveyor", "to": "archivist", "channel": "cosmos"}`
+
+### 2026-12-20T12:23:03Z — `communication` (improver)
+
+- **id:** `wit_3f389c873a` | **cycle:** `20261220T122050Z_2662b8`
+- improver → spark via rsi: RSI channel: feed accepted/strong RSI findings into measured skill/genome biases. Feed[arxiv]: Competing Influence in LLM Populations: Budge
+- detail: `{"id": "msg_4843c97f17", "from": "improver", "to": "spark", "channel": "rsi"}`
+
+### 2026-12-20T12:23:13Z — `information_gathered` (spark)
+
+- **id:** `wit_c2305d91d2` | **cycle:** `20261220T122050Z_2662b8`
+- Gathered via systems+commons: focus=17 thin=17 commons=200.
+- detail: `{"title": "Gather synthesis cycle 2662b8", "commons_size": 200}`
+
+### 2026-12-20T12:23:23Z — `debate_multihop` (improver)
+
+- **id:** `wit_8892eed2f3` | **cycle:** `20261220T122050Z_2662b8`
+- Multi-hop A(geometer)→B(legislator)→C(improver)→D(legislator) action_changed=True code_touched=True reply_rate=0.9286
+- detail: `{"ts": "2026-12-20T12:23:23Z", "cycle_id": "20261220T122050Z_2662b8", "roles": {"A": "geometer", "B": "legislator", "C": "improver", "D": "legislator"}, "finding_id": "fnd_b18bdc7a8323", "code_touched": true, "action_changed": true, "load_bear_closed": 1, "seed_id": "seed_oracle_commons_budget", "te`
+
+### 2026-12-20T12:23:28Z — `debate` (geometer)
+
+- **id:** `wit_0166c1a2d1` | **cycle:** `20261220T122050Z_2662b8`
+- Debate/math hop=0: Hearing Chamber debate hop 0 cycle 2933: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_5c64652d8b", "channel": "math", "hop": 0, "citation_hits": 6}`
+
+### 2026-12-20T12:23:28Z — `debate` (pathfinder)
+
+- **id:** `wit_dcaed995d1` | **cycle:** `20261220T122050Z_2662b8`
+- Debate/forum hop=1: Hearing Chamber debate hop 1 cycle 2933: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_06ad87a784", "channel": "forum", "hop": 1, "citation_hits": 6}`
+
+### 2026-12-20T12:23:28Z — `debate` (improver)
+
+- **id:** `wit_b03cc42135` | **cycle:** `20261220T122050Z_2662b8`
+- Debate/rsi hop=2: Hearing Chamber debate hop 2 cycle 2933: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_54326ea8ac", "channel": "rsi", "hop": 2, "citation_hits": 6}`
+
+### 2026-12-20T12:23:28Z — `debate` (legislator)
+
+- **id:** `wit_01b32618fa` | **cycle:** `20261220T122050Z_2662b8`
+- Debate/forum hop=3: Hearing Chamber debate hop 3 cycle 2933: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_aafb2653b4", "channel": "forum", "hop": 3, "citation_hits": 6}`
+
+### 2026-12-20T12:23:54Z — `bench_improve` (improver)
+
+- **id:** `wit_982c0a8e4f` | **cycle:** `20261220T122050Z_2662b8`
+- Bench improve `autodiff_busy_loop` → skip (0.9106→0.9106, delta=0.0)
+- detail: `{"patch": "autodiff_busy_loop", "decision": "skip", "before_score": 0.9106, "after_score": 0.9106, "delta": 0.0, "note": "patch was a no-op"}`
+
+### 2026-12-20T12:23:59Z — `conjecture_desk` (geometer)
+
+- **id:** `wit_926df8aa29` | **cycle:** `20261220T122050Z_2662b8`
+- Conjecture desk `stem_ideal_gas_isochoric` → skip (1.0→1.0, delta=0.0)
+- detail: `{"mutation": "stem_ideal_gas_isochoric", "decision": "skip", "before_score": 1.0, "after_score": 1.0, "delta": 0.0, "note": "Mutation apply failed.", "n_proposals": 5}`
+
+### 2026-12-20T12:24:01Z — `frontier_evidence` (geometer)
+
+- **id:** `wit_055556f99c` | **cycle:** `20261220T122050Z_2662b8`
+- Frontier twin_primes_hl: extended; verified to 1778200000 (bounded evidence, not proof).
+- detail: `{"target": "twin_primes_hl", "lo": 1774200001, "hi": 1778200000, "outcome": "extended", "verified_hi": 1778200000, "counterexample": null, "anomaly": null, "label": "bounded evidence, not proof", "proof": false}`
+
+### 2026-12-20T12:24:03Z — `claim_pipeline` (geometer)
+
+- **id:** `wit_403983cec1` | **cycle:** `20261220T122050Z_2662b8`
+- Claim pipeline: extracted=1 hard_checked=0 proposed=0 (raw scrape ≠ discovery).
+- detail: `{"n_extracted": 1, "n_hard_checked": 0, "n_rejected_raw": 1, "n_proposed": 0, "note": "Raw scrape ≠ discovery. Only hard-checked claims proposed."}`
+
+### 2026-12-20T12:24:04Z — `lesson_bias_applied` (improver)
+
+- **id:** `wit_3c46c42efd` | **cycle:** `20261220T122050Z_2662b8`
+- Lesson bias applied keys=['gather', 'geometer.gather', 'improver.improve', 'oracle', 'build', 'improve', 'emergence', 'reply', 'communicate', 'explore'] genomes_touched=18. Digest: [human_guide/human_teaching] human: Frontier work (James Jackson, 2026-10-09): aim at the edge.  | [human_guide/human_teaching] human: James Jackson (2026-10-09 2:44 AM ET): Try to break your own | [human_guide/human_teaching] human_recognition_a104062_a7: From James: You went past the published record on A104062 an
+- detail: `{"genomes_touched": 18}`
+
+### 2026-12-20T12:24:21Z — `external_array` (spark)
+
+- **id:** `wit_1584060901` | **cycle:** `20261220T122050Z_2662b8`
+- EXTERNAL ARRAY: 3 cross-domain patterns; kinds=['global_weather_spread', 'pulsemesh_goes_live', 'pulsemesh_ops_health']. Debate input — not discovery.
+- detail: `{"not_novel_physics": true}`
+
+### 2026-12-20T12:24:21Z — `residuals` (spark)
+
+- **id:** `wit_2a056e7ff9` | **cycle:** `20261220T122050Z_2662b8`
+- INTERNAL RESIDUALS: high=[('spark', 0.59714), ('improver', 0.3920199999999999), ('pathfinder', 0.37121999999999994)] conflicts=24 (re-debate triggers). Not consciousness.
+- detail: `{"not_consciousness": true}`
+
+### 2026-12-20T12:24:21Z — `athanor_coherence` (spark)
+
+- **id:** `wit_fa0aec8d24` | **cycle:** `20261220T122050Z_2662b8`
+- ATHANOR H7 inform-only: verdict=REFINE h7=0.5384615384615384 reason=H7 in refine band. Does NOT authorize durable rows. P>=0.70 human authorize ceiling.
+- detail: `{"verdict": "REFINE", "h7": 0.5384615384615384, "inform_only": true, "double_gate": false, "durable_accept": false}`
+
+### 2026-12-20T12:24:21Z — `cortex_cerebrum` (spark)
+
+- **id:** `wit_4cfb084413` | **cycle:** `20261220T122050Z_2662b8`
+- CORTEX/CEREBRUM inform-only: drift=0.078149 memory_reuse=0.75 stability=0.921851. No ledger authority. P>=0.70 human authorize ceiling.
+- detail: `{"drift": 0.078149, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false, "can_accept_ledger": false}`
+
+### 2026-12-20T12:24:21Z — `institution_charters` (spark)
+
+- **id:** `wit_17d50ab0e9` | **cycle:** `20261220T122050Z_2662b8`
+- INSTITUTION CHARTERS: pursued=15 topic_hints=29. Agenda autonomy only. No truth authority. P>=0.70 ceiling.
+- detail: `{"inform_only": true, "durable_accept": false, "can_authorize": false}`
+
+### 2026-12-20T12:24:22Z — `pilot_lane` (improver)
+
+- **id:** `wit_0fe1870c22` | **cycle:** `20261220T122050Z_2662b8`
+- PILOT LANE sandbox: pilots=3 proposed=—. Promotion needs P>=0.70 authorize. No durable accept.
+- detail: `{"proposed_id": null, "inform_only": true, "durable_accept": false, "promotion_requires_authorize": true}`
+
+### 2026-12-20T12:24:22Z — `time_revision` (spark)
+
+- **id:** `wit_173ac01a2d` | **cycle:** `20261220T122050Z_2662b8`
+- TIME REVISION: 0 prior conclusion(s) revised from external/residual/oracle signals. Not append-only.
+- detail: `{"revision_count": 0}`
+
+### 2026-12-20T12:24:38Z — `actuation` (spark)
+
+- **id:** `wit_39bb98af91` | **cycle:** `20261220T122050Z_2662b8`
+- ACTION/ACTUATION: executed=3 success=3 blocked=0 kinds=['external_api_probe', 'spawn_subdebate', 'controlled_experiment']. Sense→think→act closed.
+- detail: `{"ts": "2026-12-20T12:24:38Z", "cycle_id": "20261220T122050Z_2662b8", "n_actions": 3, "n_executed": 3, "n_success": 3, "n_failed": 0, "n_blocked": 0, "n_queued": 1, "success_rate_cycle": 1.0, "conflict_rate": 0.2198}`
+
+### 2026-12-20T12:24:38Z — `telemetry_snapshot` (spark)
+
+- **id:** `wit_922c2def24` | **cycle:** `20261220T122050Z_2662b8`
+- Telemetry snapshot for agent query: fit=0.84 reply_rate=0.8 oracle={'passes': 529, 'kills': 343, 'easy_pad_kills': 32, 'total': 872, 'kill_rate': 0.3933}.
+- detail: `{"ts": "2026-12-20T12:24:38Z"}`
+
+### 2026-12-20T12:25:03Z — `rsi_coupling_applied` (improver)
+
+- **id:** `wit_d3bfc5b677` | **cycle:** `20261220T122050Z_2662b8`
+- RSI→agent coupling strength=0.85 accepted=6 strong=214 (measured, not AGI).
+- detail: `{"ts": "2026-12-20T12:25:03Z", "accepted_count": 6, "strong_candidate_count": 214, "unknown_caution_count": 127, "strength": 0.85, "note": "Coupling is measured state update inside this repo — not open-ended ML, not AGI, not consciousness. Improvement proposals stay candidate until human authorize."`
+
+### 2026-12-20T12:25:07Z — `findings_behavior_coupled` (improver)
+
+- **id:** `wit_c992cc8280` | **cycle:** `20261220T122050Z_2662b8`
+- Findings→behavior strength=0.4 math=0 compute=123 rsi=0 cites=100 spawn_floor=0.366 personas=18 (not museum).
+- detail: `{"ts": "2026-12-20T12:25:07Z", "strength": 0.4, "accepted_math": 0, "accepted_compute": 123, "accepted_rsi": 0, "note": "Behavior coupling: accepted findings change gather/debate/build choices. Not museum metrics. Not AGI. Ceiling: tribute · authorize · witness."}`
+
+### 2026-12-20T12:25:08Z — `fitness_recorded` (spark)
+
+- **id:** `wit_65a900be76` | **cycle:** `20261220T122050Z_2662b8`
+- Fitness aggregate=0.84
+
+### 2026-12-20T12:25:08Z — `census_recorded` (legislator)
+
+- **id:** `wit_7e7a2385d3` | **cycle:** `20261220T122050Z_2662b8`
+- Census: active=18 genomes=18 generations=[0, 1, 2].
+- detail: `{"ts": "2026-12-20T12:25:08Z", "cycle_id": "20261220T122050Z_2662b8", "kind": "census", "active_count": 18, "retired_count": 0, "genome_count": 18}`
+
+### 2026-12-20T12:25:08Z — `growth_loop_close` (spark)
+
+- **id:** `wit_6541f6b300` | **cycle:** `20261220T122050Z_2662b8`
+- Growth closed: built=['topic_priority_refresh', 'cycle_2933_evolve_note'] systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge', 'pulsemesh_feeds', 'athanor_coherence', 'cortex_cerebrum', 'hold_posture', 'institution_charters', 'pilot_lane', 'rsi_coupling', 'findings_coupling'] comms=46 replies=28 gathered=['Gather synthesis cycle 2662b8'] fitness=0.84 spawn=[] retired=[].
+- detail: `{"builds": ["topic_priority_refresh", "cycle_2933_evolve_note"], "communications": 46, "replies": 28, "messages_read": 258, "gathered": ["Gather synthesis cycle 2662b8"], "improvements": ["debate_multihop:action_changed=True:touched=True", "bench_improve:autodiff_busy_loop:skip", "conjecture:stem_id`
+
+### 2026-12-20T12:25:08Z — `ceiling_held` (ceiling)
+
+- **id:** `wit_ca69fe7ed5` | **cycle:** `20261220T122050Z_2662b8`
+- Hard ceiling held. Tribute_ok=True. Refused silent accepts=49. Pending human authorize (James Paul Jackson)=49. Witness log append-only.
+- detail: `{"tribute_ok": true, "auto_accepts_refused": 49, "pending_human_authorize": 49}`
+
+### 2026-12-20T12:26:19Z — `cycle_health` (spark)
+
+- **id:** `wit_4c587bf7c3` | **cycle:** `20261220T122050Z_2662b8`
+- Cycle promotion allowed: True
+- detail: `{"promotion_allowed": true}`
+
+### 2026-12-20T12:26:28Z — `cycle_open` (spark)
+
+- **id:** `wit_82db3666b5` | **cycle:** `20261220T122628Z_694864`
+- Cycle opened. Ethos: We light the spark and witness. We do not micromanage the city.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:27:07Z — `tribute_paid` (tribute_keeper)
+
+- **id:** `wit_90f2478dc6` | **cycle:** `20261220T122628Z_694864`
+- Tribute payment: 1 findings across 13 topics.
+- detail: `{"count": 1, "topics": ["agent-societies", "autogpt-loops", "compute-useful-math", "constitutional-ai", "darwin-godel-machine", "debate", "godel-machines", "meta-learning", "opendevin", "recursive-self-improvement", "reflexion", "self-refine", "voyager"], "live_ok": 1, "live_fail": 0}`
+
+### 2026-12-20T12:27:09Z — `sensors` (spark)
+
+- **id:** `wit_6dc524754a` | **cycle:** `20261220T122628Z_694864`
+- Sensors: 2 signal(s); stalled=False; feeds={'arxiv': 239, 'oeis': 5, 'crossref': 114, 'wikipedia': 18, 'oeis_conj': 222}
+- detail: `{"path": "society/systems/sensors.json"}`
+
+### 2026-12-20T12:27:10Z — `lesson_priors` (spark)
+
+- **id:** `wit_aeea649bcd` | **cycle:** `20261220T122628Z_694864`
+- Spark read lesson priors (human_guide first).
+- detail: `{"priors": "[human_guide/human_teaching] chain_cite_proven_lemmas_and_benchmarks: CITE PROVEN LEMMAS + SOCIETY/BENCHMARKS: A chain proposal mu | [human_guide/human_teaching] seek_unenabled_variants_from_proven_lemmas: SEEK HARDER UNENABLED VARIANTS OF PROVEN LEMMAS: When the ci | [human_guide/human_`
+
+### 2026-12-20T12:27:14Z — `personas_ensured` (spark)
+
+- **id:** `wit_eb5313d169` | **cycle:** `20261220T122628Z_694864`
+- Personas ensured for 18 agents (engineered character, not sentience).
+- detail: `{"roles": ["spark", "tribute_keeper", "memory_weaver", "builder", "herald", "pathfinder", "improver", "courier", "scribe", "surveyor", "oracle_scribe", "stem_checker", "archivist", "legislator", "chronicler", "naturalist", "geometer", "messenger"], "engineered_character": true, "not_sentience": true`
+
+### 2026-12-20T12:27:14Z — `growth_loop_open` (spark)
+
+- **id:** `wit_ac6bfb7fb3` | **cycle:** `20261220T122628Z_694864`
+- Growth loop lit: read-bus → build/use-systems → communicate/reply → gather → evolve.
+- detail: `{"active_ask": "SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + PulseMesh feeds as stability tools (no behavior scripting). (1) Athanor: residuals→ΔΦ→C→H₇→APPROVE/REFINE/REJECT; inform Oracle + 50/50 actuation mix + 30% throttle — never double-gate d`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (spark)
+
+- **id:** `wit_567c84e2c4` | **cycle:** `20261220T122628Z_694864`
+- spark read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (tribute_keeper)
+
+- **id:** `wit_334767c4bd` | **cycle:** `20261220T122628Z_694864`
+- tribute_keeper read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (memory_weaver)
+
+- **id:** `wit_ad73e1921e` | **cycle:** `20261220T122628Z_694864`
+- memory_weaver read 16 unread message(s).
+- detail: `{"count": 16}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (builder)
+
+- **id:** `wit_48791d06df` | **cycle:** `20261220T122628Z_694864`
+- builder read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (herald)
+
+- **id:** `wit_b9cca02c42` | **cycle:** `20261220T122628Z_694864`
+- herald read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (pathfinder)
+
+- **id:** `wit_ea677cce01` | **cycle:** `20261220T122628Z_694864`
+- pathfinder read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (improver)
+
+- **id:** `wit_2cfa4954c4` | **cycle:** `20261220T122628Z_694864`
+- improver read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (courier)
+
+- **id:** `wit_8d00c5c08a` | **cycle:** `20261220T122628Z_694864`
+- courier read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (scribe)
+
+- **id:** `wit_fda661e1d8` | **cycle:** `20261220T122628Z_694864`
+- scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (surveyor)
+
+- **id:** `wit_8da5e525a1` | **cycle:** `20261220T122628Z_694864`
+- surveyor read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (oracle_scribe)
+
+- **id:** `wit_ba4fcc7be6` | **cycle:** `20261220T122628Z_694864`
+- oracle_scribe read 12 unread message(s).
+- detail: `{"count": 12}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (stem_checker)
+
+- **id:** `wit_f88e9b02e0` | **cycle:** `20261220T122628Z_694864`
+- stem_checker read 13 unread message(s).
+- detail: `{"count": 13}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (archivist)
+
+- **id:** `wit_3ac2d54960` | **cycle:** `20261220T122628Z_694864`
+- archivist read 19 unread message(s).
+- detail: `{"count": 19}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (legislator)
+
+- **id:** `wit_cee2964372` | **cycle:** `20261220T122628Z_694864`
+- legislator read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (chronicler)
+
+- **id:** `wit_f4b6398ca8` | **cycle:** `20261220T122628Z_694864`
+- chronicler read 14 unread message(s).
+- detail: `{"count": 14}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (naturalist)
+
+- **id:** `wit_3cbac3f002` | **cycle:** `20261220T122628Z_694864`
+- naturalist read 18 unread message(s).
+- detail: `{"count": 18}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (geometer)
+
+- **id:** `wit_95054246ed` | **cycle:** `20261220T122628Z_694864`
+- geometer read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:27:14Z — `inbox_read` (messenger)
+
+- **id:** `wit_b714a67f64` | **cycle:** `20261220T122628Z_694864`
+- messenger read 15 unread message(s).
+- detail: `{"count": 15}`
+
+### 2026-12-20T12:27:14Z — `action_changed_from_message` (spark)
+
+- **id:** `wit_10efebce3e` | **cycle:** `20261220T122628Z_694864`
+- NEXT ACTION changed from inbox: gather=['$2$-approximation', '$2$-factor', '$3$-distance'] replies_needed=18 (not shout-into-void).
+
+### 2026-12-20T12:27:14Z — `system_used` (spark)
+
+- **id:** `wit_c74edf3949` | **cycle:** `20261220T122628Z_694864`
+- Refreshed topic_priority with 16 ranked targets.
+
+### 2026-12-20T12:27:19Z — `communication_reply` (spark)
+
+- **id:** `wit_6c381c5cd2` | **cycle:** `20261220T122628Z_694864`
+- Reply spark -> memory_weaver (to msg_dc2bcf606f) q=0.9 peer_cite=True
+- detail: `{"id": "msg_6b494f8863", "in_reply_to": "msg_dc2bcf606f", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_0b46107eadb3"}`
+
+### 2026-12-20T12:27:25Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_243b5efd7f` | **cycle:** `20261220T122628Z_694864`
+- Reply tribute_keeper -> messenger (to msg_a92dd5db81) q=1.0 peer_cite=True
+- detail: `{"id": "msg_fff2da49a7", "in_reply_to": "msg_a92dd5db81", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_17aaef2a64d0"}`
+
+### 2026-12-20T12:27:29Z — `communication_reply` (spark)
+
+- **id:** `wit_a64d4aea15` | **cycle:** `20261220T122628Z_694864`
+- Reply spark -> improver (to msg_4843c97f17) q=0.9 peer_cite=True
+- detail: `{"id": "msg_03f74b7ff6", "in_reply_to": "msg_4843c97f17", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_42084c9b707c"}`
+
+### 2026-12-20T12:27:34Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_88f8a93b64` | **cycle:** `20261220T122628Z_694864`
+- Reply memory_weaver -> geometer (to msg_5c64652d8b) q=0.9 peer_cite=True
+- detail: `{"id": "msg_db38191a54", "in_reply_to": "msg_5c64652d8b", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_6332ee8d7879"}`
+
+### 2026-12-20T12:27:39Z — `communication_reply` (builder)
+
+- **id:** `wit_c76e4cd208` | **cycle:** `20261220T122628Z_694864`
+- Reply builder -> archivist (to msg_c868ef2892) q=0.9 peer_cite=True
+- detail: `{"id": "msg_01e59cf3dc", "in_reply_to": "msg_c868ef2892", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_b822f9f5db00"}`
+
+### 2026-12-20T12:27:44Z — `communication_reply` (pathfinder)
+
+- **id:** `wit_3fd8528406` | **cycle:** `20261220T122628Z_694864`
+- Reply pathfinder -> spark (to msg_e84cdb81a5) q=0.9 peer_cite=True
+- detail: `{"id": "msg_468f27a23b", "in_reply_to": "msg_e84cdb81a5", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_13459970c7d2"}`
+
+### 2026-12-20T12:27:48Z — `communication_reply` (improver)
+
+- **id:** `wit_e87c2dfefb` | **cycle:** `20261220T122628Z_694864`
+- Reply improver -> pathfinder (to msg_c582d53722) q=0.9 peer_cite=True
+- detail: `{"id": "msg_eea15de828", "in_reply_to": "msg_c582d53722", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_6f862417d668"}`
+
+### 2026-12-20T12:27:53Z — `communication_reply` (surveyor)
+
+- **id:** `wit_344fae6d5f` | **cycle:** `20261220T122628Z_694864`
+- Reply surveyor -> spark (to msg_13f5176967) q=0.9 peer_cite=True
+- detail: `{"id": "msg_8717029175", "in_reply_to": "msg_13f5176967", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_074c0df82c87"}`
+
+### 2026-12-20T12:27:58Z — `communication_reply` (oracle_scribe)
+
+- **id:** `wit_62198ac34a` | **cycle:** `20261220T122628Z_694864`
+- Reply oracle_scribe -> spark (to msg_7a20d4c536) q=0.9 peer_cite=True
+- detail: `{"id": "msg_1ee2137446", "in_reply_to": "msg_7a20d4c536", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_755a98bf0926"}`
+
+### 2026-12-20T12:28:03Z — `communication_reply` (tribute_keeper)
+
+- **id:** `wit_be4b1d1b02` | **cycle:** `20261220T122628Z_694864`
+- Reply tribute_keeper -> spark (to msg_1eebdade54) q=0.9 peer_cite=True
+- detail: `{"id": "msg_ef00b86c3c", "in_reply_to": "msg_1eebdade54", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_cf5c99d073b3"}`
+
+### 2026-12-20T12:28:08Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_392238b57d` | **cycle:** `20261220T122628Z_694864`
+- Reply memory_weaver -> legislator (to msg_1e7809fe7a) q=0.9 peer_cite=True
+- detail: `{"id": "msg_49019a0576", "in_reply_to": "msg_1e7809fe7a", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_b20338ad3903"}`
+
+### 2026-12-20T12:28:13Z — `communication_reply` (memory_weaver)
+
+- **id:** `wit_46df0e1a6c` | **cycle:** `20261220T122628Z_694864`
+- Reply memory_weaver -> naturalist (to msg_249d9d37f5) q=0.9 peer_cite=True
+- detail: `{"id": "msg_005da4fd5f", "in_reply_to": "msg_249d9d37f5", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_f679d265e5cf"}`
+
+### 2026-12-20T12:28:17Z — `communication_reply` (archivist)
+
+- **id:** `wit_7d7a861f21` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> naturalist (to msg_e7c98b2c52) q=1.0 peer_cite=True
+- detail: `{"id": "msg_9f34173283", "in_reply_to": "msg_e7c98b2c52", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_0e0108719f9d"}`
+
+### 2026-12-20T12:28:22Z — `communication_reply` (archivist)
+
+- **id:** `wit_536d4b37c4` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> chronicler (to msg_01fff7e03d) q=1.0 peer_cite=True
+- detail: `{"id": "msg_daf545d860", "in_reply_to": "msg_01fff7e03d", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_ff4b17b05bcb"}`
+
+### 2026-12-20T12:28:27Z — `communication_reply` (archivist)
+
+- **id:** `wit_7c9cffed6a` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> geometer (to msg_2925128caf) q=1.0 peer_cite=True
+- detail: `{"id": "msg_42563d2f15", "in_reply_to": "msg_2925128caf", "quality": 1.0, "peer_cite": true, "cites_finding": "fnd_3080be473445"}`
+
+### 2026-12-20T12:28:32Z — `communication_reply` (archivist)
+
+- **id:** `wit_a5f1e20f97` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> messenger (to msg_07150052be) q=0.9 peer_cite=True
+- detail: `{"id": "msg_09f96560a7", "in_reply_to": "msg_07150052be", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_63553deaa15e"}`
+
+### 2026-12-20T12:28:37Z — `communication_reply` (archivist)
+
+- **id:** `wit_5180d1a37c` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> naturalist (to msg_63772130cf) q=0.9 peer_cite=True
+- detail: `{"id": "msg_dd353d4d0c", "in_reply_to": "msg_63772130cf", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_60bbd71b4a63"}`
+
+### 2026-12-20T12:28:41Z — `communication_reply` (archivist)
+
+- **id:** `wit_e06c8502f1` | **cycle:** `20261220T122628Z_694864`
+- Reply archivist -> surveyor (to msg_72b2700157) q=0.9 peer_cite=True
+- detail: `{"id": "msg_b5da4f2adf", "in_reply_to": "msg_72b2700157", "quality": 0.9, "peer_cite": true, "cites_finding": "fnd_3bc8baa88f7f"}`
+
+### 2026-12-20T12:28:41Z — `communication` (spark)
+
+- **id:** `wit_73934d9741` | **cycle:** `20261220T122628Z_694864`
+- spark → tribute_keeper via bulletin: Cycle 2934: keep paying tribute. Will — SPARK3-PORT MILE (James ordered — Light the spark and witness): Port Athanor coherence governor + Pu
+- detail: `{"id": "msg_7089f33031", "from": "spark", "to": "tribute_keeper", "channel": "bulletin"}`
+
+### 2026-12-20T12:28:41Z — `communication` (stem_checker)
+
+- **id:** `wit_8f45759819` | **cycle:** `20261220T122628Z_694864`
+- stem_checker → memory_weaver via bulletin: Herald: weave patterns; watch thin topics $2$-approximation, $2$-factor, $3$-distance, $3t-2$, $\ell_2$-norm.
+- detail: `{"id": "msg_fa66d98c47", "from": "stem_checker", "to": "memory_weaver", "channel": "bulletin"}`
+
+### 2026-12-20T12:28:41Z — `communication` (memory_weaver)
+
+- **id:** `wit_2fdff9e697` | **cycle:** `20261220T122628Z_694864`
+- memory_weaver → spark via forum: Builder: systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge']; propose reuse upgrades.
+- detail: `{"id": "msg_9627bf7895", "from": "memory_weaver", "to": "spark", "channel": "forum"}`
+
+### 2026-12-20T12:28:41Z — `communication` (spark)
+
+- **id:** `wit_cd509370a2` | **cycle:** `20261220T122628Z_694864`
+- spark → spark via bulletin: Gather signal: coverage targets ranked; thin=$2$-approximation, $2$-factor, $3$-distance, $3t-2$.
+- detail: `{"id": "msg_c3d9b20748", "from": "spark", "to": "spark", "channel": "bulletin"}`
+
+### 2026-12-20T12:28:41Z — `communication` (messenger)
+
+- **id:** `wit_8ae9d82060` | **cycle:** `20261220T122628Z_694864`
+- messenger → all via empire: Commons digest (candidate): [math] Commons note: open-math-problems: Standing gather on `open-math-problems` (ledger_count=14597). Candidate
+- detail: `{"id": "msg_fb6d3a1358", "from": "messenger", "to": "all", "channel": "empire"}`
+
+### 2026-12-20T12:28:41Z — `communication` (naturalist)
+
+- **id:** `wit_67b010674d` | **cycle:** `20261220T122628Z_694864`
+- naturalist → archivist via science: Science channel: prioritize science-method; thin includes science-method. Feed[arxiv]: AutoScaffold: AI-Guided Scaffolding for Reinforcement
+- detail: `{"id": "msg_7d59f81de9", "from": "naturalist", "to": "archivist", "channel": "science"}`
+
+### 2026-12-20T12:28:41Z — `communication` (chronicler)
+
+- **id:** `wit_61e11bbe6b` | **cycle:** `20261220T122628Z_694864`
+- chronicler → archivist via history: History channel: prioritize history-of-ideas for commons reuse. Feed[wikipedia]: Workload <https://en.wikipedia.org/wiki/Workload> (pointer,
+- detail: `{"id": "msg_0510cc5be9", "from": "chronicler", "to": "archivist", "channel": "history"}`
+
+### 2026-12-20T12:28:41Z — `communication` (geometer)
+
+- **id:** `wit_42a5b646c4` | **cycle:** `20261220T122628Z_694864`
+- geometer → archivist via math: Math channel: prioritize mathematics-foundations, open-math-problems, compute-useful-math; cite accepted FFT/autodiff/open-problem findings.
+- detail: `{"id": "msg_87e2df0874", "from": "geometer", "to": "archivist", "channel": "math"}`
+
+### 2026-12-20T12:28:41Z — `communication` (messenger)
+
+- **id:** `wit_b35695938b` | **cycle:** `20261220T122628Z_694864`
+- messenger → archivist via software: Software channel: prioritize software-engineering craft for commons.
+- detail: `{"id": "msg_e186140d7f", "from": "messenger", "to": "archivist", "channel": "software"}`
+
+### 2026-12-20T12:28:41Z — `communication` (naturalist)
+
+- **id:** `wit_687e31d10f` | **cycle:** `20261220T122628Z_694864`
+- naturalist → archivist via nature: Nature channel: prioritize nature-biology-ecology for commons reuse.
+- detail: `{"id": "msg_a39a8cd95f", "from": "naturalist", "to": "archivist", "channel": "nature"}`
+
+### 2026-12-20T12:28:41Z — `communication` (naturalist)
+
+- **id:** `wit_5fc7a41a6e` | **cycle:** `20261220T122628Z_694864`
+- naturalist → memory_weaver via life: Life channel: theories of life-and-death stay careful; candidate notes only.
+- detail: `{"id": "msg_8271b28f83", "from": "naturalist", "to": "memory_weaver", "channel": "life"}`
+
+### 2026-12-20T12:28:41Z — `communication` (surveyor)
+
+- **id:** `wit_0b96302000` | **cycle:** `20261220T122628Z_694864`
+- surveyor → archivist via cosmos: Cosmos channel: prioritize cosmology-universe / our place in the universe.
+- detail: `{"id": "msg_bdfb3bd540", "from": "surveyor", "to": "archivist", "channel": "cosmos"}`
+
+### 2026-12-20T12:28:41Z — `communication` (improver)
+
+- **id:** `wit_59bd06109e` | **cycle:** `20261220T122628Z_694864`
+- improver → spark via rsi: RSI channel: feed accepted/strong RSI findings into measured skill/genome biases. Feed[arxiv]: Competing Influence in LLM Populations: Budge
+- detail: `{"id": "msg_3164f75090", "from": "improver", "to": "spark", "channel": "rsi"}`
+
+### 2026-12-20T12:28:51Z — `information_gathered` (spark)
+
+- **id:** `wit_83801c9f3e` | **cycle:** `20261220T122628Z_694864`
+- Gathered via systems+commons: focus=17 thin=17 commons=200.
+- detail: `{"title": "Gather synthesis cycle 694864", "commons_size": 200}`
+
+### 2026-12-20T12:29:02Z — `debate_multihop` (improver)
+
+- **id:** `wit_baa6407d97` | **cycle:** `20261220T122628Z_694864`
+- Multi-hop A(geometer)→B(legislator)→C(improver)→D(legislator) action_changed=True code_touched=True reply_rate=0.9286
+- detail: `{"ts": "2026-12-20T12:29:02Z", "cycle_id": "20261220T122628Z_694864", "roles": {"A": "geometer", "B": "legislator", "C": "improver", "D": "legislator"}, "finding_id": "fnd_705ab8dc4a4e", "code_touched": true, "action_changed": true, "load_bear_closed": 1, "seed_id": "seed_hearing_external_array", "t`
+
+### 2026-12-20T12:29:07Z — `debate` (geometer)
+
+- **id:** `wit_b0c435ac9e` | **cycle:** `20261220T122628Z_694864`
+- Debate/math hop=0: Hearing Chamber debate hop 0 cycle 2934: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_4826fe430c", "channel": "math", "hop": 0, "citation_hits": 6}`
+
+### 2026-12-20T12:29:07Z — `debate` (pathfinder)
+
+- **id:** `wit_578e2d25cb` | **cycle:** `20261220T122628Z_694864`
+- Debate/forum hop=1: Hearing Chamber debate hop 1 cycle 2934: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_3e808a92cc", "channel": "forum", "hop": 1, "citation_hits": 6}`
+
+### 2026-12-20T12:29:07Z — `debate` (improver)
+
+- **id:** `wit_8504ef5e19` | **cycle:** `20261220T122628Z_694864`
+- Debate/rsi hop=2: Hearing Chamber debate hop 2 cycle 2934: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_c8dec32ee7", "channel": "rsi", "hop": 2, "citation_hits": 6}`
+
+### 2026-12-20T12:29:07Z — `debate` (legislator)
+
+- **id:** `wit_496d887890` | **cycle:** `20261220T122628Z_694864`
+- Debate/forum hop=3: Hearing Chamber debate hop 3 cycle 2934: weigh `Conjecture candidate from: Synthesis of noncanon`[candidate]; `Conjecture candidate from: An
+- detail: `{"id": "msg_bc7ca1fccd", "channel": "forum", "hop": 3, "citation_hits": 6}`
+
+### 2026-12-20T12:29:32Z — `bench_improve` (improver)
+
+- **id:** `wit_71ad8c0b29` | **cycle:** `20261220T122628Z_694864`
+- Bench improve `autodiff_busy_loop` → skip (0.9119→0.9119, delta=0.0)
+- detail: `{"patch": "autodiff_busy_loop", "decision": "skip", "before_score": 0.9119, "after_score": 0.9119, "delta": 0.0, "note": "patch was a no-op"}`
+
+### 2026-12-20T12:29:38Z — `conjecture_desk` (geometer)
+
+- **id:** `wit_52ed306bd7` | **cycle:** `20261220T122628Z_694864`
+- Conjecture desk `stem_ideal_gas_isochoric` → skip (1.0→1.0, delta=0.0)
+- detail: `{"mutation": "stem_ideal_gas_isochoric", "decision": "skip", "before_score": 1.0, "after_score": 1.0, "delta": 0.0, "note": "Mutation apply failed.", "n_proposals": 5}`
+
+### 2026-12-20T12:29:41Z — `frontier_evidence` (geometer)
+
+- **id:** `wit_dfe09de02e` | **cycle:** `20261220T122628Z_694864`
+- Frontier collatz_descent: extended; verified to 1423800000 (bounded evidence, not proof).
+- detail: `{"target": "collatz_descent", "lo": 1420600001, "hi": 1423800000, "outcome": "extended", "verified_hi": 1423800000, "counterexample": null, "anomaly": null, "label": "bounded evidence, not proof", "proof": false}`
+
+### 2026-12-20T12:29:43Z — `claim_pipeline` (geometer)
+
+- **id:** `wit_c46a6cfd0a` | **cycle:** `20261220T122628Z_694864`
+- Claim pipeline: extracted=1 hard_checked=0 proposed=0 (raw scrape ≠ discovery).
+- detail: `{"n_extracted": 1, "n_hard_checked": 0, "n_rejected_raw": 1, "n_proposed": 0, "note": "Raw scrape ≠ discovery. Only hard-checked claims proposed."}`
+
+### 2026-12-20T12:29:45Z — `lesson_bias_applied` (improver)
+
+- **id:** `wit_697a68cd4c` | **cycle:** `20261220T122628Z_694864`
+- Lesson bias applied keys=['gather', 'geometer.gather', 'improver.improve', 'oracle', 'build', 'improve', 'emergence', 'reply', 'communicate', 'explore'] genomes_touched=18. Digest: [human_guide/human_teaching] human: Frontier work (James Jackson, 2026-10-09): aim at the edge.  | [human_guide/human_teaching] human: James Jackson (2026-10-09 2:44 AM ET): Try to break your own | [human_guide/human_teaching] human_recognition_a104062_a7: From James: You went past the published record on A104062 an
+- detail: `{"genomes_touched": 18}`
+
+### 2026-12-20T12:30:02Z — `external_array` (spark)
+
+- **id:** `wit_e826aa6a29` | **cycle:** `20261220T122628Z_694864`
+- EXTERNAL ARRAY: 3 cross-domain patterns; kinds=['global_weather_spread', 'pulsemesh_goes_live', 'pulsemesh_ops_health']. Debate input — not discovery.
+- detail: `{"not_novel_physics": true}`
+
+### 2026-12-20T12:30:02Z — `residuals` (spark)
+
+- **id:** `wit_c03e1c19d9` | **cycle:** `20261220T122628Z_694864`
+- INTERNAL RESIDUALS: high=[('spark', 0.5858), ('improver', 0.36519999999999997), ('pathfinder', 0.3507)] conflicts=24 (re-debate triggers). Not consciousness.
+- detail: `{"not_consciousness": true}`
+
+### 2026-12-20T12:30:02Z — `athanor_coherence` (spark)
+
+- **id:** `wit_87ea36bfbf` | **cycle:** `20261220T122628Z_694864`
+- ATHANOR H7 inform-only: verdict=REFINE h7=0.5384615384615384 reason=H7 in refine band. Does NOT authorize durable rows. P>=0.70 human authorize ceiling.
+- detail: `{"verdict": "REFINE", "h7": 0.5384615384615384, "inform_only": true, "double_gate": false, "durable_accept": false}`
+
+### 2026-12-20T12:30:02Z — `cortex_cerebrum` (spark)
+
+- **id:** `wit_cf2dc133ca` | **cycle:** `20261220T122628Z_694864`
+- CORTEX/CEREBRUM inform-only: drift=0.073646 memory_reuse=0.75 stability=0.926354. No ledger authority. P>=0.70 human authorize ceiling.
+- detail: `{"drift": 0.073646, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false, "can_accept_ledger": false}`
+
+### 2026-12-20T12:30:02Z — `institution_charters` (spark)
+
+- **id:** `wit_811580f583` | **cycle:** `20261220T122628Z_694864`
+- INSTITUTION CHARTERS: pursued=15 topic_hints=29. Agenda autonomy only. No truth authority. P>=0.70 ceiling.
+- detail: `{"inform_only": true, "durable_accept": false, "can_authorize": false}`
+
+### 2026-12-20T12:30:03Z — `pilot_lane` (improver)
+
+- **id:** `wit_6b7f41ecf2` | **cycle:** `20261220T122628Z_694864`
+- PILOT LANE sandbox: pilots=3 proposed=—. Promotion needs P>=0.70 authorize. No durable accept.
+- detail: `{"proposed_id": null, "inform_only": true, "durable_accept": false, "promotion_requires_authorize": true}`
+
+### 2026-12-20T12:30:03Z — `time_revision` (spark)
+
+- **id:** `wit_cb14a4ead1` | **cycle:** `20261220T122628Z_694864`
+- TIME REVISION: 0 prior conclusion(s) revised from external/residual/oracle signals. Not append-only.
+- detail: `{"revision_count": 0}`
+
+### 2026-12-20T12:30:19Z — `actuation` (spark)
+
+- **id:** `wit_4e52d1582c` | **cycle:** `20261220T122628Z_694864`
+- ACTION/ACTUATION: executed=3 success=3 blocked=0 kinds=['external_api_probe', 'spawn_subdebate', 'controlled_experiment']. Sense→think→act closed.
+- detail: `{"ts": "2026-12-20T12:30:19Z", "cycle_id": "20261220T122628Z_694864", "n_actions": 3, "n_executed": 3, "n_success": 3, "n_failed": 0, "n_blocked": 0, "n_queued": 1, "success_rate_cycle": 1.0, "conflict_rate": 0.2198}`
+
+### 2026-12-20T12:30:19Z — `telemetry_snapshot` (spark)
+
+- **id:** `wit_6aeeb05a49` | **cycle:** `20261220T122628Z_694864`
+- Telemetry snapshot for agent query: fit=0.84 reply_rate=0.8 oracle={'passes': 529, 'kills': 343, 'easy_pad_kills': 32, 'total': 872, 'kill_rate': 0.3933}.
+- detail: `{"ts": "2026-12-20T12:30:19Z"}`
+
+### 2026-12-20T12:30:45Z — `rsi_coupling_applied` (improver)
+
+- **id:** `wit_ae8192da14` | **cycle:** `20261220T122628Z_694864`
+- RSI→agent coupling strength=0.85 accepted=6 strong=214 (measured, not AGI).
+- detail: `{"ts": "2026-12-20T12:30:44Z", "accepted_count": 6, "strong_candidate_count": 214, "unknown_caution_count": 127, "strength": 0.85, "note": "Coupling is measured state update inside this repo — not open-ended ML, not AGI, not consciousness. Improvement proposals stay candidate until human authorize."`
+
+### 2026-12-20T12:30:49Z — `findings_behavior_coupled` (improver)
+
+- **id:** `wit_b9ed7676b2` | **cycle:** `20261220T122628Z_694864`
+- Findings→behavior strength=0.4 math=0 compute=123 rsi=0 cites=100 spawn_floor=0.366 personas=18 (not museum).
+- detail: `{"ts": "2026-12-20T12:30:49Z", "strength": 0.4, "accepted_math": 0, "accepted_compute": 123, "accepted_rsi": 0, "note": "Behavior coupling: accepted findings change gather/debate/build choices. Not museum metrics. Not AGI. Ceiling: tribute · authorize · witness."}`
+
+### 2026-12-20T12:30:50Z — `fitness_recorded` (spark)
+
+- **id:** `wit_ebb4ff3ce8` | **cycle:** `20261220T122628Z_694864`
+- Fitness aggregate=0.84
+
+### 2026-12-20T12:30:50Z — `census_recorded` (legislator)
+
+- **id:** `wit_cb2377df69` | **cycle:** `20261220T122628Z_694864`
+- Census: active=18 genomes=18 generations=[0, 1, 2].
+- detail: `{"ts": "2026-12-20T12:30:50Z", "cycle_id": "20261220T122628Z_694864", "kind": "census", "active_count": 18, "retired_count": 0, "genome_count": 18}`
+
+### 2026-12-20T12:30:50Z — `growth_loop_close` (spark)
+
+- **id:** `wit_3b841d2ef1` | **cycle:** `20261220T122628Z_694864`
+- Growth closed: built=['topic_priority_refresh', 'cycle_2934_evolve_note'] systems_used=['coverage_index', 'skill_router', 'topic_priority', 'reply_tracker', 'common_knowledge', 'pulsemesh_feeds', 'athanor_coherence', 'cortex_cerebrum', 'hold_posture', 'institution_charters', 'pilot_lane', 'rsi_coupling', 'findings_coupling'] comms=46 replies=28 gathered=['Gather synthesis cycle 694864'] fitness=0.84 spawn=[] retired=[].
+- detail: `{"builds": ["topic_priority_refresh", "cycle_2934_evolve_note"], "communications": 46, "replies": 28, "messages_read": 258, "gathered": ["Gather synthesis cycle 694864"], "improvements": ["debate_multihop:action_changed=True:touched=True", "bench_improve:autodiff_busy_loop:skip", "conjecture:stem_id`
+
+### 2026-12-20T12:30:50Z — `ceiling_held` (ceiling)
+
+- **id:** `wit_366080b225` | **cycle:** `20261220T122628Z_694864`
+- Hard ceiling held. Tribute_ok=True. Refused silent accepts=49. Pending human authorize (James Paul Jackson)=49. Witness log append-only.
+- detail: `{"tribute_ok": true, "auto_accepts_refused": 49, "pending_human_authorize": 49}`
+
+### 2026-12-20T12:31:56Z — `cycle_health` (spark)
+
+- **id:** `wit_b3df920623` | **cycle:** `20261220T122628Z_694864`
 - Cycle promotion allowed: True
 - detail: `{"promotion_allowed": true}`
 
