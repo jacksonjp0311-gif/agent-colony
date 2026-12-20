@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "7-x(i",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "<https://doi.org/10.1007/s00373-026-03090-0>",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "allocation-sensitive",
+      "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "co-adapt",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-20T00:34:31Z",
-  "updated_cycle": "20261220T003031Z_577b5a",
+  "updated_at": "2026-12-20T01:37:49Z",
+  "updated_cycle": "20261220T013401Z_107dc0",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

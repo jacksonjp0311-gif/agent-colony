@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1363,
+ "cycle_index": 1366,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261220T003031Z_577b5a",
+  "cycle_id": "20261220T013401Z_107dc0",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,12 +509,12 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 162,
-     "duplicate": 8,
-     "trivial_formal": 1,
-     "trivial_shuffle_null": 0,
+     "fitted": 165,
+     "duplicate": 12,
+     "trivial_formal": 2,
+     "trivial_shuffle_null": 3,
      "trivial_idle_part": 8,
-     "trivial_implied_parts": 51,
+     "trivial_implied_parts": 38,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
@@ -522,21 +522,21 @@
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
-     "trivial_digit_rule": 0,
-     "expected_by_closure": 5,
+     "trivial_digit_rule": 1,
+     "expected_by_closure": 3,
      "loose_inequality": 0,
      "tested": 16,
-     "survived": 7,
-     "falsified": 9,
-     "machine_checked": 5,
+     "survived": 4,
+     "falsified": 12,
+     "machine_checked": 3,
      "surprises": 0,
-     "known_result": 1,
+     "known_result": 0,
      "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_known_in_principle(definition_parity)": 1,
-     "trivial_confirmed on range": 1
+     "trivial_confirmed on range": 1,
+     "trivial_known_in_principle(definition_parity)": 1
     }
    },
    {
@@ -550,7 +550,7 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A165064_0"
+     "oc_A081798_0"
     ]
    },
    {
@@ -558,15 +558,15 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A183897_0"
+     "oc_A222139_0"
     ]
    }
   ],
   "actions": 3,
-  "cpu_s": 48.291
+  "cpu_s": 68.732
  },
  "last_skip": {
-  "cycle_id": "20261220T003031Z_577b5a",
+  "cycle_id": "20261220T013401Z_107dc0",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
