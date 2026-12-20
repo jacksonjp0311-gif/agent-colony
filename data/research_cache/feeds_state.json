@@ -1,15 +1,55 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-20T12:14:38Z",
+    "fetched_at": "2026-12-20T21:51:24Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-20T21:46:37Z",
+        "id": 50684230884,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-20T21:48:53Z"
+      },
+      {
+        "conclusion": "success",
+        "created_at": "2026-12-20T13:21:32Z",
+        "id": 50630588522,
+        "name": "Colony evolve",
+        "status": "completed",
+        "updated_at": "2026-12-20T14:41:14Z"
+      },
+      {
+        "conclusion": "skipped",
+        "created_at": "2026-12-20T13:21:21Z",
+        "id": 50630568213,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-20T13:21:30Z"
+      },
+      {
+        "conclusion": "cancelled",
+        "created_at": "2026-12-20T13:21:18Z",
+        "id": 50630563169,
+        "name": "Colony new-data deep",
+        "status": "completed",
+        "updated_at": "2026-12-20T13:21:33Z"
+      },
+      {
+        "conclusion": "cancelled",
+        "created_at": "2026-12-20T12:39:31Z",
+        "id": 50626302753,
+        "name": "Colony evolve",
+        "status": "completed",
+        "updated_at": "2026-12-20T13:21:19Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-20T12:09:47Z",
         "id": 50623226638,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-20T12:12:11Z"
+        "status": "completed",
+        "updated_at": "2026-12-20T14:38:45Z"
       },
       {
         "conclusion": "success",
@@ -58,70 +98,30 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-20T04:42:10Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-20T02:06:02Z",
-        "id": 50568446976,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-20T03:21:02Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-20T00:03:14Z",
-        "id": 50557103879,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-20T02:06:04Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-20T00:01:03Z",
-        "id": 50556886805,
-        "name": "Colony watch",
-        "status": "completed",
-        "updated_at": "2026-12-20T00:03:12Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-20T00:00:58Z",
-        "id": 50556878264,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-20T01:05:29Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-19T21:29:47Z",
-        "id": 50542076055,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-20T00:01:01Z"
       }
     ],
-    "success_rate": 1.0
+    "success_rate": 0.7273
   },
   "health": {
     "arxiv": {
       "fail": 22,
-      "ok": 196
+      "ok": 197
     },
     "crossref": {
       "fail": 0,
-      "ok": 201
+      "ok": 202
     },
     "oeis": {
       "fail": 0,
-      "ok": 201
+      "ok": 202
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 197
+      "ok": 198
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 201
+      "ok": 202
     }
   },
   "last_error": {
@@ -129,45 +129,50 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-20T09:08:45Z",
-    "crossref": "2026-12-20T09:08:49Z",
-    "oeis": "2026-12-20T09:08:47Z",
-    "oeis_conj": "2026-12-20T09:08:48Z",
-    "wikipedia": "2026-12-20T09:08:50Z"
+    "arxiv": "2026-12-20T21:51:18Z",
+    "crossref": "2026-12-20T21:51:20Z",
+    "oeis": "2026-12-20T21:51:19Z",
+    "oeis_conj": "2026-12-20T21:51:20Z",
+    "wikipedia": "2026-12-20T21:51:23Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
+        "error": "",
+        "fetched": 8,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 10,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-20T12:14:37Z"
+    "ts": "2026-12-20T21:51:14Z"
   },
-  "runs": 805
+  "runs": 806
 }
