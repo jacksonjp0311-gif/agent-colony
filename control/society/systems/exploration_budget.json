@@ -1,36 +1,15 @@
 {
-  "ts": "2026-12-20T01:24:29Z",
+  "ts": "2026-12-20T02:26:21Z",
   "fp": 0.5,
   "last_outcome": {
     "before": 0.5,
     "after": 0.5,
     "delta": -0.05,
-    "cycle_id": "20261220T012046Z_3c9444"
+    "cycle_id": "20261220T022236Z_964135"
   },
   "note": "actuation controlled experiment \u2014 bounded fp nudge",
   "last_oracle_passes": 529,
   "spawn_retire_log": [
-    {
-      "ts": "2026-12-19T01:50:50Z",
-      "cycle_id": "20261219T014639Z_f20431",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-12-19T03:49:39Z",
-      "cycle_id": "20261219T034454Z_748822",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
-    {
-      "ts": "2026-12-19T03:54:59Z",
-      "cycle_id": "20261219T035042Z_ef354f",
-      "event": "pressure_retire_no_oracle_lift",
-      "delta_pass": 0.0,
-      "oracle_pass_delta": 0
-    },
     {
       "ts": "2026-12-19T04:00:02Z",
       "cycle_id": "20261219T035600Z_fa0e51",
@@ -289,9 +268,30 @@
       "event": "pressure_retire_no_oracle_lift",
       "delta_pass": 0.0,
       "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-20T02:15:57Z",
+      "cycle_id": "20261220T021058Z_b49bd6",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-20T02:21:27Z",
+      "cycle_id": "20261220T021711Z_03427a",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
+    },
+    {
+      "ts": "2026-12-20T02:26:52Z",
+      "cycle_id": "20261220T022236Z_964135",
+      "event": "pressure_retire_no_oracle_lift",
+      "delta_pass": 0.0,
+      "oracle_pass_delta": 0
     }
   ],
-  "updated_at": "2026-12-20T01:24:57Z",
+  "updated_at": "2026-12-20T02:26:52Z",
   "mutate_distribution": {
     "vandermonde_conv": 0.004292,
     "hockey_stick": 0.004292,
