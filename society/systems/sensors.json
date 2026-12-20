@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-20T06:10:20Z",
-  "cycle_id": "20261220T060946Z_5f4358",
+  "ts": "2026-12-20T07:25:13Z",
+  "cycle_id": "20261220T072423Z_05ef64",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,8 +9,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8491,
-      "slope": 0.0002,
+      "last": 0.847,
+      "slope": 7.7e-05,
       "min": 0.847,
       "max": 0.8498
     },
@@ -189,33 +189,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.746,
+      "ratio": 1.153,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.737,
+      "ratio": 1.156,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.841,
+      "ratio": 1.221,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.791,
+      "ratio": 1.157,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.757,
+      "ratio": 1.245,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1092019395,
+      "goldbach_even": 1093619395,
       "collatz_descent": 1231800000,
-      "legendre_square_gap": 6204607,
-      "lehmer_totient": 599000001,
+      "legendre_square_gap": 6220607,
+      "lehmer_totient": 600600001,
       "erdos_straus": 2379575,
       "twin_primes_hl": 1538200000,
       "oeis_A104062_next": 518690000001
@@ -267,22 +267,22 @@
   },
   "ci_health": {
     "success_rate": 1.0,
-    "completed": 11,
+    "completed": 10,
     "last": [
       [
         null,
-        "2026-12-20T05:20:44Z"
+        "2026-12-20T06:44:42Z"
       ],
       [
         "success",
-        "2026-12-20T04:42:07Z"
+        "2026-12-20T06:42:29Z"
       ],
       [
-        "success",
-        "2026-12-20T03:20:59Z"
+        null,
+        "2026-12-20T06:42:25Z"
       ]
     ],
-    "fetched_at": "2026-12-20T05:46:38Z"
+    "fetched_at": "2026-12-20T06:46:56Z"
   },
   "feeds": {
     "by_source": {
@@ -330,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-20T05:46:37Z"
+      "ts": "2026-12-20T06:46:56Z"
     },
     "health": {
       "arxiv": {

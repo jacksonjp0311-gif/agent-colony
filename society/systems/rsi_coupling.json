@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:14:41Z",
-  "updated_cycle": "20261220T060946Z_5f4358",
+  "updated_at": "2026-12-20T08:33:51Z",
+  "updated_cycle": "20261220T072423Z_05ef64",
   "signal": {
-    "ts": "2026-12-20T06:14:41Z",
+    "ts": "2026-12-20T08:33:51Z",
     "accepted_count": 6,
     "strong_candidate_count": 197,
     "unknown_caution_count": 127,
