@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-20T02:52:04Z",
-  "last_status": 200,
-  "retry_after_until": null
+  "last_attempt_at": "2026-12-20T03:46:10Z",
+  "last_status": 429,
+  "retry_after_until": "2026-12-20T04:16:10Z"
 }
