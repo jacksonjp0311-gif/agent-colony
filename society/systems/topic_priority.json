@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "allocation-sensitive",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-20T11:37:47Z",
-  "updated_cycle": "20261220T111650Z_809cac",
+  "updated_at": "2026-12-20T13:59:34Z",
+  "updated_cycle": "20261220T133107Z_9d9816",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
