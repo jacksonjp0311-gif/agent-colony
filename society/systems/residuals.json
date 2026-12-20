@@ -1,25 +1,25 @@
 {
-  "ts": "2026-12-20T04:04:19Z",
+  "ts": "2026-12-20T05:14:55Z",
   "version": 1,
   "agents": {
     "pathfinder": {
       "role": "pathfinder",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -27,20 +27,20 @@
       "role": "improver",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.10070000000000004,
+      "error_gradient": 0.10069999999999993,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
-      "arousal": 0.40070000000000006,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "arousal": 0.40069999999999995,
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "cycle"
     },
@@ -48,20 +48,20 @@
       "role": "spark",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.7,
       "arousal": 1.0,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "cycle"
     },
@@ -69,20 +69,20 @@
       "role": "tribute_keeper",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -90,20 +90,20 @@
       "role": "memory_weaver",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -111,20 +111,20 @@
       "role": "builder",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -132,20 +132,20 @@
       "role": "herald",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -153,20 +153,20 @@
       "role": "courier",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -174,20 +174,20 @@
       "role": "scribe",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -195,20 +195,20 @@
       "role": "surveyor",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -216,20 +216,20 @@
       "role": "oracle_scribe",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -237,20 +237,20 @@
       "role": "stem_checker",
       "activation": [
         0.66,
-        0.0007000000000000339,
+        0.0006999999999999229,
         0.82586,
         0.43035
       ],
-      "error_gradient": 0.0007000000000000339,
+      "error_gradient": 0.0006999999999999229,
       "confidence_vector": [
         0.82586,
-        0.9993,
+        0.9993000000000001,
         0.92
       ],
       "attention_weight": 0.5222800000000001,
       "arousal": 0.43035,
-      "updated_at": "2026-12-20T04:04:19Z",
-      "cycle_id": "20261220T035922Z_db3135",
+      "updated_at": "2026-12-20T05:14:55Z",
+      "cycle_id": "20261220T051041Z_0c15a1",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -303,7 +303,7 @@
       "arousal_gap": 0.7,
       "score": 0.6759,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "spark",
@@ -312,7 +312,7 @@
       "arousal_gap": 0.7,
       "score": 0.6759,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "tribute_keeper",
@@ -321,7 +321,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "tribute_keeper",
@@ -330,7 +330,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "memory_weaver",
@@ -339,7 +339,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "memory_weaver",
@@ -348,7 +348,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "builder",
@@ -357,7 +357,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "builder",
@@ -366,7 +366,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "herald",
@@ -375,7 +375,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "herald",
@@ -384,7 +384,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "courier",
@@ -393,7 +393,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "courier",
@@ -402,7 +402,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "scribe",
@@ -411,7 +411,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "scribe",
@@ -420,7 +420,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "surveyor",
@@ -429,7 +429,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "surveyor",
@@ -438,7 +438,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "oracle_scribe",
@@ -447,7 +447,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "oracle_scribe",
@@ -456,7 +456,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "stem_checker",
@@ -465,7 +465,7 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     },
     {
       "a": "stem_checker",
@@ -474,18 +474,18 @@
       "arousal_gap": 0.1304,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-20T04:04:19Z"
+      "ts": "2026-12-20T05:14:55Z"
     }
   ],
   "stats": {
-    "updates": 35285,
-    "conflicts": 120616,
-    "redebatess": 5034
+    "updates": 35327,
+    "conflicts": 120760,
+    "redebatess": 5040
   },
   "high_residual": [
     [
       "spark",
-      0.5860205
+      0.5860204999999999
     ],
     [
       "improver",
