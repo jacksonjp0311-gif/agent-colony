@@ -1,0 +1,263 @@
+{
+  "ts": "2026-12-20T00:34:48Z",
+  "version": 1,
+  "mile": "spark3-port",
+  "feeds": {
+    "goes_xray": {
+      "feed": "pulsemesh_goes_xray",
+      "ok": true,
+      "note": "ok",
+      "count": 64,
+      "latest": -7.035116099592644,
+      "unit": "log10 W/m^2",
+      "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
+      "items": [
+        {
+          "t": "2026-12-20T00:28:00Z",
+          "v": -9.000000012282687
+        },
+        {
+          "t": "2026-12-20T00:28:00Z",
+          "v": -7.039692052142663
+        },
+        {
+          "t": "2026-12-20T00:29:00Z",
+          "v": -9.000000012282687
+        },
+        {
+          "t": "2026-12-20T00:29:00Z",
+          "v": -7.042893957130108
+        },
+        {
+          "t": "2026-12-20T00:30:00Z",
+          "v": -9.000000012282687
+        },
+        {
+          "t": "2026-12-20T00:30:00Z",
+          "v": -7.040963607470836
+        },
+        {
+          "t": "2026-12-20T00:31:00Z",
+          "v": -9.000000012282687
+        },
+        {
+          "t": "2026-12-20T00:31:00Z",
+          "v": -7.035116099592644
+        }
+      ],
+      "live": true,
+      "ts": "2026-12-20T00:34:48Z"
+    },
+    "openmeteo_series": {
+      "feed": "pulsemesh_openmeteo",
+      "ok": true,
+      "note": "mem_ttl:ok",
+      "count": 48,
+      "latest": 4.0,
+      "unit": "°C",
+      "variable": "temperature_2m",
+      "lat": 40.71,
+      "lon": -74.01,
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
+      "items": [
+        {
+          "t": "2026-12-19T00:00",
+          "v": 5.4
+        },
+        {
+          "t": "2026-12-19T01:00",
+          "v": 5.0
+        },
+        {
+          "t": "2026-12-19T02:00",
+          "v": 4.8
+        },
+        {
+          "t": "2026-12-19T03:00",
+          "v": 3.8
+        },
+        {
+          "t": "2026-12-19T04:00",
+          "v": 3.1
+        },
+        {
+          "t": "2026-12-19T05:00",
+          "v": 2.3
+        },
+        {
+          "t": "2026-12-19T06:00",
+          "v": 2.3
+        },
+        {
+          "t": "2026-12-19T07:00",
+          "v": 1.5
+        }
+      ],
+      "live": false,
+      "cached": true,
+      "ts": "2026-12-20T00:34:48Z"
+    },
+    "usgs_quakes": {
+      "feed": "pulsemesh_usgs_quakes",
+      "ok": true,
+      "note": "ok",
+      "count": 100,
+      "latest": 2.6,
+      "items": [
+        {
+          "mag": 2.6,
+          "place": "32 km WNW of Karluk, Alaska",
+          "time": 1797724202020,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.6,
+          "place": "154 km WSW of Nikolski, Alaska",
+          "time": 1797719074305,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.7,
+          "place": "57 km SW of Port-Vila, Vanuatu",
+          "time": 1797718673262,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.58,
+          "place": "4 km SSE of Pāhala, Hawaii",
+          "time": 1797718109060,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.5,
+          "place": "105 km SSE of Lata, Solomon Islands",
+          "time": 1797717375341,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.7,
+          "place": "0 km SSW of Magas Arriba, Puerto Rico",
+          "time": 1797716366940,
+          "source": "usgs"
+        },
+        {
+          "mag": 5.8,
+          "place": "34 km ESE of Erciş, Turkey",
+          "time": 1797716182332,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.4,
+          "place": "102 km NE of Kuji, Japan",
+          "time": 1797715879253,
+          "source": "usgs"
+        }
+      ],
+      "live": true,
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-13&endtime=2026-12-20&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-12-20T00:34:48Z"
+    },
+    "system_stat": {
+      "feed": "pulsemesh_system_stat",
+      "ok": true,
+      "note": "ok",
+      "count": 4,
+      "items": [
+        {
+          "load1": 0.7255859375,
+          "disk_free_percent": 57.4306984002115,
+          "process_count": 151,
+          "uptime_hours": 0.5434777777777777,
+          "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+          "node": "runnervmee2he",
+          "source": "system_stat"
+        }
+      ],
+      "latest_load1": 0.7255859375,
+      "live": true,
+      "ts": "2026-12-20T00:34:48Z"
+    },
+    "tcp_probe": {
+      "feed": "pulsemesh_tcp_probe",
+      "ok": true,
+      "note": "ok=4/4 host=1.1.1.1:443",
+      "count": 4,
+      "latest_ms": 13.329839999869364,
+      "mean_ms": 14.024061999975856,
+      "items": [
+        {
+          "probe": 0,
+          "ms": 12.807176000023901
+        },
+        {
+          "probe": 1,
+          "ms": 20.14435199998843
+        },
+        {
+          "probe": 2,
+          "ms": 9.81488000002173
+        },
+        {
+          "probe": 3,
+          "ms": 13.329839999869364
+        }
+      ],
+      "live": true,
+      "host": "1.1.1.1",
+      "port": 443,
+      "ts": "2026-12-20T00:34:48Z"
+    }
+  },
+  "feed_health": {
+    "goes_xray": {
+      "ok": true,
+      "note": "ok",
+      "count": 64
+    },
+    "openmeteo_series": {
+      "ok": true,
+      "note": "mem_ttl:ok",
+      "count": 48
+    },
+    "usgs_quakes": {
+      "ok": true,
+      "note": "ok",
+      "count": 100
+    },
+    "system_stat": {
+      "ok": true,
+      "note": "ok",
+      "count": 4
+    },
+    "tcp_probe": {
+      "ok": true,
+      "note": "ok=4/4 host=1.1.1.1:443",
+      "count": 4
+    }
+  },
+  "cross_domain_patterns": [
+    {
+      "kind": "pulsemesh_local_ops_health",
+      "summary": "Local system_stat load1=0.7255859375 tcp_probe mean_ms=14.024061999975856 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "signals": {
+        "load1": 0.7255859375,
+        "probe_ms": 14.024061999975856,
+        "probe_ok": true
+      },
+      "domains": [
+        "government",
+        "commons",
+        "oracle"
+      ],
+      "not_discovery": true,
+      "not_novel_physics": true
+    }
+  ],
+  "note": "PulseMesh collectors in EXTERNAL ARRAY. Agent-queryable. Correlations are debate input — not discovery claims.",
+  "non_claims": [
+    "not_AGI",
+    "not_novel_physics",
+    "not_Millennium",
+    "debate_input_only"
+  ]
+}
