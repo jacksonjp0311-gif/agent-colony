@@ -1,23 +1,23 @@
 {
-  "last_attempt_at": "2026-12-21T00:27:24Z",
+  "last_attempt_at": "2026-12-21T03:19:31Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-21T00:27:24Z",
+  "last_ok_at": "2026-12-21T03:19:31Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "abstract_snippet": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
-      "url": "https://arxiv.org/abs/2612.29447",
-      "arxiv_id": "2612.29447",
+      "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+      "abstract_snippet": "Long-horizon prediction of coupled multiphysics PDEs is challenging even when fully coupled trajectories are available for training. We study a harder setting in which the target joint dynamics are unavailable during training and only decoupled conditional trajectories for individual physical fields are observed. We introduce ChronoSync, an inference algorithm that recovers coupled dynamics by syn",
+      "url": "https://arxiv.org/abs/2612.30031",
+      "arxiv_id": "2612.30031",
       "doi": "",
       "authors": [
-        "Shravan Venkatraman",
-        "Abdelrahman Shaker",
-        "Rao Muhammad Anwer",
-        "Salman Khan",
-        "Fahad Khan"
+        "Somayajulu L. N. Dhulipala",
+        "Nicholas J. Forman",
+        "Purna Vindhya Kota",
+        "Himanshu Sharma",
+        "Deep Ray"
       ],
       "year": 2026,
       "tags": [
@@ -27,18 +27,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T00:27:24Z"
+      "fetched_at": "2026-12-21T03:19:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Joint Discrete Diffusion",
-      "abstract_snippet": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
-      "url": "https://arxiv.org/abs/2612.29437",
-      "arxiv_id": "2612.29437",
+      "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+      "abstract_snippet": "Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images? We test 15 combinations of vision-language classifiers and datasets in pathology and chest radiography. We test compression with the Joint Photographic Experts Group standard. We compare a baseline prompt backdoor with an adaptive variant trained to anticipate compression. For each of three runs, we re",
+      "url": "https://arxiv.org/abs/2612.30024",
+      "arxiv_id": "2612.30024",
       "doi": "",
       "authors": [
-        "Andreas Bjerregaard",
-        "Ole Winther"
+        "Johnpaul Ogah"
       ],
       "year": 2026,
       "tags": [
@@ -48,18 +47,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T00:27:24Z"
+      "fetched_at": "2026-12-21T03:19:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "abstract_snippet": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
-      "url": "https://arxiv.org/abs/2612.29435",
-      "arxiv_id": "2612.29435",
+      "title": "A Fixed Point Proof of the Directed Grid Theorem",
+      "abstract_snippet": "We show that directed treewidth at least $Ck^{92}\\log^{15}(2k)$ forces a cylindrical grid of order $k$ as a butterfly minor, for an absolute constant $C$. A fixed point matches the endpoint laws of successive flows. A uniform routing estimate serves both to find and to close a path of well-linked sets. To extract the grid, we track the positions of just two labelled paths. As a consequence, if $ν(",
+      "url": "https://arxiv.org/abs/2612.30023",
+      "arxiv_id": "2612.30023",
       "doi": "",
       "authors": [
-        "Zehao Chen",
-        "Guojun Liu"
+        "Yongqi Luo",
+        "Mi Pan",
+        "Yueqiang Zhao"
       ],
       "year": 2026,
       "tags": [
@@ -69,19 +69,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T00:27:24Z"
+      "fetched_at": "2026-12-21T03:19:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "abstract_snippet": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
-      "url": "https://arxiv.org/abs/2612.29429",
-      "arxiv_id": "2612.29429",
+      "title": "Holomorphic eta quotients, zero-sum sequences and non-unique factorizations",
+      "abstract_snippet": "Cusp orders identify the monoid of holomorphic eta quotients on $Γ_0(N)$ with a monoid of labelled zero-sum sequences over a finite abelian group. We prove two conjectures on irreducibility that Bhattacharya posed in 2014 and disprove two others that he stated in 2026. For any integers $2\\le a&lt;b$, the monoid of all holomorphic eta quotients contains an element with exactly two factorizations in",
+      "url": "https://arxiv.org/abs/2612.30015",
+      "arxiv_id": "2612.30015",
       "doi": "",
       "authors": [
-        "Eliot Xing",
-        "Eric Heiden",
-        "Miles Macklin"
+        "Nancy S. S. Gu",
+        "Wenkai Yang"
       ],
       "year": 2026,
       "tags": [
@@ -91,19 +90,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T00:27:24Z"
+      "fetched_at": "2026-12-21T03:19:31Z"
     },
     {
       "source": "arxiv",
-      "title": "Spectral discriminants and webs",
-      "abstract_snippet": "We study Chow--Lam forms and Hurwitz--Lam forms of positroid varieties. Our results give universal formulae for boundary hypersurfaces of positroid tiles, a problem at the heart of the study of the amplituhedron. We express our formulae in terms of SL(m)-web invariants, and use the connection between webs and the dual canonical basis to resolve cases of a conjecture of one of us. Our main tool is ",
-      "url": "https://arxiv.org/abs/2612.29423",
-      "arxiv_id": "2612.29423",
+      "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
+      "abstract_snippet": "In a $p$-dimensional Gaussian copula model, the latent correlation matrix $Σ$ determines the dependence structure while the marginal distributions remain unspecified. The normal-score, or van der Waerden, correlation matrix $\\widehatΣ^{\\rm NS}$ is the sample correlation matrix of the standard normal quantiles of the scaled ranks of $n$ independent observations; it is asymptotically efficient in fi",
+      "url": "https://arxiv.org/abs/2612.30003",
+      "arxiv_id": "2612.30003",
       "doi": "",
       "authors": [
-        "Thomas Lam",
-        "Jian-Rong Li",
-        "Francesca Zaffalon"
+        "Tuo Zhao"
       ],
       "year": 2026,
       "tags": [
@@ -113,7 +110,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T00:27:24Z"
+      "fetched_at": "2026-12-21T03:19:31Z"
     }
   ]
 }

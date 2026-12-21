@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.34293/sijash.v13is2-mar.10235>",
+      "topic": "<https://doi.org/10.1007/s00373-026-03090-0>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-21T02:10:23Z",
-  "updated_cycle": "20261221T002642Z_39008e",
+  "updated_at": "2026-12-21T03:23:38Z",
+  "updated_cycle": "20261221T031848Z_b34838",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
