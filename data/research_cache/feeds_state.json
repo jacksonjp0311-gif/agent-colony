@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-21T20:44:42Z",
+    "fetched_at": "2026-12-21T22:05:51Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-21T22:00:24Z",
+        "id": 50909368803,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-21T22:02:56Z"
+      },
+      {
+        "conclusion": "cancelled",
         "created_at": "2026-12-21T17:36:34Z",
         "id": 50859692668,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-21T20:41:37Z"
+        "status": "completed",
+        "updated_at": "2026-12-21T22:00:28Z"
       },
       {
         "conclusion": "success",
@@ -90,14 +98,6 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-21T06:34:25Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-21T04:00:11Z",
-        "id": 50724942134,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-21T05:10:36Z"
       }
     ],
     "success_rate": 0.6364
@@ -138,41 +138,36 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "",
-        "fetched": 8,
-        "new": 1,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 3,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 3,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 0,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-21T20:44:34Z"
+    "ts": "2026-12-21T22:05:51Z"
   },
-  "runs": 815
+  "runs": 816
 }

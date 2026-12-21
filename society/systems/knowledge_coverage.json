@@ -4,10 +4,10 @@
       "cards_formed": 5,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 24,
+      "concepts": 25,
       "distinct_concepts": 4,
-      "papers": 151,
-      "reads": 94
+      "papers": 159,
+      "reads": 95
     },
     "cognitive_science": {
       "cards_formed": 11,
@@ -73,22 +73,22 @@
       "reads": 95
     },
     "open_endedness": {
-      "cards_formed": 145,
+      "cards_formed": 149,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 142,
-      "distinct_concepts": 3,
-      "papers": 143,
-      "reads": 94
+      "concepts": 149,
+      "distinct_concepts": 4,
+      "papers": 149,
+      "reads": 95
     },
     "optimization_search": {
-      "cards_formed": 63,
+      "cards_formed": 64,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 128,
+      "concepts": 131,
       "distinct_concepts": 7,
-      "papers": 118,
-      "reads": 94
+      "papers": 121,
+      "reads": 95
     },
     "physics_complex_systems": {
       "cards_formed": 6,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 149
+      "n_papers": 155
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -243,11 +243,12 @@
         }
       ],
       "fields": [
+        "open_endedness",
         "recursive_self_improvement",
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 41
+      "n_papers": 42
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -279,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 343,
+    "cards_formed": 348,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 742,
-    "papers": 1487,
-    "reads": 1420
+    "concepts": 753,
+    "papers": 1504,
+    "reads": 1423
   }
 }
