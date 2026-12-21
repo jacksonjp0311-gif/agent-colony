@@ -1,23 +1,21 @@
 {
-  "last_attempt_at": "2026-12-21T04:12:24Z",
-  "last_status": 0,
+  "last_attempt_at": "2026-12-21T05:52:11Z",
+  "last_status": 200,
   "retry_after_until": null,
-  "last_error": "ReadTimeout: The read operation timed out",
-  "last_ok_at": "2026-12-21T03:19:31Z",
+  "last_error": "",
+  "last_ok_at": "2026-12-21T05:52:11Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
-      "abstract_snippet": "Long-horizon prediction of coupled multiphysics PDEs is challenging even when fully coupled trajectories are available for training. We study a harder setting in which the target joint dynamics are unavailable during training and only decoupled conditional trajectories for individual physical fields are observed. We introduce ChronoSync, an inference algorithm that recovers coupled dynamics by syn",
-      "url": "https://arxiv.org/abs/2612.30031",
-      "arxiv_id": "2612.30031",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "abstract_snippet": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, er",
+      "url": "https://arxiv.org/abs/2612.31361",
+      "arxiv_id": "2612.31361",
       "doi": "",
       "authors": [
-        "Somayajulu L. N. Dhulipala",
-        "Nicholas J. Forman",
-        "Purna Vindhya Kota",
-        "Himanshu Sharma",
-        "Deep Ray"
+        "Morgan Fung",
+        "Mohammed Wazir Adain",
+        "Ritvik Pandey"
       ],
       "year": 2026,
       "tags": [
@@ -27,17 +25,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T03:19:31Z"
+      "fetched_at": "2026-12-21T05:52:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
-      "abstract_snippet": "Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images? We test 15 combinations of vision-language classifiers and datasets in pathology and chest radiography. We test compression with the Joint Photographic Experts Group standard. We compare a baseline prompt backdoor with an adaptive variant trained to anticipate compression. For each of three runs, we re",
-      "url": "https://arxiv.org/abs/2612.30024",
-      "arxiv_id": "2612.30024",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "abstract_snippet": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. W",
+      "url": "https://arxiv.org/abs/2612.31360",
+      "arxiv_id": "2612.31360",
       "doi": "",
       "authors": [
-        "Johnpaul Ogah"
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat",
+        "Ismini Lourentzou"
       ],
       "year": 2026,
       "tags": [
@@ -47,19 +48,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T03:19:31Z"
+      "fetched_at": "2026-12-21T05:52:11Z"
     },
     {
       "source": "arxiv",
-      "title": "A Fixed Point Proof of the Directed Grid Theorem",
-      "abstract_snippet": "We show that directed treewidth at least $Ck^{92}\\log^{15}(2k)$ forces a cylindrical grid of order $k$ as a butterfly minor, for an absolute constant $C$. A fixed point matches the endpoint laws of successive flows. A uniform routing estimate serves both to find and to close a path of well-linked sets. To extract the grid, we track the positions of just two labelled paths. As a consequence, if $ν(",
-      "url": "https://arxiv.org/abs/2612.30023",
-      "arxiv_id": "2612.30023",
+      "title": "Optimal Sequential Calibration",
+      "abstract_snippet": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectati",
+      "url": "https://arxiv.org/abs/2612.31356",
+      "arxiv_id": "2612.31356",
       "doi": "",
       "authors": [
-        "Yongqi Luo",
-        "Mi Pan",
-        "Yueqiang Zhao"
+        "Georgy Noarov"
       ],
       "year": 2026,
       "tags": [
@@ -69,18 +68,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T03:19:31Z"
+      "fetched_at": "2026-12-21T05:52:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Holomorphic eta quotients, zero-sum sequences and non-unique factorizations",
-      "abstract_snippet": "Cusp orders identify the monoid of holomorphic eta quotients on $Γ_0(N)$ with a monoid of labelled zero-sum sequences over a finite abelian group. We prove two conjectures on irreducibility that Bhattacharya posed in 2014 and disprove two others that he stated in 2026. For any integers $2\\le a&lt;b$, the monoid of all holomorphic eta quotients contains an element with exactly two factorizations in",
-      "url": "https://arxiv.org/abs/2612.30015",
-      "arxiv_id": "2612.30015",
+      "title": "A 2/3 Kraft Bound and Redundancy Guarantees for Binary Fix-Free Codes",
+      "abstract_snippet": "A binary code is fix-free if no word is a prefix or a suffix of another. We prove that every list of positive integer lengths with Kraft sum at most $2/3$ admits such a code. For $m$ prescribed lengths we construct a compact representation of the code in $\\mathcal O(m\\log^2 m)$ time. For any finite source we obtain a code with mean redundancy at most one bit and pointwise redundancy below $\\log_2 ",
+      "url": "https://arxiv.org/abs/2612.31352",
+      "arxiv_id": "2612.31352",
       "doi": "",
       "authors": [
-        "Nancy S. S. Gu",
-        "Wenkai Yang"
+        "Kamila Szewczyk"
       ],
       "year": 2026,
       "tags": [
@@ -90,17 +88,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T03:19:31Z"
+      "fetched_at": "2026-12-21T05:52:11Z"
     },
     {
       "source": "arxiv",
-      "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
-      "abstract_snippet": "In a $p$-dimensional Gaussian copula model, the latent correlation matrix $Σ$ determines the dependence structure while the marginal distributions remain unspecified. The normal-score, or van der Waerden, correlation matrix $\\widehatΣ^{\\rm NS}$ is the sample correlation matrix of the standard normal quantiles of the scaled ranks of $n$ independent observations; it is asymptotically efficient in fi",
-      "url": "https://arxiv.org/abs/2612.30003",
-      "arxiv_id": "2612.30003",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "abstract_snippet": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimen",
+      "url": "https://arxiv.org/abs/2612.31348",
+      "arxiv_id": "2612.31348",
       "doi": "",
       "authors": [
-        "Tuo Zhao"
+        "Jason Z. Kim",
+        "Nicolas Perrin-Gilbert",
+        "Erkan Narmanli",
+        "Alexandre Lanau",
+        "Philippe Martin",
+        "Christopher R. Myers"
       ],
       "year": 2026,
       "tags": [
@@ -110,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-21T03:19:31Z"
+      "fetched_at": "2026-12-21T05:52:11Z"
     }
   ]
 }
