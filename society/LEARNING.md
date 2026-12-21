@@ -16,7 +16,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **1** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 69, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 72, accuracy 0‰
 
 ## Per method card
 
@@ -61,7 +61,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1469 papers across 14/14 fields, 727 concepts, 338 cards formed, 4 tested, 2 kept.
+knowledge: 1480 papers across 14/14 fields, 738 concepts, 342 cards formed, 4 tested, 2 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -72,20 +72,20 @@ knowledge: 1469 papers across 14/14 fields, 727 concepts, 338 cards formed, 4 te
 | mathematics | 278 | 1 | 1 | 0 | 0 |
 | meta_learning | 73 | 50 | 17 | 0 | 0 |
 | multi_agent_systems | 41 | 16 | 4 | 0 | 0 |
-| neural_architecture | 193 | 137 | 21 | 0 | 0 |
+| neural_architecture | 200 | 143 | 21 | 0 | 0 |
 | open_endedness | 143 | 142 | 145 | 0 | 0 |
 | optimization_search | 118 | 128 | 63 | 1 | 0 |
 | physics_complex_systems | 85 | 26 | 6 | 0 | 0 |
 | recursive_self_improvement | 135 | 13 | 15 | 0 | 0 |
-| self_learning_loops | 77 | 46 | 18 | 2 | 1 |
-| swarm_collective_intelligence | 34 | 29 | 26 | 0 | 0 |
+| self_learning_loops | 79 | 47 | 19 | 2 | 1 |
+| swarm_collective_intelligence | 36 | 33 | 29 | 0 | 0 |
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
 
 - `novelty_archive` — 149 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
-- `specialist_routing` — 113 papers (automated_reasoning, neural_architecture, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
-- `swarm_topology` — 44 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
-- `self_play_challenger` — 40 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
+- `specialist_routing` — 119 papers (automated_reasoning, neural_architecture, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
+- `swarm_topology` — 46 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
+- `self_play_challenger` — 41 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
 - `meta_controller` — 29 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
