@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1390,
+ "cycle_index": 1393,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261220T224023Z_20dfea",
+  "cycle_id": "20261221T002642Z_39008e",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,12 +509,12 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 160,
-     "duplicate": 11,
+     "fitted": 170,
+     "duplicate": 6,
      "trivial_formal": 0,
      "trivial_shuffle_null": 2,
-     "trivial_idle_part": 9,
-     "trivial_implied_parts": 31,
+     "trivial_idle_part": 11,
+     "trivial_implied_parts": 53,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
@@ -522,12 +522,12 @@
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
-     "trivial_digit_rule": 2,
+     "trivial_digit_rule": 0,
      "expected_by_closure": 2,
      "loose_inequality": 0,
-     "tested": 19,
+     "tested": 14,
      "survived": 4,
-     "falsified": 15,
+     "falsified": 10,
      "machine_checked": 2,
      "surprises": 0,
      "known_result": 0,
@@ -537,8 +537,8 @@
      "false_surprises": 0,
      "no_reference_found": 1,
      "explained_by_known_check": 1,
-     "trivial_confirmed on range": 3,
-     "trivial_known_in_principle(compositional)": 1
+     "trivial_confirmed on range": 4,
+     "trivial_known_in_principle(definition_parity)": 1
     }
    },
    {
@@ -550,8 +550,10 @@
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 0,
-    "skipped": "nothing_open"
+    "actions": 1,
+    "ids": [
+     "oc_A187165_0"
+    ]
    },
    {
     "component": "oeis_calibrated_vote",
@@ -560,11 +562,11 @@
     "skipped": "nothing_open"
    }
   ],
-  "actions": 1,
-  "cpu_s": 33.687
+  "actions": 2,
+  "cpu_s": 51.128
  },
  "last_skip": {
-  "cycle_id": "20261220T224023Z_20dfea",
+  "cycle_id": "20261221T002642Z_39008e",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
@@ -572,7 +574,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261220T102655Z_0e988c",
+ "last_propose_cycle": "20261220T233334Z_47fc88",
  "operator_stats": {
   "add": {
    "tried": 7,

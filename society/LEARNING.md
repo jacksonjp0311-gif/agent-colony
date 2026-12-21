@@ -9,14 +9,14 @@ decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
-- Kept: **40**
+- Kept: **41**
 - Reverted (including twin-not-better): **49**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **1** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 65, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 59, accuracy 0‰
 
 ## Per method card
 
@@ -35,7 +35,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
 | `set_knob:evaluation_window` | 13 | 3 | 9 | 230‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
-| `set_knob:gf_term_cap` | 37 | 12 | 18 | 324‰ |
+| `set_knob:gf_term_cap` | 38 | 13 | 18 | 342‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
@@ -46,7 +46,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261215T224638Z_1eb938` (baseline 41.0, trial 15.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261216T162351Z_4ec1b4` (baseline 19.0, trial 52.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261216T214757Z_7a5ee2` (baseline 45.0, trial 31.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T033318Z_d84fad` (baseline 21.0, trial 42.0)
@@ -58,6 +57,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261219T192730Z_9903d6` (baseline 39.0, trial 28.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261220T024144Z_958183` (baseline 21.0, trial 23.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261220T102655Z_0e988c` (baseline 18.0, trial 40.0)
+- `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261220T233334Z_47fc88` (baseline 41.0, trial 44.0)
 
 ## Reading breadth (knowledge library)
 
