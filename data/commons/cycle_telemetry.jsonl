@@ -3271,3 +3271,5 @@
 {"ts": "2026-12-21T17:57:31.588926+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 54, "outcome": "adopted_elsewhere", "adoption_notes": 0}
 {"ts": "2026-12-21T19:02:16.598572+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 54, "outcome": "adopted_elsewhere", "adoption_notes": 0}
 {"ts": "2026-12-21T20:03:44.375620+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 53, "outcome": "adopted_elsewhere", "adoption_notes": 0}
+{"ts": "2026-12-21T21:00:46.180028+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 52, "outcome": "adopted_elsewhere", "adoption_notes": 0}
+{"ts": "2026-12-21T21:14:10.516498+00:00", "source": "colony", "lineage": "colony", "cycle_id": "", "residual_max": 0.0, "foreign_fps": 0, "bias_delta": 52, "outcome": "adopted_elsewhere", "adoption_notes": 0}
