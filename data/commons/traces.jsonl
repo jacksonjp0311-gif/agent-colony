@@ -3105,3 +3105,6 @@
 {"fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.33", "score": -279}
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": -32}
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "score": -76}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": -145}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}

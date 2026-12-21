@@ -9,14 +9,14 @@ decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
-- Kept: **41**
+- Kept: **42**
 - Reverted (including twin-not-better): **50**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **1** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 72, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 75, accuracy 0‰
 
 ## Per method card
 
@@ -25,7 +25,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `mc_407ba78c887c` | Spend a bounded share of attention on less-used desks and targets. | 1 | 0 | 1 | 0‰ |
 | `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 1 | 0 | 1 | 0‰ |
 | `mc_ce948e178945` | Stop a perturbation run sooner when it stops paying (early stopping). | 6 | 6 | 0 | 1000‰ |
-| `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 4 | 3 | 1 | 750‰ |
+| `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 5 | 4 | 1 | 800‰ |
 
 ## Per op family
 
@@ -42,11 +42,10 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:perturb_max_cycles` | 6 | 6 | 0 | 1000‰ |
 | `set_knob:routing_explore_weight` | 1 | 0 | 1 | 0‰ |
 | `set_knob:step_size` | 15 | 3 | 7 | 200‰ |
-| `set_knob:unused_menu_cycles` | 4 | 3 | 1 | 750‰ |
+| `set_knob:unused_menu_cycles` | 5 | 4 | 1 | 800‰ |
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261216T214757Z_7a5ee2` (baseline 45.0, trial 31.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T033318Z_d84fad` (baseline 21.0, trial 42.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261217T092139Z_f99dde` (baseline 40.0, trial 39.0)
 - `kept` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261217T163353Z_5607b6` (baseline 19.0, trial 52.0)
@@ -58,19 +57,20 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261220T102655Z_0e988c` (baseline 18.0, trial 40.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261220T233334Z_47fc88` (baseline 41.0, trial 44.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261221T043053Z_619455` (baseline 40.0, trial 26.0)
+- `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261221T174655Z_a5dc1c` (baseline 21.0, trial 47.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1480 papers across 14/14 fields, 738 concepts, 342 cards formed, 4 tested, 2 kept.
+knowledge: 1487 papers across 14/14 fields, 742 concepts, 343 cards formed, 4 tested, 2 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 151 | 24 | 5 | 0 | 0 |
 | cognitive_science | 29 | 12 | 11 | 1 | 1 |
-| consciousness_self_models | 42 | 29 | 3 | 0 | 0 |
+| consciousness_self_models | 43 | 30 | 3 | 0 | 0 |
 | learning_theory | 70 | 74 | 3 | 0 | 0 |
 | mathematics | 278 | 1 | 1 | 0 | 0 |
-| meta_learning | 73 | 50 | 17 | 0 | 0 |
+| meta_learning | 79 | 53 | 18 | 0 | 0 |
 | multi_agent_systems | 41 | 16 | 4 | 0 | 0 |
 | neural_architecture | 200 | 143 | 21 | 0 | 0 |
 | open_endedness | 143 | 142 | 145 | 0 | 0 |
@@ -86,7 +86,7 @@ knowledge: 1480 papers across 14/14 fields, 738 concepts, 342 cards formed, 4 te
 - `specialist_routing` — 119 papers (automated_reasoning, neural_architecture, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 46 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 41 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
-- `meta_controller` — 29 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
+- `meta_controller` — 30 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
 
