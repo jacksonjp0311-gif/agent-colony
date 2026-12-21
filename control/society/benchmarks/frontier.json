@@ -117,7 +117,7 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 1430200000,
+        "hi": 1433400000,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -129,15 +129,9 @@
       "literature": "Published computations report verification far beyond this range (e.g. Barina, to 2^68).",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-21T04:16:04Z",
-      "runs": 451,
+      "last_run": "2026-12-21T06:50:44Z",
+      "runs": 452,
       "extensions": [
-        {
-          "ts": "2026-12-19T15:57:01Z",
-          "lo": 1398200001,
-          "hi": 1401400000,
-          "seconds": 1.6186
-        },
         {
           "ts": "2026-12-19T19:22:12Z",
           "lo": 1401400001,
@@ -191,11 +185,17 @@
           "lo": 1427000001,
           "hi": 1430200000,
           "seconds": 1.2856
+        },
+        {
+          "ts": "2026-12-21T06:50:44Z",
+          "lo": 1430200001,
+          "hi": 1433400000,
+          "seconds": 1.0965
         }
       ],
       "last_data": {
-        "max_stopping_time": 386,
-        "argmax": 1429577887
+        "max_stopping_time": 427,
+        "argmax": 1433152207
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -328,7 +328,7 @@
       "start": 2,
       "verified": {
         "lo": 2,
-        "hi": 698200001,
+        "hi": 699800001,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -340,15 +340,9 @@
       "literature": "Published work rules out small counterexamples (e.g. Cohen & Hagis: any counterexample has many prime factors); open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-21T04:07:27Z",
-      "runs": 450,
+      "last_run": "2026-12-21T06:42:23Z",
+      "runs": 451,
       "extensions": [
-        {
-          "ts": "2026-12-19T15:47:20Z",
-          "lo": 682200002,
-          "hi": 683800001,
-          "seconds": 2.1446
-        },
         {
           "ts": "2026-12-19T19:14:15Z",
           "lo": 683800002,
@@ -402,6 +396,12 @@
           "lo": 696600002,
           "hi": 698200001,
           "seconds": 1.7661
+        },
+        {
+          "ts": "2026-12-21T06:42:23Z",
+          "lo": 698200002,
+          "hi": 699800001,
+          "seconds": 1.9196
         }
       ],
       "stall_streak": 0,
@@ -535,10 +535,10 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 1786200000,
+        "hi": 1790200000,
         "by": "colony",
         "label": "bounded evidence, not proof",
-        "pi2": 5768340,
+        "pi2": 5779988,
         "hl_ratio": 0.98576
       },
       "window": 4000000,
@@ -549,15 +549,9 @@
       "literature": "Asymptotic conjecture; finite counts can only be consistent or inconsistent with it, never decide it.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-21T04:11:52Z",
-      "runs": 450,
+      "last_run": "2026-12-21T06:46:39Z",
+      "runs": 451,
       "extensions": [
-        {
-          "ts": "2026-12-19T15:52:11Z",
-          "lo": 1746200001,
-          "hi": 1750200000,
-          "seconds": 0.2454
-        },
         {
           "ts": "2026-12-19T19:18:14Z",
           "lo": 1750200001,
@@ -611,13 +605,19 @@
           "lo": 1782200001,
           "hi": 1786200000,
           "seconds": 0.2129
+        },
+        {
+          "ts": "2026-12-21T06:46:39Z",
+          "lo": 1786200001,
+          "hi": 1790200000,
+          "seconds": 0.1516
         }
       ],
       "last_data": {
-        "x": 1786200000,
-        "pi2": 5768340,
-        "segment_pairs": 11652,
-        "hl_estimate": 5851666.08,
+        "x": 1790200000,
+        "pi2": 5779988,
+        "segment_pairs": 11648,
+        "hl_estimate": 5863484.27,
         "ratio": 0.98576
       },
       "stall_streak": 0,
@@ -2673,5 +2673,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T05:29:17Z"
+  "updated_at": "2026-12-21T06:50:45Z"
 }
