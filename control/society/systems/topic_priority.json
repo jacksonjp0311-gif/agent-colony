@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "(12-4*sqrt(7))a(n-2)",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "(6-sqrt(7))a(n-1)",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "(8-3*sqrt(",
+      "topic": "<https://doi.org/10.1007/s11139-026-01434-1>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "`meta-learning`",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-22T01:05:02Z",
-  "updated_cycle": "20261222T010223Z_5eb3e3",
+  "updated_at": "2026-12-22T02:32:46Z",
+  "updated_cycle": "20261222T022933Z_d424ff",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
