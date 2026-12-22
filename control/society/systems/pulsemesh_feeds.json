@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T16:00:26Z",
+  "ts": "2026-12-22T23:40:27Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.709882541196434,
+      "latest": -6.615164343605025,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-22T15:54:00Z",
+          "t": "2026-12-22T23:35:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-22T15:54:00Z",
-          "v": -6.708241376863577
+          "t": "2026-12-22T23:35:00Z",
+          "v": -6.615182357644872
         },
         {
-          "t": "2026-12-22T15:55:00Z",
-          "v": -8.891524089683447
-        },
-        {
-          "t": "2026-12-22T15:55:00Z",
-          "v": -6.707468867047605
-        },
-        {
-          "t": "2026-12-22T15:56:00Z",
+          "t": "2026-12-22T23:36:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-22T15:56:00Z",
-          "v": -6.710420183621508
+          "t": "2026-12-22T23:36:00Z",
+          "v": -6.619631526869926
         },
         {
-          "t": "2026-12-22T15:57:00Z",
+          "t": "2026-12-22T23:37:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-22T15:57:00Z",
-          "v": -6.709882541196434
+          "t": "2026-12-22T23:37:00Z",
+          "v": -6.61709844697089
+        },
+        {
+          "t": "2026-12-22T23:38:00Z",
+          "v": -9.000000012282687
+        },
+        {
+          "t": "2026-12-22T23:38:00Z",
+          "v": -6.615164343605025
         }
       ],
       "live": true,
-      "ts": "2026-12-22T16:00:26Z"
+      "ts": "2026-12-22T23:40:27Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 3.3,
+      "latest": 4.4,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,7 +95,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-22T16:00:26Z"
+      "ts": "2026-12-22T23:40:27Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -111,15 +111,27 @@
           "source": "usgs"
         },
         {
-          "mag": 3.1,
-          "place": "110 km S of Adak, Alaska",
-          "time": 1797889446257,
+          "mag": 2.8,
+          "place": "96 km S of Adak, Alaska",
+          "time": 1797889447351,
           "source": "usgs"
         },
         {
-          "mag": 3.7,
-          "place": "98 km SSW of Atka, Alaska",
-          "time": 1797887478666,
+          "mag": 2.6,
+          "place": "110 km N of Yakutat, Alaska",
+          "time": 1797888656600,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.4,
+          "place": "33 km WNW of Serdar, Turkmenistan",
+          "time": 1797887621296,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.8,
+          "place": "91 km SW of Atka, Alaska",
+          "time": 1797887481005,
           "source": "usgs"
         },
         {
@@ -139,23 +151,11 @@
           "place": "9 km WSW of Quebrada del Rosario, Panama",
           "time": 1797883926778,
           "source": "usgs"
-        },
-        {
-          "mag": 4.2,
-          "place": "89 km WNW of Elfin Cove, Alaska",
-          "time": 1797881250289,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.1,
-          "place": "Izu Islands, Japan region",
-          "time": 1797879331717,
-          "source": "usgs"
         }
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-15&endtime=2026-12-22&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-22T16:00:26Z"
+      "ts": "2026-12-22T23:40:27Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.7197265625,
-          "disk_free_percent": 57.47670760754976,
-          "process_count": 163,
-          "uptime_hours": 0.32605555555555554,
+          "load1": 0.76318359375,
+          "disk_free_percent": 57.46221774633002,
+          "process_count": 157,
+          "uptime_hours": 0.31602222222222226,
           "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
           "node": "runnervmee2he",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.7197265625,
+      "latest_load1": 0.76318359375,
       "live": true,
-      "ts": "2026-12-22T16:00:26Z"
+      "ts": "2026-12-22T23:40:27Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 1.6518039999482426,
-      "mean_ms": 1.6775750000874723,
+      "latest_ms": 5.390218999991703,
+      "mean_ms": 6.224326000051406,
       "items": [
         {
           "probe": 0,
-          "ms": 1.527541000086785
+          "ms": 6.695615000126054
         },
         {
           "probe": 1,
-          "ms": 1.7097930001455097
+          "ms": 5.61951700001373
         },
         {
           "probe": 2,
-          "ms": 1.8211620001693518
+          "ms": 7.191953000074136
         },
         {
           "probe": 3,
-          "ms": 1.6518039999482426
+          "ms": 5.390218999991703
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-22T16:00:26Z"
+      "ts": "2026-12-22T23:40:27Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.7197265625 tcp_probe mean_ms=1.6775750000874723 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.76318359375 tcp_probe mean_ms=6.224326000051406 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.7197265625,
-        "probe_ms": 1.6775750000874723,
+        "load1": 0.76318359375,
+        "probe_ms": 6.224326000051406,
         "probe_ok": true
       },
       "domains": [
