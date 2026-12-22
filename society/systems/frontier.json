@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:46:14Z",
+  "updated_at": "2026-12-22T00:09:35Z",
   "label": "bounded evidence, not proof",
   "proof": false,
   "targets": {
@@ -23,7 +23,7 @@
     "legendre_square_gap": {
       "family": "legendre",
       "status": "open",
-      "verified_hi": 6316607,
+      "verified_hi": 6332607,
       "literature": "Implied far beyond this range by published prime-gap computations; open in general.",
       "window": 16000,
       "result": null
@@ -31,7 +31,7 @@
     "lehmer_totient": {
       "family": "lehmer_totient",
       "status": "open",
-      "verified_hi": 610200001,
+      "verified_hi": 611800001,
       "literature": "Published work rules out small counterexamples (e.g. Cohen & Hagis: any counterexample has many prime factors); open in general.",
       "window": 1600000,
       "result": null
@@ -47,7 +47,7 @@
     "twin_primes_hl": {
       "family": "twin_hl",
       "status": "open",
-      "verified_hi": 1566200000,
+      "verified_hi": 1570200000,
       "literature": "Asymptotic conjecture; finite counts can only be consistent or inconsistent with it, never decide it.",
       "window": 4000000,
       "result": null
@@ -272,12 +272,12 @@
   },
   "reviews": [],
   "last": {
-    "target": "goldbach_even",
-    "lo": 1103219396,
-    "hi": 1104819395,
+    "target": "twin_primes_hl",
+    "lo": 1566200001,
+    "hi": 1570200000,
     "outcome": "extended",
-    "verified_hi": 1104819395,
-    "cycle_id": "20261221T224042Z_5768eb"
+    "verified_hi": 1570200000,
+    "cycle_id": "20261222T000426Z_850043"
   },
   "note": "Frontier evidence is bounded evidence, not proof; it is never scored as a proof."
 }

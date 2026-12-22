@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-21T22:46:34Z",
+  "ts": "2026-12-22T00:09:54Z",
   "version": 1,
   "agents": {
     "pathfinder": {
@@ -18,8 +18,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -39,8 +39,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4004,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "cycle"
     },
@@ -60,8 +60,8 @@
       ],
       "attention_weight": 0.7,
       "arousal": 1.0,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "cycle"
     },
@@ -81,8 +81,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -102,8 +102,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -123,8 +123,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -144,8 +144,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -165,8 +165,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -186,8 +186,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -207,8 +207,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -228,8 +228,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -249,8 +249,8 @@
       ],
       "attention_weight": 0.52216,
       "arousal": 0.4302,
-      "updated_at": "2026-12-21T22:46:34Z",
-      "cycle_id": "20261221T224042Z_5768eb",
+      "updated_at": "2026-12-22T00:09:54Z",
+      "cycle_id": "20261222T000426Z_850043",
       "not_consciousness": true,
       "last_source": "signal_derive"
     },
@@ -303,7 +303,7 @@
       "arousal_gap": 0.7,
       "score": 0.6759,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "spark",
@@ -312,7 +312,7 @@
       "arousal_gap": 0.7,
       "score": 0.6759,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "tribute_keeper",
@@ -321,7 +321,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "tribute_keeper",
@@ -330,7 +330,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "memory_weaver",
@@ -339,7 +339,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "memory_weaver",
@@ -348,7 +348,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "builder",
@@ -357,7 +357,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "builder",
@@ -366,7 +366,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "herald",
@@ -375,7 +375,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "herald",
@@ -384,7 +384,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "courier",
@@ -393,7 +393,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "courier",
@@ -402,7 +402,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "scribe",
@@ -411,7 +411,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "scribe",
@@ -420,7 +420,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "surveyor",
@@ -429,7 +429,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "surveyor",
@@ -438,7 +438,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "oracle_scribe",
@@ -447,7 +447,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "oracle_scribe",
@@ -456,7 +456,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "stem_checker",
@@ -465,7 +465,7 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     },
     {
       "a": "stem_checker",
@@ -474,13 +474,13 @@
       "arousal_gap": 0.1302,
       "score": 0.391,
       "trigger_redebate": true,
-      "ts": "2026-12-21T22:46:34Z"
+      "ts": "2026-12-22T00:09:54Z"
     }
   ],
   "stats": {
-    "updates": 35957,
-    "conflicts": 122920,
-    "redebatess": 5130
+    "updates": 35999,
+    "conflicts": 123064,
+    "redebatess": 5136
   },
   "high_residual": [
     [
