@@ -1,21 +1,24 @@
 {
-  "last_attempt_at": "2026-12-22T01:32:27Z",
+  "last_attempt_at": "2026-12-22T02:52:19Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-22T01:32:27Z",
+  "last_ok_at": "2026-12-22T02:52:19Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "CaRP: Confidence and Reliability in Parsing",
-      "abstract_snippet": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, er",
-      "url": "https://arxiv.org/abs/2612.31361",
-      "arxiv_id": "2612.31361",
+      "title": "A new stable field",
+      "abstract_snippet": "We construct a stable field of characteristic $0$ which is not algebraically closed.",
+      "url": "https://arxiv.org/abs/2612.31953",
+      "arxiv_id": "2612.31953",
       "doi": "",
       "authors": [
-        "Morgan Fung",
-        "Mohammed Wazir Adain",
-        "Ritvik Pandey"
+        "G Conant",
+        "J Freitag",
+        "C Terry",
+        "CM Tran",
+        "E Walsberg",
+        "J Ye"
       ],
       "year": 2026,
       "tags": [
@@ -25,20 +28,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T01:32:27Z"
+      "fetched_at": "2026-12-22T02:52:19Z"
     },
     {
       "source": "arxiv",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "abstract_snippet": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. W",
-      "url": "https://arxiv.org/abs/2612.31360",
-      "arxiv_id": "2612.31360",
+      "title": "On the Budgeted Maximum Monitoring Edge-Geodetic Set",
+      "abstract_snippet": "We study Budgeted Maximum Monitoring Edge-Geodetic Set, a generalization of Monitoring Edge-Geodetic Set (MEG-set) in which vertices have positive costs, edges have nonnegative profits, and the objective is to maximize the total profit of monitored edges subject to a budget constraint. We resolve an open question by establishing that classical MEG-set is W[1]-hard parameterized by treewidth. Even ",
+      "url": "https://arxiv.org/abs/2612.31946",
+      "arxiv_id": "2612.31946",
       "doi": "",
       "authors": [
-        "Kiet A. Nguyen",
-        "Aneesh Vartakavi",
-        "Serdar Cellat",
-        "Ismini Lourentzou"
+        "Ashlesha Hota"
       ],
       "year": 2026,
       "tags": [
@@ -48,17 +48,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T01:32:27Z"
+      "fetched_at": "2026-12-22T02:52:19Z"
     },
     {
       "source": "arxiv",
-      "title": "Optimal Sequential Calibration",
-      "abstract_snippet": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectati",
-      "url": "https://arxiv.org/abs/2612.31356",
-      "arxiv_id": "2612.31356",
+      "title": "Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers",
+      "abstract_snippet": "Deployed 12-lead electrocardiogram classifiers often lose sensitivity at new hospitals, where local labels are scarce and alerts for each finding must stay within a false-alarm budget. Fine-tuning, semi-supervised learning, and active selection leave a large gap, especially for rare findings. Automatic physiological measurements, such as heart rate, beat prematurity, and QRS amplitude, require no ",
+      "url": "https://arxiv.org/abs/2612.31938",
+      "arxiv_id": "2612.31938",
       "doi": "",
       "authors": [
-        "Georgy Noarov"
+        "Pengyao Xu",
+        "Guochao Sun",
+        "Chong Di",
+        "He Zhang",
+        "Xungang Gu"
       ],
       "year": 2026,
       "tags": [
@@ -68,17 +72,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T01:32:27Z"
+      "fetched_at": "2026-12-22T02:52:19Z"
     },
     {
       "source": "arxiv",
-      "title": "A 2/3 Kraft Bound and Redundancy Guarantees for Binary Fix-Free Codes",
-      "abstract_snippet": "A binary code is fix-free if no word is a prefix or a suffix of another. We prove that every list of positive integer lengths with Kraft sum at most $2/3$ admits such a code. For $m$ prescribed lengths we construct a compact representation of the code in $\\mathcal O(m\\log^2 m)$ time. For any finite source we obtain a code with mean redundancy at most one bit and pointwise redundancy below $\\log_2 ",
-      "url": "https://arxiv.org/abs/2612.31352",
-      "arxiv_id": "2612.31352",
+      "title": "Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment",
+      "abstract_snippet": "Eggshell translucency is an important indicator of egg quality and highly translucent eggs have been associated with reduced hatchability, increased bacterial penetration, and lower consumer acceptance. In practice, translucency is evaluated using images or direct observation of candled eggs, where experts assign eggs to a small number of ordinal categories. However, translucency varies continuous",
+      "url": "https://arxiv.org/abs/2612.31935",
+      "arxiv_id": "2612.31935",
       "doi": "",
       "authors": [
-        "Kamila Szewczyk"
+        "Bishal Adhikari",
+        "Emma Lovell",
+        "Leticia Orellana",
+        "Kenneth Macklin",
+        "Duarte Neves",
+        "Jessica Drewry"
       ],
       "year": 2026,
       "tags": [
@@ -88,22 +97,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T01:32:27Z"
+      "fetched_at": "2026-12-22T02:52:19Z"
     },
     {
       "source": "arxiv",
-      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-      "abstract_snippet": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimen",
-      "url": "https://arxiv.org/abs/2612.31348",
-      "arxiv_id": "2612.31348",
+      "title": "Hard for Whom? How Hard Failure-Filtered Benchmarks Stay for Models Outside the Filter",
+      "abstract_snippet": "Hard benchmarks often keep problems reference models fail, which tests difficulty only for those models. We estimate any model's accuracy on the set a multi-model failure filter keeps by replaying the filter over all attempt choices, for seven open-weight models (four families, three related to Qwen) on 1,073 integer-key math problems. At 8,192 tokens, on the set a single model keeps after four fa",
+      "url": "https://arxiv.org/abs/2612.31928",
+      "arxiv_id": "2612.31928",
       "doi": "",
       "authors": [
-        "Jason Z. Kim",
-        "Nicolas Perrin-Gilbert",
-        "Erkan Narmanli",
-        "Alexandre Lanau",
-        "Philippe Martin",
-        "Christopher R. Myers"
+        "Abhishek Anand"
       ],
       "year": 2026,
       "tags": [
@@ -113,7 +117,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T01:32:27Z"
+      "fetched_at": "2026-12-22T02:52:19Z"
     }
   ]
 }

@@ -1,23 +1,23 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-22T00:53:42Z",
+    "completed": 11,
+    "fetched_at": "2026-12-22T02:19:32Z",
     "runs": [
       {
         "conclusion": null,
         "created_at": "2026-12-22T00:49:46Z",
         "id": 50938792342,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-22T00:49:47Z"
+        "status": "in_progress",
+        "updated_at": "2026-12-22T02:16:30Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-22T00:48:28Z",
         "id": 50938589570,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-22T00:51:01Z"
+        "status": "completed",
+        "updated_at": "2026-12-22T02:13:58Z"
       },
       {
         "conclusion": "cancelled",
@@ -100,7 +100,7 @@
         "updated_at": "2026-12-21T08:01:13Z"
       }
     ],
-    "success_rate": 0.6
+    "success_rate": 0.6364
   },
   "health": {
     "arxiv": {
@@ -138,41 +138,36 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "",
-        "fetched": 8,
-        "new": 2,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 1,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 10,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 0,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-22T00:53:31Z"
+    "ts": "2026-12-22T02:19:32Z"
   },
-  "runs": 818
+  "runs": 819
 }
