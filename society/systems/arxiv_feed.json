@@ -1,23 +1,24 @@
 {
-  "last_attempt_at": "2026-12-22T03:42:37Z",
+  "last_attempt_at": "2026-12-22T14:59:25Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-22T03:42:37Z",
+  "last_ok_at": "2026-12-22T14:59:25Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
-      "abstract_snippet": "Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so a group in which every attempt fails gives no learning signal. Most existing hint methods for such ",
-      "url": "https://arxiv.org/abs/2612.32529",
-      "arxiv_id": "2612.32529",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "abstract_snippet": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than w",
+      "url": "https://arxiv.org/abs/2612.35528",
+      "arxiv_id": "2612.35528",
       "doi": "",
       "authors": [
-        "Shubhashis Roy Dipta",
-        "Xiaohu Xie",
-        "Daniel Bis",
-        "Lichao Wang",
-        "Benjamin Z. Yao"
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
+        "Philip Torr",
+        "Jeffrey Hawke",
+        "Fabio Pizzati"
       ],
       "year": 2026,
       "tags": [
@@ -27,20 +28,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T03:42:37Z"
+      "fetched_at": "2026-12-22T14:59:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
-      "abstract_snippet": "Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors on MX-quantized models. In this paper, we present MXEI, a soft error evaluation framework that enable",
-      "url": "https://arxiv.org/abs/2612.32523",
-      "arxiv_id": "2612.32523",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "abstract_snippet": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a ",
+      "url": "https://arxiv.org/abs/2612.35527",
+      "arxiv_id": "2612.35527",
       "doi": "",
       "authors": [
-        "Jinghao Wen",
-        "Ruixuan Wang",
-        "Xianglong Yu",
-        "Xun Jiao"
+        "Bin Xiao",
+        "Yuanhao Guo",
+        "Li Yuan",
+        "Yonghong Tian",
+        "Weihao Yu"
       ],
       "year": 2026,
       "tags": [
@@ -50,18 +52,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T03:42:37Z"
+      "fetched_at": "2026-12-22T14:59:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Conditional asymptotic formulae for the moments of the shifted prime-divisor function",
-      "abstract_snippet": "Let $ω^*(n)$ count the primes $p$ for which $p-1$ divides $n$. Fan and Pomerance conjectured that for every fixed integer $k\\ge2$, there is a constant $C_k&gt;0$ such that \\[ \\sum_{n\\le x}ω^*(n)^k\\sim C_kx(\\log x)^{2^k-k-1}. \\] We establish this asymptotic for every fixed $k\\ge2$ under the Elliott--Halberstam conjecture. The constant $C_k$ can be expressed as the product of a convergent Euler prod",
-      "url": "https://arxiv.org/abs/2612.32522",
-      "arxiv_id": "2612.32522",
+      "title": "New lower bounds for the parity of multipartitions",
+      "abstract_snippet": "Let $p_k(n)$ count the $k$-multipartitions of $n$. For each fixed $k\\ge1$, we prove that the numbers of even and odd values of $p_k(n)$ for $0\\le n&lt;X$ are both $\\gg_k X^{4/5}/\\log X$. For ordinary partitions this raises the exponent from $3/4$ to $4/5$. Let $d$ be the largest power of two dividing $k$. In every residue class modulo $t$ containing a multiple of $d$, both counts are $\\gg_k X^{4/5",
+      "url": "https://arxiv.org/abs/2612.35520",
+      "arxiv_id": "2612.35520",
       "doi": "",
       "authors": [
-        "Yuchen Ding",
-        "Steve Fan"
+        "Liuquan Wang"
       ],
       "year": 2026,
       "tags": [
@@ -71,19 +72,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T03:42:37Z"
+      "fetched_at": "2026-12-22T14:59:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
-      "abstract_snippet": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary phenomenon, while the other places its origin in fiscal deficits and their monetary financing. This p",
-      "url": "https://arxiv.org/abs/2612.32519",
-      "arxiv_id": "2612.32519",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "abstract_snippet": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit",
+      "url": "https://arxiv.org/abs/2612.35519",
+      "arxiv_id": "2612.35519",
       "doi": "",
       "authors": [
-        "Daniela Agostina Gonzalez",
-        "Rodrigo García Arancibia",
-        "Ricardo Luis Descalzi"
+        "Jingbo Zhou",
+        "Huan Ma",
+        "Xinjiang Lu",
+        "Yihao Lv",
+        "Zhenghai Chen",
+        "Peixu Wang"
       ],
       "year": 2026,
       "tags": [
@@ -93,22 +97,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T03:42:37Z"
+      "fetched_at": "2026-12-22T14:59:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
-      "abstract_snippet": "Speech foundation models are often specialized into task-specific descendants before adversarial robustness becomes a deployment requirement. We study post-hoc robustness installation: can robustness learned once at a foundation backbone be installed into an already fine-tuned descendant without downstream labels, the original fine-tuning pipeline, per-descendant adversarial training, or additiona",
-      "url": "https://arxiv.org/abs/2612.32518",
-      "arxiv_id": "2612.32518",
+      "title": "Resolutions of random designs and regular hypergraphs",
+      "abstract_snippet": "A resolution of a hypergraph is a partition of its edge set into perfect matchings. We give a general criterion for a regular $k$-uniform hypergraph to admit a resolution. Under the same assumptions, we also obtain an asymptotically sharp lower bound on the number of resolutions. Our results have the following applications. (i) For fixed $2\\le t&lt;k&lt;2t$, almost every Steiner system $S(t,k,n)$ ",
+      "url": "https://arxiv.org/abs/2612.35504",
+      "arxiv_id": "2612.35504",
       "doi": "",
       "authors": [
-        "Aref Mousavi",
-        "Raoof Zare Moayedi",
-        "Amirparsa Safari",
-        "Kiarash Kiani Feriz",
-        "Shahab Sherafat",
-        "Mohammad Sabokrou"
+        "Jianfeng Hou",
+        "Yixiao Zhang"
       ],
       "year": 2026,
       "tags": [
@@ -118,7 +118,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T03:42:37Z"
+      "fetched_at": "2026-12-22T14:59:26Z"
     }
   ]
 }

@@ -1,9 +1,9 @@
-# Conjecture desk witness — 2026-12-22T04:05:38Z
+# Conjecture desk witness — 2026-12-22T15:02:57Z
 
 Hard-tier mutations; keep only if lemma score/hard_pass rises AND Oracle passes. Easy pads die on Oracle. Not discovery. Not AGI. Not Millennium.
 
-- `none` (-) → **skip** 0.8738→0.8738 (+0.0000) — No pending hard-tier lemma mutations (catalog exhausted or empty). Cooled/blocked skipped: ['abel_summation', 'alternating_binomial_row', 'bell_stirling_sum', 'bell_triangle_recurrence', 'bezout_identity', 'binomial_hockey_deep', 'binomial_inversion_small', 'binomial_sum_row']. OEIS idle attempt: A162533 form=relation purpose=beyond_bfile.
-  - themes: Robustness After Specialization: Installing Adversarial Robu, Synthesis of noncanonical PtdInsP3 by Streptomyces inositol , Analysis of blood components and the mechanism of anti-phary
+- `none` (-) → **skip** 0.8697→0.8697 (+0.0000) — No pending hard-tier lemma mutations (catalog exhausted or empty). Cooled/blocked skipped: ['abel_summation', 'alternating_binomial_row', 'bell_stirling_sum', 'bell_triangle_recurrence', 'bezout_identity', 'binomial_hockey_deep', 'binomial_inversion_small', 'binomial_sum_row']. OEIS idle attempt: A176479 form=relation purpose=beyond_bfile.
+  - themes: Resolutions of random designs and regular hypergraphs, Synthesis of noncanonical PtdInsP3 by Streptomyces inositol , Analysis of blood components and the mechanism of anti-phary
 
 ## Honesty
 
