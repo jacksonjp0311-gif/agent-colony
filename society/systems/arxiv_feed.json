@@ -1,24 +1,23 @@
 {
-  "last_attempt_at": "2026-12-22T02:52:19Z",
+  "last_attempt_at": "2026-12-22T03:42:37Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-22T02:52:19Z",
+  "last_ok_at": "2026-12-22T03:42:37Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "A new stable field",
-      "abstract_snippet": "We construct a stable field of characteristic $0$ which is not algebraically closed.",
-      "url": "https://arxiv.org/abs/2612.31953",
-      "arxiv_id": "2612.31953",
+      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
+      "abstract_snippet": "Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so a group in which every attempt fails gives no learning signal. Most existing hint methods for such ",
+      "url": "https://arxiv.org/abs/2612.32529",
+      "arxiv_id": "2612.32529",
       "doi": "",
       "authors": [
-        "G Conant",
-        "J Freitag",
-        "C Terry",
-        "CM Tran",
-        "E Walsberg",
-        "J Ye"
+        "Shubhashis Roy Dipta",
+        "Xiaohu Xie",
+        "Daniel Bis",
+        "Lichao Wang",
+        "Benjamin Z. Yao"
       ],
       "year": 2026,
       "tags": [
@@ -28,17 +27,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T02:52:19Z"
+      "fetched_at": "2026-12-22T03:42:37Z"
     },
     {
       "source": "arxiv",
-      "title": "On the Budgeted Maximum Monitoring Edge-Geodetic Set",
-      "abstract_snippet": "We study Budgeted Maximum Monitoring Edge-Geodetic Set, a generalization of Monitoring Edge-Geodetic Set (MEG-set) in which vertices have positive costs, edges have nonnegative profits, and the objective is to maximize the total profit of monitored edges subject to a budget constraint. We resolve an open question by establishing that classical MEG-set is W[1]-hard parameterized by treewidth. Even ",
-      "url": "https://arxiv.org/abs/2612.31946",
-      "arxiv_id": "2612.31946",
+      "title": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
+      "abstract_snippet": "Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors on MX-quantized models. In this paper, we present MXEI, a soft error evaluation framework that enable",
+      "url": "https://arxiv.org/abs/2612.32523",
+      "arxiv_id": "2612.32523",
       "doi": "",
       "authors": [
-        "Ashlesha Hota"
+        "Jinghao Wen",
+        "Ruixuan Wang",
+        "Xianglong Yu",
+        "Xun Jiao"
       ],
       "year": 2026,
       "tags": [
@@ -48,21 +50,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T02:52:19Z"
+      "fetched_at": "2026-12-22T03:42:37Z"
     },
     {
       "source": "arxiv",
-      "title": "Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers",
-      "abstract_snippet": "Deployed 12-lead electrocardiogram classifiers often lose sensitivity at new hospitals, where local labels are scarce and alerts for each finding must stay within a false-alarm budget. Fine-tuning, semi-supervised learning, and active selection leave a large gap, especially for rare findings. Automatic physiological measurements, such as heart rate, beat prematurity, and QRS amplitude, require no ",
-      "url": "https://arxiv.org/abs/2612.31938",
-      "arxiv_id": "2612.31938",
+      "title": "Conditional asymptotic formulae for the moments of the shifted prime-divisor function",
+      "abstract_snippet": "Let $ω^*(n)$ count the primes $p$ for which $p-1$ divides $n$. Fan and Pomerance conjectured that for every fixed integer $k\\ge2$, there is a constant $C_k&gt;0$ such that \\[ \\sum_{n\\le x}ω^*(n)^k\\sim C_kx(\\log x)^{2^k-k-1}. \\] We establish this asymptotic for every fixed $k\\ge2$ under the Elliott--Halberstam conjecture. The constant $C_k$ can be expressed as the product of a convergent Euler prod",
+      "url": "https://arxiv.org/abs/2612.32522",
+      "arxiv_id": "2612.32522",
       "doi": "",
       "authors": [
-        "Pengyao Xu",
-        "Guochao Sun",
-        "Chong Di",
-        "He Zhang",
-        "Xungang Gu"
+        "Yuchen Ding",
+        "Steve Fan"
       ],
       "year": 2026,
       "tags": [
@@ -72,22 +71,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T02:52:19Z"
+      "fetched_at": "2026-12-22T03:42:37Z"
     },
     {
       "source": "arxiv",
-      "title": "Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment",
-      "abstract_snippet": "Eggshell translucency is an important indicator of egg quality and highly translucent eggs have been associated with reduced hatchability, increased bacterial penetration, and lower consumer acceptance. In practice, translucency is evaluated using images or direct observation of candled eggs, where experts assign eggs to a small number of ordinal categories. However, translucency varies continuous",
-      "url": "https://arxiv.org/abs/2612.31935",
-      "arxiv_id": "2612.31935",
+      "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
+      "abstract_snippet": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary phenomenon, while the other places its origin in fiscal deficits and their monetary financing. This p",
+      "url": "https://arxiv.org/abs/2612.32519",
+      "arxiv_id": "2612.32519",
       "doi": "",
       "authors": [
-        "Bishal Adhikari",
-        "Emma Lovell",
-        "Leticia Orellana",
-        "Kenneth Macklin",
-        "Duarte Neves",
-        "Jessica Drewry"
+        "Daniela Agostina Gonzalez",
+        "Rodrigo García Arancibia",
+        "Ricardo Luis Descalzi"
       ],
       "year": 2026,
       "tags": [
@@ -97,17 +93,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T02:52:19Z"
+      "fetched_at": "2026-12-22T03:42:37Z"
     },
     {
       "source": "arxiv",
-      "title": "Hard for Whom? How Hard Failure-Filtered Benchmarks Stay for Models Outside the Filter",
-      "abstract_snippet": "Hard benchmarks often keep problems reference models fail, which tests difficulty only for those models. We estimate any model's accuracy on the set a multi-model failure filter keeps by replaying the filter over all attempt choices, for seven open-weight models (four families, three related to Qwen) on 1,073 integer-key math problems. At 8,192 tokens, on the set a single model keeps after four fa",
-      "url": "https://arxiv.org/abs/2612.31928",
-      "arxiv_id": "2612.31928",
+      "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
+      "abstract_snippet": "Speech foundation models are often specialized into task-specific descendants before adversarial robustness becomes a deployment requirement. We study post-hoc robustness installation: can robustness learned once at a foundation backbone be installed into an already fine-tuned descendant without downstream labels, the original fine-tuning pipeline, per-descendant adversarial training, or additiona",
+      "url": "https://arxiv.org/abs/2612.32518",
+      "arxiv_id": "2612.32518",
       "doi": "",
       "authors": [
-        "Abhishek Anand"
+        "Aref Mousavi",
+        "Raoof Zare Moayedi",
+        "Amirparsa Safari",
+        "Kiarash Kiani Feriz",
+        "Shahab Sherafat",
+        "Mohammad Sabokrou"
       ],
       "year": 2026,
       "tags": [
@@ -117,7 +118,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-22T02:52:19Z"
+      "fetched_at": "2026-12-22T03:42:37Z"
     }
   ]
 }
