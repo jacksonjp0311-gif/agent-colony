@@ -3141,3 +3141,7 @@
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": -103}
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 34}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": -103}
+{"fingerprint": "add_skip_rule:cycles=8:target_kind=already_held_range", "score": 93}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 16}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 16}
