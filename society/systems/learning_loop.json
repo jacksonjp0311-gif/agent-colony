@@ -5911,6 +5911,52 @@
           "treatment": 2333870.0
         }
       }
+    },
+    {
+      "action": {
+        "direction": "up",
+        "name": "gf_term_cap",
+        "op": "set_knob",
+        "value": 8000
+      },
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "baseline_score": 24.0,
+      "card_id": "",
+      "concept": "",
+      "cycle_id": "20261223T131745Z_46fd12",
+      "event": "labeled_example",
+      "family": "set_knob:gf_term_cap",
+      "field": "",
+      "id": "1aeee680d97b48d8",
+      "knob": "gf_term_cap",
+      "method": "",
+      "outcome": "kept",
+      "self_heal_helped": true,
+      "source": "self_heal",
+      "source_id": "1aeee680d97b48d8",
+      "sources": [
+        "self_heal"
+      ],
+      "strictly_better": true,
+      "trial_score": 25.0,
+      "ts": "2026-12-23T13:22:08Z",
+      "twin": {
+        "compared": true,
+        "fitness": {
+          "control": 0.84,
+          "treatment": 0.8477
+        },
+        "oracle_passes": {
+          "control": 529.0,
+          "treatment": 642.0
+        },
+        "reason": "oracle_passes",
+        "verified_depth_sum": {
+          "control": 555009.0,
+          "treatment": 2333870.0
+        }
+      }
     }
   ],
   "families": {
@@ -5946,9 +5992,9 @@
     },
     "set_knob:gf_term_cap": {
       "inconclusive": 3,
-      "keep_rate_permille": 325,
-      "kept": 13,
-      "n": 40,
+      "keep_rate_permille": 341,
+      "kept": 14,
+      "n": 41,
       "reverted": 20,
       "voided": 7
     },
@@ -6002,7 +6048,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261223T121709Z_419a42",
+  "last_cycle": "20261223T131745Z_46fd12",
   "last_hive_deferral": {
     "action": {
       "cycles": 8,
@@ -6022,7 +6068,7 @@
     "ts": "2026-12-12T13:09:26Z"
   },
   "n_inconclusive": 6,
-  "n_kept": 44,
+  "n_kept": 45,
   "n_proposed": 13,
   "n_reverted": 51,
   "n_twin_held": 0,
@@ -6239,11 +6285,11 @@
   "shadow": {
     "accuracy_permille": 0,
     "correct": 0,
-    "incorrect": 94,
-    "pending": 106,
-    "resolved": 94,
+    "incorrect": 100,
+    "pending": 62,
+    "resolved": 100,
     "source": "hive_shadows",
-    "ts": "2026-12-23T12:24:54Z",
+    "ts": "2026-12-23T13:25:58Z",
     "unlabeled": 0
   },
   "twin_pending": [],

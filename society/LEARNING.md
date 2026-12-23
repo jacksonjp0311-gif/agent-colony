@@ -9,14 +9,14 @@ decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
-- Kept: **44**
+- Kept: **45**
 - Reverted (including twin-not-better): **51**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **1** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 94, correct 0, pending 106, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 62, accuracy 0‰
 
 ## Per method card
 
@@ -35,7 +35,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
 | `set_knob:evaluation_window` | 13 | 3 | 9 | 230‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
-| `set_knob:gf_term_cap` | 40 | 13 | 20 | 325‰ |
+| `set_knob:gf_term_cap` | 41 | 14 | 20 | 341‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
 | `set_knob:perturb_epsilon` | 2 | 0 | 1 | 0‰ |
@@ -46,7 +46,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261218T000210Z_939ef2` (baseline 36.0, trial 33.0)
 - `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261218T130329Z_718849` (baseline 20.0, trial 48.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261219T063835Z_88f226` (baseline 45.0, trial 22.0)
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261219T192730Z_9903d6` (baseline 39.0, trial 28.0)
@@ -58,10 +57,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `—` · family `set_knob:gf_term_cap` · cycle `20261222T010222Z_4e2808` (baseline 35.0, trial 23.0)
 - `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261222T143506Z_30330d` (baseline 22.0, trial 25.0)
 - `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261223T005646Z_b0ea82` (baseline 17.0, trial 40.0)
+- `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261223T131745Z_46fd12` (baseline 24.0, trial 25.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1643 papers across 14/14 fields, 824 concepts, 375 cards formed, 4 tested, 2 kept.
+knowledge: 1649 papers across 14/14 fields, 826 concepts, 376 cards formed, 4 tested, 2 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -75,7 +75,7 @@ knowledge: 1643 papers across 14/14 fields, 824 concepts, 375 cards formed, 4 te
 | neural_architecture | 216 | 157 | 22 | 0 | 0 |
 | open_endedness | 161 | 162 | 163 | 0 | 0 |
 | optimization_search | 135 | 146 | 68 | 1 | 0 |
-| physics_complex_systems | 87 | 26 | 6 | 0 | 0 |
+| physics_complex_systems | 93 | 28 | 7 | 0 | 0 |
 | recursive_self_improvement | 151 | 13 | 16 | 0 | 0 |
 | self_learning_loops | 87 | 50 | 21 | 2 | 1 |
 | swarm_collective_intelligence | 37 | 33 | 29 | 0 | 0 |
