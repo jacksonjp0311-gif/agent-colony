@@ -3129,3 +3129,6 @@
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "score": -72}
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
 {"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": -103}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
+{"fingerprint": "set_knob:direction=up:name=gf_term_cap:value=8000", "score": 18}
