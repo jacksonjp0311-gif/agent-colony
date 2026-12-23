@@ -16,16 +16,16 @@
       "concepts": 12,
       "distinct_concepts": 4,
       "papers": 29,
-      "reads": 96
+      "reads": 97
     },
     "consciousness_self_models": {
       "cards_formed": 3,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 30,
+      "concepts": 31,
       "distinct_concepts": 6,
-      "papers": 43,
-      "reads": 96
+      "papers": 44,
+      "reads": 97
     },
     "learning_theory": {
       "cards_formed": 3,
@@ -46,13 +46,13 @@
       "reads": 192
     },
     "meta_learning": {
-      "cards_formed": 18,
+      "cards_formed": 19,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 54,
+      "concepts": 58,
       "distinct_concepts": 6,
-      "papers": 81,
-      "reads": 97
+      "papers": 86,
+      "reads": 98
     },
     "multi_agent_systems": {
       "cards_formed": 4,
@@ -276,15 +276,15 @@
         "self_learning_loops"
       ],
       "idea": "meta_controller",
-      "n_papers": 31
+      "n_papers": 34
     }
   ],
   "totals": {
-    "cards_formed": 362,
+    "cards_formed": 363,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 780,
-    "papers": 1570,
-    "reads": 1444
+    "concepts": 785,
+    "papers": 1576,
+    "reads": 1447
   }
 }
