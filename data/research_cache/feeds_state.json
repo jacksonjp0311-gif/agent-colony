@@ -1,15 +1,23 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-23T00:39:48Z",
+    "completed": 11,
+    "fetched_at": "2026-12-23T06:23:28Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-23T06:17:31Z",
+        "id": 51264307722,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-23T06:20:06Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-23T00:33:47Z",
         "id": 51209422934,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-23T00:33:49Z"
+        "status": "completed",
+        "updated_at": "2026-12-23T01:43:41Z"
       },
       {
         "conclusion": "skipped",
@@ -20,12 +28,12 @@
         "updated_at": "2026-12-23T00:33:45Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-23T00:33:40Z",
         "id": 51209400216,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-23T00:37:16Z"
+        "status": "completed",
+        "updated_at": "2026-12-23T01:41:28Z"
       },
       {
         "conclusion": "cancelled",
@@ -90,84 +98,81 @@
         "name": "Colony watch",
         "status": "completed",
         "updated_at": "2026-12-22T03:31:15Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-22T03:31:09Z",
-        "id": 50963785327,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-22T04:33:26Z"
       }
     ],
-    "success_rate": 0.4
+    "success_rate": 0.4545
   },
   "health": {
     "arxiv": {
-      "fail": 22,
+      "fail": 23,
       "ok": 204
     },
     "crossref": {
       "fail": 0,
-      "ok": 209
+      "ok": 210
     },
     "oeis": {
       "fail": 0,
-      "ok": 209
+      "ok": 210
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 205
+      "ok": 206
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 209
+      "ok": 210
     }
   },
   "last_error": {
-    "arxiv": "cs.LG:TimeoutError: The read operation timed out; cs.MA:TimeoutError: The read operation timed out",
+    "arxiv": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:HTTPError: HTTP Error 429: Unknown Error",
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
     "arxiv": "2026-12-22T23:26:22Z",
-    "crossref": "2026-12-22T23:26:26Z",
-    "oeis": "2026-12-22T23:26:24Z",
-    "oeis_conj": "2026-12-22T23:26:24Z",
-    "wikipedia": "2026-12-22T23:26:27Z"
+    "crossref": "2026-12-23T06:23:25Z",
+    "oeis": "2026-12-23T06:23:17Z",
+    "oeis_conj": "2026-12-23T06:23:18Z",
+    "wikipedia": "2026-12-23T06:23:27Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
+        "error": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:HTTPError: HTTP Error 429: Unknown Error",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": false
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
+        "error": "",
+        "fetched": 3,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 9,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-23T00:39:47Z"
+    "ts": "2026-12-23T06:23:12Z"
   },
-  "runs": 824
+  "runs": 825
 }

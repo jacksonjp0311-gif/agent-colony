@@ -1,24 +1,21 @@
 {
-  "last_attempt_at": "2026-12-23T01:07:11Z",
+  "last_attempt_at": "2026-12-23T07:03:25Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-23T01:07:11Z",
+  "last_ok_at": "2026-12-23T07:03:25Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "abstract_snippet": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than w",
-      "url": "https://arxiv.org/abs/2612.35528",
-      "arxiv_id": "2612.35528",
+      "title": "Finding the sink of an acyclic unique sink orientation takes superpolynomial time",
+      "abstract_snippet": "A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles. Szabó and Welzl (2001) asked whether there is an algorithm that identifies the sink of every USO of dimension $n$ with a number of queries polynomial in $n$, where every query reveals the orientations of all inc",
+      "url": "https://arxiv.org/abs/2612.37748",
+      "arxiv_id": "2612.37748",
       "doi": "",
       "authors": [
-        "Alexander Pondaven",
-        "Jenny Seidenschwarz",
-        "Sirish Srinivasan",
-        "Philip Torr",
-        "Jeffrey Hawke",
-        "Fabio Pizzati"
+        "Julia Baligacs",
+        "Yann Disser",
+        "Nils Mosis"
       ],
       "year": 2026,
       "tags": [
@@ -28,21 +25,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-23T01:07:11Z"
+      "fetched_at": "2026-12-23T07:03:26Z"
     },
     {
       "source": "arxiv",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "abstract_snippet": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a ",
-      "url": "https://arxiv.org/abs/2612.35527",
-      "arxiv_id": "2612.35527",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "abstract_snippet": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at sm",
+      "url": "https://arxiv.org/abs/2612.37744",
+      "arxiv_id": "2612.37744",
       "doi": "",
       "authors": [
-        "Bin Xiao",
-        "Yuanhao Guo",
-        "Li Yuan",
-        "Yonghong Tian",
-        "Weihao Yu"
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou"
       ],
       "year": 2026,
       "tags": [
@@ -52,17 +50,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-23T01:07:11Z"
+      "fetched_at": "2026-12-23T07:03:26Z"
     },
     {
       "source": "arxiv",
-      "title": "New lower bounds for the parity of multipartitions",
-      "abstract_snippet": "Let $p_k(n)$ count the $k$-multipartitions of $n$. For each fixed $k\\ge1$, we prove that the numbers of even and odd values of $p_k(n)$ for $0\\le n&lt;X$ are both $\\gg_k X^{4/5}/\\log X$. For ordinary partitions this raises the exponent from $3/4$ to $4/5$. Let $d$ be the largest power of two dividing $k$. In every residue class modulo $t$ containing a multiple of $d$, both counts are $\\gg_k X^{4/5",
-      "url": "https://arxiv.org/abs/2612.35520",
-      "arxiv_id": "2612.35520",
+      "title": "Prize-Collecting TSP below $3/2$",
+      "abstract_snippet": "In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour relaxation. For PCTSP, Blauth, Klein and Nägele obtained an LP-relative approximation ratio of $1.59",
+      "url": "https://arxiv.org/abs/2612.37730",
+      "arxiv_id": "2612.37730",
       "doi": "",
       "authors": [
-        "Liuquan Wang"
+        "Morteza Alimi"
       ],
       "year": 2026,
       "tags": [
@@ -72,22 +70,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-23T01:07:11Z"
+      "fetched_at": "2026-12-23T07:03:26Z"
     },
     {
       "source": "arxiv",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "abstract_snippet": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit",
-      "url": "https://arxiv.org/abs/2612.35519",
-      "arxiv_id": "2612.35519",
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "abstract_snippet": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histori",
+      "url": "https://arxiv.org/abs/2612.37718",
+      "arxiv_id": "2612.37718",
       "doi": "",
       "authors": [
-        "Jingbo Zhou",
-        "Huan Ma",
-        "Xinjiang Lu",
-        "Yihao Lv",
-        "Zhenghai Chen",
-        "Peixu Wang"
+        "Mehrdad Mohammadi",
+        "Douglas G. Simpson"
       ],
       "year": 2026,
       "tags": [
@@ -97,18 +91,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-23T01:07:11Z"
+      "fetched_at": "2026-12-23T07:03:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Resolutions of random designs and regular hypergraphs",
-      "abstract_snippet": "A resolution of a hypergraph is a partition of its edge set into perfect matchings. We give a general criterion for a regular $k$-uniform hypergraph to admit a resolution. Under the same assumptions, we also obtain an asymptotically sharp lower bound on the number of resolutions. Our results have the following applications. (i) For fixed $2\\le t&lt;k&lt;2t$, almost every Steiner system $S(t,k,n)$ ",
-      "url": "https://arxiv.org/abs/2612.35504",
-      "arxiv_id": "2612.35504",
+      "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+      "abstract_snippet": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+      "url": "https://arxiv.org/abs/2612.37713",
+      "arxiv_id": "2612.37713",
       "doi": "",
       "authors": [
-        "Jianfeng Hou",
-        "Yixiao Zhang"
+        "Xiaonan Liu",
+        "Zhiyu Wang",
+        "Xingxing Yu"
       ],
       "year": 2026,
       "tags": [
@@ -118,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-23T01:07:11Z"
+      "fetched_at": "2026-12-23T07:03:26Z"
     }
   ]
 }
