@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-23T07:03:36Z",
-  "cycle_id": "20261223T070230Z_f37a46",
+  "ts": "2026-12-23T08:33:38Z",
+  "cycle_id": "20261223T083237Z_8e041d",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,8 +9,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8469,
-      "slope": -0.001829,
+      "last": 0.8467,
+      "slope": 0.000285,
       "min": 0.812,
       "max": 0.8482
     },
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0349,
+    "aggregate_range": 0.0173,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.653,
-      "drift": true
+      "ratio": 1.372,
+      "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.694,
-      "drift": true
+      "ratio": 1.367,
+      "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.476,
+      "ratio": 1.383,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.286,
+      "ratio": 1.353,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.147,
+      "ratio": 1.42,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1111219395,
-      "collatz_descent": 1267000000,
+      "collatz_descent": 1270200000,
       "legendre_square_gap": 6396607,
       "lehmer_totient": 618200001,
-      "erdos_straus": 2415579,
-      "twin_primes_hl": 1582200000,
+      "erdos_straus": 2418079,
+      "twin_primes_hl": 1586200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -266,23 +266,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.4545,
-    "completed": 11,
+    "success_rate": 0.6,
+    "completed": 10,
     "last": [
       [
         null,
-        "2026-12-23T06:17:31Z"
+        "2026-12-23T07:50:08Z"
       ],
       [
         "success",
-        "2026-12-23T00:33:47Z"
+        "2026-12-23T07:47:46Z"
       ],
       [
-        "skipped",
-        "2026-12-23T00:33:45Z"
+        null,
+        "2026-12-23T07:47:41Z"
       ]
     ],
-    "fetched_at": "2026-12-23T06:23:28Z"
+    "fetched_at": "2026-12-23T07:53:49Z"
   },
   "feeds": {
     "by_source": {
@@ -301,7 +301,7 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:HTTPError: HTTP Error 429: Unknown Error",
+          "error": "cs.LG:HTTPError: HTTP Error 429: Unknown Error; cs.MA:TimeoutError: The read operation timed out",
           "fetched": 0,
           "new": 0,
           "ok": false
@@ -311,35 +311,31 @@
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 3,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 9,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-23T06:23:12Z"
+      "ts": "2026-12-23T07:53:31Z"
     },
     "health": {
       "arxiv": {
-        "fail": 23,
+        "fail": 24,
         "ok": 204
       },
       "crossref": {
@@ -362,9 +358,8 @@
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
-    "bench_timing_drift: fft_microbench, fft_stress_microbench",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.4545 → be conservative"
+    "ci_health: success_rate 0.6 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
