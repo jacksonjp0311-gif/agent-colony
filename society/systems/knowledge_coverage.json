@@ -7,7 +7,7 @@
       "concepts": 28,
       "distinct_concepts": 4,
       "papers": 175,
-      "reads": 97
+      "reads": 98
     },
     "cognitive_science": {
       "cards_formed": 12,
@@ -79,7 +79,7 @@
       "concepts": 162,
       "distinct_concepts": 5,
       "papers": 161,
-      "reads": 97
+      "reads": 98
     },
     "optimization_search": {
       "cards_formed": 68,
@@ -88,7 +88,7 @@
       "concepts": 146,
       "distinct_concepts": 8,
       "papers": 135,
-      "reads": 97
+      "reads": 98
     },
     "physics_complex_systems": {
       "cards_formed": 7,
@@ -285,6 +285,6 @@
     "cards_tested": 4,
     "concepts": 826,
     "papers": 1649,
-    "reads": 1465
+    "reads": 1468
   }
 }
