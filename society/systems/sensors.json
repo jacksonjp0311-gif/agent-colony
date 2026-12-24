@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-24T15:57:38Z",
-  "cycle_id": "20261224T155656Z_71a590",
+  "ts": "2026-12-24T17:11:50Z",
+  "cycle_id": "20261224T171057Z_f2ac3d",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,8 +9,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8474,
-      "slope": 0.000598,
+      "last": 0.847,
+      "slope": 0.00118,
       "min": 0.8285,
       "max": 0.8488
     },
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0011,
+    "aggregate_range": 0.001,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.064,
+      "ratio": 1.213,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.021,
+      "ratio": 1.424,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.004,
+      "ratio": 1.184,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.003,
+      "ratio": 1.14,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.993,
+      "ratio": 1.155,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1124019395,
-      "collatz_descent": 1292600000,
+      "collatz_descent": 1295800000,
       "legendre_square_gap": 6524607,
       "lehmer_totient": 631000001,
-      "erdos_straus": 2435579,
-      "twin_primes_hl": 1614200000,
+      "erdos_straus": 2438079,
+      "twin_primes_hl": 1618200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -266,8 +266,8 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.6,
-    "completed": 10,
+    "success_rate": 0.5455,
+    "completed": 11,
     "last": [
       [
         null,
@@ -278,11 +278,11 @@
         "2026-12-24T15:21:43Z"
       ],
       [
-        null,
+        "cancelled",
         "2026-12-24T15:21:38Z"
       ]
     ],
-    "fetched_at": "2026-12-24T15:26:53Z"
+    "fetched_at": "2026-12-24T16:41:41Z"
   },
   "feeds": {
     "by_source": {
@@ -301,10 +301,9 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 6,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
@@ -331,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-24T15:26:49Z"
+      "ts": "2026-12-24T16:41:41Z"
     },
     "health": {
       "arxiv": {
@@ -359,7 +358,7 @@
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.6 → be conservative"
+    "ci_health: success_rate 0.5455 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
