@@ -1,23 +1,19 @@
 {
-  "last_attempt_at": "2026-12-24T05:43:58Z",
-  "last_status": 0,
+  "last_attempt_at": "2026-12-24T06:59:06Z",
+  "last_status": 200,
   "retry_after_until": null,
-  "last_error": "ReadTimeout: The read operation timed out",
-  "last_ok_at": "2026-12-24T02:59:55Z",
+  "last_error": "",
+  "last_ok_at": "2026-12-24T06:59:06Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
-      "abstract_snippet": "Global convergence analyses of policy gradient methods often rely on uniform Fisher non-degeneracy and strong function approximation assumptions. We show that a widely used combination of these assumptions, when imposed at every parameter, restricts the objective landscape and forces the objective to be constant when approximation error is zero. We relax these requirements by controlling average u",
-      "url": "https://arxiv.org/abs/2612.38297",
-      "arxiv_id": "2612.38297",
+      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+      "abstract_snippet": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points. We prove that every zero-error randomized data structure with word size $Θ(\\log n)$ and polylogarithmic amortized insertion time needs $Ω((\\log n/\\log\\log n)^2)$ expected query time in the cell-probe model. This is",
+      "url": "https://arxiv.org/abs/2612.39761",
+      "arxiv_id": "2612.39761",
       "doi": "",
       "authors": [
-        "Ankur Naskar",
-        "Naman Saxena",
-        "Swetha Ganesh",
-        "Washim Uddin Mondal",
-        "Vaneet Aggarwal"
+        "Young Kun Ko"
       ],
       "year": 2026,
       "tags": [
@@ -27,18 +23,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T02:59:55Z"
+      "fetched_at": "2026-12-24T06:59:07Z"
     },
     {
       "source": "arxiv",
-      "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids",
-      "abstract_snippet": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive predictions. Time-integrated neural operators that advance the physical field require network evalua",
-      "url": "https://arxiv.org/abs/2612.38293",
-      "arxiv_id": "2612.38293",
+      "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+      "abstract_snippet": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+      "url": "https://arxiv.org/abs/2612.39753",
+      "arxiv_id": "2612.39753",
       "doi": "",
       "authors": [
-        "Tej Sai Kakumanu",
-        "Somdatta Goswami"
+        "Abdulaziz E. Alsalem"
       ],
       "year": 2026,
       "tags": [
@@ -48,19 +43,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T02:59:55Z"
+      "fetched_at": "2026-12-24T06:59:07Z"
     },
     {
       "source": "arxiv",
-      "title": "On the non-downward monotonicity of $k$-leaf-connectedness and related results",
-      "abstract_snippet": "A graph is $k$-leaf-connected if every set of $k$ vertices is the leaf set of a spanning tree. This concept, introduced by U.S.R. Murty, generalizes the concept of Hamilton-connectedness, which is equivalent to $2$-leaf-connectedness. Since the first paper on this topic, the question of whether every $k$-leaf-connected graph with $k\\geq 3$ is $(k-1)$-leaf-connected has remained open. We answer thi",
-      "url": "https://arxiv.org/abs/2612.38278",
-      "arxiv_id": "2612.38278",
+      "title": "Tight examples for the Szemerédi--Trotter theorem",
+      "abstract_snippet": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a pro",
+      "url": "https://arxiv.org/abs/2612.39750",
+      "arxiv_id": "2612.39750",
       "doi": "",
       "authors": [
-        "Gabriel de Azevedo",
-        "Lucas Colucci",
-        "Yoshiko Wakabayashi"
+        "József Solymosi",
+        "Jonathan Tidor"
       ],
       "year": 2026,
       "tags": [
@@ -70,21 +64,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T02:59:55Z"
+      "fetched_at": "2026-12-24T06:59:07Z"
     },
     {
       "source": "arxiv",
-      "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
-      "abstract_snippet": "Electroencephalography (EEG) decoding remains challenging due to temporal variability and heterogeneous spatial dependencies. Covariance-based methods model EEG signals as symmetric positive definite(SPD) matrices, enabling the exploitation of second-order statistical information. However, existing SPD-based methods often fail to fully exploit localized covariance information, limiting the modelin",
-      "url": "https://arxiv.org/abs/2612.38277",
-      "arxiv_id": "2612.38277",
+      "title": "Prescribing the shortest trade in a simple game",
+      "abstract_snippet": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C&gt;0$ and all sufficiently large ",
+      "url": "https://arxiv.org/abs/2612.39748",
+      "arxiv_id": "2612.39748",
       "doi": "",
       "authors": [
-        "Dan Yuan",
-        "Haozhe Zhu",
-        "Yinjie Xie",
-        "Yue Wen",
-        "Shin'ichi Konomi"
+        "Bing Han"
       ],
       "year": 2026,
       "tags": [
@@ -94,17 +84,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T02:59:55Z"
+      "fetched_at": "2026-12-24T06:59:07Z"
     },
     {
       "source": "arxiv",
-      "title": "The ratios conjecture for the Riemann zeta function",
-      "abstract_snippet": "Assuming the Riemann hypothesis, we verify the leading asymptotic of the ratios conjecture for the moment of two over two factors of the Riemann zeta function, provided that the shifts in denominator are real and sufficiently large. This follows the work of Bui, Florea, and Keating on the analogous problem over function fields, as well as that of Bui, Florea, and Heycock on the negative moments of",
-      "url": "https://arxiv.org/abs/2612.38276",
-      "arxiv_id": "2612.38276",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "abstract_snippet": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow",
+      "url": "https://arxiv.org/abs/2612.39747",
+      "arxiv_id": "2612.39747",
       "doi": "",
       "authors": [
-        "Thurman Ye"
+        "Kamrul Hasan"
       ],
       "year": 2026,
       "tags": [
@@ -114,7 +104,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T02:59:55Z"
+      "fetched_at": "2026-12-24T06:59:07Z"
     }
   ]
 }
