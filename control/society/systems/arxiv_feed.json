@@ -1,21 +1,23 @@
 {
-  "last_attempt_at": "2026-12-24T01:47:54Z",
+  "last_attempt_at": "2026-12-24T02:59:55Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-24T01:47:54Z",
+  "last_ok_at": "2026-12-24T02:59:55Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Finding the sink of an acyclic unique sink orientation takes superpolynomial time",
-      "abstract_snippet": "A unique sink orientation (USO) is an orientation of the edges of the hypercube such that every face has a unique sink. An acyclic USO (AUSO) additionally does not contain directed cycles. Szabó and Welzl (2001) asked whether there is an algorithm that identifies the sink of every USO of dimension $n$ with a number of queries polynomial in $n$, where every query reveals the orientations of all inc",
-      "url": "https://arxiv.org/abs/2612.37748",
-      "arxiv_id": "2612.37748",
+      "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
+      "abstract_snippet": "Global convergence analyses of policy gradient methods often rely on uniform Fisher non-degeneracy and strong function approximation assumptions. We show that a widely used combination of these assumptions, when imposed at every parameter, restricts the objective landscape and forces the objective to be constant when approximation error is zero. We relax these requirements by controlling average u",
+      "url": "https://arxiv.org/abs/2612.38297",
+      "arxiv_id": "2612.38297",
       "doi": "",
       "authors": [
-        "Julia Baligacs",
-        "Yann Disser",
-        "Nils Mosis"
+        "Ankur Naskar",
+        "Naman Saxena",
+        "Swetha Ganesh",
+        "Washim Uddin Mondal",
+        "Vaneet Aggarwal"
       ],
       "year": 2026,
       "tags": [
@@ -25,22 +27,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T01:48:03Z"
+      "fetched_at": "2026-12-24T02:59:55Z"
     },
     {
       "source": "arxiv",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "abstract_snippet": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at sm",
-      "url": "https://arxiv.org/abs/2612.37744",
-      "arxiv_id": "2612.37744",
+      "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids",
+      "abstract_snippet": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive predictions. Time-integrated neural operators that advance the physical field require network evalua",
+      "url": "https://arxiv.org/abs/2612.38293",
+      "arxiv_id": "2612.38293",
       "doi": "",
       "authors": [
-        "Chongjun Tu",
-        "Wei Cheng",
-        "Peng Ye",
-        "Yicheng Rong",
-        "Gang Yu",
-        "Difan Zou"
+        "Tej Sai Kakumanu",
+        "Somdatta Goswami"
       ],
       "year": 2026,
       "tags": [
@@ -50,17 +48,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T01:48:03Z"
+      "fetched_at": "2026-12-24T02:59:55Z"
     },
     {
       "source": "arxiv",
-      "title": "Prize-Collecting TSP below $3/2$",
-      "abstract_snippet": "In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour relaxation. For PCTSP, Blauth, Klein and Nägele obtained an LP-relative approximation ratio of $1.59",
-      "url": "https://arxiv.org/abs/2612.37730",
-      "arxiv_id": "2612.37730",
+      "title": "On the non-downward monotonicity of $k$-leaf-connectedness and related results",
+      "abstract_snippet": "A graph is $k$-leaf-connected if every set of $k$ vertices is the leaf set of a spanning tree. This concept, introduced by U.S.R. Murty, generalizes the concept of Hamilton-connectedness, which is equivalent to $2$-leaf-connectedness. Since the first paper on this topic, the question of whether every $k$-leaf-connected graph with $k\\geq 3$ is $(k-1)$-leaf-connected has remained open. We answer thi",
+      "url": "https://arxiv.org/abs/2612.38278",
+      "arxiv_id": "2612.38278",
       "doi": "",
       "authors": [
-        "Morteza Alimi"
+        "Gabriel de Azevedo",
+        "Lucas Colucci",
+        "Yoshiko Wakabayashi"
       ],
       "year": 2026,
       "tags": [
@@ -70,18 +70,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T01:48:03Z"
+      "fetched_at": "2026-12-24T02:59:55Z"
     },
     {
       "source": "arxiv",
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "abstract_snippet": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histori",
-      "url": "https://arxiv.org/abs/2612.37718",
-      "arxiv_id": "2612.37718",
+      "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
+      "abstract_snippet": "Electroencephalography (EEG) decoding remains challenging due to temporal variability and heterogeneous spatial dependencies. Covariance-based methods model EEG signals as symmetric positive definite(SPD) matrices, enabling the exploitation of second-order statistical information. However, existing SPD-based methods often fail to fully exploit localized covariance information, limiting the modelin",
+      "url": "https://arxiv.org/abs/2612.38277",
+      "arxiv_id": "2612.38277",
       "doi": "",
       "authors": [
-        "Mehrdad Mohammadi",
-        "Douglas G. Simpson"
+        "Dan Yuan",
+        "Haozhe Zhu",
+        "Yinjie Xie",
+        "Yue Wen",
+        "Shin'ichi Konomi"
       ],
       "year": 2026,
       "tags": [
@@ -91,19 +94,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T01:48:03Z"
+      "fetched_at": "2026-12-24T02:59:55Z"
     },
     {
       "source": "arxiv",
-      "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
-      "abstract_snippet": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
-      "url": "https://arxiv.org/abs/2612.37713",
-      "arxiv_id": "2612.37713",
+      "title": "The ratios conjecture for the Riemann zeta function",
+      "abstract_snippet": "Assuming the Riemann hypothesis, we verify the leading asymptotic of the ratios conjecture for the moment of two over two factors of the Riemann zeta function, provided that the shifts in denominator are real and sufficiently large. This follows the work of Bui, Florea, and Keating on the analogous problem over function fields, as well as that of Bui, Florea, and Heycock on the negative moments of",
+      "url": "https://arxiv.org/abs/2612.38276",
+      "arxiv_id": "2612.38276",
       "doi": "",
       "authors": [
-        "Xiaonan Liu",
-        "Zhiyu Wang",
-        "Xingxing Yu"
+        "Thurman Ye"
       ],
       "year": 2026,
       "tags": [
@@ -113,7 +114,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T01:48:03Z"
+      "fetched_at": "2026-12-24T02:59:55Z"
     }
   ]
 }
