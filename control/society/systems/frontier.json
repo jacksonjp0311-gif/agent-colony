@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T19:21:08Z",
+  "updated_at": "2026-12-24T20:38:50Z",
   "label": "bounded evidence, not proof",
   "proof": false,
   "targets": {
@@ -15,7 +15,7 @@
     "collatz_descent": {
       "family": "collatz",
       "status": "open",
-      "verified_hi": 1484600000,
+      "verified_hi": 1487800000,
       "literature": "Published computations report verification far beyond this range (e.g. Barina, to 2^68).",
       "window": 3200000,
       "result": null
@@ -31,7 +31,7 @@
     "lehmer_totient": {
       "family": "lehmer_totient",
       "status": "open",
-      "verified_hi": 725400001,
+      "verified_hi": 727000001,
       "literature": "Published work rules out small counterexamples (e.g. Cohen & Hagis: any counterexample has many prime factors); open in general.",
       "window": 1600000,
       "result": null
@@ -47,7 +47,7 @@
     "twin_primes_hl": {
       "family": "twin_hl",
       "status": "open",
-      "verified_hi": 1854200000,
+      "verified_hi": 1858200000,
       "literature": "Asymptotic conjecture; finite counts can only be consistent or inconsistent with it, never decide it.",
       "window": 4000000,
       "result": null
@@ -272,12 +272,12 @@
   },
   "reviews": [],
   "last": {
-    "target": "legendre_square_gap",
-    "lo": 7468608,
-    "hi": 7484607,
+    "target": "collatz_descent",
+    "lo": 1484600001,
+    "hi": 1487800000,
     "outcome": "extended",
-    "verified_hi": 7484607,
-    "cycle_id": "20261224T191800Z_70f368"
+    "verified_hi": 1487800000,
+    "cycle_id": "20261224T203623Z_da62a8"
   },
   "note": "Frontier evidence is bounded evidence, not proof; it is never scored as a proof."
 }
