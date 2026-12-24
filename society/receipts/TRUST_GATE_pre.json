@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "when": "2026-12-24T16:48:11+0000",
+  "when": "2026-12-24T18:02:04+0000",
   "checks": [
     {
       "check": "ablation_switches_off",
@@ -11,8 +11,8 @@
       "check": "pytest_full_suite",
       "ok": true,
       "returncode": 0,
-      "summary": "1804 passed, 3 skipped in 381.31s (0:06:21)",
-      "seconds": 383.63,
+      "summary": "1804 passed, 3 skipped in 391.43s (0:06:31)",
+      "seconds": 393.66,
       "failures": []
     },
     {
