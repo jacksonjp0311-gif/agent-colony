@@ -1,19 +1,19 @@
 {
-  "last_attempt_at": "2026-12-24T04:59:25Z",
+  "last_attempt_at": "2026-12-24T06:14:20Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-24T04:59:25Z",
+  "last_ok_at": "2026-12-24T06:14:20Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
-      "abstract_snippet": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of only 0.34. Post-processing is calibrated on pooled out-of-fold maps, apart from one cut set by lead",
-      "url": "https://arxiv.org/abs/2612.39455",
-      "arxiv_id": "2612.39455",
+      "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+      "abstract_snippet": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points. We prove that every zero-error randomized data structure with word size $Θ(\\log n)$ and polylogarithmic amortized insertion time needs $Ω((\\log n/\\log\\log n)^2)$ expected query time in the cell-probe model. This is",
+      "url": "https://arxiv.org/abs/2612.39761",
+      "arxiv_id": "2612.39761",
       "doi": "",
       "authors": [
-        "Vedran Hrabar"
+        "Young Kun Ko"
       ],
       "year": 2026,
       "tags": [
@@ -23,17 +23,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T04:59:25Z"
+      "fetched_at": "2026-12-24T06:14:20Z"
     },
     {
       "source": "arxiv",
-      "title": "Six longest paths with empty intersection",
-      "abstract_snippet": "We construct a connected graph on 342 vertices with exactly six longest paths. Every five share a vertex, but no vertex lies on all six. This disproves the six-path case of a conjecture of Ekstein, Fujita, Kabela and Teska. We prove maximality by splitting a weighted graph along a five-edge cut. Uniform subdivision gives infinitely many examples, including bipartite graphs. In this family the mini",
-      "url": "https://arxiv.org/abs/2612.39454",
-      "arxiv_id": "2612.39454",
+      "title": "The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem",
+      "abstract_snippet": "We prove the strong Littlewood conjecture for every $N$ and give a much shorter argument for the inverse Littlewood conjecture. The paper is fully formalised in Lean.",
+      "url": "https://arxiv.org/abs/2612.39753",
+      "arxiv_id": "2612.39753",
       "doi": "",
       "authors": [
-        "Ivan Agarsky"
+        "Abdulaziz E. Alsalem"
       ],
       "year": 2026,
       "tags": [
@@ -43,21 +43,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T04:59:25Z"
+      "fetched_at": "2026-12-24T06:14:20Z"
     },
     {
       "source": "arxiv",
-      "title": "Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks",
-      "abstract_snippet": "In this paper, we develop a unified learning theory for mini-batch stochastic gradient descent with two-layer Kolmogorov-Arnold Networks, covering the entire range of batch sizes, including standard stochastic gradient descent and full-batch gradient descent as special cases. We establish general reference-point bounds for both optimization and population risk. The analysis combines refined contro",
-      "url": "https://arxiv.org/abs/2612.39443",
-      "arxiv_id": "2612.39443",
+      "title": "Tight examples for the Szemerédi--Trotter theorem",
+      "abstract_snippet": "We give a simple construction of $n$ points and $n$ lines in the plane with $Θ(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a pro",
+      "url": "https://arxiv.org/abs/2612.39750",
+      "arxiv_id": "2612.39750",
       "doi": "",
       "authors": [
-        "Puyu Wang",
-        "Junyu Zhou",
-        "Philipp Liznerski",
-        "Yunwen Lei",
-        "Marius Kloft"
+        "József Solymosi",
+        "Jonathan Tidor"
       ],
       "year": 2026,
       "tags": [
@@ -67,19 +64,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T04:59:25Z"
+      "fetched_at": "2026-12-24T06:14:20Z"
     },
     {
       "source": "arxiv",
-      "title": "Finite Difference Based Numerics-Informed Neural Networks for the Heat Equation",
-      "abstract_snippet": "A neural network method is analyzed for solving the time-dependent elliptic equations on Cartesian grids. The proposed method utilizes a pocket U-Net architecture and an objective function that minimizes the residual of the backward Euler finite difference method. Error bounds are derived that are optimal in the time step and mesh size if the optimizer error is controlled. Numerical results confir",
-      "url": "https://arxiv.org/abs/2612.39432",
-      "arxiv_id": "2612.39432",
+      "title": "Prescribing the shortest trade in a simple game",
+      "abstract_snippet": "A trade of length $q$ in a simple game consists of $q$ winning and $q$ losing coalitions, with repetitions allowed, such that each voter appears equally often on both sides. We prove that the minimum number of voters needed to make $q$ the shortest trade length is asymptotic to $2\\log q/\\log\\log q$. Put $Φ(N)=\\frac12 N\\log N-N\\log 2$. For some absolute constant $C&gt;0$ and all sufficiently large ",
+      "url": "https://arxiv.org/abs/2612.39748",
+      "arxiv_id": "2612.39748",
       "doi": "",
       "authors": [
-        "George Chumbipuma",
-        "Adrian Celaya",
-        "Beatrice Riviere"
+        "Bing Han"
       ],
       "year": 2026,
       "tags": [
@@ -89,19 +84,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T04:59:25Z"
+      "fetched_at": "2026-12-24T06:14:20Z"
     },
     {
       "source": "arxiv",
-      "title": "Plug-in Posteriors: From Point Estimates to Structured and Interpretable Uncertainty",
-      "abstract_snippet": "Reconstructions from imaging inverse-problem solvers typically come with little or no usable notion of uncertainty. In this work we propose plug-in posteriors, a lightweight postprocessing method that can be added to any baseline reconstruction method to provide accurately structured and interpretable uncertainty quantification. Our method defines a local prior distribution, that is specified arou",
-      "url": "https://arxiv.org/abs/2612.39430",
-      "arxiv_id": "2612.39430",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "abstract_snippet": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow",
+      "url": "https://arxiv.org/abs/2612.39747",
+      "arxiv_id": "2612.39747",
       "doi": "",
       "authors": [
-        "Teo Deveney",
-        "Ivor Simpson",
-        "Neill Campbell"
+        "Kamrul Hasan"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +104,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T04:59:25Z"
+      "fetched_at": "2026-12-24T06:14:20Z"
     }
   ]
 }
