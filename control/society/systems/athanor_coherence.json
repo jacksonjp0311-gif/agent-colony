@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T16:54:23Z",
+  "ts": "2026-12-24T18:07:30Z",
   "version": 1,
   "mile": "spark3-port",
   "latest": {
@@ -24,15 +24,15 @@
     "double_gate": false,
     "durable_accept": false,
     "note": "ATHANOR H7 inform-only. Does NOT authorize durable ledger rows. P>=0.70 human authorize remains ceiling. Not AGI.",
-    "ts": "2026-12-24T16:54:23Z",
-    "cycle_id": "20261224T165139Z_436277",
+    "ts": "2026-12-24T18:07:30Z",
+    "cycle_id": "20261224T180450Z_b47907",
     "extra": {
       "n_agents": 14
     }
   },
   "distribution": {
     "APPROVE": 73,
-    "REFINE": 3010,
+    "REFINE": 3013,
     "REJECT": 0
   },
   "stabilizer_advice": {
