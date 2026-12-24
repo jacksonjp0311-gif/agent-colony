@@ -1,23 +1,19 @@
 {
-  "last_attempt_at": "2026-12-24T03:40:54Z",
+  "last_attempt_at": "2026-12-24T04:59:25Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-24T03:40:54Z",
+  "last_ok_at": "2026-12-24T04:59:25Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
-      "abstract_snippet": "Global convergence analyses of policy gradient methods often rely on uniform Fisher non-degeneracy and strong function approximation assumptions. We show that a widely used combination of these assumptions, when imposed at every parameter, restricts the objective landscape and forces the objective to be constant when approximation error is zero. We relax these requirements by controlling average u",
-      "url": "https://arxiv.org/abs/2612.38297",
-      "arxiv_id": "2612.38297",
+      "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
+      "abstract_snippet": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of only 0.34. Post-processing is calibrated on pooled out-of-fold maps, apart from one cut set by lead",
+      "url": "https://arxiv.org/abs/2612.39455",
+      "arxiv_id": "2612.39455",
       "doi": "",
       "authors": [
-        "Ankur Naskar",
-        "Naman Saxena",
-        "Swetha Ganesh",
-        "Washim Uddin Mondal",
-        "Vaneet Aggarwal"
+        "Vedran Hrabar"
       ],
       "year": 2026,
       "tags": [
@@ -27,18 +23,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T03:40:54Z"
+      "fetched_at": "2026-12-24T04:59:25Z"
     },
     {
       "source": "arxiv",
-      "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids",
-      "abstract_snippet": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive predictions. Time-integrated neural operators that advance the physical field require network evalua",
-      "url": "https://arxiv.org/abs/2612.38293",
-      "arxiv_id": "2612.38293",
+      "title": "Six longest paths with empty intersection",
+      "abstract_snippet": "We construct a connected graph on 342 vertices with exactly six longest paths. Every five share a vertex, but no vertex lies on all six. This disproves the six-path case of a conjecture of Ekstein, Fujita, Kabela and Teska. We prove maximality by splitting a weighted graph along a five-edge cut. Uniform subdivision gives infinitely many examples, including bipartite graphs. In this family the mini",
+      "url": "https://arxiv.org/abs/2612.39454",
+      "arxiv_id": "2612.39454",
       "doi": "",
       "authors": [
-        "Tej Sai Kakumanu",
-        "Somdatta Goswami"
+        "Ivan Agarsky"
       ],
       "year": 2026,
       "tags": [
@@ -48,19 +43,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T03:40:54Z"
+      "fetched_at": "2026-12-24T04:59:25Z"
     },
     {
       "source": "arxiv",
-      "title": "On the non-downward monotonicity of $k$-leaf-connectedness and related results",
-      "abstract_snippet": "A graph is $k$-leaf-connected if every set of $k$ vertices is the leaf set of a spanning tree. This concept, introduced by U.S.R. Murty, generalizes the concept of Hamilton-connectedness, which is equivalent to $2$-leaf-connectedness. Since the first paper on this topic, the question of whether every $k$-leaf-connected graph with $k\\geq 3$ is $(k-1)$-leaf-connected has remained open. We answer thi",
-      "url": "https://arxiv.org/abs/2612.38278",
-      "arxiv_id": "2612.38278",
+      "title": "Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks",
+      "abstract_snippet": "In this paper, we develop a unified learning theory for mini-batch stochastic gradient descent with two-layer Kolmogorov-Arnold Networks, covering the entire range of batch sizes, including standard stochastic gradient descent and full-batch gradient descent as special cases. We establish general reference-point bounds for both optimization and population risk. The analysis combines refined contro",
+      "url": "https://arxiv.org/abs/2612.39443",
+      "arxiv_id": "2612.39443",
       "doi": "",
       "authors": [
-        "Gabriel de Azevedo",
-        "Lucas Colucci",
-        "Yoshiko Wakabayashi"
+        "Puyu Wang",
+        "Junyu Zhou",
+        "Philipp Liznerski",
+        "Yunwen Lei",
+        "Marius Kloft"
       ],
       "year": 2026,
       "tags": [
@@ -70,21 +67,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T03:40:54Z"
+      "fetched_at": "2026-12-24T04:59:25Z"
     },
     {
       "source": "arxiv",
-      "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
-      "abstract_snippet": "Electroencephalography (EEG) decoding remains challenging due to temporal variability and heterogeneous spatial dependencies. Covariance-based methods model EEG signals as symmetric positive definite(SPD) matrices, enabling the exploitation of second-order statistical information. However, existing SPD-based methods often fail to fully exploit localized covariance information, limiting the modelin",
-      "url": "https://arxiv.org/abs/2612.38277",
-      "arxiv_id": "2612.38277",
+      "title": "Finite Difference Based Numerics-Informed Neural Networks for the Heat Equation",
+      "abstract_snippet": "A neural network method is analyzed for solving the time-dependent elliptic equations on Cartesian grids. The proposed method utilizes a pocket U-Net architecture and an objective function that minimizes the residual of the backward Euler finite difference method. Error bounds are derived that are optimal in the time step and mesh size if the optimizer error is controlled. Numerical results confir",
+      "url": "https://arxiv.org/abs/2612.39432",
+      "arxiv_id": "2612.39432",
       "doi": "",
       "authors": [
-        "Dan Yuan",
-        "Haozhe Zhu",
-        "Yinjie Xie",
-        "Yue Wen",
-        "Shin'ichi Konomi"
+        "George Chumbipuma",
+        "Adrian Celaya",
+        "Beatrice Riviere"
       ],
       "year": 2026,
       "tags": [
@@ -94,17 +89,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T03:40:54Z"
+      "fetched_at": "2026-12-24T04:59:25Z"
     },
     {
       "source": "arxiv",
-      "title": "The ratios conjecture for the Riemann zeta function",
-      "abstract_snippet": "Assuming the Riemann hypothesis, we verify the leading asymptotic of the ratios conjecture for the moment of two over two factors of the Riemann zeta function, provided that the shifts in denominator are real and sufficiently large. This follows the work of Bui, Florea, and Keating on the analogous problem over function fields, as well as that of Bui, Florea, and Heycock on the negative moments of",
-      "url": "https://arxiv.org/abs/2612.38276",
-      "arxiv_id": "2612.38276",
+      "title": "Plug-in Posteriors: From Point Estimates to Structured and Interpretable Uncertainty",
+      "abstract_snippet": "Reconstructions from imaging inverse-problem solvers typically come with little or no usable notion of uncertainty. In this work we propose plug-in posteriors, a lightweight postprocessing method that can be added to any baseline reconstruction method to provide accurately structured and interpretable uncertainty quantification. Our method defines a local prior distribution, that is specified arou",
+      "url": "https://arxiv.org/abs/2612.39430",
+      "arxiv_id": "2612.39430",
       "doi": "",
       "authors": [
-        "Thurman Ye"
+        "Teo Deveney",
+        "Ivor Simpson",
+        "Neill Campbell"
       ],
       "year": 2026,
       "tags": [
@@ -114,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-24T03:40:54Z"
+      "fetched_at": "2026-12-24T04:59:25Z"
     }
   ]
 }
