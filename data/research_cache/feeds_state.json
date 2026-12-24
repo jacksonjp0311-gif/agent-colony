@@ -1,15 +1,39 @@
 {
   "ci_health": {
-    "completed": 11,
-    "fetched_at": "2026-12-24T06:58:29Z",
+    "completed": 10,
+    "fetched_at": "2026-12-24T08:28:47Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-24T08:23:04Z",
+        "id": 51544809646,
+        "name": "Colony evolve",
+        "status": "pending",
+        "updated_at": "2026-12-24T08:23:05Z"
+      },
+      {
+        "conclusion": "skipped",
+        "created_at": "2026-12-24T08:22:56Z",
+        "id": 51544787049,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-24T08:23:02Z"
+      },
+      {
+        "conclusion": null,
+        "created_at": "2026-12-24T08:22:51Z",
+        "id": 51544774228,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-24T08:26:13Z"
+      },
+      {
+        "conclusion": "cancelled",
         "created_at": "2026-12-24T06:25:26Z",
         "id": 51526401684,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-24T06:55:35Z"
+        "status": "completed",
+        "updated_at": "2026-12-24T08:22:54Z"
       },
       {
         "conclusion": "success",
@@ -74,33 +98,9 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-23T15:21:15Z"
-      },
-      {
-        "conclusion": "skipped",
-        "created_at": "2026-12-23T14:54:18Z",
-        "id": 51361628987,
-        "name": "Colony watch",
-        "status": "completed",
-        "updated_at": "2026-12-23T14:54:20Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-23T14:54:13Z",
-        "id": 51361612753,
-        "name": "Colony new-data deep",
-        "status": "completed",
-        "updated_at": "2026-12-23T14:54:24Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-23T14:04:24Z",
-        "id": 51351149621,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-23T14:54:14Z"
       }
     ],
-    "success_rate": 0.5455
+    "success_rate": 0.6
   },
   "health": {
     "arxiv": {
@@ -167,7 +167,7 @@
         "skipped": "ttl"
       }
     },
-    "ts": "2026-12-24T06:58:29Z"
+    "ts": "2026-12-24T08:28:46Z"
   },
-  "runs": 838
+  "runs": 839
 }

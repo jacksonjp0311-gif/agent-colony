@@ -81,7 +81,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "cell-probe",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-24T07:42:20Z",
-  "updated_cycle": "20261224T073507Z_709850",
+  "updated_at": "2026-12-24T09:00:18Z",
+  "updated_cycle": "20261224T085450Z_29b51c",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
