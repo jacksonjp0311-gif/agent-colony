@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T14:38:30Z",
+  "ts": "2026-12-23T23:59:32Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,50 +8,50 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.68048961385089,
+      "latest": -6.64552887081225,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-23T14:32:00Z",
-          "v": -8.846951349730197
+          "t": "2026-12-23T23:53:00Z",
+          "v": -8.675893957106371
         },
         {
-          "t": "2026-12-23T14:32:00Z",
-          "v": -6.695718393540702
+          "t": "2026-12-23T23:53:00Z",
+          "v": -6.6377973951598
         },
         {
-          "t": "2026-12-23T14:33:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-23T23:54:00Z",
+          "v": -8.528947380800382
         },
         {
-          "t": "2026-12-23T14:33:00Z",
-          "v": -6.693924101445743
+          "t": "2026-12-23T23:54:00Z",
+          "v": -6.639002571774123
         },
         {
-          "t": "2026-12-23T14:34:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-23T23:55:00Z",
+          "v": -8.541380194459116
         },
         {
-          "t": "2026-12-23T14:34:00Z",
-          "v": -6.692630821671764
+          "t": "2026-12-23T23:55:00Z",
+          "v": -6.644666220999635
         },
         {
-          "t": "2026-12-23T14:35:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-23T23:56:00Z",
+          "v": -8.443607308046683
         },
         {
-          "t": "2026-12-23T14:35:00Z",
-          "v": -6.68048961385089
+          "t": "2026-12-23T23:56:00Z",
+          "v": -6.64552887081225
         }
       ],
       "live": true,
-      "ts": "2026-12-23T14:38:30Z"
+      "ts": "2026-12-23T23:59:32Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
-      "note": "mem_ttl:ok",
+      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
       "count": 48,
       "latest": 13.2,
       "unit": "°C",
@@ -95,7 +95,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-23T14:38:30Z"
+      "ts": "2026-12-23T23:59:32Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -111,9 +111,27 @@
           "source": "usgs"
         },
         {
+          "mag": 3.5,
+          "place": "51 km WSW of Nikolski, Alaska",
+          "time": 1797975899568,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.6,
+          "place": "23 km W of Salamatof, Alaska",
+          "time": 1797973823659,
+          "source": "usgs"
+        },
+        {
           "mag": 3.2,
-          "place": "11 km W of Houston, Alaska",
-          "time": 1797973631791,
+          "place": "10 km W of Houston, Alaska",
+          "time": 1797973631885,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.0,
+          "place": "92 km SSE of Sand Point, Alaska",
+          "time": 1797972665847,
           "source": "usgs"
         },
         {
@@ -133,29 +151,11 @@
           "place": "3 km NE of San Ramon, CA",
           "time": 1797969395810,
           "source": "usgs"
-        },
-        {
-          "mag": 4.7,
-          "place": "152 km WSW of Santa Genoveva de Docordó, Colombia",
-          "time": 1797969301062,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.4,
-          "place": "120 km S of Akureyri, Iceland",
-          "time": 1797961411332,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.6,
-          "place": "Carlsberg Ridge",
-          "time": 1797957479594,
-          "source": "usgs"
         }
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-16&endtime=2026-12-23&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-23T14:38:30Z"
+      "ts": "2026-12-23T23:59:32Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.7119140625,
-          "disk_free_percent": 57.31143915214941,
-          "process_count": 161,
-          "uptime_hours": 0.7298583333333333,
-          "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
-          "node": "runnervmee2he",
+          "load1": 0.21875,
+          "disk_free_percent": 59.7442242192256,
+          "process_count": 179,
+          "uptime_hours": 0.6756388888888889,
+          "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+          "node": "ip-10-0-129-184",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.7119140625,
+      "latest_load1": 0.21875,
       "live": true,
-      "ts": "2026-12-23T14:38:30Z"
+      "ts": "2026-12-23T23:59:32Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 5.9273710003253655,
-      "mean_ms": 6.1390285000015865,
+      "latest_ms": 7.082210000135092,
+      "mean_ms": 7.011359500097569,
       "items": [
         {
           "probe": 0,
-          "ms": 5.547772999761946
+          "ms": 6.965294000110589
         },
         {
           "probe": 1,
-          "ms": 5.4949939999460184
+          "ms": 7.406647000152589
         },
         {
           "probe": 2,
-          "ms": 7.585975999973016
+          "ms": 6.591286999992008
         },
         {
           "probe": 3,
-          "ms": 5.9273710003253655
+          "ms": 7.082210000135092
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-23T14:38:30Z"
+      "ts": "2026-12-23T23:59:32Z"
     }
   },
   "feed_health": {
@@ -216,7 +216,7 @@
     },
     "openmeteo_series": {
       "ok": true,
-      "note": "mem_ttl:ok",
+      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
       "count": 48
     },
     "usgs_quakes": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.7119140625 tcp_probe mean_ms=6.1390285000015865 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.21875 tcp_probe mean_ms=7.011359500097569 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.7119140625,
-        "probe_ms": 6.1390285000015865,
+        "load1": 0.21875,
+        "probe_ms": 7.011359500097569,
         "probe_ok": true
       },
       "domains": [
