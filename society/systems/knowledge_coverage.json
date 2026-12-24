@@ -4,10 +4,10 @@
       "cards_formed": 5,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 28,
+      "concepts": 30,
       "distinct_concepts": 4,
-      "papers": 175,
-      "reads": 99
+      "papers": 183,
+      "reads": 100
     },
     "cognitive_science": {
       "cards_formed": 12,
@@ -73,22 +73,22 @@
       "reads": 100
     },
     "open_endedness": {
-      "cards_formed": 163,
+      "cards_formed": 167,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 162,
-      "distinct_concepts": 5,
-      "papers": 161,
-      "reads": 99
+      "concepts": 171,
+      "distinct_concepts": 6,
+      "papers": 169,
+      "reads": 100
     },
     "optimization_search": {
-      "cards_formed": 68,
+      "cards_formed": 69,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 146,
+      "concepts": 153,
       "distinct_concepts": 8,
-      "papers": 135,
-      "reads": 99
+      "papers": 143,
+      "reads": 100
     },
     "physics_complex_systems": {
       "cards_formed": 7,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 167
+      "n_papers": 175
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -280,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 377,
+    "cards_formed": 382,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 835,
-    "papers": 1686,
-    "reads": 1495
+    "concepts": 853,
+    "papers": 1710,
+    "reads": 1498
   }
 }
