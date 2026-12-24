@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1501,
+ "cycle_index": 1504,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261224T182337Z_fb5d51",
+  "cycle_id": "20261224T194110Z_876ff1",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,12 +509,12 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 157,
+     "fitted": 167,
      "duplicate": 8,
-     "trivial_formal": 1,
-     "trivial_shuffle_null": 0,
-     "trivial_idle_part": 6,
-     "trivial_implied_parts": 34,
+     "trivial_formal": 2,
+     "trivial_shuffle_null": 2,
+     "trivial_idle_part": 12,
+     "trivial_implied_parts": 54,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
@@ -523,20 +523,19 @@
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 2,
+     "expected_by_closure": 5,
      "loose_inequality": 0,
-     "tested": 12,
-     "survived": 3,
-     "falsified": 9,
-     "machine_checked": 2,
+     "tested": 16,
+     "survived": 6,
+     "falsified": 10,
+     "machine_checked": 5,
      "surprises": 0,
      "known_result": 0,
      "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_known_in_principle(definition_parity)": 1,
-     "trivial_confirmed on range": 1
+     "trivial_confirmed on range": 5
     }
    },
    {
@@ -550,23 +549,21 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A183897_0"
+     "oc_A222139_0"
     ]
    },
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 1,
-    "ids": [
-     "oc_A308759_0"
-    ]
+    "actions": 0,
+    "skipped": "nothing_open"
    }
   ],
-  "actions": 3,
-  "cpu_s": 57.758
+  "actions": 2,
+  "cpu_s": 76.81
  },
  "last_skip": {
-  "cycle_id": "20261224T182337Z_fb5d51",
+  "cycle_id": "20261224T194110Z_876ff1",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -626,7 +623,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261224T182337Z_fb5d51",
+ "last_propose_cycle": "20261224T194110Z_876ff1",
  "operator_stats": {
   "add": {
    "tried": 7,
