@@ -1,4 +1,3 @@
-{"key": "colony:set_knob:direction=up:name=gf_term_cap:value=3618", "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=3618", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-11-17T14:21:45.024428+00:00", "reactivated": true}
 {"key": "colony:set_knob:direction=down:name=step_size:value=0.05", "fingerprint": "set_knob:direction=down:name=step_size:value=0.05", "category": "stable", "source": "colony", "lineage": "colony", "ts": "2026-11-17T16:01:41.286534+00:00", "reactivated": true}
 {"key": "colony:gf_term_cap:up:2310", "fingerprint": "gf_term_cap:up:2310", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-11-17T19:20:40.620767+00:00", "reactivated": true}
 {"key": "colony:deep_digits:up:6350", "fingerprint": "deep_digits:up:6350", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-11-17T19:20:40.658797+00:00", "reactivated": true}
@@ -62,3 +61,4 @@
 {"key": "colony:unused_menu_cycles:up:30", "fingerprint": "unused_menu_cycles:up:30", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-21T17:56:28.396465+00:00", "reactivated": true}
 {"key": "colony:unused_menu_cycles:up:32", "fingerprint": "unused_menu_cycles:up:32", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-22T14:40:55.738947+00:00", "reactivated": true}
 {"key": "colony:unused_menu_cycles:up:34", "fingerprint": "unused_menu_cycles:up:34", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-23T01:02:33.205028+00:00", "reactivated": true}
+{"key": "colony:gf_term_cap:up:8000", "fingerprint": "gf_term_cap:up:8000", "category": "kept", "source": "colony", "lineage": "colony", "ts": "2026-12-23T13:22:08.105613+00:00", "reactivated": true}
