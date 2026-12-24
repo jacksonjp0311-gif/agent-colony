@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "bi-periodic",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "cassini-type",
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-23T23:59:32Z",
-  "updated_cycle": "20261223T235359Z_e18593",
+  "updated_at": "2026-12-24T01:09:05Z",
+  "updated_cycle": "20261224T010457Z_e4606e",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
