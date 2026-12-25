@@ -145,7 +145,7 @@
    "credit": 0.0
   },
   "oc_A026927_0": {
-   "attempts": 21,
+   "attempts": 22,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -433,7 +433,7 @@
    "credit": 0.0
   },
   "oc_A027174_0": {
-   "attempts": 24,
+   "attempts": 25,
    "status": "holds_on_range",
    "tested_hi": 7460,
    "credit": 0.0
@@ -499,9 +499,9 @@
    "credit": 0.0
   },
   "oc_A027175_0": {
-   "attempts": 25,
+   "attempts": 26,
    "status": "holds_on_range",
-   "tested_hi": 7369,
+   "tested_hi": 7440,
    "credit": 0.0
   },
   "oc_A026743_0": {
@@ -607,9 +607,9 @@
    "credit": 0.0
   },
   "oc_A005558_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
-   "tested_hi": 11237,
+   "tested_hi": 11412,
    "credit": 0.0
   },
   "oc_A308217_0": {
@@ -733,7 +733,7 @@
    "credit": 0.0
   },
   "oc_A000781_0": {
-   "attempts": 21,
+   "attempts": 22,
    "status": "holds_on_range",
    "tested_hi": 7502,
    "credit": 0.0328
@@ -757,9 +757,9 @@
    "credit": 0.0
   },
   "oc_A220902_0": {
-   "attempts": 21,
+   "attempts": 22,
    "status": "holds_on_range",
-   "tested_hi": 6281,
+   "tested_hi": 6401,
    "credit": 0.0
   },
   "oc_A116363_0": {
@@ -913,7 +913,7 @@
    "credit": 0.0
   },
   "oc_A002627_0": {
-   "attempts": 21,
+   "attempts": 22,
    "status": "holds_on_range",
    "tested_hi": 3821,
    "credit": 0.0465
@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 926,
+   "attempts": 929,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1201,7 +1201,7 @@
    "credit": 0.0
   },
   "oc_A322043_0": {
-   "attempts": 17,
+   "attempts": 18,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -1285,7 +1285,7 @@
    "credit": 0.0
   },
   "oc_A025093_0": {
-   "attempts": 19,
+   "attempts": 20,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 893,
+   "attempts": 896,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -1363,7 +1363,7 @@
    "credit": 0.0
   },
   "oc_A298267_0": {
-   "attempts": 19,
+   "attempts": 20,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0151
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 921,
+   "attempts": 924,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 881,
+   "attempts": 884,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3175,7 +3175,7 @@
    "credit": 0.0151
   },
   "oc_A295318_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0301
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 4816,
+   "attempts": 4834,
    "credit": 25.5267
   },
   "gf": {
-   "attempts": 2260,
+   "attempts": 2265,
    "credit": 5.0834
   },
   "only_prime": {
@@ -4189,7 +4189,7 @@
    "oc_A220902_0": {
     "anum": "A220902",
     "bfile_hi": 1667,
-    "to": 6281,
+    "to": 6401,
     "status": "holds_on_range",
     "provenance": "formula",
     "source": "a(n) = Catalan(n) - Catalan(n-1) + Catalan(n-2)"
@@ -4205,7 +4205,7 @@
    "oc_A005558_0": {
     "anum": "A005558",
     "bfile_hi": 1000,
-    "to": 11237,
+    "to": 11412,
     "status": "holds_on_range",
     "provenance": "formula",
     "source": "a(n) = A000108(floor((n+1)/2))*A000108(floor(n/2))*(2*(floor(n/2))+1)"
@@ -4229,7 +4229,7 @@
    "oc_A027175_0": {
     "anum": "A027175",
     "bfile_hi": 1600,
-    "to": 7369,
+    "to": 7440,
     "status": "holds_on_range",
     "provenance": "formula",
     "source": "a(n) = 2*binomial(2*n+1, n) + binomial(2*n-1, n-1) - 4"
