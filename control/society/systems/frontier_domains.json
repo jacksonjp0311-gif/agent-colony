@@ -13,99 +13,6 @@
  },
  "history": [
   {
-   "cycle_id": "20261224T215436Z_66ae51",
-   "groups": {
-    "qseries": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 6,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 0,
-     "produced": 6,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 0
-    },
-    "words": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 8,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 0,
-     "produced": 8,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 0
-    }
-   },
-   "mode": "live",
-   "survivors": []
-  },
-  {
-   "cycle_id": "20261224T215916Z_023344",
-   "groups": {
-    "qseries": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 7,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 0,
-     "produced": 7,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 0
-    },
-    "words": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 11,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 0,
-     "produced": 11,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 0
-    }
-   },
-   "mode": "live",
-   "survivors": []
-  },
-  {
-   "cycle_id": "20261224T220324Z_9af6e5",
-   "groups": {
-    "qseries": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 17,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 2,
-     "produced": 18,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 2
-    },
-    "words": {
-     "explained_by_known_check": 0,
-     "explained_by_reference": 0,
-     "fresh": 9,
-     "machine_checked": 0,
-     "no_reference_found": 0,
-     "passed_filter": 1,
-     "produced": 9,
-     "surprise": 0,
-     "survived": 0,
-     "tested": 1
-    }
-   },
-   "mode": "live",
-   "survivors": []
-  },
-  {
    "cycle_id": "20261224T231557Z_ccfeeb",
    "groups": {
     "qseries": {
@@ -961,6 +868,99 @@
    },
    "mode": "live",
    "survivors": []
+  },
+  {
+   "cycle_id": "20261225T095709Z_99105e",
+   "groups": {
+    "qseries": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 8,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 2,
+     "produced": 8,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 2
+    },
+    "words": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 6,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 0,
+     "produced": 6,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 0
+    }
+   },
+   "mode": "live",
+   "survivors": []
+  },
+  {
+   "cycle_id": "20261225T100200Z_5746b7",
+   "groups": {
+    "qseries": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 8,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 0,
+     "produced": 8,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 0
+    },
+    "words": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 10,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 1,
+     "produced": 11,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 1
+    }
+   },
+   "mode": "live",
+   "survivors": []
+  },
+  {
+   "cycle_id": "20261225T100617Z_de0c4f",
+   "groups": {
+    "qseries": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 6,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 1,
+     "produced": 6,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 1
+    },
+    "words": {
+     "explained_by_known_check": 0,
+     "explained_by_reference": 0,
+     "fresh": 10,
+     "machine_checked": 0,
+     "no_reference_found": 0,
+     "passed_filter": 0,
+     "produced": 11,
+     "surprise": 0,
+     "survived": 0,
+     "tested": 0
+    }
+   },
+   "mode": "live",
+   "survivors": []
   }
  ],
  "mode": "live",
@@ -969,11 +969,11 @@
   "baum": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 5096,
+   "fresh": 5097,
    "machine_checked": 0,
    "no_reference_found": 3,
    "passed_filter": 311,
-   "produced": 5452,
+   "produced": 5454,
    "surprise": 3,
    "survived": 9,
    "tested": 311
@@ -981,11 +981,11 @@
   "cubic": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 4245,
+   "fresh": 4249,
    "machine_checked": 0,
    "no_reference_found": 3,
    "passed_filter": 582,
-   "produced": 4459,
+   "produced": 4463,
    "surprise": 3,
    "survived": 325,
    "tested": 582
@@ -993,11 +993,11 @@
   "fibw": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 4960,
+   "fresh": 4963,
    "machine_checked": 0,
    "no_reference_found": 4,
    "passed_filter": 262,
-   "produced": 5457,
+   "produced": 5460,
    "surprise": 3,
    "survived": 10,
    "tested": 262
@@ -1005,11 +1005,11 @@
   "overpart": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8001,
+   "fresh": 8007,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 208,
-   "produced": 8214,
+   "produced": 8220,
    "surprise": 0,
    "survived": 2,
    "tested": 208
@@ -1017,11 +1017,11 @@
   "pdbl": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 4832,
+   "fresh": 4840,
    "machine_checked": 0,
    "no_reference_found": 3,
    "passed_filter": 343,
-   "produced": 5162,
+   "produced": 5170,
    "surprise": 3,
    "survived": 12,
    "tested": 343
@@ -1029,11 +1029,11 @@
   "pfold": {
    "explained_by_known_check": 0,
    "explained_by_reference": 3,
-   "fresh": 4806,
+   "fresh": 4809,
    "machine_checked": 0,
    "no_reference_found": 2,
    "passed_filter": 340,
-   "produced": 5031,
+   "produced": 5035,
    "surprise": 2,
    "survived": 16,
    "tested": 340
@@ -1041,47 +1041,47 @@
   "podd": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 5018,
+   "fresh": 5028,
    "machine_checked": 0,
    "no_reference_found": 5,
-   "passed_filter": 479,
-   "produced": 5981,
+   "passed_filter": 481,
+   "produced": 5991,
    "surprise": 5,
    "survived": 23,
-   "tested": 479
+   "tested": 481
   },
   "pplane": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 4202,
+   "fresh": 4204,
    "machine_checked": 0,
    "no_reference_found": 0,
-   "passed_filter": 436,
-   "produced": 4830,
+   "passed_filter": 437,
+   "produced": 4832,
    "surprise": 0,
    "survived": 0,
-   "tested": 436
+   "tested": 437
   },
   "rs": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 5352,
+   "fresh": 5359,
    "machine_checked": 0,
    "no_reference_found": 2,
-   "passed_filter": 267,
-   "produced": 5604,
+   "passed_filter": 268,
+   "produced": 5611,
    "surprise": 2,
    "survived": 7,
-   "tested": 267
+   "tested": 268
   },
   "tm": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 5496,
+   "fresh": 5500,
    "machine_checked": 0,
    "no_reference_found": 3,
    "passed_filter": 324,
-   "produced": 5713,
+   "produced": 5717,
    "surprise": 3,
    "survived": 30,
    "tested": 324

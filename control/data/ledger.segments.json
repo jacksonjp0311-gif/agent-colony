@@ -48,21 +48,21 @@
       "status": "closed"
     },
     {
-      "bytes": 16160527,
+      "bytes": 16353115,
       "id": 5,
       "kind": "file",
-      "last_line_sha256": "912e64985b1aaf4d0cd7bb09ff7a22c089c581820455119f51bc95438e9b2c81",
-      "lines": 14082,
+      "last_line_sha256": "2cc87070eed8cb570dd32b56dcb79ba0d83078290c052eaef7ee03a76f4e35f5",
+      "lines": 14250,
       "path": "ledger/ledger-0005.jsonl",
       "prev_sha256": "5d73ff63cb248b7427b33d0510ea94ad4597b2a1b9490b9db96ffd25fedc86d8",
-      "sha256": "c55370600528407ea3a3e293c3dc4d4d3438c79e6e68bc1404c5903589c175c0",
+      "sha256": "be87febd654daf398424dfd254c927871711d047f89ff2afa98860afbf5ae143",
       "status": "active"
     }
   ],
   "threshold_bytes": 41943040,
   "total": {
-    "bytes": 200513997,
-    "lines": 173945,
+    "bytes": 200706585,
+    "lines": 174113,
     "segments": 5
   },
   "version": 2
