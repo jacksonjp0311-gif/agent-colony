@@ -1,19 +1,19 @@
 {
-  "last_attempt_at": "2026-12-25T02:39:51Z",
+  "last_attempt_at": "2026-12-25T03:42:33Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-25T02:39:51Z",
+  "last_ok_at": "2026-12-25T03:42:33Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-      "abstract_snippet": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular temporal intervals ($Δt_n$). Unfortunately, existing methods suffer from major conceptual limitations. St",
-      "url": "https://arxiv.org/abs/2612.40287",
-      "arxiv_id": "2612.40287",
+      "title": "Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier",
+      "abstract_snippet": "Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dense and need filtering. Sound filtering, unlike a frequency threshold, keeps every activity on a path from start to end. Finding the sound DFG with the fewest edges is NP-hard, yet neither existing heuristics nor this objective has been evaluated with exact optima. T",
+      "url": "https://arxiv.org/abs/2612.40797",
+      "arxiv_id": "2612.40797",
       "doi": "",
       "authors": [
-        "Byunggu Yu"
+        "Krzysztof Kluza"
       ],
       "year": 2026,
       "tags": [
@@ -23,18 +23,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T02:39:51Z"
+      "fetched_at": "2026-12-25T03:42:34Z"
     },
     {
       "source": "arxiv",
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "abstract_snippet": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent ",
-      "url": "https://arxiv.org/abs/2612.40277",
-      "arxiv_id": "2612.40277",
+      "title": "Lower-order bias in the vertical Sato-Tate distribution and murmurtaions",
+      "abstract_snippet": "We study the vertical Sato-Tate distribution of elliptic curves, with particular emphasis on the distribution weighted by the root number. We first conjecture that the weighted vertical Sato-Tate distribution converges to the classical Sato-Tate distribution when the prime grows sufficiently slowly relative to the size of the family. We define the asymmetry function as the signed difference betwee",
+      "url": "https://arxiv.org/abs/2612.40794",
+      "arxiv_id": "2612.40794",
       "doi": "",
       "authors": [
-        "Roman Belaire",
-        "Ramayya Krishnan"
+        "Keunyoung Jeong",
+        "Gyeongwon Oh",
+        "Minseog Yang"
       ],
       "year": 2026,
       "tags": [
@@ -44,22 +45,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T02:39:51Z"
+      "fetched_at": "2026-12-25T03:42:34Z"
     },
     {
       "source": "arxiv",
-      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-      "abstract_snippet": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimizatio",
-      "url": "https://arxiv.org/abs/2612.40275",
-      "arxiv_id": "2612.40275",
+      "title": "Distribution-Aware Feature Response Explanations",
+      "abstract_snippet": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial depende",
+      "url": "https://arxiv.org/abs/2612.40779",
+      "arxiv_id": "2612.40779",
       "doi": "",
       "authors": [
-        "Huanran Chen",
-        "Kaiyue Wen",
-        "Haodong Wen",
-        "Ke Shen",
-        "Kaifeng Lyu",
-        "Jun Zhu"
+        "Javier Paris-Uhryn",
+        "Gonzalo Martínez-Muñoz",
+        "Carlos M. Alaíz"
       ],
       "year": 2026,
       "tags": [
@@ -69,20 +67,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T02:39:51Z"
+      "fetched_at": "2026-12-25T03:42:34Z"
     },
     {
       "source": "arxiv",
-      "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-      "abstract_snippet": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\leα$, accessed through Hamiltonian evolutio",
-      "url": "https://arxiv.org/abs/2612.40272",
-      "arxiv_id": "2612.40272",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "abstract_snippet": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learni",
+      "url": "https://arxiv.org/abs/2612.40773",
+      "arxiv_id": "2612.40773",
       "doi": "",
       "authors": [
-        "Mohsen Heidari",
-        "Mehrdad Moharrami",
-        "Alireza Tavakoli",
-        "Qin Zhang"
+        "Meh Jabeen",
+        "Kinza Sardar",
+        "Daniyal Sabir",
+        "Usama Bin Khalid",
+        "Ali Umair",
+        "Ahmad Din"
       ],
       "year": 2026,
       "tags": [
@@ -92,22 +92,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T02:39:51Z"
+      "fetched_at": "2026-12-25T03:42:34Z"
     },
     {
       "source": "arxiv",
-      "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
-      "abstract_snippet": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures",
-      "url": "https://arxiv.org/abs/2612.40271",
-      "arxiv_id": "2612.40271",
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "abstract_snippet": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a num",
+      "url": "https://arxiv.org/abs/2612.40768",
+      "arxiv_id": "2612.40768",
       "doi": "",
       "authors": [
-        "Zhongrui Zhao",
-        "Yanan Cai",
-        "Zhigang Lu",
-        "Ickjai Lee",
-        "Longkun Guo",
-        "Shuchao Pang"
+        "Ioannis Kordonis",
+        "Petros Maragos"
       ],
       "year": 2026,
       "tags": [
@@ -117,7 +113,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T02:39:51Z"
+      "fetched_at": "2026-12-25T03:42:34Z"
     }
   ]
 }
