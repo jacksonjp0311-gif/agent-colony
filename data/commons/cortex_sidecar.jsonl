@@ -2698,3 +2698,6 @@
 {"ts": "2026-12-25T14:12:25Z", "cycle_id": "20261225T140631Z_6bd3cf", "drift": 0.073646, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-12-25T14:23:54Z", "cycle_id": "20261225T141858Z_34e756", "drift": 0.073745, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-12-25T14:34:45Z", "cycle_id": "20261225T142948Z_88e2d3", "drift": 0.073683, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-25T15:29:27Z", "cycle_id": "20261225T152255Z_f48d50", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-25T15:43:01Z", "cycle_id": "20261225T153712Z_8e0bfc", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-12-25T15:56:15Z", "cycle_id": "20261225T155028Z_284927", "drift": 0.073708, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}

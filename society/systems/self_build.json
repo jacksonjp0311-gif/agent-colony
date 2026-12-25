@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1549,
+ "cycle_index": 1552,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261225T142948Z_88e2d3",
+  "cycle_id": "20261225T155028Z_284927",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,36 +509,37 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 164,
-     "duplicate": 17,
-     "trivial_formal": 2,
-     "trivial_shuffle_null": 0,
-     "trivial_idle_part": 5,
-     "trivial_implied_parts": 57,
-     "trivial_shared_operand": 0,
+     "fitted": 183,
+     "duplicate": 10,
+     "trivial_formal": 1,
+     "trivial_shuffle_null": 1,
+     "trivial_idle_part": 11,
+     "trivial_implied_parts": 45,
+     "trivial_shared_operand": 1,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
-     "trivial_parity_rules": 2,
+     "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
-     "trivial_digit_rule": 0,
-     "expected_by_closure": 2,
+     "trivial_digit_rule": 1,
+     "expected_by_closure": 3,
      "loose_inequality": 0,
-     "tested": 16,
-     "survived": 3,
-     "falsified": 13,
-     "machine_checked": 2,
+     "tested": 18,
+     "survived": 8,
+     "falsified": 10,
+     "machine_checked": 3,
      "surprises": 1,
      "known_result": 0,
-     "oeis_known": 0,
+     "oeis_known": 3,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "no_reference_found": 1,
-     "deep_na": 1,
-     "trivial_confirmed on range": 4,
-     "trivial_known_in_principle(definition_parity)": 2
+     "no_reference_found": 2,
+     "explained_by_known_check": 1,
+     "trivial_confirmed on range": 5,
+     "trivial_known_in_principle(definition_parity)": 1,
+     "deep_na": 1
     }
    },
    {
@@ -552,7 +553,7 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A183897_0"
+     "oc_A198474_0"
     ]
    },
    {
@@ -560,15 +561,15 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A308733_0"
+     "oc_A278472_0"
     ]
    }
   ],
   "actions": 3,
-  "cpu_s": 60.256
+  "cpu_s": 93.541
  },
  "last_skip": {
-  "cycle_id": "20261225T142948Z_88e2d3",
+  "cycle_id": "20261225T155028Z_284927",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -628,7 +629,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261225T142948Z_88e2d3",
+ "last_propose_cycle": "20261225T155028Z_284927",
  "operator_stats": {
   "add": {
    "tried": 7,
