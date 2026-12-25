@@ -1,15 +1,39 @@
 {
   "ci_health": {
-    "completed": 11,
-    "fetched_at": "2026-12-25T07:24:20Z",
+    "completed": 10,
+    "fetched_at": "2026-12-25T08:51:10Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-25T08:48:25Z",
+        "id": 51757907995,
+        "name": "Colony evolve",
+        "status": "pending",
+        "updated_at": "2026-12-25T08:48:26Z"
+      },
+      {
+        "conclusion": "success",
+        "created_at": "2026-12-25T08:45:51Z",
+        "id": 51757585058,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-25T08:48:23Z"
+      },
+      {
+        "conclusion": null,
+        "created_at": "2026-12-25T08:45:47Z",
+        "id": 51757576356,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-25T08:48:24Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-25T06:31:07Z",
         "id": 51740047248,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-25T07:21:59Z"
+        "status": "completed",
+        "updated_at": "2026-12-25T08:45:50Z"
       },
       {
         "conclusion": "cancelled",
@@ -74,33 +98,9 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-25T00:20:07Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T21:48:19Z",
-        "id": 51672887560,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-24T23:10:55Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T20:21:32Z",
-        "id": 51660664564,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-24T21:48:23Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T19:02:40Z",
-        "id": 51649101713,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-24T20:21:35Z"
       }
     ],
-    "success_rate": 0.8182
+    "success_rate": 0.8
   },
   "health": {
     "arxiv": {
@@ -108,32 +108,33 @@
       "ok": 212
     },
     "crossref": {
-      "fail": 0,
+      "fail": 1,
       "ok": 217
     },
     "oeis": {
       "fail": 0,
-      "ok": 217
+      "ok": 218
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 213
+      "ok": 214
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 217
+      "ok": 218
     }
   },
   "last_error": {
     "arxiv": "cs.LG:TimeoutError: The read operation timed out; cs.MA:TimeoutError: The read operation timed out",
+    "crossref": "abel summation:TimeoutError: The read operation timed out",
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
     "arxiv": "2026-12-25T05:54:32Z",
     "crossref": "2026-12-25T03:35:49Z",
-    "oeis": "2026-12-25T03:35:45Z",
-    "oeis_conj": "2026-12-25T03:35:46Z",
-    "wikipedia": "2026-12-25T03:35:51Z"
+    "oeis": "2026-12-25T08:50:51Z",
+    "oeis_conj": "2026-12-25T08:50:52Z",
+    "wikipedia": "2026-12-25T08:51:10Z"
   },
   "last_run": {
     "sources": {
@@ -147,27 +148,31 @@
         "ok": true
       },
       "crossref": {
+        "error": "abel summation:TimeoutError: The read operation timed out",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": false
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 9,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-25T07:24:20Z"
+    "ts": "2026-12-25T08:50:49Z"
   },
-  "runs": 854
+  "runs": 855
 }

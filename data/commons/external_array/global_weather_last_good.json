@@ -8,10 +8,10 @@
       "city": "NYC",
       "lat": 40.71,
       "lon": -74.01,
-      "temperature_2m": 9.4,
-      "wind_speed_10m": 14.1,
+      "temperature_2m": 8.5,
+      "wind_speed_10m": 19.7,
       "weather_code": 53,
-      "time": "2026-12-25T08:00",
+      "time": "2026-12-25T09:15",
       "source": "open_meteo"
     },
     {
@@ -20,32 +20,32 @@
       "lon": -0.13,
       "temperature_2m": 12.7,
       "wind_speed_10m": 13.0,
-      "weather_code": 3,
-      "time": "2026-12-25T08:00",
+      "weather_code": 2,
+      "time": "2026-12-25T09:15",
       "source": "open_meteo"
     },
     {
       "city": "Tokyo",
       "lat": 35.68,
       "lon": 139.76,
-      "temperature_2m": 5.6,
-      "wind_speed_10m": 6.8,
-      "weather_code": 63,
-      "time": "2026-12-25T08:00",
+      "temperature_2m": 5.4,
+      "wind_speed_10m": 6.4,
+      "weather_code": 3,
+      "time": "2026-12-25T09:15",
       "source": "open_meteo"
     },
     {
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "temperature_2m": 16.6,
-      "wind_speed_10m": 36.9,
-      "weather_code": 96,
-      "time": "2026-12-25T08:00",
+      "temperature_2m": 17.1,
+      "wind_speed_10m": 35.2,
+      "weather_code": 53,
+      "time": "2026-12-25T09:15",
       "source": "open_meteo"
     }
   ],
   "live": true,
   "cached": false,
-  "ts": "2026-12-25T08:09:52Z"
+  "ts": "2026-12-25T09:23:09Z"
 }
