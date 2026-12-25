@@ -67,10 +67,10 @@
       "cards_formed": 22,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 161,
+      "concepts": 166,
       "distinct_concepts": 12,
-      "papers": 223,
-      "reads": 102
+      "papers": 230,
+      "reads": 103
     },
     "open_endedness": {
       "cards_formed": 172,
@@ -112,19 +112,19 @@
       "cards_formed": 21,
       "cards_kept": 1,
       "cards_tested": 2,
-      "concepts": 51,
+      "concepts": 52,
       "distinct_concepts": 8,
-      "papers": 89,
-      "reads": 102
+      "papers": 92,
+      "reads": 103
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 29,
+      "cards_formed": 30,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 33,
+      "concepts": 34,
       "distinct_concepts": 4,
-      "papers": 37,
-      "reads": 102
+      "papers": 39,
+      "reads": 103
     }
   },
   "fields_with_papers": 14,
@@ -187,7 +187,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 135
+      "n_papers": 140
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -221,7 +221,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 48
+      "n_papers": 49
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -248,7 +248,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 46
+      "n_papers": 47
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -280,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 389,
+    "cards_formed": 390,
     "cards_kept": 2,
     "cards_tested": 4,
-    "concepts": 862,
-    "papers": 1727,
-    "reads": 1531
+    "concepts": 869,
+    "papers": 1739,
+    "reads": 1534
   }
 }

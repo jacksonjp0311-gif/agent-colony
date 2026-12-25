@@ -1,23 +1,19 @@
 {
-  "last_attempt_at": "2026-12-25T05:12:21Z",
+  "last_attempt_at": "2026-12-25T06:32:02Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-25T05:12:21Z",
+  "last_ok_at": "2026-12-25T06:32:02Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Distance based feature selection for microRNA-cancer classification",
-      "abstract_snippet": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control stud",
-      "url": "https://arxiv.org/abs/2612.41404",
-      "arxiv_id": "2612.41404",
+      "title": "Theory and applications of Hardy-space resultants",
+      "abstract_snippet": "We extend the polynomial resultant to pairs of functions in the Hardy space of the disk. We show how to read the locations and multiplicities of common zeros from finite matrices of Taylor coefficients and determine which classical laws carry over. We apply the theory in six fields, from stability theory to control, and characterize the singular values attainable in a rational control problem. We ",
+      "url": "https://arxiv.org/abs/2612.41445",
+      "arxiv_id": "2612.41445",
       "doi": "",
       "authors": [
-        "Aljosa Marjanovic",
-        "Annika Betken",
-        "Catharina Gerarda Maria Groothuis-Oudshoorn",
-        "Johan de Rooij",
-        "Katharina Proksch"
+        "Henning Wunderlich"
       ],
       "year": 2026,
       "tags": [
@@ -27,20 +23,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T05:12:21Z"
+      "fetched_at": "2026-12-25T06:32:02Z"
     },
     {
       "source": "arxiv",
-      "title": "Improved Analysis of Stein Variational Gradient Descent",
-      "abstract_snippet": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, ",
-      "url": "https://arxiv.org/abs/2612.41400",
-      "arxiv_id": "2612.41400",
+      "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
+      "abstract_snippet": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, al",
+      "url": "https://arxiv.org/abs/2612.41440",
+      "arxiv_id": "2612.41440",
       "doi": "",
       "authors": [
-        "Zijian Liu",
-        "Soumyadip Ghosh",
-        "Yingdong Lu",
-        "Tomasz Nowicki"
+        "Mu-Xia Sun"
       ],
       "year": 2026,
       "tags": [
@@ -50,17 +43,21 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T05:12:21Z"
+      "fetched_at": "2026-12-25T06:32:02Z"
     },
     {
       "source": "arxiv",
-      "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
-      "abstract_snippet": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q&gt;2$. For $q&gt;2$ and odd $t\\ge5$ we construct scatt",
-      "url": "https://arxiv.org/abs/2612.41396",
-      "arxiv_id": "2612.41396",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "abstract_snippet": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "arxiv_id": "2612.41432",
       "doi": "",
       "authors": [
-        "Alessandro Giannoni"
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
       ],
       "year": 2026,
       "tags": [
@@ -70,17 +67,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T05:12:21Z"
+      "fetched_at": "2026-12-25T06:32:02Z"
     },
     {
       "source": "arxiv",
-      "title": "Twisted endoscopy for triality and adjoint lifting from $\\mathrm{GL}_3$",
-      "abstract_snippet": "We study endoscopic transfer from $\\mathrm{SL}_3$ to the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism. We prove that Gan's weak adjoint lift from $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$ satisfies local-global compatibility at every place. We also prove that two unitary cuspidal representations of $\\mathrm{GL}_3$ have the same weak adjoint lift if and only if one is a ",
-      "url": "https://arxiv.org/abs/2612.41393",
-      "arxiv_id": "2612.41393",
+      "title": "A counterexample to Tuza's saturation conjecture",
+      "abstract_snippet": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
+      "url": "https://arxiv.org/abs/2612.41430",
+      "arxiv_id": "2612.41430",
       "doi": "",
       "authors": [
-        "Yugo Takanashi"
+        "Mei Lu",
+        "Yilin Pan",
+        "Haixiang Zhang"
       ],
       "year": 2026,
       "tags": [
@@ -90,19 +89,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T05:12:21Z"
+      "fetched_at": "2026-12-25T06:32:02Z"
     },
     {
       "source": "arxiv",
-      "title": "Twisted endoscopy and triality",
-      "abstract_snippet": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism, to inner forms of $\\mathrm{PGSO}_8$. In particular, we ob",
-      "url": "https://arxiv.org/abs/2612.41383",
-      "arxiv_id": "2612.41383",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "abstract_snippet": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul",
+      "url": "https://arxiv.org/abs/2612.41428",
+      "arxiv_id": "2612.41428",
       "doi": "",
       "authors": [
-        "Wee Teck Gan",
-        "Sug Woo Shin",
-        "Yugo Takanashi"
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
       ],
       "year": 2026,
       "tags": [
@@ -112,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T05:12:21Z"
+      "fetched_at": "2026-12-25T06:32:02Z"
     }
   ]
 }
