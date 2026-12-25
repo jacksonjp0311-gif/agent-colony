@@ -1,15 +1,15 @@
 {
   "ci_health": {
-    "completed": 10,
-    "fetched_at": "2026-12-25T08:51:10Z",
+    "completed": 11,
+    "fetched_at": "2026-12-25T09:57:09Z",
     "runs": [
       {
         "conclusion": null,
         "created_at": "2026-12-25T08:48:25Z",
         "id": 51757907995,
         "name": "Colony evolve",
-        "status": "pending",
-        "updated_at": "2026-12-25T08:48:26Z"
+        "status": "in_progress",
+        "updated_at": "2026-12-25T09:54:43Z"
       },
       {
         "conclusion": "success",
@@ -20,12 +20,12 @@
         "updated_at": "2026-12-25T08:48:23Z"
       },
       {
-        "conclusion": null,
+        "conclusion": "success",
         "created_at": "2026-12-25T08:45:47Z",
         "id": 51757576356,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-25T08:48:24Z"
+        "status": "completed",
+        "updated_at": "2026-12-25T09:52:10Z"
       },
       {
         "conclusion": "success",
@@ -100,16 +100,16 @@
         "updated_at": "2026-12-25T00:20:07Z"
       }
     ],
-    "success_rate": 0.8
+    "success_rate": 0.8182
   },
   "health": {
     "arxiv": {
       "fail": 25,
-      "ok": 212
+      "ok": 213
     },
     "crossref": {
       "fail": 1,
-      "ok": 217
+      "ok": 218
     },
     "oeis": {
       "fail": 0,
@@ -130,8 +130,8 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-25T05:54:32Z",
-    "crossref": "2026-12-25T03:35:49Z",
+    "arxiv": "2026-12-25T09:57:05Z",
+    "crossref": "2026-12-25T09:57:08Z",
     "oeis": "2026-12-25T08:50:51Z",
     "oeis_conj": "2026-12-25T08:50:52Z",
     "wikipedia": "2026-12-25T08:51:10Z"
@@ -139,40 +139,38 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "error": "",
+        "fetched": 8,
+        "new": 6,
+        "ok": true
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "error": "abel summation:TimeoutError: The read operation timed out",
-        "fetched": 0,
-        "new": 0,
-        "ok": false
+        "error": "",
+        "fetched": 5,
+        "new": 1,
+        "ok": true
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 9,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-25T08:50:49Z"
+    "ts": "2026-12-25T09:57:02Z"
   },
-  "runs": 855
+  "runs": 856
 }

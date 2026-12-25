@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T09:23:09Z",
+  "ts": "2026-12-25T10:43:17Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.5922756895764865,
+      "latest": -6.589889332712285,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-25T09:16:00Z",
-          "v": -8.097299305848514
+          "t": "2026-12-25T10:36:00Z",
+          "v": -9.000000012282687
         },
         {
-          "t": "2026-12-25T09:16:00Z",
-          "v": -6.584137023405866
+          "t": "2026-12-25T10:36:00Z",
+          "v": -6.584539301937048
         },
         {
-          "t": "2026-12-25T09:17:00Z",
-          "v": -8.10968276248983
+          "t": "2026-12-25T10:37:00Z",
+          "v": -9.000000012282687
         },
         {
-          "t": "2026-12-25T09:17:00Z",
-          "v": -6.585130241726162
+          "t": "2026-12-25T10:37:00Z",
+          "v": -6.584667737911409
         },
         {
-          "t": "2026-12-25T09:18:00Z",
-          "v": -8.117962994674604
+          "t": "2026-12-25T10:38:00Z",
+          "v": -9.000000012282687
         },
         {
-          "t": "2026-12-25T09:18:00Z",
-          "v": -6.587834274845619
+          "t": "2026-12-25T10:38:00Z",
+          "v": -6.585716851256107
         },
         {
-          "t": "2026-12-25T09:19:00Z",
-          "v": -8.052566851686844
+          "t": "2026-12-25T10:39:00Z",
+          "v": -9.000000012282687
         },
         {
-          "t": "2026-12-25T09:19:00Z",
-          "v": -6.5922756895764865
+          "t": "2026-12-25T10:39:00Z",
+          "v": -6.589889332712285
         }
       ],
       "live": true,
-      "ts": "2026-12-25T09:23:09Z"
+      "ts": "2026-12-25T10:43:17Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 1.1,
+      "latest": 0.5,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,7 +95,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-25T09:23:09Z"
+      "ts": "2026-12-25T10:43:17Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -108,6 +108,12 @@
           "mag": 4.8,
           "place": "2 km S of Yamato, Japan",
           "time": 1798153223005,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.5,
+          "place": "230 km S of Sand Point, Alaska",
+          "time": 1798147083536,
           "source": "usgs"
         },
         {
@@ -129,6 +135,12 @@
           "source": "usgs"
         },
         {
+          "mag": 3.6,
+          "place": "Rat Islands, Aleutian Islands, Alaska",
+          "time": 1798132412595,
+          "source": "usgs"
+        },
+        {
           "mag": 5.1,
           "place": "130 km S of Kokopo, Papua New Guinea",
           "time": 1798131597192,
@@ -139,23 +151,11 @@
           "place": "63 km W of Ninilchik, Alaska",
           "time": 1798131198188,
           "source": "usgs"
-        },
-        {
-          "mag": 5.0,
-          "place": "17 km NNE of Dharamsala, India",
-          "time": 1798129433844,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.6,
-          "place": "110 km SSW of Clarks Point, Alaska",
-          "time": 1798127932270,
-          "source": "usgs"
         }
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-18&endtime=2026-12-25&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-25T09:23:09Z"
+      "ts": "2026-12-25T10:43:17Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.85009765625,
-          "disk_free_percent": 57.22521879611161,
-          "process_count": 149,
-          "uptime_hours": 0.5841972222222223,
+          "load1": 0.70654296875,
+          "disk_free_percent": 57.22163795315105,
+          "process_count": 161,
+          "uptime_hours": 0.8682777777777778,
           "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
           "node": "runnervmee2he",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.85009765625,
+      "latest_load1": 0.70654296875,
       "live": true,
-      "ts": "2026-12-25T09:23:09Z"
+      "ts": "2026-12-25T10:43:17Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 8.20012800022596,
-      "mean_ms": 9.549004750169843,
+      "latest_ms": 1.689827000063815,
+      "mean_ms": 1.6334674999143317,
       "items": [
         {
           "probe": 0,
-          "ms": 10.339435000332742
+          "ms": 1.5656169998692349
         },
         {
           "probe": 1,
-          "ms": 13.685410000107368
+          "ms": 1.969427999938489
         },
         {
           "probe": 2,
-          "ms": 5.9710460000133025
+          "ms": 1.3089979997857881
         },
         {
           "probe": 3,
-          "ms": 8.20012800022596
+          "ms": 1.689827000063815
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-25T09:23:09Z"
+      "ts": "2026-12-25T10:43:17Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.85009765625 tcp_probe mean_ms=9.549004750169843 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.70654296875 tcp_probe mean_ms=1.6334674999143317 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.85009765625,
-        "probe_ms": 9.549004750169843,
+        "load1": 0.70654296875,
+        "probe_ms": 1.6334674999143317,
         "probe_ok": true
       },
       "domains": [
