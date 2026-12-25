@@ -61,183 +61,6 @@
  "history": [
   {
    "counts": {
-    "explained_by_known_check": 1,
-    "explained_by_reference": 0,
-    "fresh": 184,
-    "machine_checked": 0,
-    "no_reference_found": 1,
-    "passed_filter": 11,
-    "produced": 189,
-    "surprise": 0,
-    "survived": 1,
-    "tested": 11
-   },
-   "cycle_id": "20261225T044926Z_27ba3d",
-   "mode": "live",
-   "survivors": [
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 988 checks",
-     "oeis": [
-      "not_found"
-     ],
-     "prediction": 0.9234,
-     "statement": "a(n) = S(oxa082411)(n) satisfies a(n+3) = -1*a(n+0) + 2*a(n+2)",
-     "unknown": false
-    }
-   ]
-  },
-  {
-   "counts": {
-    "explained_by_known_check": 0,
-    "explained_by_reference": 0,
-    "fresh": 169,
-    "machine_checked": 0,
-    "no_reference_found": 0,
-    "passed_filter": 7,
-    "produced": 185,
-    "surprise": 0,
-    "survived": 0,
-    "tested": 7
-   },
-   "cycle_id": "20261225T044926Z_27ba3d",
-   "mode": "live",
-   "survivors": []
-  },
-  {
-   "counts": {
-    "explained_by_known_check": 3,
-    "explained_by_reference": 0,
-    "fresh": 165,
-    "machine_checked": 0,
-    "no_reference_found": 3,
-    "passed_filter": 14,
-    "produced": 176,
-    "surprise": 0,
-    "survived": 3,
-    "tested": 14
-   },
-   "cycle_id": "20261225T050048Z_4f1614",
-   "mode": "live",
-   "survivors": [
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 988 checks",
-     "oeis": [
-      "not_found"
-     ],
-     "prediction": 0.9233,
-     "statement": "a(n) = S(oxa083105)(n) satisfies a(n+3) = -1*a(n+0) + 2*a(n+2)",
-     "unknown": false
-    },
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 488 checks",
-     "oeis": [
-      "not_found"
-     ],
-     "prediction": 0.9234,
-     "statement": "a(n) = dbl(oxa083105)(n) satisfies a(n+2) = -1*a(n+0) + 3*a(n+1)",
-     "unknown": false
-    },
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 488 checks",
-     "oeis": [
-      "not_found"
-     ],
-     "prediction": 0.9233,
-     "statement": "a(n) = D(oxa033453)(n) satisfies a(n+3) = 1*a(n+0) + -2*a(n+1) + 4*a(n+2)",
-     "unknown": false
-    }
-   ]
-  },
-  {
-   "counts": {
-    "explained_by_known_check": 0,
-    "explained_by_reference": 0,
-    "fresh": 161,
-    "machine_checked": 0,
-    "no_reference_found": 0,
-    "passed_filter": 8,
-    "produced": 171,
-    "surprise": 0,
-    "survived": 0,
-    "tested": 8
-   },
-   "cycle_id": "20261225T050048Z_4f1614",
-   "mode": "live",
-   "survivors": []
-  },
-  {
-   "counts": {
-    "explained_by_known_check": 0,
-    "explained_by_reference": 0,
-    "fresh": 182,
-    "machine_checked": 0,
-    "no_reference_found": 0,
-    "passed_filter": 14,
-    "produced": 188,
-    "surprise": 0,
-    "survived": 1,
-    "tested": 14
-   },
-   "cycle_id": "20261225T051130Z_42e1fb",
-   "mode": "live",
-   "survivors": [
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 488 checks",
-     "oeis": [
-      "found"
-     ],
-     "prediction": 0.9233,
-     "statement": "a(n) = sh(oxa033453)(n) satisfies a(n+3) = 1*a(n+0) + -2*a(n+1) + 4*a(n+2)",
-     "unknown": false
-    }
-   ]
-  },
-  {
-   "counts": {
-    "explained_by_known_check": 0,
-    "explained_by_reference": 0,
-    "fresh": 175,
-    "machine_checked": 0,
-    "no_reference_found": 0,
-    "passed_filter": 13,
-    "produced": 183,
-    "surprise": 0,
-    "survived": 3,
-    "tested": 13
-   },
-   "cycle_id": "20261225T051130Z_42e1fb",
-   "mode": "live",
-   "survivors": [
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 488 checks",
-     "oeis": [
-      "found"
-     ],
-     "prediction": 0.9233,
-     "statement": "a(n) = sh(oxa082411)(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
-     "unknown": false
-    },
-    {
-     "hunt_value": 0.0,
-     "label": "conjecture surviving 488 checks",
-     "oeis": [
-      "primitive",
-      "found"
-     ],
-     "prediction": 0.2335,
-     "statement": "oxa049980(n) <= sh(oxa275972)(n) for all n >= 1 (with equality at some n)",
-     "unknown": false
-    }
-   ]
-  },
-  {
-   "counts": {
     "explained_by_known_check": 2,
     "explained_by_reference": 0,
     "fresh": 171,
@@ -1180,6 +1003,225 @@
      "unknown": false
     }
    ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 1,
+    "explained_by_reference": 0,
+    "fresh": 160,
+    "machine_checked": 0,
+    "no_reference_found": 1,
+    "passed_filter": 13,
+    "produced": 170,
+    "surprise": 0,
+    "survived": 2,
+    "tested": 13
+   },
+   "cycle_id": "20261225T113242Z_7b2882",
+   "mode": "live",
+   "survivors": [
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "primitive"
+     ],
+     "prediction": 0.9232,
+     "statement": "a(n) = oxa083105(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    },
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "not_found"
+     ],
+     "prediction": 0.9232,
+     "statement": "a(n) = D(oxa083104)(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    }
+   ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 0,
+    "explained_by_reference": 0,
+    "fresh": 152,
+    "machine_checked": 0,
+    "no_reference_found": 0,
+    "passed_filter": 13,
+    "produced": 161,
+    "surprise": 0,
+    "survived": 2,
+    "tested": 13
+   },
+   "cycle_id": "20261225T113242Z_7b2882",
+   "mode": "live",
+   "survivors": [
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "primitive"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = oxa083105(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    },
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "found"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = D(oxa083105)(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    }
+   ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 1,
+    "explained_by_reference": 0,
+    "fresh": 195,
+    "machine_checked": 0,
+    "no_reference_found": 3,
+    "passed_filter": 20,
+    "produced": 211,
+    "surprise": 2,
+    "survived": 5,
+    "tested": 20
+   },
+   "cycle_id": "20261225T114317Z_cf61b8",
+   "mode": "live",
+   "survivors": [
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "primitive"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = oxa083105(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    },
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "not_found"
+     ],
+     "prediction": 0.9232,
+     "statement": "a(n) = (lucas-oxa083104)(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    },
+    {
+     "hunt_value": 1.0,
+     "label": "conjecture surviving 88 checks",
+     "oeis": [
+      "primitive",
+      "not_found"
+     ],
+     "prediction": 0.0577,
+     "statement": "maxgap(n) divides dbl((oxa056971*oxa143472))(n) for all n >= 1",
+     "unknown": true
+    },
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "too_simple",
+      "found"
+     ],
+     "prediction": 0.0578,
+     "statement": "lpf[oxa009191](n) divides sh(perm_derange)(n) for all n >= 1",
+     "unknown": false
+    }
+   ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 1,
+    "explained_by_reference": 0,
+    "fresh": 174,
+    "machine_checked": 0,
+    "no_reference_found": 1,
+    "passed_filter": 17,
+    "produced": 179,
+    "surprise": 0,
+    "survived": 2,
+    "tested": 17
+   },
+   "cycle_id": "20261225T114317Z_cf61b8",
+   "mode": "live",
+   "survivors": [
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 488 checks",
+     "oeis": [
+      "found"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = sh(oxa082411)(n) satisfies a(n+2) = 1*a(n+0) + 1*a(n+1)",
+     "unknown": false
+    },
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 988 checks",
+     "oeis": [
+      "not_found"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = S(oxa083105)(n) satisfies a(n+3) = -1*a(n+0) + 2*a(n+2)",
+     "unknown": false
+    }
+   ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 1,
+    "explained_by_reference": 0,
+    "fresh": 178,
+    "machine_checked": 0,
+    "no_reference_found": 1,
+    "passed_filter": 9,
+    "produced": 189,
+    "surprise": 0,
+    "survived": 1,
+    "tested": 9
+   },
+   "cycle_id": "20261225T115328Z_8c340e",
+   "mode": "live",
+   "survivors": [
+    {
+     "hunt_value": 0.0,
+     "label": "conjecture surviving 488 checks",
+     "oeis": [
+      "not_found"
+     ],
+     "prediction": 0.9231,
+     "statement": "a(n) = dbl(oxa082411)(n) satisfies a(n+2) = -1*a(n+0) + 3*a(n+1)",
+     "unknown": false
+    }
+   ]
+  },
+  {
+   "counts": {
+    "explained_by_known_check": 0,
+    "explained_by_reference": 0,
+    "fresh": 158,
+    "machine_checked": 0,
+    "no_reference_found": 0,
+    "passed_filter": 11,
+    "produced": 173,
+    "surprise": 0,
+    "survived": 0,
+    "tested": 11
+   },
+   "cycle_id": "20261225T115328Z_8c340e",
+   "mode": "live",
+   "survivors": []
   }
  ],
  "mode": "live",
@@ -1188,11 +1230,11 @@
   "oxa000414": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8980,
+   "fresh": 8989,
    "machine_checked": 0,
    "no_reference_found": 4,
    "passed_filter": 576,
-   "produced": 9767,
+   "produced": 9778,
    "surprise": 4,
    "survived": 12,
    "tested": 576
@@ -1200,11 +1242,11 @@
   "oxa003327": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 7726,
+   "fresh": 7738,
    "machine_checked": 0,
    "no_reference_found": 2,
    "passed_filter": 805,
-   "produced": 8737,
+   "produced": 8751,
    "surprise": 2,
    "survived": 2,
    "tested": 805
@@ -1212,11 +1254,11 @@
   "oxa007359": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 7552,
+   "fresh": 7560,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 835,
-   "produced": 8130,
+   "produced": 8139,
    "surprise": 0,
    "survived": 21,
    "tested": 835
@@ -1224,35 +1266,35 @@
   "oxa007837": {
    "explained_by_known_check": 1,
    "explained_by_reference": 1,
-   "fresh": 10699,
+   "fresh": 10720,
    "machine_checked": 0,
    "no_reference_found": 2,
-   "passed_filter": 784,
-   "produced": 12150,
+   "passed_filter": 786,
+   "produced": 12172,
    "surprise": 1,
    "survived": 6,
-   "tested": 784
+   "tested": 786
   },
   "oxa009191": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 12956,
+   "fresh": 12982,
    "machine_checked": 0,
    "no_reference_found": 26,
-   "passed_filter": 1169,
-   "produced": 14158,
+   "passed_filter": 1170,
+   "produced": 14185,
    "surprise": 26,
-   "survived": 151,
-   "tested": 1169
+   "survived": 152,
+   "tested": 1170
   },
   "oxa023201": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 15773,
+   "fresh": 15794,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 289,
-   "produced": 16360,
+   "produced": 16381,
    "surprise": 0,
    "survived": 1,
    "tested": 289
@@ -1260,11 +1302,11 @@
   "oxa033453": {
    "explained_by_known_check": 586,
    "explained_by_reference": 0,
-   "fresh": 8971,
+   "fresh": 8982,
    "machine_checked": 0,
    "no_reference_found": 595,
    "passed_filter": 1317,
-   "produced": 9409,
+   "produced": 9420,
    "surprise": 9,
    "survived": 1182,
    "tested": 1317
@@ -1272,23 +1314,23 @@
   "oxa035100": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 9680,
+   "fresh": 9702,
    "machine_checked": 0,
    "no_reference_found": 9,
-   "passed_filter": 505,
-   "produced": 10106,
+   "passed_filter": 506,
+   "produced": 10128,
    "surprise": 9,
    "survived": 37,
-   "tested": 505
+   "tested": 506
   },
   "oxa038041": {
    "explained_by_known_check": 3,
    "explained_by_reference": 25,
-   "fresh": 13779,
+   "fresh": 13798,
    "machine_checked": 0,
    "no_reference_found": 22,
    "passed_filter": 489,
-   "produced": 14794,
+   "produced": 14815,
    "surprise": 19,
    "survived": 122,
    "tested": 489
@@ -1296,11 +1338,11 @@
   "oxa046386": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8683,
+   "fresh": 8694,
    "machine_checked": 0,
    "no_reference_found": 1,
    "passed_filter": 1172,
-   "produced": 9768,
+   "produced": 9780,
    "surprise": 1,
    "survived": 1,
    "tested": 1172
@@ -1308,47 +1350,47 @@
   "oxa046387": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8849,
+   "fresh": 8857,
    "machine_checked": 0,
    "no_reference_found": 0,
-   "passed_filter": 1468,
-   "produced": 9365,
+   "passed_filter": 1470,
+   "produced": 9373,
    "surprise": 0,
    "survived": 0,
-   "tested": 1468
+   "tested": 1470
   },
   "oxa047700": {
    "explained_by_known_check": 1,
    "explained_by_reference": 0,
-   "fresh": 9517,
+   "fresh": 9526,
    "machine_checked": 0,
    "no_reference_found": 7,
-   "passed_filter": 515,
-   "produced": 10684,
+   "passed_filter": 516,
+   "produced": 10696,
    "surprise": 6,
    "survived": 16,
-   "tested": 515
+   "tested": 516
   },
   "oxa048760": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8703,
+   "fresh": 8715,
    "machine_checked": 0,
    "no_reference_found": 18,
-   "passed_filter": 899,
-   "produced": 9148,
+   "passed_filter": 900,
+   "produced": 9160,
    "surprise": 18,
    "survived": 35,
-   "tested": 899
+   "tested": 900
   },
   "oxa048767": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 12757,
+   "fresh": 12779,
    "machine_checked": 0,
    "no_reference_found": 12,
    "passed_filter": 677,
-   "produced": 14049,
+   "produced": 14073,
    "surprise": 12,
    "survived": 40,
    "tested": 677
@@ -1356,59 +1398,59 @@
   "oxa049980": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 12300,
+   "fresh": 12326,
    "machine_checked": 0,
    "no_reference_found": 7,
-   "passed_filter": 1160,
-   "produced": 13787,
+   "passed_filter": 1163,
+   "produced": 13814,
    "surprise": 7,
    "survived": 36,
-   "tested": 1160
+   "tested": 1163
   },
   "oxa055394": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 9155,
+   "fresh": 9173,
    "machine_checked": 0,
    "no_reference_found": 6,
-   "passed_filter": 1095,
-   "produced": 10026,
+   "passed_filter": 1096,
+   "produced": 10044,
    "surprise": 6,
    "survived": 16,
-   "tested": 1095
+   "tested": 1096
   },
   "oxa056971": {
    "explained_by_known_check": 0,
    "explained_by_reference": 31,
-   "fresh": 21538,
+   "fresh": 21585,
    "machine_checked": 0,
-   "no_reference_found": 70,
-   "passed_filter": 633,
-   "produced": 23306,
-   "surprise": 70,
-   "survived": 119,
-   "tested": 633
+   "no_reference_found": 71,
+   "passed_filter": 636,
+   "produced": 23355,
+   "surprise": 71,
+   "survived": 120,
+   "tested": 636
   },
   "oxa065516": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 8368,
+   "fresh": 8383,
    "machine_checked": 0,
    "no_reference_found": 2,
-   "passed_filter": 1041,
-   "produced": 9301,
+   "passed_filter": 1044,
+   "produced": 9316,
    "surprise": 2,
    "survived": 7,
-   "tested": 1041
+   "tested": 1044
   },
   "oxa066739": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8581,
+   "fresh": 8593,
    "machine_checked": 0,
    "no_reference_found": 1,
    "passed_filter": 456,
-   "produced": 10030,
+   "produced": 10046,
    "surprise": 1,
    "survived": 9,
    "tested": 456
@@ -1416,23 +1458,23 @@
   "oxa068307": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9842,
+   "fresh": 9851,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 786,
-   "produced": 10284,
+   "passed_filter": 787,
+   "produced": 10294,
    "surprise": 1,
    "survived": 19,
-   "tested": 786
+   "tested": 787
   },
   "oxa070778": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8946,
+   "fresh": 8957,
    "machine_checked": 0,
    "no_reference_found": 3,
    "passed_filter": 413,
-   "produced": 10001,
+   "produced": 10012,
    "surprise": 3,
    "survived": 3,
    "tested": 413
@@ -1440,11 +1482,11 @@
   "oxa071561": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10326,
+   "fresh": 10336,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 1281,
-   "produced": 10974,
+   "produced": 10984,
    "surprise": 0,
    "survived": 1,
    "tested": 1281
@@ -1452,23 +1494,23 @@
   "oxa072827": {
    "explained_by_known_check": 2,
    "explained_by_reference": 1,
-   "fresh": 14506,
+   "fresh": 14527,
    "machine_checked": 0,
    "no_reference_found": 10,
-   "passed_filter": 342,
-   "produced": 16112,
+   "passed_filter": 343,
+   "produced": 16137,
    "surprise": 8,
    "survived": 14,
-   "tested": 342
+   "tested": 343
   },
   "oxa072850": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 12957,
+   "fresh": 12973,
    "machine_checked": 0,
    "no_reference_found": 1,
    "passed_filter": 332,
-   "produced": 14419,
+   "produced": 14439,
    "surprise": 1,
    "survived": 10,
    "tested": 332
@@ -1476,11 +1518,11 @@
   "oxa072856": {
    "explained_by_known_check": 0,
    "explained_by_reference": 11,
-   "fresh": 12130,
+   "fresh": 12146,
    "machine_checked": 0,
    "no_reference_found": 4,
    "passed_filter": 537,
-   "produced": 13317,
+   "produced": 13333,
    "surprise": 4,
    "survived": 32,
    "tested": 537
@@ -1488,71 +1530,71 @@
   "oxa073681": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 19264,
+   "fresh": 19298,
    "machine_checked": 0,
    "no_reference_found": 0,
-   "passed_filter": 337,
-   "produced": 20638,
+   "passed_filter": 338,
+   "produced": 20675,
    "surprise": 0,
    "survived": 7,
-   "tested": 337
+   "tested": 338
   },
   "oxa080076": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 18588,
+   "fresh": 18611,
    "machine_checked": 0,
    "no_reference_found": 6,
    "passed_filter": 463,
-   "produced": 19976,
+   "produced": 20000,
    "surprise": 6,
    "survived": 182,
    "tested": 463
   },
   "oxa082411": {
-   "explained_by_known_check": 656,
+   "explained_by_known_check": 657,
    "explained_by_reference": 0,
-   "fresh": 8126,
+   "fresh": 8140,
    "machine_checked": 0,
-   "no_reference_found": 662,
-   "passed_filter": 1588,
-   "produced": 8282,
+   "no_reference_found": 663,
+   "passed_filter": 1590,
+   "produced": 8296,
    "surprise": 6,
-   "survived": 1445,
-   "tested": 1588
+   "survived": 1447,
+   "tested": 1590
   },
   "oxa083104": {
-   "explained_by_known_check": 1150,
+   "explained_by_known_check": 1152,
    "explained_by_reference": 0,
-   "fresh": 7998,
+   "fresh": 8006,
    "machine_checked": 0,
-   "no_reference_found": 1158,
-   "passed_filter": 1572,
-   "produced": 8437,
+   "no_reference_found": 1160,
+   "passed_filter": 1574,
+   "produced": 8447,
    "surprise": 8,
-   "survived": 1437,
-   "tested": 1572
+   "survived": 1439,
+   "tested": 1574
   },
   "oxa083105": {
-   "explained_by_known_check": 712,
+   "explained_by_known_check": 713,
    "explained_by_reference": 0,
-   "fresh": 8637,
+   "fresh": 8655,
    "machine_checked": 0,
-   "no_reference_found": 723,
-   "passed_filter": 1607,
-   "produced": 8845,
+   "no_reference_found": 724,
+   "passed_filter": 1612,
+   "produced": 8863,
    "surprise": 11,
-   "survived": 1479,
-   "tested": 1607
+   "survived": 1484,
+   "tested": 1612
   },
   "oxa088902": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9454,
+   "fresh": 9464,
    "machine_checked": 0,
    "no_reference_found": 8,
    "passed_filter": 950,
-   "produced": 11346,
+   "produced": 11357,
    "surprise": 8,
    "survived": 22,
    "tested": 950
@@ -1560,71 +1602,71 @@
   "oxa100953": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 8894,
+   "fresh": 8907,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 957,
-   "produced": 9588,
+   "passed_filter": 960,
+   "produced": 9602,
    "surprise": 1,
    "survived": 9,
-   "tested": 957
+   "tested": 960
   },
   "oxa102627": {
    "explained_by_known_check": 1,
    "explained_by_reference": 0,
-   "fresh": 10103,
+   "fresh": 10125,
    "machine_checked": 0,
    "no_reference_found": 25,
-   "passed_filter": 1282,
-   "produced": 11031,
+   "passed_filter": 1286,
+   "produced": 11054,
    "surprise": 24,
    "survived": 60,
-   "tested": 1282
+   "tested": 1286
   },
   "oxa107293": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8824,
+   "fresh": 8840,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 411,
-   "produced": 9208,
+   "passed_filter": 412,
+   "produced": 9224,
    "surprise": 1,
    "survived": 14,
-   "tested": 411
+   "tested": 412
   },
   "oxa112088": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10043,
+   "fresh": 10055,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 701,
-   "produced": 11698,
+   "passed_filter": 703,
+   "produced": 11712,
    "surprise": 1,
    "survived": 6,
-   "tested": 701
+   "tested": 703
   },
   "oxa143472": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9367,
+   "fresh": 9385,
    "machine_checked": 0,
-   "no_reference_found": 0,
-   "passed_filter": 659,
-   "produced": 10094,
-   "surprise": 0,
-   "survived": 11,
-   "tested": 659
+   "no_reference_found": 1,
+   "passed_filter": 662,
+   "produced": 10113,
+   "surprise": 1,
+   "survived": 12,
+   "tested": 662
   },
   "oxa143619": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9122,
+   "fresh": 9131,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 717,
-   "produced": 10177,
+   "produced": 10188,
    "surprise": 0,
    "survived": 11,
    "tested": 717
@@ -1632,11 +1674,11 @@
   "oxa143644": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 8354,
+   "fresh": 8367,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 896,
-   "produced": 8882,
+   "produced": 8896,
    "surprise": 0,
    "survived": 4,
    "tested": 896
@@ -1644,47 +1686,47 @@
   "oxa143773": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9126,
+   "fresh": 9139,
    "machine_checked": 0,
    "no_reference_found": 11,
-   "passed_filter": 1488,
-   "produced": 9874,
+   "passed_filter": 1494,
+   "produced": 9887,
    "surprise": 11,
    "survived": 58,
-   "tested": 1488
+   "tested": 1494
   },
   "oxa157100": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 12425,
+   "fresh": 12447,
    "machine_checked": 0,
    "no_reference_found": 7,
-   "passed_filter": 452,
-   "produced": 13658,
+   "passed_filter": 455,
+   "produced": 13683,
    "surprise": 7,
    "survived": 32,
-   "tested": 452
+   "tested": 455
   },
   "oxa177115": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 15417,
+   "fresh": 15438,
    "machine_checked": 0,
    "no_reference_found": 5,
-   "passed_filter": 526,
-   "produced": 17440,
+   "passed_filter": 528,
+   "produced": 17464,
    "surprise": 5,
    "survived": 7,
-   "tested": 526
+   "tested": 528
   },
   "oxa177117": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 17742,
+   "fresh": 17780,
    "machine_checked": 0,
    "no_reference_found": 1,
    "passed_filter": 460,
-   "produced": 18396,
+   "produced": 18435,
    "surprise": 1,
    "survived": 2,
    "tested": 460
@@ -1692,11 +1734,11 @@
   "oxa177122": {
    "explained_by_known_check": 0,
    "explained_by_reference": 42,
-   "fresh": 16796,
+   "fresh": 16822,
    "machine_checked": 0,
    "no_reference_found": 4,
    "passed_filter": 369,
-   "produced": 18243,
+   "produced": 18273,
    "surprise": 4,
    "survived": 49,
    "tested": 369
@@ -1704,47 +1746,47 @@
   "oxa209861": {
    "explained_by_known_check": 0,
    "explained_by_reference": 3,
-   "fresh": 10437,
+   "fresh": 10446,
    "machine_checked": 0,
    "no_reference_found": 3,
-   "passed_filter": 1347,
-   "produced": 11501,
+   "passed_filter": 1349,
+   "produced": 11511,
    "surprise": 3,
    "survived": 20,
-   "tested": 1347
+   "tested": 1349
   },
   "oxa211337": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 9827,
+   "fresh": 9848,
    "machine_checked": 0,
    "no_reference_found": 7,
-   "passed_filter": 904,
-   "produced": 10399,
+   "passed_filter": 906,
+   "produced": 10420,
    "surprise": 7,
    "survived": 17,
-   "tested": 904
+   "tested": 906
   },
   "oxa211338": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 9866,
+   "fresh": 9879,
    "machine_checked": 0,
    "no_reference_found": 4,
-   "passed_filter": 1415,
-   "produced": 10811,
+   "passed_filter": 1416,
+   "produced": 10824,
    "surprise": 4,
    "survived": 15,
-   "tested": 1415
+   "tested": 1416
   },
   "oxa213536": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 17912,
+   "fresh": 17941,
    "machine_checked": 0,
    "no_reference_found": 11,
    "passed_filter": 689,
-   "produced": 19605,
+   "produced": 19637,
    "surprise": 11,
    "survived": 15,
    "tested": 689
@@ -1752,11 +1794,11 @@
   "oxa227145": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10486,
+   "fresh": 10505,
    "machine_checked": 0,
    "no_reference_found": 0,
    "passed_filter": 1156,
-   "produced": 11620,
+   "produced": 11639,
    "surprise": 0,
    "survived": 29,
    "tested": 1156
@@ -1764,95 +1806,95 @@
   "oxa238873": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 10688,
+   "fresh": 10711,
    "machine_checked": 0,
    "no_reference_found": 9,
-   "passed_filter": 1336,
-   "produced": 11777,
+   "passed_filter": 1343,
+   "produced": 11801,
    "surprise": 9,
    "survived": 38,
-   "tested": 1336
+   "tested": 1343
   },
   "oxa257348": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 11158,
+   "fresh": 11173,
    "machine_checked": 0,
    "no_reference_found": 4,
-   "passed_filter": 1000,
-   "produced": 12643,
+   "passed_filter": 1004,
+   "produced": 12659,
    "surprise": 4,
    "survived": 7,
-   "tested": 1000
+   "tested": 1004
   },
   "oxa261061": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10120,
+   "fresh": 10143,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 1052,
-   "produced": 10954,
+   "passed_filter": 1055,
+   "produced": 10977,
    "surprise": 1,
    "survived": 1,
-   "tested": 1052
+   "tested": 1055
   },
   "oxa275972": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10611,
+   "fresh": 10630,
    "machine_checked": 0,
    "no_reference_found": 6,
-   "passed_filter": 1122,
-   "produced": 11917,
+   "passed_filter": 1123,
+   "produced": 11937,
    "surprise": 6,
    "survived": 39,
-   "tested": 1122
+   "tested": 1123
   },
   "oxa316344": {
    "explained_by_known_check": 0,
    "explained_by_reference": 23,
-   "fresh": 11232,
+   "fresh": 11253,
    "machine_checked": 0,
    "no_reference_found": 17,
-   "passed_filter": 623,
-   "produced": 12086,
+   "passed_filter": 624,
+   "produced": 12107,
    "surprise": 17,
    "survived": 48,
-   "tested": 623
+   "tested": 624
   },
   "oxa325534": {
    "explained_by_known_check": 0,
    "explained_by_reference": 1,
-   "fresh": 10332,
+   "fresh": 10352,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 493,
-   "produced": 12139,
+   "passed_filter": 495,
+   "produced": 12159,
    "surprise": 1,
    "survived": 13,
-   "tested": 493
+   "tested": 495
   },
   "oxa325535": {
    "explained_by_known_check": 0,
    "explained_by_reference": 2,
-   "fresh": 7980,
+   "fresh": 7996,
    "machine_checked": 0,
    "no_reference_found": 1,
-   "passed_filter": 802,
-   "produced": 8911,
+   "passed_filter": 803,
+   "produced": 8928,
    "surprise": 1,
    "survived": 23,
-   "tested": 802
+   "tested": 803
   },
   "oxa349050": {
    "explained_by_known_check": 3,
    "explained_by_reference": 0,
-   "fresh": 17791,
+   "fresh": 17813,
    "machine_checked": 0,
    "no_reference_found": 14,
    "passed_filter": 377,
-   "produced": 19202,
+   "produced": 19225,
    "surprise": 11,
    "survived": 32,
    "tested": 377
@@ -1860,14 +1902,14 @@
   "oxa381636": {
    "explained_by_known_check": 0,
    "explained_by_reference": 0,
-   "fresh": 10911,
+   "fresh": 10936,
    "machine_checked": 0,
    "no_reference_found": 0,
-   "passed_filter": 1505,
-   "produced": 11903,
+   "passed_filter": 1510,
+   "produced": 11928,
    "surprise": 0,
    "survived": 1,
-   "tested": 1505
+   "tested": 1510
   }
  }
 }

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T10:36:40Z",
-  "updated_cycle": "20261225T103406Z_04807b",
+  "updated_at": "2026-12-25T11:55:27Z",
+  "updated_cycle": "20261225T115328Z_8c340e",
   "size": 200,
   "stats": {
-    "appended": 10756,
-    "reused": 24191
+    "appended": 10768,
+    "reused": 24218
   },
   "by_domain": {
     "math": 100,
@@ -13,12 +13,12 @@
   },
   "recent": [
     {
-      "id": "ck_512107_0200",
-      "ts": "2026-12-25T10:08:47Z",
-      "cycle_id": "20261225T100547Z_512107",
+      "id": "ck_7b2882_0200",
+      "ts": "2026-12-25T11:34:57Z",
+      "cycle_id": "20261225T113242Z_7b2882",
       "domain": "math",
       "title": "Commons note: open-math-problems",
-      "summary": "Standing gather on `open-math-problems` (ledger_count=13982). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `open-math-problems` (ledger_count=13997). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -26,19 +26,19 @@
         "open-math-problems"
       ],
       "evidence": [
-        "cycle:20261225T100547Z_512107",
+        "cycle:20261225T113242Z_7b2882",
         "topic:open-math-problems"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_512107_0200",
-      "ts": "2026-12-25T10:08:47Z",
-      "cycle_id": "20261225T100547Z_512107",
+      "id": "ck_7b2882_0200",
+      "ts": "2026-12-25T11:34:57Z",
+      "cycle_id": "20261225T113242Z_7b2882",
       "domain": "math",
       "title": "Commons note: compute-useful-math",
-      "summary": "Standing gather on `compute-useful-math` (ledger_count=4425). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `compute-useful-math` (ledger_count=4428). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -46,16 +46,16 @@
         "compute-useful-math"
       ],
       "evidence": [
-        "cycle:20261225T100547Z_512107",
+        "cycle:20261225T113242Z_7b2882",
         "topic:compute-useful-math"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_512107_0200",
-      "ts": "2026-12-25T10:08:47Z",
-      "cycle_id": "20261225T100547Z_512107",
+      "id": "ck_7b2882_0200",
+      "ts": "2026-12-25T11:34:57Z",
+      "cycle_id": "20261225T113242Z_7b2882",
       "domain": "rsi",
       "title": "Commons note: meta-learning",
       "summary": "Standing gather on `meta-learning` (ledger_count=1). Candidate synthesis for shared reuse. Not accepted.",
@@ -66,16 +66,16 @@
         "meta-learning"
       ],
       "evidence": [
-        "cycle:20261225T100547Z_512107",
+        "cycle:20261225T113242Z_7b2882",
         "topic:meta-learning"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_512107_0200",
-      "ts": "2026-12-25T10:08:47Z",
-      "cycle_id": "20261225T100547Z_512107",
+      "id": "ck_7b2882_0200",
+      "ts": "2026-12-25T11:34:57Z",
+      "cycle_id": "20261225T113242Z_7b2882",
       "domain": "rsi",
       "title": "Commons note: self-improving-agents",
       "summary": "Standing gather on `self-improving-agents` (ledger_count=0). Candidate synthesis for shared reuse. Not accepted.",
@@ -86,19 +86,19 @@
         "self-improving-agents"
       ],
       "evidence": [
-        "cycle:20261225T100547Z_512107",
+        "cycle:20261225T113242Z_7b2882",
         "topic:self-improving-agents"
       ],
       "status": "candidate",
       "reuse_count": 3
     },
     {
-      "id": "ck_58c89c_0200",
-      "ts": "2026-12-25T10:22:39Z",
-      "cycle_id": "20261225T102005Z_58c89c",
+      "id": "ck_cf61b8_0200",
+      "ts": "2026-12-25T11:45:14Z",
+      "cycle_id": "20261225T114317Z_cf61b8",
       "domain": "math",
       "title": "Commons note: open-math-problems",
-      "summary": "Standing gather on `open-math-problems` (ledger_count=13987). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `open-math-problems` (ledger_count=14002). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -106,19 +106,19 @@
         "open-math-problems"
       ],
       "evidence": [
-        "cycle:20261225T102005Z_58c89c",
+        "cycle:20261225T114317Z_cf61b8",
         "topic:open-math-problems"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_58c89c_0200",
-      "ts": "2026-12-25T10:22:39Z",
-      "cycle_id": "20261225T102005Z_58c89c",
+      "id": "ck_cf61b8_0200",
+      "ts": "2026-12-25T11:45:14Z",
+      "cycle_id": "20261225T114317Z_cf61b8",
       "domain": "math",
       "title": "Commons note: compute-useful-math",
-      "summary": "Standing gather on `compute-useful-math` (ledger_count=4426). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `compute-useful-math` (ledger_count=4429). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -126,16 +126,16 @@
         "compute-useful-math"
       ],
       "evidence": [
-        "cycle:20261225T102005Z_58c89c",
+        "cycle:20261225T114317Z_cf61b8",
         "topic:compute-useful-math"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_58c89c_0200",
-      "ts": "2026-12-25T10:22:39Z",
-      "cycle_id": "20261225T102005Z_58c89c",
+      "id": "ck_cf61b8_0200",
+      "ts": "2026-12-25T11:45:14Z",
+      "cycle_id": "20261225T114317Z_cf61b8",
       "domain": "rsi",
       "title": "Commons note: meta-learning",
       "summary": "Standing gather on `meta-learning` (ledger_count=1). Candidate synthesis for shared reuse. Not accepted.",
@@ -146,16 +146,16 @@
         "meta-learning"
       ],
       "evidence": [
-        "cycle:20261225T102005Z_58c89c",
+        "cycle:20261225T114317Z_cf61b8",
         "topic:meta-learning"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_58c89c_0200",
-      "ts": "2026-12-25T10:22:39Z",
-      "cycle_id": "20261225T102005Z_58c89c",
+      "id": "ck_cf61b8_0200",
+      "ts": "2026-12-25T11:45:14Z",
+      "cycle_id": "20261225T114317Z_cf61b8",
       "domain": "rsi",
       "title": "Commons note: self-improving-agents",
       "summary": "Standing gather on `self-improving-agents` (ledger_count=0). Candidate synthesis for shared reuse. Not accepted.",
@@ -166,19 +166,19 @@
         "self-improving-agents"
       ],
       "evidence": [
-        "cycle:20261225T102005Z_58c89c",
+        "cycle:20261225T114317Z_cf61b8",
         "topic:self-improving-agents"
       ],
       "status": "candidate",
       "reuse_count": 2
     },
     {
-      "id": "ck_04807b_0200",
-      "ts": "2026-12-25T10:36:40Z",
-      "cycle_id": "20261225T103406Z_04807b",
+      "id": "ck_8c340e_0200",
+      "ts": "2026-12-25T11:55:27Z",
+      "cycle_id": "20261225T115328Z_8c340e",
       "domain": "math",
       "title": "Commons note: open-math-problems",
-      "summary": "Standing gather on `open-math-problems` (ledger_count=13992). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `open-math-problems` (ledger_count=14007). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -186,19 +186,19 @@
         "open-math-problems"
       ],
       "evidence": [
-        "cycle:20261225T103406Z_04807b",
+        "cycle:20261225T115328Z_8c340e",
         "topic:open-math-problems"
       ],
       "status": "candidate",
       "reuse_count": 0
     },
     {
-      "id": "ck_04807b_0200",
-      "ts": "2026-12-25T10:36:40Z",
-      "cycle_id": "20261225T103406Z_04807b",
+      "id": "ck_8c340e_0200",
+      "ts": "2026-12-25T11:55:27Z",
+      "cycle_id": "20261225T115328Z_8c340e",
       "domain": "math",
       "title": "Commons note: compute-useful-math",
-      "summary": "Standing gather on `compute-useful-math` (ledger_count=4427). Candidate synthesis for shared reuse. Not accepted.",
+      "summary": "Standing gather on `compute-useful-math` (ledger_count=4430). Candidate synthesis for shared reuse. Not accepted.",
       "source_role": "archivist",
       "tags": [
         "gather",
@@ -206,16 +206,16 @@
         "compute-useful-math"
       ],
       "evidence": [
-        "cycle:20261225T103406Z_04807b",
+        "cycle:20261225T115328Z_8c340e",
         "topic:compute-useful-math"
       ],
       "status": "candidate",
       "reuse_count": 0
     },
     {
-      "id": "ck_04807b_0200",
-      "ts": "2026-12-25T10:36:40Z",
-      "cycle_id": "20261225T103406Z_04807b",
+      "id": "ck_8c340e_0200",
+      "ts": "2026-12-25T11:55:27Z",
+      "cycle_id": "20261225T115328Z_8c340e",
       "domain": "rsi",
       "title": "Commons note: meta-learning",
       "summary": "Standing gather on `meta-learning` (ledger_count=1). Candidate synthesis for shared reuse. Not accepted.",
@@ -226,16 +226,16 @@
         "meta-learning"
       ],
       "evidence": [
-        "cycle:20261225T103406Z_04807b",
+        "cycle:20261225T115328Z_8c340e",
         "topic:meta-learning"
       ],
       "status": "candidate",
       "reuse_count": 0
     },
     {
-      "id": "ck_04807b_0200",
-      "ts": "2026-12-25T10:36:40Z",
-      "cycle_id": "20261225T103406Z_04807b",
+      "id": "ck_8c340e_0200",
+      "ts": "2026-12-25T11:55:27Z",
+      "cycle_id": "20261225T115328Z_8c340e",
       "domain": "rsi",
       "title": "Commons note: self-improving-agents",
       "summary": "Standing gather on `self-improving-agents` (ledger_count=0). Candidate synthesis for shared reuse. Not accepted.",
@@ -246,7 +246,7 @@
         "self-improving-agents"
       ],
       "evidence": [
-        "cycle:20261225T103406Z_04807b",
+        "cycle:20261225T115328Z_8c340e",
         "topic:self-improving-agents"
       ],
       "status": "candidate",
