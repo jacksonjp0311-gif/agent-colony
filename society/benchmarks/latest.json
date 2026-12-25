@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-25T20:12:50Z",
+  "ts": "2026-12-25T21:19:26Z",
   "ok_all": true,
-  "aggregate_score": 0.9031,
+  "aggregate_score": 0.9145,
   "benches": [
     {
       "bench": "fft_microbench",
@@ -10,7 +10,7 @@
       "ok": true,
       "max_abs_err": 6.253262709264633e-12,
       "mse": 1.5810077868598205e-25,
-      "seconds": 0.002484,
+      "seconds": 0.001261,
       "score": 1.0,
       "impl_id": "fft_impl_cooley_tukey_iter_v1_slow0",
       "err_tol": 1e-06,
@@ -23,8 +23,8 @@
       "ok": true,
       "max_abs_err": 7.367024535821709e-11,
       "mse": 6.228992808609339e-24,
-      "seconds": 0.01098,
-      "score": 0.6525,
+      "seconds": 0.007313,
+      "score": 0.7038,
       "impl_id": "fft_impl_cooley_tukey_iter_v1_slow0",
       "err_tol": 1e-06,
       "time_budget_s": 0.0025
@@ -51,7 +51,7 @@
         "b": 1.1677155874884049,
         "c": 0.062459317842766815
       },
-      "seconds": 0.000103,
+      "seconds": 7.4e-05,
       "score": 1.0,
       "impl_id": "autodiff_reverse_tape_v1",
       "grad_tol": 5e-05,
@@ -61,9 +61,9 @@
       "bench": "lemma_microbench",
       "ok": true,
       "max_abs_err": 0.0,
-      "seconds": 1.24536,
-      "score": 0.8632,
-      "speed": 0.120447,
+      "seconds": 0.662208,
+      "score": 0.8685,
+      "speed": 0.226515,
       "speed_weight": 0.05,
       "impl_id": "lemma_impl_v2_basic10_hard195",
       "checks": {
@@ -288,7 +288,7 @@
       "domain": "stem_physics",
       "ok": true,
       "max_abs_err": 0.0,
-      "seconds": 0.04486,
+      "seconds": 0.022827,
       "score": 1.0,
       "impl_id": "kinematics_impl_v1_enabled11",
       "checks": {

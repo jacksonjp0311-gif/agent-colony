@@ -733,15 +733,15 @@
    "credit": 0.0
   },
   "oc_A000781_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
-   "tested_hi": 7502,
-   "credit": 0.0328
+   "tested_hi": 7567,
+   "credit": 0.033
   },
   "oc_A263986_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
-   "tested_hi": 9641,
+   "tested_hi": 9695,
    "credit": 0.0
   },
   "oc_A059279_0": {
@@ -757,9 +757,9 @@
    "credit": 0.0
   },
   "oc_A220902_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
-   "tested_hi": 6401,
+   "tested_hi": 6513,
    "credit": 0.0
   },
   "oc_A116363_0": {
@@ -913,7 +913,7 @@
    "credit": 0.0
   },
   "oc_A002627_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
    "tested_hi": 3821,
    "credit": 0.0465
@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 964,
+   "attempts": 967,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1045,7 +1045,7 @@
    "credit": 0.0
   },
   "oc_A002867_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
    "tested_hi": 3523,
    "credit": 0.05
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 929,
+   "attempts": 932,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 961,
+   "attempts": 964,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2803,16 +2803,16 @@
    "credit": 0.0
   },
   "oc_A127363_0": {
-   "attempts": 15,
+   "attempts": 16,
    "status": "holds_on_range",
-   "tested_hi": 1366,
-   "credit": 0.0417
+   "tested_hi": 1377,
+   "credit": 0.0419
   },
   "oc_A127361_0": {
-   "attempts": 20,
+   "attempts": 21,
    "status": "holds_on_range",
-   "tested_hi": 1379,
-   "credit": 0.0419
+   "tested_hi": 1391,
+   "credit": 0.0421
   },
   "oc_A156894_0": {
    "attempts": 23,
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 919,
+   "attempts": 922,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3175,7 +3175,7 @@
    "credit": 0.0151
   },
   "oc_A295318_0": {
-   "attempts": 19,
+   "attempts": 20,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0301
@@ -3199,13 +3199,13 @@
    "credit": 0.0
   },
   "oc_A295287_0": {
-   "attempts": 16,
+   "attempts": 17,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0151
   },
   "oc_A295320_0": {
-   "attempts": 18,
+   "attempts": 19,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.0301
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 4985,
-   "credit": 25.5267
+   "attempts": 5004,
+   "credit": 25.5273
   },
   "gf": {
-   "attempts": 2357,
+   "attempts": 2360,
    "credit": 5.0834
   },
   "only_prime": {
@@ -3289,7 +3289,7 @@
    "credit": 0.0
   }
  },
- "credit_total": 30.6101,
+ "credit_total": 30.6107,
  "scoreboard": {
   "counterexamples": {},
   "proofs": {
@@ -3521,7 +3521,7 @@
    "oc_A000781_0": {
     "anum": "A000781",
     "bfile_hi": 1657,
-    "to": 7502,
+    "to": 7567,
     "check": "exact"
    },
    "oc_A002867_0": {
@@ -3965,13 +3965,13 @@
    "oc_A127363_0": {
     "anum": "A127363",
     "bfile_hi": 200,
-    "to": 1366,
+    "to": 1377,
     "check": "exact"
    },
    "oc_A127361_0": {
     "anum": "A127361",
     "bfile_hi": 200,
-    "to": 1379,
+    "to": 1391,
     "check": "exact"
    },
    "oc_A245088_0": {
@@ -4189,7 +4189,7 @@
    "oc_A220902_0": {
     "anum": "A220902",
     "bfile_hi": 1667,
-    "to": 6401,
+    "to": 6513,
     "status": "holds_on_range",
     "provenance": "formula",
     "source": "a(n) = Catalan(n) - Catalan(n-1) + Catalan(n-2)"
@@ -4237,7 +4237,7 @@
    "oc_A263986_0": {
     "anum": "A263986",
     "bfile_hi": 1667,
-    "to": 9641,
+    "to": 9695,
     "status": "holds_on_range",
     "provenance": "formula",
     "source": "a(n) = A000108(n) - A000045(n)"
