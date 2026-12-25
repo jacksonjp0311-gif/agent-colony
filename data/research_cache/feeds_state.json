@@ -1,15 +1,39 @@
 {
   "ci_health": {
-    "completed": 11,
-    "fetched_at": "2026-12-24T23:16:03Z",
+    "completed": 10,
+    "fetched_at": "2026-12-25T00:24:40Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-25T00:22:40Z",
+        "id": 51693349326,
+        "name": "Colony evolve",
+        "status": "pending",
+        "updated_at": "2026-12-25T00:22:41Z"
+      },
+      {
+        "conclusion": "success",
+        "created_at": "2026-12-25T00:20:09Z",
+        "id": 51693020034,
+        "name": "Colony watch",
+        "status": "completed",
+        "updated_at": "2026-12-25T00:22:38Z"
+      },
+      {
+        "conclusion": null,
+        "created_at": "2026-12-25T00:20:05Z",
+        "id": 51693009952,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-25T00:22:33Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-24T23:05:32Z",
         "id": 51683346008,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-24T23:13:27Z"
+        "status": "completed",
+        "updated_at": "2026-12-25T00:20:07Z"
       },
       {
         "conclusion": "success",
@@ -74,33 +98,9 @@
         "name": "Colony new-data deep",
         "status": "completed",
         "updated_at": "2026-12-24T15:21:40Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T14:11:31Z",
-        "id": 51601896329,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-24T15:21:41Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T08:23:04Z",
-        "id": 51544809646,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-24T09:34:05Z"
-      },
-      {
-        "conclusion": "skipped",
-        "created_at": "2026-12-24T08:22:56Z",
-        "id": 51544787049,
-        "name": "Colony watch",
-        "status": "completed",
-        "updated_at": "2026-12-24T08:23:02Z"
       }
     ],
-    "success_rate": 0.7273
+    "success_rate": 0.8
   },
   "health": {
     "arxiv": {
@@ -147,31 +147,27 @@
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 5,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 10,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 1,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-24T23:15:54Z"
+    "ts": "2026-12-25T00:24:40Z"
   },
-  "runs": 847
+  "runs": 848
 }
