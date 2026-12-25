@@ -1,19 +1,23 @@
 {
-  "last_attempt_at": "2026-12-25T03:42:33Z",
+  "last_attempt_at": "2026-12-25T05:12:21Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-25T03:42:33Z",
+  "last_ok_at": "2026-12-25T05:12:21Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier",
-      "abstract_snippet": "Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dense and need filtering. Sound filtering, unlike a frequency threshold, keeps every activity on a path from start to end. Finding the sound DFG with the fewest edges is NP-hard, yet neither existing heuristics nor this objective has been evaluated with exact optima. T",
-      "url": "https://arxiv.org/abs/2612.40797",
-      "arxiv_id": "2612.40797",
+      "title": "Distance based feature selection for microRNA-cancer classification",
+      "abstract_snippet": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control stud",
+      "url": "https://arxiv.org/abs/2612.41404",
+      "arxiv_id": "2612.41404",
       "doi": "",
       "authors": [
-        "Krzysztof Kluza"
+        "Aljosa Marjanovic",
+        "Annika Betken",
+        "Catharina Gerarda Maria Groothuis-Oudshoorn",
+        "Johan de Rooij",
+        "Katharina Proksch"
       ],
       "year": 2026,
       "tags": [
@@ -23,19 +27,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T03:42:34Z"
+      "fetched_at": "2026-12-25T05:12:21Z"
     },
     {
       "source": "arxiv",
-      "title": "Lower-order bias in the vertical Sato-Tate distribution and murmurtaions",
-      "abstract_snippet": "We study the vertical Sato-Tate distribution of elliptic curves, with particular emphasis on the distribution weighted by the root number. We first conjecture that the weighted vertical Sato-Tate distribution converges to the classical Sato-Tate distribution when the prime grows sufficiently slowly relative to the size of the family. We define the asymmetry function as the signed difference betwee",
-      "url": "https://arxiv.org/abs/2612.40794",
-      "arxiv_id": "2612.40794",
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "abstract_snippet": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, ",
+      "url": "https://arxiv.org/abs/2612.41400",
+      "arxiv_id": "2612.41400",
       "doi": "",
       "authors": [
-        "Keunyoung Jeong",
-        "Gyeongwon Oh",
-        "Minseog Yang"
+        "Zijian Liu",
+        "Soumyadip Ghosh",
+        "Yingdong Lu",
+        "Tomasz Nowicki"
       ],
       "year": 2026,
       "tags": [
@@ -45,19 +50,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T03:42:34Z"
+      "fetched_at": "2026-12-25T05:12:21Z"
     },
     {
       "source": "arxiv",
-      "title": "Distribution-Aware Feature Response Explanations",
-      "abstract_snippet": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial depende",
-      "url": "https://arxiv.org/abs/2612.40779",
-      "arxiv_id": "2612.40779",
+      "title": "New scattered pentanomials, quadrinomials, trinomials and maximum $h$-scattered subspaces",
+      "abstract_snippet": "We study $\\mathbb{F}_q$-subspaces of $\\mathbb{F}_{q^n}^r$ parametrized by sums of iterates of a semilinear map $P$ with coefficients in $\\mathbb{F}_{q^n}$. For $r=2$, $n=2t$ and $t\\ge3$ we characterize when $\\{uz+Pz\\}$ is maximum scattered. For $t=3$ we recover known scattered trinomials and construct further inequivalent examples for every $q&gt;2$. For $q&gt;2$ and odd $t\\ge5$ we construct scatt",
+      "url": "https://arxiv.org/abs/2612.41396",
+      "arxiv_id": "2612.41396",
       "doi": "",
       "authors": [
-        "Javier Paris-Uhryn",
-        "Gonzalo Martínez-Muñoz",
-        "Carlos M. Alaíz"
+        "Alessandro Giannoni"
       ],
       "year": 2026,
       "tags": [
@@ -67,22 +70,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T03:42:34Z"
+      "fetched_at": "2026-12-25T05:12:21Z"
     },
     {
       "source": "arxiv",
-      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-      "abstract_snippet": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learni",
-      "url": "https://arxiv.org/abs/2612.40773",
-      "arxiv_id": "2612.40773",
+      "title": "Twisted endoscopy for triality and adjoint lifting from $\\mathrm{GL}_3$",
+      "abstract_snippet": "We study endoscopic transfer from $\\mathrm{SL}_3$ to the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism. We prove that Gan's weak adjoint lift from $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$ satisfies local-global compatibility at every place. We also prove that two unitary cuspidal representations of $\\mathrm{GL}_3$ have the same weak adjoint lift if and only if one is a ",
+      "url": "https://arxiv.org/abs/2612.41393",
+      "arxiv_id": "2612.41393",
       "doi": "",
       "authors": [
-        "Meh Jabeen",
-        "Kinza Sardar",
-        "Daniyal Sabir",
-        "Usama Bin Khalid",
-        "Ali Umair",
-        "Ahmad Din"
+        "Yugo Takanashi"
       ],
       "year": 2026,
       "tags": [
@@ -92,18 +90,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T03:42:34Z"
+      "fetched_at": "2026-12-25T05:12:21Z"
     },
     {
       "source": "arxiv",
-      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
-      "abstract_snippet": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a num",
-      "url": "https://arxiv.org/abs/2612.40768",
-      "arxiv_id": "2612.40768",
+      "title": "Twisted endoscopy and triality",
+      "abstract_snippet": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes θ$, where $θ$ is a triality automorphism, to inner forms of $\\mathrm{PGSO}_8$. In particular, we ob",
+      "url": "https://arxiv.org/abs/2612.41383",
+      "arxiv_id": "2612.41383",
       "doi": "",
       "authors": [
-        "Ioannis Kordonis",
-        "Petros Maragos"
+        "Wee Teck Gan",
+        "Sug Woo Shin",
+        "Yugo Takanashi"
       ],
       "year": 2026,
       "tags": [
@@ -113,7 +112,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-25T03:42:34Z"
+      "fetched_at": "2026-12-25T05:12:21Z"
     }
   ]
 }

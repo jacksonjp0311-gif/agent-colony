@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-25T03:35:51Z",
+    "fetched_at": "2026-12-25T04:42:13Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-25T04:37:02Z",
+        "id": 51725670020,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-25T04:39:34Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-25T03:31:22Z",
         "id": 51717532322,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-25T03:33:38Z"
+        "status": "completed",
+        "updated_at": "2026-12-25T04:37:05Z"
       },
       {
         "conclusion": "cancelled",
@@ -90,14 +98,6 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-24T17:50:22Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-24T15:21:43Z",
-        "id": 51613739886,
-        "name": "Colony watch",
-        "status": "completed",
-        "updated_at": "2026-12-24T15:25:29Z"
       }
     ],
     "success_rate": 0.9091
@@ -147,31 +147,27 @@
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 5,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 7,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 1,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-25T03:35:44Z"
+    "ts": "2026-12-25T04:42:12Z"
   },
-  "runs": 851
+  "runs": 852
 }
