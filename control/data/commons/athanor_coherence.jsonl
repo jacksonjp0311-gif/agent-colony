@@ -3123,3 +3123,6 @@
 {"ts": "2026-12-25T10:00:24Z", "cycle_id": "20261225T095709Z_99105e", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3050, "REJECT": 0}}
 {"ts": "2026-12-25T10:04:45Z", "cycle_id": "20261225T100200Z_5746b7", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3051, "REJECT": 0}}
 {"ts": "2026-12-25T10:09:18Z", "cycle_id": "20261225T100617Z_de0c4f", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3052, "REJECT": 0}}
+{"ts": "2026-12-25T11:29:34Z", "cycle_id": "20261225T112617Z_efb261", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3053, "REJECT": 0}}
+{"ts": "2026-12-25T11:34:14Z", "cycle_id": "20261225T113113Z_59ca7c", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3054, "REJECT": 0}}
+{"ts": "2026-12-25T11:38:51Z", "cycle_id": "20261225T113553Z_0e38a2", "verdict": "REFINE", "h7": 0.5384615384615384, "reason": "H7 in refine band", "distribution": {"APPROVE": 73, "REFINE": 3055, "REJECT": 0}}
