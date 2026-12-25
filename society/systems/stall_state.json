@@ -1921,7 +1921,10 @@
     "20261225T004813Z_891732",
     "20261225T013420Z_abc541",
     "20261225T014442Z_bc8c2b",
-    "20261225T015355Z_6a6728"
+    "20261225T015355Z_6a6728",
+    "20261225T023855Z_2ace20",
+    "20261225T024709Z_8cbb17",
+    "20261225T025556Z_b671a1"
   ],
   "proposal_parks": {
     "254f76bd3854": {
@@ -1958,18 +1961,6 @@
   },
   "pass_history": [
     {
-      "cycle_id": "20261222T234322Z_4a181b",
-      "pass_total": 642
-    },
-    {
-      "cycle_id": "20261222T235352Z_ed6e2b",
-      "pass_total": 642
-    },
-    {
-      "cycle_id": "20261223T004602Z_72bb31",
-      "pass_total": 642
-    },
-    {
       "cycle_id": "20261223T005646Z_b0ea82",
       "pass_total": 642
     },
@@ -2275,23 +2266,23 @@
     },
     {
       "cycle_id": "20261225T015355Z_6a6728",
+      "pass_total": 642
+    },
+    {
+      "cycle_id": "20261225T023855Z_2ace20",
+      "pass_total": 642
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "pass_total": 642
+    },
+    {
+      "cycle_id": "20261225T025556Z_b671a1",
       "pass_total": 642
     }
   ],
   "kill_history": [
     {
-      "cycle_id": "20261222T234322Z_4a181b",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261222T235352Z_ed6e2b",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261223T004602Z_72bb31",
-      "kills": []
-    },
-    {
       "cycle_id": "20261223T005646Z_b0ea82",
       "kills": []
     },
@@ -2598,63 +2589,21 @@
     {
       "cycle_id": "20261225T015355Z_6a6728",
       "kills": []
+    },
+    {
+      "cycle_id": "20261225T023855Z_2ace20",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261225T025556Z_b671a1",
+      "kills": []
     }
   ],
   "turns": [
-    {
-      "cycle_id": "20261220T224023Z_20dfea",
-      "kind": "oeis_idle",
-      "name": "oc_A176479_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261220T224023Z_20dfea",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "ci_preflight",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261220T233334Z_47fc88",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261220T233334Z_47fc88",
-      "kind": "oeis_idle",
-      "name": "oc_A233766_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261220T233334Z_47fc88",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261220T235004Z_bb6fe4",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261220T235004Z_bb6fe4",
-      "kind": "oeis_idle",
-      "name": "oc_A176479_0",
-      "outcome": "attempt"
-    },
-    {
-      "cycle_id": "20261220T235004Z_bb6fe4",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
     {
       "cycle_id": "20261221T002642Z_39008e",
       "kind": "proposal",
@@ -5000,20 +4949,63 @@
       "kind": "claim_theme",
       "name": "vandermonde",
       "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261225T023855Z_2ace20",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261225T023855Z_2ace20",
+      "kind": "oeis_idle",
+      "name": "oc_A126931_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261225T023855Z_2ace20",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "kind": "oeis_idle",
+      "name": "oc_A295321_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261225T025556Z_b671a1",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261225T025556Z_b671a1",
+      "kind": "oeis_idle",
+      "name": "oc_A162533_0",
+      "outcome": "attempt"
+    },
+    {
+      "cycle_id": "20261225T025556Z_b671a1",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
     }
   ],
   "targets_tried": [
-    {
-      "cycle_id": "20261220T091429Z_9e1d9c",
-      "targets": [
-        "oc_A071715_0",
-        "oc_A245088_0",
-        "oc_A166212_0",
-        "oc_A126931_0",
-        "oc_A326781_0"
-      ],
-      "kind": "depth"
-    },
     {
       "cycle_id": "20261220T102655Z_0e988c",
       "targets": [
@@ -5779,23 +5771,20 @@
       "cycle_id": "20261225T015355Z_6a6728",
       "targets": [
         "oc_A322043_0"
+      ],
+      "kind": "depth"
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "targets": [
+        "oc_A295321_0"
       ],
       "kind": "depth"
     }
   ],
   "last_new_pass_cycle": "20261216T040927Z_7cee87",
-  "last_depth_progress_cycle": "20261225T015355Z_6a6728",
+  "last_depth_progress_cycle": "20261225T024709Z_8cbb17",
   "depth_progress_history": [
-    {
-      "cycle_id": "20261220T091429Z_9e1d9c",
-      "targets": [
-        "oc_A071715_0",
-        "oc_A245088_0",
-        "oc_A166212_0",
-        "oc_A126931_0",
-        "oc_A326781_0"
-      ]
-    },
     {
       "cycle_id": "20261220T102655Z_0e988c",
       "targets": [
@@ -6484,9 +6473,15 @@
       "targets": [
         "oc_A322043_0"
       ]
+    },
+    {
+      "cycle_id": "20261225T024709Z_8cbb17",
+      "targets": [
+        "oc_A295321_0"
+      ]
     }
   ],
-  "stall_cycles": 0,
+  "stall_cycles": 1,
   "perturb": {
     "active": false,
     "entered_at": "20261224T044802Z_e7d548",

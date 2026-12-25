@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-25T01:54:34Z",
-  "cycle_id": "20261225T015355Z_6a6728",
+  "ts": "2026-12-25T02:56:35Z",
+  "cycle_id": "20261225T025556Z_b671a1",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,9 +9,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8127,
-      "slope": -0.0011,
-      "min": 0.8127,
+      "last": 0.8126,
+      "slope": -0.003251,
+      "min": 0.8126,
       "max": 0.8496
     },
     "novelty": {
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0369,
+    "aggregate_range": 0.037,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.693,
+      "ratio": 0.801,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.687,
+      "ratio": 0.798,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.715,
+      "ratio": 0.819,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.742,
+      "ratio": 0.849,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.669,
+      "ratio": 0.782,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1130419395,
-      "collatz_descent": 1305400000,
+      "collatz_descent": 1308600000,
       "legendre_square_gap": 6588607,
       "lehmer_totient": 637400001,
-      "erdos_straus": 2445579,
-      "twin_primes_hl": 1630200000,
+      "erdos_straus": 2450579,
+      "twin_primes_hl": 1634200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -266,23 +266,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.8182,
+    "success_rate": 0.9091,
     "completed": 11,
     "last": [
       [
         null,
+        "2026-12-25T02:28:21Z"
+      ],
+      [
+        "success",
         "2026-12-25T00:22:40Z"
       ],
       [
         "success",
         "2026-12-25T00:20:09Z"
-      ],
-      [
-        "success",
-        "2026-12-25T00:20:05Z"
       ]
     ],
-    "fetched_at": "2026-12-25T01:28:45Z"
+    "fetched_at": "2026-12-25T02:33:22Z"
   },
   "feeds": {
     "by_source": {
@@ -301,10 +301,9 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
@@ -331,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-25T01:28:40Z"
+      "ts": "2026-12-25T02:33:22Z"
     },
     "health": {
       "arxiv": {
