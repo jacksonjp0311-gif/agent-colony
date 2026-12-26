@@ -66,12 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$l$-functions",
+      "topic": "$α$-potential",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "7-cores",
+      "topic": "<https://doi.org/10.1007/s00026-026-00840-y>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-26T09:30:17Z",
-  "updated_cycle": "20261226T092607Z_9f8b8b",
+  "updated_at": "2026-12-26T10:42:23Z",
+  "updated_cycle": "20261226T103740Z_173273",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

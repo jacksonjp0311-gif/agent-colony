@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T09:30:00Z",
-  "updated_cycle": "20261226T092607Z_9f8b8b",
+  "updated_at": "2026-12-26T10:42:05Z",
+  "updated_cycle": "20261226T103740Z_173273",
   "n_claims": 1,
   "n_proposed": 0,
   "recent_claims": [
@@ -19,8 +19,8 @@
       "bench_hint": "lemma_microbench hard:vandermonde*",
       "status": "rejected_raw",
       "hard_ok": false,
-      "note": "lemma score=0.8722 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
-      "ts": "2026-12-26T09:30:00Z",
+      "note": "lemma score=0.8718 hard_pass=195/195 \u2014 machine-checked harness only; not theorem discovery | theme_probe_cooldown:saturated_no_harder_window",
+      "ts": "2026-12-26T10:42:05Z",
       "not_discovery": true
     }
   ],
