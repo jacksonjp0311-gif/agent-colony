@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-26T07:54:23Z",
+  "ts": "2026-12-26T09:11:26Z",
   "version": 1,
-  "latest_cycle_id": "20261226T075142Z_d59860",
+  "latest_cycle_id": "20261226T090828Z_49d1bd",
   "latest_revision_count": 0,
   "total_revisions": 4,
   "latest_revisions": [],
   "latest_inputs": {
     "pattern_kinds": [
+      "global_weather_spread",
       "pulsemesh_goes_live",
-      "pulsemesh_ops_health",
-      "global_weather_spread"
+      "pulsemesh_ops_health"
     ],
     "n_residual_conflicts": 24,
     "oracle_easy_pad_kills": 32,
