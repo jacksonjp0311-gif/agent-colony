@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$α$-potential",
+      "topic": "<https://doi.org/10.7546/nntdm.2026.32.2.335-341>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-26T00:39:24Z",
-  "updated_cycle": "20261226T003338Z_c89d44",
+  "updated_at": "2026-12-26T01:46:06Z",
+  "updated_cycle": "20261226T014131Z_432b61",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
