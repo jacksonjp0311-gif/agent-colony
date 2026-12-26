@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-26T17:07:11Z",
-  "cycle_id": "20261226T170616Z_b23639",
+  "ts": "2026-12-26T18:31:51Z",
+  "cycle_id": "20261226T183048Z_2ac99e",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,8 +9,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8471,
-      "slope": 8e-06,
+      "last": 0.8466,
+      "slope": 1.4e-05,
       "min": 0.8466,
       "max": 0.8476
     },
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.952,
+      "ratio": 1.201,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.943,
+      "ratio": 1.262,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.0,
+      "ratio": 1.253,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.953,
+      "ratio": 1.204,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.951,
+      "ratio": 1.138,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1154419395,
-      "collatz_descent": 1353400000,
+      "collatz_descent": 1356600000,
       "legendre_square_gap": 6828607,
       "lehmer_totient": 661400001,
-      "erdos_straus": 2489775,
-      "twin_primes_hl": 1690200000,
+      "erdos_straus": 2492275,
+      "twin_primes_hl": 1694200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -271,18 +271,18 @@
     "last": [
       [
         null,
+        "2026-12-26T17:48:05Z"
+      ],
+      [
+        "cancelled",
         "2026-12-26T15:17:42Z"
       ],
       [
         "success",
         "2026-12-26T15:14:18Z"
-      ],
-      [
-        "success",
-        "2026-12-26T15:14:13Z"
       ]
     ],
-    "fetched_at": "2026-12-26T16:35:21Z"
+    "fetched_at": "2026-12-26T17:53:24Z"
   },
   "feeds": {
     "by_source": {
@@ -330,7 +330,7 @@
           "skipped": "ttl"
         }
       },
-      "ts": "2026-12-26T16:35:20Z"
+      "ts": "2026-12-26T17:53:23Z"
     },
     "health": {
       "arxiv": {
