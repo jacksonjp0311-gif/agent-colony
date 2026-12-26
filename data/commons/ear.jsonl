@@ -351,3 +351,4 @@
 {"source": "colony", "kind": "ear", "available": false, "task": null, "real_score": null, "sham_score": null, "transfer": null}
 {"source": "colony", "kind": "ear", "available": true, "task": "rc2", "real_score": 1.0, "sham_score": 0.0, "transfer": true}
 {"source": "colony", "kind": "ear", "available": false, "task": null, "real_score": null, "sham_score": null, "transfer": null}
+{"source": "colony", "kind": "ear", "available": true, "task": "rc2", "real_score": 1.0, "sham_score": 0.0, "transfer": true}
