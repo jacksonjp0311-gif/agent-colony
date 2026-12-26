@@ -223,7 +223,7 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 6764607,
+        "hi": 6780607,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -235,15 +235,9 @@
       "literature": "Implied far beyond this range by published prime-gap computations; open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-26T06:30:03Z",
-      "runs": 423,
+      "last_run": "2026-12-26T09:10:22Z",
+      "runs": 424,
       "extensions": [
-        {
-          "ts": "2026-12-25T06:09:28Z",
-          "lo": 6604608,
-          "hi": 6620607,
-          "seconds": 1.9049
-        },
         {
           "ts": "2026-12-25T09:01:33Z",
           "lo": 6620608,
@@ -297,10 +291,16 @@
           "lo": 6748608,
           "hi": 6764607,
           "seconds": 1.9021
+        },
+        {
+          "ts": "2026-12-26T09:10:22Z",
+          "lo": 6764608,
+          "hi": 6780607,
+          "seconds": 1.5448
         }
       ],
       "last_data": {
-        "max_first_prime_offset": 305
+        "max_first_prime_offset": 298
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -328,7 +328,7 @@
       "start": 2,
       "verified": {
         "lo": 2,
-        "hi": 655000001,
+        "hi": 656600001,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -340,15 +340,9 @@
       "literature": "Published work rules out small counterexamples (e.g. Cohen & Hagis: any counterexample has many prime factors); open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-26T06:43:14Z",
-      "runs": 423,
+      "last_run": "2026-12-26T09:20:10Z",
+      "runs": 424,
       "extensions": [
-        {
-          "ts": "2026-12-25T06:22:45Z",
-          "lo": 639000002,
-          "hi": 640600001,
-          "seconds": 2.6778
-        },
         {
           "ts": "2026-12-25T09:11:22Z",
           "lo": 640600002,
@@ -402,6 +396,12 @@
           "lo": 653400002,
           "hi": 655000001,
           "seconds": 2.13
+        },
+        {
+          "ts": "2026-12-26T09:20:10Z",
+          "lo": 655000002,
+          "hi": 656600001,
+          "seconds": 1.451
         }
       ],
       "stall_streak": 0,
@@ -535,11 +535,11 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 1678200000,
+        "hi": 1682200000,
         "by": "colony",
         "label": "bounded evidence, not proof",
-        "pi2": 5452817,
-        "hl_ratio": 0.985752
+        "pi2": 5464502,
+        "hl_ratio": 0.985747
       },
       "window": 4000000,
       "min_window": 20000,
@@ -549,15 +549,9 @@
       "literature": "Asymptotic conjecture; finite counts can only be consistent or inconsistent with it, never decide it.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-26T06:56:33Z",
-      "runs": 423,
+      "last_run": "2026-12-26T09:29:58Z",
+      "runs": 424,
       "extensions": [
-        {
-          "ts": "2026-12-25T06:37:27Z",
-          "lo": 1638200001,
-          "hi": 1642200000,
-          "seconds": 0.306
-        },
         {
           "ts": "2026-12-25T09:21:14Z",
           "lo": 1642200001,
@@ -611,14 +605,20 @@
           "lo": 1674200001,
           "hi": 1678200000,
           "seconds": 0.3103
+        },
+        {
+          "ts": "2026-12-26T09:29:58Z",
+          "lo": 1678200001,
+          "hi": 1682200000,
+          "seconds": 0.2194
         }
       ],
       "last_data": {
-        "x": 1678200000,
-        "pi2": 5452817,
-        "segment_pairs": 11704,
-        "hl_estimate": 5531628.95,
-        "ratio": 0.985752
+        "x": 1682200000,
+        "pi2": 5464502,
+        "segment_pairs": 11685,
+        "hl_estimate": 5543515.48,
+        "ratio": 0.985747
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -2673,5 +2673,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-26T08:17:19Z"
+  "updated_at": "2026-12-26T09:29:59Z"
 }
