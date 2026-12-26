@@ -66,12 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$α$-potential",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "<https://doi.org/10.1007/s11109-025-10118-3>",
+      "topic": "<https://doi.org/10.1007/s00026-026-00840-y>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -82,6 +77,11 @@
     },
     {
       "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-26T21:10:02Z",
-  "updated_cycle": "20261226T210540Z_9cfedf",
+  "updated_at": "2026-12-26T22:26:08Z",
+  "updated_cycle": "20261226T222149Z_0317b7",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
