@@ -66,7 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00026-026-00840-y>",
+      "topic": "$l$-functions",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "<https://doi.org/10.7546/nntdm.2026.32.2.335-341>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -77,11 +82,6 @@
     },
     {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-26T22:26:08Z",
-  "updated_cycle": "20261226T222149Z_0317b7",
+  "updated_at": "2026-12-26T23:44:28Z",
+  "updated_cycle": "20261226T233831Z_7928aa",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
