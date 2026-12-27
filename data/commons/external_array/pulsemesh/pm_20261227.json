@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T09:44:12Z",
+  "ts": "2026-12-27T10:57:19Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.153366768659977,
+      "latest": -5.621845364481629,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-27T09:37:00Z",
-          "v": -7.664174500664108
+          "t": "2026-12-27T10:50:00Z",
+          "v": -6.7798934189528195
         },
         {
-          "t": "2026-12-27T09:37:00Z",
-          "v": -6.1130556998955194
+          "t": "2026-12-27T10:50:00Z",
+          "v": -5.624436744007165
         },
         {
-          "t": "2026-12-27T09:38:00Z",
-          "v": -7.714433261712006
+          "t": "2026-12-27T10:51:00Z",
+          "v": -6.787788856741014
         },
         {
-          "t": "2026-12-27T09:38:00Z",
-          "v": -6.128832774694916
+          "t": "2026-12-27T10:51:00Z",
+          "v": -5.625196460404934
         },
         {
-          "t": "2026-12-27T09:39:00Z",
-          "v": -7.76031774619203
+          "t": "2026-12-27T10:52:00Z",
+          "v": -6.7737789271657745
         },
         {
-          "t": "2026-12-27T09:39:00Z",
-          "v": -6.14732662790866
+          "t": "2026-12-27T10:52:00Z",
+          "v": -5.620693179122946
         },
         {
-          "t": "2026-12-27T09:40:00Z",
-          "v": -7.847372173313273
+          "t": "2026-12-27T10:53:00Z",
+          "v": -6.783499694962717
         },
         {
-          "t": "2026-12-27T09:40:00Z",
-          "v": -6.153366768659977
+          "t": "2026-12-27T10:53:00Z",
+          "v": -5.621845364481629
         }
       ],
       "live": true,
-      "ts": "2026-12-27T09:44:12Z"
+      "ts": "2026-12-27T10:57:19Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 5.5,
+      "latest": 4.8,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,25 +95,37 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-27T09:44:12Z"
+      "ts": "2026-12-27T10:57:19Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 2.6,
+      "latest": 2.7,
       "items": [
         {
-          "mag": 2.6,
+          "mag": 2.7,
           "place": "74 km W of Salamatof, Alaska",
-          "time": 1798325208217,
+          "time": 1798325208028,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.6,
+          "place": "38 km SE of Adak, Alaska",
+          "time": 1798324360793,
           "source": "usgs"
         },
         {
           "mag": 4.6,
           "place": "250 km E of Kuril’sk, Russia",
           "time": 1798324290477,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.7,
+          "place": "87 km SE of Unalaska, Alaska",
+          "time": 1798323854870,
           "source": "usgs"
         },
         {
@@ -137,25 +149,13 @@
         {
           "mag": 2.5,
           "place": "90 km W of Akhiok, Alaska",
-          "time": 1798320542098,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.5,
-          "place": "190 km SSE of Baubau, Indonesia",
-          "time": 1798319317510,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.8,
-          "place": "29 km E of Honaunau-Napoopoo, Hawaii",
-          "time": 1798309525844,
+          "time": 1798320542100,
           "source": "usgs"
         }
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20&endtime=2026-12-27&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-27T09:44:12Z"
+      "ts": "2026-12-27T10:57:19Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.8125,
-          "disk_free_percent": 57.09149347102657,
-          "process_count": 153,
-          "uptime_hours": 0.7607416666666666,
-          "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
-          "node": "runnervmee2he",
+          "load1": 0.72900390625,
+          "disk_free_percent": 59.5243736748899,
+          "process_count": 177,
+          "uptime_hours": 0.8160305555555556,
+          "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+          "node": "ip-10-0-135-100",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.8125,
+      "latest_load1": 0.72900390625,
       "live": true,
-      "ts": "2026-12-27T09:44:12Z"
+      "ts": "2026-12-27T10:57:19Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 13.913548999880732,
-      "mean_ms": 13.368807999995624,
+      "latest_ms": 2.369123000335094,
+      "mean_ms": 2.3137847500720454,
       "items": [
         {
           "probe": 0,
-          "ms": 13.229350000074191
+          "ms": 2.542916000038531
         },
         {
           "probe": 1,
-          "ms": 12.801110000054905
+          "ms": 1.659059999838064
         },
         {
           "probe": 2,
-          "ms": 13.53122299997267
+          "ms": 2.684040000076493
         },
         {
           "probe": 3,
-          "ms": 13.913548999880732
+          "ms": 2.369123000335094
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-27T09:44:12Z"
+      "ts": "2026-12-27T10:57:19Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.8125 tcp_probe mean_ms=13.368807999995624 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.72900390625 tcp_probe mean_ms=2.3137847500720454 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.8125,
-        "probe_ms": 13.368807999995624,
+        "load1": 0.72900390625,
+        "probe_ms": 2.3137847500720454,
         "probe_ok": true
       },
       "domains": [
