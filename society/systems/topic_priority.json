@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00026-026-00840-y>",
+      "topic": "<https://doi.org/10.7546/nntdm.2026.32.2.335-341>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-27T20:21:34Z",
-  "updated_cycle": "20261227T201524Z_7abeb4",
+  "updated_at": "2026-12-27T21:34:37Z",
+  "updated_cycle": "20261227T213044Z_2ebd08",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
