@@ -21,21 +21,21 @@
       "status": "closed"
     },
     {
-      "bytes": 22407598,
+      "bytes": 22489929,
       "id": 2,
       "kind": "file",
-      "last_line_sha256": "175acb8053eb8a22ff7a6e7de2e87d94de1e96bfb74f92af40732f1514b0af78",
-      "lines": 1910,
+      "last_line_sha256": "fefcef98a91e9864eafaec282eb3eaa6a6f58dae0fc8391be219c97ee71f506f",
+      "lines": 1917,
       "path": "history/history-0002.jsonl",
       "prev_sha256": "163f791da5c264ccf8179f21c56da58c891b6a7a8a027cf7a31d81a5df0bdcc4",
-      "sha256": "2dae41d4ed6a408ef0da75d3ae5d5044fb26afd72fe55cd587631f08cbc17407",
+      "sha256": "a24c3af9b0e1071c9e76b73a693b2664a16dd0f5f2195fd3788f316d5e9041bd",
       "status": "active"
     }
   ],
   "threshold_bytes": 47185920,
   "total": {
-    "bytes": 69585228,
-    "lines": 6536,
+    "bytes": 69667559,
+    "lines": 6543,
     "segments": 2
   },
   "version": 2
