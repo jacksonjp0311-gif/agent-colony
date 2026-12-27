@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-27T05:45:56Z",
-  "cycle_id": "20261227T054302Z_38f85e",
+  "ts": "2026-12-27T07:03:51Z",
+  "cycle_id": "20261227T070146Z_79a5be",
   "roles": {
     "A": "geometer",
     "B": "legislator",
@@ -8,12 +8,12 @@
     "D": "legislator"
   },
   "msg_ids": [
-    "msg_f0f466f4e7",
-    "msg_1bde27c912",
-    "msg_907e7b65db",
-    "msg_33b5c77967"
+    "msg_82b12d3969",
+    "msg_0b430b5cfc",
+    "msg_9bb52defb3",
+    "msg_3e2bd13526"
   ],
-  "finding_id": "fnd_a695e86ae851",
+  "finding_id": "fnd_3936ccd45835",
   "code_touched": true,
   "action_changed": true,
   "load_bear_closed": 1,
@@ -23,8 +23,8 @@
     "action_changed_from_message": 1.0,
     "reply_quality": 0.9114
   },
-  "seed_id": "seed_hearing_external_array",
-  "telemetry_ts": "2026-12-27T05:35:26Z",
+  "seed_id": "seed_time_revision_arxiv",
+  "telemetry_ts": "2026-12-27T06:56:12Z",
   "external_patterns": [
     "global_weather_spread",
     "pulsemesh_goes_live",
@@ -34,233 +34,233 @@
     "high": [
       [
         "spark",
-        0.5863985
+        0.5863039999999999
       ],
       [
         "improver",
-        0.36661550000000004
+        0.36639199999999994
       ],
       [
         "pathfinder",
-        0.351783
+        0.3516119999999999
       ]
     ],
     "conflicts": [
       {
         "a": "pathfinder",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "pathfinder",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "improver",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.1019,
-        "score": 0.3766,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1016,
+        "score": 0.3765,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "improver",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.1019,
-        "score": 0.3766,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1016,
+        "score": 0.3765,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "spark",
         "b": "legislator",
-        "confidence_gap": 0.3256,
+        "confidence_gap": 0.3257,
         "arousal_gap": 0.7,
-        "score": 0.6756,
+        "score": 0.6757,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "spark",
         "b": "geometer",
-        "confidence_gap": 0.3256,
+        "confidence_gap": 0.3257,
         "arousal_gap": 0.7,
-        "score": 0.6756,
+        "score": 0.6757,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "tribute_keeper",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "tribute_keeper",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "memory_weaver",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "memory_weaver",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "builder",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "builder",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "herald",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "herald",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "courier",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "courier",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "scribe",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "scribe",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "surveyor",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "surveyor",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "oracle_scribe",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "oracle_scribe",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "stem_checker",
         "b": "legislator",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       },
       {
         "a": "stem_checker",
         "b": "geometer",
-        "confidence_gap": 0.3256,
-        "arousal_gap": 0.131,
+        "confidence_gap": 0.3257,
+        "arousal_gap": 0.1308,
         "score": 0.3911,
         "trigger_redebate": true,
-        "ts": "2026-12-27T05:45:56Z"
+        "ts": "2026-12-27T07:03:51Z"
       }
     ]
   },
@@ -270,7 +270,7 @@
     "inform_only": true,
     "distribution": {
       "APPROVE": 73,
-      "REFINE": 2800,
+      "REFINE": 2803,
       "REJECT": 0
     }
   },
