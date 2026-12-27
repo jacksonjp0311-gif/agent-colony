@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1645,
+ "cycle_index": 1648,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261227T081433Z_97e4e3",
+  "cycle_id": "20261227T093623Z_48c9ed",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,36 +509,36 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 173,
-     "duplicate": 10,
-     "trivial_formal": 0,
-     "trivial_shuffle_null": 1,
-     "trivial_idle_part": 9,
-     "trivial_implied_parts": 61,
-     "trivial_shared_operand": 0,
+     "fitted": 161,
+     "duplicate": 12,
+     "trivial_formal": 2,
+     "trivial_shuffle_null": 2,
+     "trivial_idle_part": 11,
+     "trivial_implied_parts": 80,
+     "trivial_shared_operand": 1,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
      "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
-     "trivial_rewrite_closure": 1,
+     "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 5,
+     "expected_by_closure": 3,
      "loose_inequality": 0,
-     "tested": 18,
-     "survived": 7,
-     "falsified": 11,
-     "machine_checked": 5,
-     "surprises": 0,
+     "tested": 19,
+     "survived": 6,
+     "falsified": 13,
+     "machine_checked": 3,
+     "surprises": 1,
      "known_result": 0,
      "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_known_in_principle(definition_parity)": 4,
-     "trivial_confirmed on range": 2,
-     "no_reference_found": 1,
-     "explained_by_known_check": 1
+     "no_reference_found": 2,
+     "explained_by_known_check": 1,
+     "deep_na": 1,
+     "trivial_confirmed on range": 5
     }
    },
    {
@@ -561,10 +561,10 @@
    }
   ],
   "actions": 1,
-  "cpu_s": 29.564
+  "cpu_s": 32.7
  },
  "last_skip": {
-  "cycle_id": "20261227T081433Z_97e4e3",
+  "cycle_id": "20261227T093623Z_48c9ed",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T08:22:03Z",
+  "ts": "2026-12-27T09:44:12Z",
   "version": 2,
   "mile": "spark3-port",
   "feeds": {
@@ -24,7 +24,7 @@
           "source": "arxiv"
         }
       ],
-      "ts": "2026-12-27T08:21:45Z"
+      "ts": "2026-12-27T09:43:55Z"
     },
     "nasa_donki_solar": {
       "feed": "nasa_donki_solar",
@@ -32,7 +32,7 @@
       "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "count": 0,
       "items": [],
-      "ts": "2026-12-27T08:21:57Z"
+      "ts": "2026-12-27T09:44:07Z"
     },
     "noaa_space_weather": {
       "feed": "noaa_space_weather",
@@ -43,7 +43,7 @@
       "count": 0,
       "latest_kp": null,
       "items": [],
-      "ts": "2026-12-27T08:21:57Z"
+      "ts": "2026-12-27T09:44:07Z"
     },
     "global_weather": {
       "feed": "global_weather",
@@ -55,98 +55,98 @@
           "city": "NYC",
           "lat": 40.71,
           "lon": -74.01,
-          "temperature_2m": 1.9,
-          "wind_speed_10m": 6.4,
-          "weather_code": 3,
-          "time": "2026-12-27T08:15",
+          "temperature_2m": 1.6,
+          "wind_speed_10m": 7.0,
+          "weather_code": 2,
+          "time": "2026-12-27T09:30",
           "source": "open_meteo"
         },
         {
           "city": "London",
           "lat": 51.51,
           "lon": -0.13,
-          "temperature_2m": 5.9,
-          "wind_speed_10m": 7.2,
+          "temperature_2m": 6.3,
+          "wind_speed_10m": 9.0,
           "weather_code": 3,
-          "time": "2026-12-27T08:15",
+          "time": "2026-12-27T09:30",
           "source": "open_meteo"
         },
         {
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.76,
-          "temperature_2m": 6.4,
-          "wind_speed_10m": 4.0,
+          "temperature_2m": 5.4,
+          "wind_speed_10m": 3.7,
           "weather_code": 0,
-          "time": "2026-12-27T08:15",
+          "time": "2026-12-27T09:30",
           "source": "open_meteo"
         },
         {
           "city": "Sydney",
           "lat": -33.87,
           "lon": 151.21,
-          "temperature_2m": 24.0,
-          "wind_speed_10m": 8.6,
-          "weather_code": 3,
-          "time": "2026-12-27T08:15",
+          "temperature_2m": 22.9,
+          "wind_speed_10m": 8.7,
+          "weather_code": 1,
+          "time": "2026-12-27T09:30",
           "source": "open_meteo"
         }
       ],
       "live": true,
       "cached": false,
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     },
     "pulsemesh_goes_xray": {
       "feed": "pulsemesh_goes_xray",
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.205322897132483,
+      "latest": -6.153366768659977,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-27T08:15:00Z",
-          "v": -7.6242935888589285
+          "t": "2026-12-27T09:37:00Z",
+          "v": -7.664174500664108
         },
         {
-          "t": "2026-12-27T08:15:00Z",
-          "v": -6.193210577214782
+          "t": "2026-12-27T09:37:00Z",
+          "v": -6.1130556998955194
         },
         {
-          "t": "2026-12-27T08:16:00Z",
-          "v": -7.679278341922814
+          "t": "2026-12-27T09:38:00Z",
+          "v": -7.714433261712006
         },
         {
-          "t": "2026-12-27T08:16:00Z",
-          "v": -6.203098412764102
+          "t": "2026-12-27T09:38:00Z",
+          "v": -6.128832774694916
         },
         {
-          "t": "2026-12-27T08:17:00Z",
-          "v": -7.6647765406202115
+          "t": "2026-12-27T09:39:00Z",
+          "v": -7.76031774619203
         },
         {
-          "t": "2026-12-27T08:17:00Z",
-          "v": -6.205280637016132
+          "t": "2026-12-27T09:39:00Z",
+          "v": -6.14732662790866
         },
         {
-          "t": "2026-12-27T08:18:00Z",
-          "v": -7.656250783583232
+          "t": "2026-12-27T09:40:00Z",
+          "v": -7.847372173313273
         },
         {
-          "t": "2026-12-27T08:18:00Z",
-          "v": -6.205322897132483
+          "t": "2026-12-27T09:40:00Z",
+          "v": -6.153366768659977
         }
       ],
       "live": true,
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     },
     "pulsemesh_openmeteo": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 5.4,
+      "latest": 5.5,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -188,7 +188,7 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     },
     "pulsemesh_usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
@@ -248,7 +248,7 @@
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-20&endtime=2026-12-27&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     },
     "pulsemesh_system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -257,48 +257,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.69140625,
-          "disk_free_percent": 57.09544429038158,
-          "process_count": 159,
-          "uptime_hours": 0.7493055555555556,
+          "load1": 0.8125,
+          "disk_free_percent": 57.09149347102657,
+          "process_count": 153,
+          "uptime_hours": 0.7606805555555555,
           "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
           "node": "runnervmee2he",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.69140625,
+      "latest_load1": 0.8125,
       "live": true,
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     },
     "pulsemesh_tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 8.664554999995744,
-      "mean_ms": 8.852713500004938,
+      "latest_ms": 15.308401999845955,
+      "mean_ms": 15.92782149998584,
       "items": [
         {
           "probe": 0,
-          "ms": 8.788814000126877
+          "ms": 12.792622999768355
         },
         {
           "probe": 1,
-          "ms": 8.881234000000404
+          "ms": 22.10915700015903
         },
         {
           "probe": 2,
-          "ms": 9.076250999896729
+          "ms": 13.501104000170017
         },
         {
           "probe": 3,
-          "ms": 8.664554999995744
+          "ms": 15.308401999845955
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-27T08:22:02Z"
+      "ts": "2026-12-27T09:44:11Z"
     }
   },
   "pulsemesh_health": {
@@ -331,24 +331,24 @@
   "cross_domain_patterns": [
     {
       "kind": "global_weather_spread",
-      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 1.9), ('London', 5.9), ('Tokyo', 6.4), ('Sydney', 24.0)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
+      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 1.6), ('London', 6.3), ('Tokyo', 5.4), ('Sydney', 22.9)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
       "signals": {
         "cities": [
           [
             "NYC",
-            1.9
+            1.6
           ],
           [
             "London",
-            5.9
+            6.3
           ],
           [
             "Tokyo",
-            6.4
+            5.4
           ],
           [
             "Sydney",
-            24.0
+            22.9
           ]
         ],
         "kp": null
@@ -363,9 +363,9 @@
     },
     {
       "kind": "pulsemesh_goes_live",
-      "summary": "PulseMesh GOES X-ray live latest=-6.205322897132483. Space-weather debate input — not novel physics.",
+      "summary": "PulseMesh GOES X-ray live latest=-6.153366768659977. Space-weather debate input — not novel physics.",
       "signals": {
-        "goes_latest": -6.205322897132483
+        "goes_latest": -6.153366768659977
       },
       "domains": [
         "cosmos",
@@ -376,10 +376,10 @@
     },
     {
       "kind": "pulsemesh_ops_health",
-      "summary": "PulseMesh system_stat/tcp_probe: load1=0.69140625 probe_ms=8.852713500004938. Ops health for actuation — not consciousness.",
+      "summary": "PulseMesh system_stat/tcp_probe: load1=0.8125 probe_ms=15.92782149998584. Ops health for actuation — not consciousness.",
       "signals": {
-        "load1": 0.69140625,
-        "probe_ms": 8.852713500004938
+        "load1": 0.8125,
+        "probe_ms": 15.92782149998584
       },
       "domains": [
         "government",
