@@ -6186,7 +6186,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261227T172231Z_b1e61a",
+  "last_cycle": "20261227T184653Z_28ff20",
   "last_hive_deferral": {
     "action": {
       "cycles": 8,
@@ -6427,7 +6427,7 @@
     "pending": 62,
     "resolved": 100,
     "source": "hive_shadows",
-    "ts": "2026-12-27T17:34:59Z",
+    "ts": "2026-12-27T18:58:10Z",
     "unlabeled": 0
   },
   "twin_pending": [],
