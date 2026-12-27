@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1651,
+ "cycle_index": 1654,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261227T105110Z_ac9b51",
+  "cycle_id": "20261227T121109Z_a7a554",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,12 +509,12 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 166,
-     "duplicate": 10,
-     "trivial_formal": 2,
-     "trivial_shuffle_null": 1,
-     "trivial_idle_part": 7,
-     "trivial_implied_parts": 74,
+     "fitted": 159,
+     "duplicate": 12,
+     "trivial_formal": 0,
+     "trivial_shuffle_null": 2,
+     "trivial_idle_part": 4,
+     "trivial_implied_parts": 43,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
@@ -523,20 +523,20 @@
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 1,
-     "expected_by_closure": 3,
+     "expected_by_closure": 0,
      "loose_inequality": 0,
-     "tested": 18,
-     "survived": 5,
-     "falsified": 13,
-     "machine_checked": 3,
+     "tested": 16,
+     "survived": 1,
+     "falsified": 15,
+     "machine_checked": 0,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 2,
+     "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_confirmed on range": 3,
-     "trivial_known_in_principle(definition_parity)": 2
+     "trivial_confirmed on range": 1,
+     "trivial_known_in_principle(definition_parity)": 1
     }
    },
    {
@@ -559,10 +559,10 @@
    }
   ],
   "actions": 1,
-  "cpu_s": 25.792
+  "cpu_s": 36.77
  },
  "last_skip": {
-  "cycle_id": "20261227T105110Z_ac9b51",
+  "cycle_id": "20261227T121109Z_a7a554",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -622,7 +622,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261227T105110Z_ac9b51",
+ "last_propose_cycle": "20261227T121109Z_a7a554",
  "operator_stats": {
   "add": {
    "tried": 7,
