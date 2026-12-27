@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1642,
+ "cycle_index": 1645,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261227T070146Z_79a5be",
+  "cycle_id": "20261227T081433Z_97e4e3",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,35 +509,36 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 158,
+     "fitted": 173,
      "duplicate": 10,
-     "trivial_formal": 1,
-     "trivial_shuffle_null": 2,
-     "trivial_idle_part": 4,
-     "trivial_implied_parts": 41,
+     "trivial_formal": 0,
+     "trivial_shuffle_null": 1,
+     "trivial_idle_part": 9,
+     "trivial_implied_parts": 61,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
      "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
-     "trivial_rewrite_closure": 0,
+     "trivial_rewrite_closure": 1,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 4,
+     "expected_by_closure": 5,
      "loose_inequality": 0,
-     "tested": 15,
-     "survived": 4,
+     "tested": 18,
+     "survived": 7,
      "falsified": 11,
-     "machine_checked": 4,
+     "machine_checked": 5,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 0,
+     "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_confirmed on range": 5,
-     "trivial_known_in_principle(definition_parity)": 2,
-     "trivial_known_in_principle(compositional)": 1
+     "trivial_known_in_principle(definition_parity)": 4,
+     "trivial_confirmed on range": 2,
+     "no_reference_found": 1,
+     "explained_by_known_check": 1
     }
    },
    {
@@ -549,25 +550,21 @@
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 1,
-    "ids": [
-     "oc_A222139_0"
-    ]
+    "actions": 0,
+    "skipped": "nothing_open"
    },
    {
     "component": "oeis_calibrated_vote",
     "n": 1,
-    "actions": 1,
-    "ids": [
-     "oc_A386844_0"
-    ]
+    "actions": 0,
+    "skipped": "nothing_open"
    }
   ],
-  "actions": 3,
-  "cpu_s": 67.783
+  "actions": 1,
+  "cpu_s": 29.564
  },
  "last_skip": {
-  "cycle_id": "20261227T070146Z_79a5be",
+  "cycle_id": "20261227T081433Z_97e4e3",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
