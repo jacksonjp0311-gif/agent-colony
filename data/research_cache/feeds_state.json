@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-28T03:02:51Z",
+    "fetched_at": "2026-12-28T04:33:11Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-28T04:26:13Z",
+        "id": 52224120888,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-28T04:29:14Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-28T02:57:41Z",
         "id": 52213267483,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-28T03:00:06Z"
+        "status": "completed",
+        "updated_at": "2026-12-28T04:26:17Z"
       },
       {
         "conclusion": "cancelled",
@@ -90,85 +98,82 @@
         "name": "Colony watch",
         "status": "completed",
         "updated_at": "2026-12-27T15:35:01Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-27T15:32:32Z",
-        "id": 52130774251,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-27T16:36:22Z"
       }
     ],
-    "success_rate": 0.4545
+    "success_rate": 0.5455
   },
   "health": {
     "arxiv": {
-      "fail": 25,
+      "fail": 26,
       "ok": 226
     },
     "crossref": {
       "fail": 1,
-      "ok": 231
+      "ok": 232
     },
     "oeis": {
       "fail": 0,
-      "ok": 231
+      "ok": 232
     },
     "oeis_conj": {
       "fail": 1,
-      "ok": 227
+      "ok": 228
     },
     "wikipedia": {
       "fail": 0,
-      "ok": 231
+      "ok": 232
     }
   },
   "last_error": {
-    "arxiv": "cs.LG:TimeoutError: The read operation timed out; cs.MA:TimeoutError: The read operation timed out",
+    "arxiv": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:HTTPError: HTTP Error 429: Unknown Error",
     "crossref": "abel summation:TimeoutError: The read operation timed out",
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
     "arxiv": "2026-12-28T00:29:21Z",
-    "crossref": "2026-12-28T00:29:28Z",
-    "oeis": "2026-12-28T00:29:23Z",
-    "oeis_conj": "2026-12-28T00:29:24Z",
-    "wikipedia": "2026-12-28T00:29:30Z"
+    "crossref": "2026-12-28T04:33:07Z",
+    "oeis": "2026-12-28T04:33:01Z",
+    "oeis_conj": "2026-12-28T04:33:02Z",
+    "wikipedia": "2026-12-28T04:33:10Z"
   },
   "last_run": {
     "sources": {
       "arxiv": {
+        "error": "math.CO:HTTPError: HTTP Error 429: Unknown Error; math.NT:HTTPError: HTTP Error 429: Unknown Error",
+        "fetched": 0,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": false
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
+        "error": "",
+        "fetched": 5,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "oeis_conj": {
+        "error": "",
+        "fetched": 10,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       },
       "wikipedia": {
+        "error": "",
+        "fetched": 2,
         "new": 0,
-        "ok": true,
-        "skipped": "ttl"
+        "ok": true
       }
     },
-    "ts": "2026-12-28T03:02:51Z"
+    "ts": "2026-12-28T04:32:57Z"
   },
-  "runs": 906
+  "runs": 907
 }
