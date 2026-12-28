@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-28T08:40:59Z",
-  "cycle_id": "20261228T084003Z_042ac1",
+  "ts": "2026-12-28T10:03:29Z",
+  "cycle_id": "20261228T100228Z_7ef163",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -10,8 +10,8 @@
     "n": 12,
     "aggregate": {
       "last": 0.847,
-      "slope": -1e-05,
-      "min": 0.8466,
+      "slope": -0.000119,
+      "min": 0.847,
       "max": 0.8487
     },
     "novelty": {
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0012,
+    "aggregate_range": 0.0009,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,33 +189,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.46,
+      "ratio": 1.261,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.463,
+      "ratio": 1.254,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.353,
+      "ratio": 1.296,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.256,
+      "ratio": 1.15,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.275,
+      "ratio": 1.205,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1178419395,
+      "goldbach_even": 1180019395,
       "collatz_descent": 1404600000,
-      "legendre_square_gap": 7068607,
-      "lehmer_totient": 685400001,
+      "legendre_square_gap": 7084607,
+      "lehmer_totient": 687000001,
       "erdos_straus": 2529775,
       "twin_primes_hl": 1754200000,
       "oeis_A104062_next": 518690000001
@@ -266,23 +266,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.5455,
-    "completed": 11,
+    "success_rate": 0.7,
+    "completed": 10,
     "last": [
       [
         null,
-        "2026-12-28T06:59:51Z"
+        "2026-12-28T09:27:05Z"
       ],
       [
-        "cancelled",
-        "2026-12-28T06:49:28Z"
+        "success",
+        "2026-12-28T09:23:14Z"
       ],
       [
-        "cancelled",
-        "2026-12-28T05:34:36Z"
+        null,
+        "2026-12-28T09:23:09Z"
       ]
     ],
-    "fetched_at": "2026-12-28T08:07:46Z"
+    "fetched_at": "2026-12-28T09:29:58Z"
   },
   "feeds": {
     "by_source": {
@@ -310,27 +310,31 @@
           "ok": true
         },
         "crossref": {
+          "error": "",
+          "fetched": 5,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 7,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 0,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-28T08:07:46Z"
+      "ts": "2026-12-28T09:29:44Z"
     },
     "health": {
       "arxiv": {
@@ -339,26 +343,26 @@
       },
       "crossref": {
         "fail": 1,
-        "ok": 232
+        "ok": 233
       },
       "oeis": {
         "fail": 0,
-        "ok": 232
+        "ok": 233
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 228
+        "ok": 229
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 232
+        "ok": 233
       }
     }
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.5455 → be conservative"
+    "ci_health: success_rate 0.7 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
