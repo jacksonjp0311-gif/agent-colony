@@ -787,7 +787,7 @@
    "credit": 0.05
   },
   "oc_A278472_0": {
-   "attempts": 25,
+   "attempts": 26,
    "status": "holds_on_range",
    "tested_hi": 1058,
    "credit": 0.0012
@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 1079,
+   "attempts": 1081,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1075,7 +1075,7 @@
    "credit": 0.0
   },
   "oc_A386844_0": {
-   "attempts": 26,
+   "attempts": 27,
    "status": "holds_on_range",
    "tested_hi": 895,
    "credit": 0.0205
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 1042,
+   "attempts": 1044,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -2515,7 +2515,7 @@
    "credit": 0.0
   },
   "oc_A308775_0": {
-   "attempts": 26,
+   "attempts": 27,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -2581,7 +2581,7 @@
    "credit": 0.0
   },
   "oc_A222276_0": {
-   "attempts": 23,
+   "attempts": 24,
    "status": "holds_on_range",
    "tested_hi": 6400,
    "credit": 0.05
@@ -2611,7 +2611,7 @@
    "credit": 0.0
   },
   "oc_A222139_0": {
-   "attempts": 26,
+   "attempts": 27,
    "status": "holds_on_range",
    "tested_hi": 7424,
    "credit": 0.05
@@ -2641,7 +2641,7 @@
    "credit": 0.0
   },
   "oc_A198474_0": {
-   "attempts": 24,
+   "attempts": 25,
    "status": "holds_on_range",
    "tested_hi": 14848,
    "credit": 0.05
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 1078,
+   "attempts": 1080,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 1037,
+   "attempts": 1038,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 5494,
+   "attempts": 5503,
    "credit": 25.5275
   },
   "gf": {
-   "attempts": 2637,
+   "attempts": 2641,
    "credit": 5.0834
   },
   "only_prime": {
