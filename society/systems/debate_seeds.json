@@ -1,10 +1,7 @@
 {
   "version": 1,
-  "cursor": 4,
+  "cursor": 7,
   "used": [
-    "seed_gov_authorize_threshold",
-    "seed_time_revision_arxiv",
-    "seed_telemetry_query_debate",
     "seed_solar_ops_gather",
     "seed_kinematics_gather",
     "seed_oracle_commons_budget",
@@ -41,11 +38,14 @@
     "seed_kinematics_gather",
     "seed_oracle_commons_budget",
     "seed_hearing_external_array",
-    "seed_residual_redebate"
+    "seed_residual_redebate",
+    "seed_gov_authorize_threshold",
+    "seed_time_revision_arxiv",
+    "seed_telemetry_query_debate"
   ],
-  "last_seed_id": "seed_residual_redebate",
-  "last_cycle_id": "20261228T161740Z_c92e47",
-  "ts": "2026-12-28T16:20:43Z",
+  "last_seed_id": "seed_telemetry_query_debate",
+  "last_cycle_id": "20261228T174038Z_43c856",
+  "ts": "2026-12-28T17:43:25Z",
   "n_seeds": 8,
   "note": "Fresh debate seeds outside comfort zone. Multi-hop across colony domains."
 }
