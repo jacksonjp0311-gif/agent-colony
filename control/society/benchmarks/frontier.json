@@ -117,7 +117,7 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 1590200000,
+        "hi": 1593400000,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -129,15 +129,9 @@
       "literature": "Published computations report verification far beyond this range (e.g. Barina, to 2^68).",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-28T05:53:20Z",
-      "runs": 501,
+      "last_run": "2026-12-28T08:21:43Z",
+      "runs": 502,
       "extensions": [
-        {
-          "ts": "2026-12-27T06:48:44Z",
-          "lo": 1558200001,
-          "hi": 1561400000,
-          "seconds": 1.7129
-        },
         {
           "ts": "2026-12-27T09:14:59Z",
           "lo": 1561400001,
@@ -191,11 +185,17 @@
           "lo": 1587000001,
           "hi": 1590200000,
           "seconds": 1.157
+        },
+        {
+          "ts": "2026-12-28T08:21:43Z",
+          "lo": 1590200001,
+          "hi": 1593400000,
+          "seconds": 1.7372
         }
       ],
       "last_data": {
-        "max_stopping_time": 375,
-        "argmax": 1590052975
+        "max_stopping_time": 497,
+        "argmax": 1592698527
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -328,7 +328,7 @@
       "start": 2,
       "verified": {
         "lo": 2,
-        "hi": 778200001,
+        "hi": 779800001,
         "by": "colony",
         "label": "bounded evidence, not proof"
       },
@@ -340,15 +340,9 @@
       "literature": "Published work rules out small counterexamples (e.g. Cohen & Hagis: any counterexample has many prime factors); open in general.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-28T05:43:39Z",
-      "runs": 500,
+      "last_run": "2026-12-28T08:11:20Z",
+      "runs": 501,
       "extensions": [
-        {
-          "ts": "2026-12-27T06:38:33Z",
-          "lo": 762200002,
-          "hi": 763800001,
-          "seconds": 2.2698
-        },
         {
           "ts": "2026-12-27T09:04:49Z",
           "lo": 763800002,
@@ -402,6 +396,12 @@
           "lo": 776600002,
           "hi": 778200001,
           "seconds": 2.0707
+        },
+        {
+          "ts": "2026-12-28T08:11:20Z",
+          "lo": 778200002,
+          "hi": 779800001,
+          "seconds": 2.277
         }
       ],
       "stall_streak": 0,
@@ -535,11 +535,11 @@
       "start": 1,
       "verified": {
         "lo": 1,
-        "hi": 1986200000,
+        "hi": 1990200000,
         "by": "colony",
         "label": "bounded evidence, not proof",
-        "pi2": 6348095,
-        "hl_ratio": 0.985775
+        "pi2": 6359721,
+        "hl_ratio": 0.985788
       },
       "window": 4000000,
       "min_window": 20000,
@@ -549,15 +549,9 @@
       "literature": "Asymptotic conjecture; finite counts can only be consistent or inconsistent with it, never decide it.",
       "label": "bounded evidence, not proof",
       "proof": false,
-      "last_run": "2026-12-28T05:48:33Z",
-      "runs": 500,
+      "last_run": "2026-12-28T08:16:34Z",
+      "runs": 501,
       "extensions": [
-        {
-          "ts": "2026-12-27T06:43:44Z",
-          "lo": 1946200001,
-          "hi": 1950200000,
-          "seconds": 0.249
-        },
         {
           "ts": "2026-12-27T09:09:52Z",
           "lo": 1950200001,
@@ -611,14 +605,20 @@
           "lo": 1982200001,
           "hi": 1986200000,
           "seconds": 0.1572
+        },
+        {
+          "ts": "2026-12-28T08:16:34Z",
+          "lo": 1986200001,
+          "hi": 1990200000,
+          "seconds": 0.2526
         }
       ],
       "last_data": {
-        "x": 1986200000,
-        "pi2": 6348095,
-        "segment_pairs": 11523,
-        "hl_estimate": 6439702.18,
-        "ratio": 0.985775
+        "x": 1990200000,
+        "pi2": 6359721,
+        "segment_pairs": 11626,
+        "hl_estimate": 6451405.44,
+        "ratio": 0.985788
       },
       "stall_streak": 0,
       "recipe_use": {
@@ -2673,5 +2673,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T07:11:56Z"
+  "updated_at": "2026-12-28T08:21:44Z"
 }
