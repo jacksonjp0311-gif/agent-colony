@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1711,
+ "cycle_index": 1714,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20261228T122226Z_cff79a",
+  "cycle_id": "20261228T134449Z_c70109",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -511,33 +511,31 @@
      "expressions": 260,
      "fitted": 157,
      "duplicate": 12,
-     "trivial_formal": 2,
+     "trivial_formal": 1,
      "trivial_shuffle_null": 0,
-     "trivial_idle_part": 4,
-     "trivial_implied_parts": 23,
+     "trivial_idle_part": 6,
+     "trivial_implied_parts": 59,
      "trivial_shared_operand": 0,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
-     "trivial_parity_rules": 1,
+     "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
-     "trivial_digit_rule": 0,
-     "expected_by_closure": 6,
+     "trivial_digit_rule": 1,
+     "expected_by_closure": 3,
      "loose_inequality": 0,
-     "tested": 20,
-     "survived": 8,
-     "falsified": 12,
-     "machine_checked": 6,
+     "tested": 13,
+     "survived": 3,
+     "falsified": 10,
+     "machine_checked": 3,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 2,
+     "oeis_known": 0,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_known_in_principle(definition_parity)": 2,
-     "trivial_confirmed on range": 1,
-     "trivial_known_in_principle(compositional)": 1
+     "trivial_confirmed on range": 1
     }
    },
    {
@@ -551,7 +549,7 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A028841_0"
+     "oc_A187170_0"
     ]
    },
    {
@@ -559,15 +557,15 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A289873_0"
+     "oc_A188786_0"
     ]
    }
   ],
   "actions": 3,
-  "cpu_s": 57.547
+  "cpu_s": 57.956
  },
  "last_skip": {
-  "cycle_id": "20261228T122226Z_cff79a",
+  "cycle_id": "20261228T134449Z_c70109",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -627,7 +625,7 @@
  "inconclusive_count": 0,
  "voided_count": 10,
  "heal_turn": null,
- "last_propose_cycle": "20261228T122226Z_cff79a",
+ "last_propose_cycle": "20261228T134449Z_c70109",
  "operator_stats": {
   "add": {
    "tried": 7,
