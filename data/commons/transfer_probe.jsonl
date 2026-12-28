@@ -3151,3 +3151,5 @@
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "base": 100, "with_prior": 100, "without_prior": 100, "delta": 0, "kept_hit": false}
 {"fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.39", "base": 100, "with_prior": 100, "without_prior": 100, "delta": 0, "kept_hit": false}
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "base": 100, "with_prior": 100, "without_prior": 100, "delta": 0, "kept_hit": false}
+{"fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.42", "base": 100, "with_prior": 100, "without_prior": 100, "delta": 0, "kept_hit": false}
+{"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "base": 100, "with_prior": 100, "without_prior": 100, "delta": 0, "kept_hit": false}

@@ -3158,3 +3158,5 @@
 {"source": "colony", "adopted": 48, "reverted": 51, "kept": 48, "holes": 0, "agreed": 0, "bias": 160, "cycles_since_keep": 0, "posture": "moving"}
 {"source": "colony", "adopted": 49, "reverted": 51, "kept": 49, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 0, "posture": "steady"}
 {"source": "colony", "adopted": 49, "reverted": 51, "kept": 49, "holes": 0, "agreed": 0, "bias": 160, "cycles_since_keep": 0, "posture": "moving"}
+{"source": "colony", "adopted": 50, "reverted": 51, "kept": 50, "holes": 0, "agreed": 0, "bias": 10, "cycles_since_keep": 0, "posture": "steady"}
+{"source": "colony", "adopted": 50, "reverted": 51, "kept": 50, "holes": 0, "agreed": 0, "bias": 160, "cycles_since_keep": 0, "posture": "moving"}
