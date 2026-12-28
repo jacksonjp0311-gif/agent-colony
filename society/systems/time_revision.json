@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-28T15:02:55Z",
+  "ts": "2026-12-28T16:26:09Z",
   "version": 1,
-  "latest_cycle_id": "20261228T145823Z_7d72e4",
+  "latest_cycle_id": "20261228T161740Z_c92e47",
   "latest_revision_count": 0,
   "total_revisions": 4,
   "latest_revisions": [],
@@ -13,7 +13,7 @@
     ],
     "n_residual_conflicts": 24,
     "oracle_easy_pad_kills": 32,
-    "fitness_delta": -0.0007999999999999119,
+    "fitness_delta": -0.0004999999999999449,
     "kp": null
   },
   "examples": [

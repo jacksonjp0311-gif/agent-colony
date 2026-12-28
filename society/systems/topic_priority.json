@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$α$-potential",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "(-x)^n",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-28T15:02:54Z",
-  "updated_cycle": "20261228T145823Z_7d72e4",
+  "updated_at": "2026-12-28T16:25:15Z",
+  "updated_cycle": "20261228T161740Z_c92e47",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
