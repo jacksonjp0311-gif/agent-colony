@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 348,
-      "reads": 233
+      "papers": 356,
+      "reads": 234
     },
     "meta_learning": {
       "cards_formed": 22,
@@ -55,13 +55,13 @@
       "reads": 118
     },
     "multi_agent_systems": {
-      "cards_formed": 5,
+      "cards_formed": 6,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 18,
+      "concepts": 20,
       "distinct_concepts": 5,
-      "papers": 49,
-      "reads": 116
+      "papers": 50,
+      "reads": 117
     },
     "neural_architecture": {
       "cards_formed": 22,
@@ -73,7 +73,7 @@
       "reads": 117
     },
     "open_endedness": {
-      "cards_formed": 182,
+      "cards_formed": 187,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 186,
@@ -103,10 +103,10 @@
       "cards_formed": 16,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 14,
+      "concepts": 15,
       "distinct_concepts": 7,
-      "papers": 164,
-      "reads": 116
+      "papers": 172,
+      "reads": 117
     },
     "self_learning_loops": {
       "cards_formed": 21,
@@ -187,7 +187,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 140
+      "n_papers": 141
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -221,7 +221,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 49
+      "n_papers": 50
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -280,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 408,
+    "cards_formed": 414,
     "cards_kept": 3,
     "cards_tested": 4,
-    "concepts": 906,
-    "papers": 1829,
-    "reads": 1753
+    "concepts": 909,
+    "papers": 1846,
+    "reads": 1756
   }
 }
