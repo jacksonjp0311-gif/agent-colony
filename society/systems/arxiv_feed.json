@@ -1,24 +1,19 @@
 {
-  "last_attempt_at": "2026-12-29T08:11:09Z",
+  "last_attempt_at": "2026-12-29T09:33:28Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-29T08:11:09Z",
+  "last_ok_at": "2026-12-29T09:33:28Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-      "abstract_snippet": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen speci",
-      "url": "https://arxiv.org/abs/2612.44685",
-      "arxiv_id": "2612.44685",
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "abstract_snippet": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (",
+      "url": "https://arxiv.org/abs/2612.45210",
+      "arxiv_id": "2612.45210",
       "doi": "",
       "authors": [
-        "Jiarun Liu",
-        "Yutang Ge",
-        "Xueqing Chen",
-        "Changhao Nai",
-        "Boxiao Wang",
-        "Zhaoran Feng"
+        "Raviraj Joshi"
       ],
       "year": 2026,
       "tags": [
@@ -28,19 +23,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:11:09Z"
+      "fetched_at": "2026-12-29T09:33:28Z"
     },
     {
       "source": "arxiv",
-      "title": "Nonclairvoyant Polytope Scheduling via Monotone Prices",
-      "abstract_snippet": "We study nonclairvoyant online algorithms for the polytope scheduling problem (PSP) that minimize total weighted flow time. In this problem, the scheduler allocates processing rates from a packing polytope over time. When a job is released, the scheduler learns its weight and resource requirements, but it learns its processing requirement only when the job completes. Even on a single machine, a co",
-      "url": "https://arxiv.org/abs/2612.44681",
-      "arxiv_id": "2612.44681",
+      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+      "abstract_snippet": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a convolutional low-degree Hermite predictor, in which Hermite polynomials act on the principal componen",
+      "url": "https://arxiv.org/abs/2612.45204",
+      "arxiv_id": "2612.45204",
       "doi": "",
       "authors": [
-        "Sven Jäger",
-        "Alexander Lindermayr",
-        "Bart Zondervan"
+        "A. Constantin",
+        "A. Lukas",
+        "L. A. Nutricati"
       ],
       "year": 2026,
       "tags": [
@@ -50,18 +45,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:11:09Z"
+      "fetched_at": "2026-12-29T09:33:28Z"
     },
     {
       "source": "arxiv",
-      "title": "Maximizing the First Positive Steklov Eigenvalue of Trees with a Fixed Number of Leaves and Bounded Degree",
-      "abstract_snippet": "Let $T$ be a finite tree whose boundary is the set of leaves, and let $λ_2(T)$ be its first positive Steklov eigenvalue. For integers $\\ell,D\\ge3$, let $\\T(\\ell,D)$ be the family of trees with $\\ell$ leaves and maximum degree at most $D$. Lin and Zhao asked which trees in $\\T(\\ell,D)$ maximize $λ_2$. Their balanced tree $\\Ts$ is obtained by dividing the $\\ell$ leaves into $\\min\\{\\ell,D\\}$ groups a",
-      "url": "https://arxiv.org/abs/2612.44675",
-      "arxiv_id": "2612.44675",
+      "title": "$1324$-avoiding is not P-recursive",
+      "abstract_snippet": "Let $a_n$ denote the number of permutations of length $n$ avoiding the pattern $1324$. We prove that the sequence $(a_n)_{n\\ge0}$ is not P-recursive. Equivalently, its ordinary generating function $A(x)=\\sum_{n\\ge0}a_nx^n$ is not D-finite. Bóna's injection bounds $a_n$ by the number of skew indecomposable $1324$-avoiders of length $n+1$. We encode these permutations as walks carrying an ordered li",
+      "url": "https://arxiv.org/abs/2612.45201",
+      "arxiv_id": "2612.45201",
       "doi": "",
       "authors": [
-        "Jing Huang",
-        "Shuchao Li"
+        "Rong-Hua Wang",
+        "Michael X. X. Zhong"
       ],
       "year": 2026,
       "tags": [
@@ -71,20 +66,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:11:09Z"
+      "fetched_at": "2026-12-29T09:33:28Z"
     },
     {
       "source": "arxiv",
-      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-      "abstract_snippet": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate ",
-      "url": "https://arxiv.org/abs/2612.44674",
-      "arxiv_id": "2612.44674",
+      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+      "abstract_snippet": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extreme from a regression with a generalised Pareto tail, rescales the signal by that severity, and genera",
+      "url": "https://arxiv.org/abs/2612.45194",
+      "arxiv_id": "2612.45194",
       "doi": "",
       "authors": [
-        "Georgios Syllas",
-        "Kosmas Kritsis",
-        "Georgios Paraskevopoulos",
-        "Vassilis Katsouros"
+        "Jayabrata Bhaduri",
+        "Emre Yusuf",
+        "Soham Santra"
       ],
       "year": 2026,
       "tags": [
@@ -94,17 +88,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:11:09Z"
+      "fetched_at": "2026-12-29T09:33:28Z"
     },
     {
       "source": "arxiv",
-      "title": "The $K(π, 1)$ problem for complements of diagonal subspace arrangements",
-      "abstract_snippet": "We study the $K(π, 1)$ problem for arrangements of diagonal subspaces. We obtain a sufficient condition for the complement of a diagonal arrangement to be aspherical by constructing metrics of non-positive curvature on the permutohedral complex. The fundamental group of the complement of a diagonal arrangement is calculated in terms of the pure twin group, and an example of a non-$K(π, 1)$ diagona",
-      "url": "https://arxiv.org/abs/2612.44672",
-      "arxiv_id": "2612.44672",
+      "title": "Self-quotients of complex elliptic curves of square-free degree and the distribution of class-number corrections",
+      "abstract_snippet": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime. The Kronecker-Hurwitz sum counts kernels with multiplicity. We recover the number of distinct curves by separating conjugation-fixed ideals and repeated classes of ideals of norm $m$. The latter correction uses only orders of absolute discriminant at most $4m^2-1$, and ",
+      "url": "https://arxiv.org/abs/2612.45192",
+      "arxiv_id": "2612.45192",
       "doi": "",
       "authors": [
-        "Vsevolod Tril"
+        "Radu Gaba"
       ],
       "year": 2026,
       "tags": [
@@ -114,7 +108,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:11:09Z"
+      "fetched_at": "2026-12-29T09:33:28Z"
     }
   ]
 }

@@ -36,6 +36,11 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "$1324$-avoiding",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "$2$-approximation",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -61,11 +66,6 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$3$-uniform",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "bollobás-nikiforov",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "ceiling-aware]",
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-29T08:15:56Z",
-  "updated_cycle": "20261229T081006Z_86f65c",
+  "updated_at": "2026-12-29T09:37:59Z",
+  "updated_cycle": "20261229T093233Z_956147",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

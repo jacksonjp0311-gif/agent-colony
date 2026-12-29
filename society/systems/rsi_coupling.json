@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:17:07Z",
-  "updated_cycle": "20261229T081006Z_86f65c",
+  "updated_at": "2026-12-29T09:39:07Z",
+  "updated_cycle": "20261229T093233Z_956147",
   "signal": {
-    "ts": "2026-12-29T08:17:06Z",
+    "ts": "2026-12-29T09:39:07Z",
     "accepted_count": 6,
-    "strong_candidate_count": 204,
+    "strong_candidate_count": 207,
     "unknown_caution_count": 127,
     "strength": 0.85,
     "mutation_bias": {
@@ -29,9 +29,6 @@
       "fnd_17a72920e804"
     ],
     "strong_ids": [
-      "fnd_24cb66365442",
-      "fnd_047dabc0c227",
-      "fnd_0f219b6c5b2e",
       "fnd_df408189b8ba",
       "fnd_30e4f5bb44f1",
       "fnd_b5f5b4ffc594",
@@ -40,7 +37,10 @@
       "fnd_b3dca6698e64",
       "fnd_f1479403cc26",
       "fnd_7a2e549d8db3",
-      "fnd_f617804e021e"
+      "fnd_f617804e021e",
+      "fnd_1e9bf26c7238",
+      "fnd_0fa6b5b2c57b",
+      "fnd_80d1106b6afd"
     ],
     "lessons": [
       {
