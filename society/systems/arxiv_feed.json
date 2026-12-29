@@ -1,19 +1,24 @@
 {
-  "last_attempt_at": "2026-12-29T00:50:44Z",
+  "last_attempt_at": "2026-12-29T08:11:09Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-29T00:50:44Z",
+  "last_ok_at": "2026-12-29T08:11:09Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Theory and applications of Hardy-space resultants",
-      "abstract_snippet": "We extend the polynomial resultant to pairs of functions in the Hardy space of the disk. We show how to read the locations and multiplicities of common zeros from finite matrices of Taylor coefficients and determine which classical laws carry over. We apply the theory in six fields, from stability theory to control, and characterize the singular values attainable in a rational control problem. We ",
-      "url": "https://arxiv.org/abs/2612.41445",
-      "arxiv_id": "2612.41445",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "abstract_snippet": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen speci",
+      "url": "https://arxiv.org/abs/2612.44685",
+      "arxiv_id": "2612.44685",
       "doi": "",
       "authors": [
-        "Henning Wunderlich"
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng"
       ],
       "year": 2026,
       "tags": [
@@ -23,17 +28,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T00:50:44Z"
+      "fetched_at": "2026-12-29T08:11:09Z"
     },
     {
       "source": "arxiv",
-      "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
-      "abstract_snippet": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, al",
-      "url": "https://arxiv.org/abs/2612.41440",
-      "arxiv_id": "2612.41440",
+      "title": "Nonclairvoyant Polytope Scheduling via Monotone Prices",
+      "abstract_snippet": "We study nonclairvoyant online algorithms for the polytope scheduling problem (PSP) that minimize total weighted flow time. In this problem, the scheduler allocates processing rates from a packing polytope over time. When a job is released, the scheduler learns its weight and resource requirements, but it learns its processing requirement only when the job completes. Even on a single machine, a co",
+      "url": "https://arxiv.org/abs/2612.44681",
+      "arxiv_id": "2612.44681",
       "doi": "",
       "authors": [
-        "Mu-Xia Sun"
+        "Sven Jäger",
+        "Alexander Lindermayr",
+        "Bart Zondervan"
       ],
       "year": 2026,
       "tags": [
@@ -43,21 +50,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T00:50:44Z"
+      "fetched_at": "2026-12-29T08:11:09Z"
     },
     {
       "source": "arxiv",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "abstract_snippet": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
-      "url": "https://arxiv.org/abs/2612.41432",
-      "arxiv_id": "2612.41432",
+      "title": "Maximizing the First Positive Steklov Eigenvalue of Trees with a Fixed Number of Leaves and Bounded Degree",
+      "abstract_snippet": "Let $T$ be a finite tree whose boundary is the set of leaves, and let $λ_2(T)$ be its first positive Steklov eigenvalue. For integers $\\ell,D\\ge3$, let $\\T(\\ell,D)$ be the family of trees with $\\ell$ leaves and maximum degree at most $D$. Lin and Zhao asked which trees in $\\T(\\ell,D)$ maximize $λ_2$. Their balanced tree $\\Ts$ is obtained by dividing the $\\ell$ leaves into $\\min\\{\\ell,D\\}$ groups a",
+      "url": "https://arxiv.org/abs/2612.44675",
+      "arxiv_id": "2612.44675",
       "doi": "",
       "authors": [
-        "Abdelrahman Elsayed",
-        "Ahmed Heakl",
-        "Abdelrahman Shaker",
-        "Fahad Khan",
-        "Salman Khan"
+        "Jing Huang",
+        "Shuchao Li"
       ],
       "year": 2026,
       "tags": [
@@ -67,19 +71,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T00:50:44Z"
+      "fetched_at": "2026-12-29T08:11:09Z"
     },
     {
       "source": "arxiv",
-      "title": "A counterexample to Tuza's saturation conjecture",
-      "abstract_snippet": "Let $\\text{sat}(n,H)$ be the minimum number of edges in a maximal $H$-free graph on $n$ vertices. Tuza's conjecture asserts that $\\text{sat}(n,H)/n$ converges as $n\\to\\infty$ for every $H$ with an edge. We construct a $3$-connected graph $H$ on $111$ vertices for which $\\text{sat}(n,H)/n$ does not converge, disproving the conjecture.",
-      "url": "https://arxiv.org/abs/2612.41430",
-      "arxiv_id": "2612.41430",
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "abstract_snippet": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate ",
+      "url": "https://arxiv.org/abs/2612.44674",
+      "arxiv_id": "2612.44674",
       "doi": "",
       "authors": [
-        "Mei Lu",
-        "Yilin Pan",
-        "Haixiang Zhang"
+        "Georgios Syllas",
+        "Kosmas Kritsis",
+        "Georgios Paraskevopoulos",
+        "Vassilis Katsouros"
       ],
       "year": 2026,
       "tags": [
@@ -89,19 +94,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T00:50:44Z"
+      "fetched_at": "2026-12-29T08:11:09Z"
     },
     {
       "source": "arxiv",
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "abstract_snippet": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul",
-      "url": "https://arxiv.org/abs/2612.41428",
-      "arxiv_id": "2612.41428",
+      "title": "The $K(π, 1)$ problem for complements of diagonal subspace arrangements",
+      "abstract_snippet": "We study the $K(π, 1)$ problem for arrangements of diagonal subspaces. We obtain a sufficient condition for the complement of a diagonal arrangement to be aspherical by constructing metrics of non-positive curvature on the permutohedral complex. The fundamental group of the complement of a diagonal arrangement is calculated in terms of the pure twin group, and an example of a non-$K(π, 1)$ diagona",
+      "url": "https://arxiv.org/abs/2612.44672",
+      "arxiv_id": "2612.44672",
       "doi": "",
       "authors": [
-        "Shabnam Hassani",
-        "Amin Nikanjam",
-        "Soroosh Shahtalebi"
+        "Vsevolod Tril"
       ],
       "year": 2026,
       "tags": [
@@ -111,7 +114,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T00:50:44Z"
+      "fetched_at": "2026-12-29T08:11:09Z"
     }
   ]
 }

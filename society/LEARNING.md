@@ -61,7 +61,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1783 papers across 14/14 fields, 882 concepts, 399 cards formed, 4 tested, 3 kept.
+knowledge: 1787 papers across 14/14 fields, 885 concepts, 401 cards formed, 4 tested, 3 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -70,7 +70,7 @@ knowledge: 1783 papers across 14/14 fields, 882 concepts, 399 cards formed, 4 te
 | consciousness_self_models | 48 | 33 | 4 | 0 | 0 |
 | learning_theory | 81 | 86 | 4 | 0 | 0 |
 | mathematics | 340 | 1 | 1 | 0 | 0 |
-| meta_learning | 90 | 62 | 20 | 0 | 0 |
+| meta_learning | 94 | 65 | 22 | 0 | 0 |
 | multi_agent_systems | 49 | 18 | 5 | 0 | 0 |
 | neural_architecture | 230 | 166 | 22 | 0 | 0 |
 | open_endedness | 177 | 179 | 180 | 0 | 0 |
@@ -86,7 +86,7 @@ knowledge: 1783 papers across 14/14 fields, 882 concepts, 399 cards formed, 4 te
 - `specialist_routing` — 140 papers (automated_reasoning, neural_architecture, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 49 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 47 papers (open_endedness, recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
-- `meta_controller` — 36 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
+- `meta_controller` — 37 papers (meta_learning, neural_architecture, recursive_self_improvement, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
 

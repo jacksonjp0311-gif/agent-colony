@@ -66,17 +66,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s10801-026-01608-6>",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "bollobás-nikiforov",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-29T01:14:04Z",
-  "updated_cycle": "20261229T010926Z_14587b",
+  "updated_at": "2026-12-29T08:15:56Z",
+  "updated_cycle": "20261229T081006Z_86f65c",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
