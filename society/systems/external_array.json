@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-28T22:46:21Z",
+  "ts": "2026-12-29T00:01:03Z",
   "version": 2,
   "mile": "spark3-port",
   "feeds": {
@@ -24,7 +24,7 @@
           "source": "arxiv"
         }
       ],
-      "ts": "2026-12-28T22:46:06Z"
+      "ts": "2026-12-29T00:00:48Z"
     },
     "nasa_donki_solar": {
       "feed": "nasa_donki_solar",
@@ -32,7 +32,7 @@
       "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "count": 0,
       "items": [],
-      "ts": "2026-12-28T22:46:18Z"
+      "ts": "2026-12-29T00:01:00Z"
     },
     "noaa_space_weather": {
       "feed": "noaa_space_weather",
@@ -43,7 +43,7 @@
       "count": 0,
       "latest_kp": null,
       "items": [],
-      "ts": "2026-12-28T22:46:18Z"
+      "ts": "2026-12-29T00:01:00Z"
     },
     "global_weather": {
       "feed": "global_weather",
@@ -55,98 +55,98 @@
           "city": "NYC",
           "lat": 40.71,
           "lon": -74.01,
-          "temperature_2m": 6.9,
-          "wind_speed_10m": 28.6,
-          "weather_code": 53,
-          "time": "2026-12-28T22:45",
+          "temperature_2m": 6.8,
+          "wind_speed_10m": 25.9,
+          "weather_code": 3,
+          "time": "2026-12-29T00:00",
           "source": "open_meteo"
         },
         {
           "city": "London",
           "lat": 51.51,
           "lon": -0.13,
-          "temperature_2m": 8.2,
-          "wind_speed_10m": 12.2,
-          "weather_code": 1,
-          "time": "2026-12-28T22:45",
+          "temperature_2m": 7.5,
+          "wind_speed_10m": 11.2,
+          "weather_code": 0,
+          "time": "2026-12-29T00:00",
           "source": "open_meteo"
         },
         {
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.76,
-          "temperature_2m": 4.1,
-          "wind_speed_10m": 3.7,
+          "temperature_2m": 5.4,
+          "wind_speed_10m": 3.3,
           "weather_code": 0,
-          "time": "2026-12-28T22:45",
+          "time": "2026-12-29T00:00",
           "source": "open_meteo"
         },
         {
           "city": "Sydney",
           "lat": -33.87,
           "lon": 151.21,
-          "temperature_2m": 25.4,
-          "wind_speed_10m": 8.0,
-          "weather_code": 51,
-          "time": "2026-12-28T22:45",
+          "temperature_2m": 27.2,
+          "wind_speed_10m": 11.0,
+          "weather_code": 2,
+          "time": "2026-12-29T00:00",
           "source": "open_meteo"
         }
       ],
       "live": true,
       "cached": false,
-      "ts": "2026-12-28T22:46:21Z"
+      "ts": "2026-12-29T00:01:03Z"
     },
     "pulsemesh_goes_xray": {
       "feed": "pulsemesh_goes_xray",
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.507306243395409,
+      "latest": -6.498535851203573,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-28T22:40:00Z",
+          "t": "2026-12-28T23:55:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-28T22:40:00Z",
-          "v": -6.4987962994275215
+          "t": "2026-12-28T23:55:00Z",
+          "v": -6.523838088496108
         },
         {
-          "t": "2026-12-28T22:41:00Z",
+          "t": "2026-12-28T23:56:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-28T22:41:00Z",
-          "v": -6.502745725564984
+          "t": "2026-12-28T23:56:00Z",
+          "v": -6.517266646760864
         },
         {
-          "t": "2026-12-28T22:42:00Z",
+          "t": "2026-12-28T23:57:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-28T22:42:00Z",
-          "v": -6.504078089816125
+          "t": "2026-12-28T23:57:00Z",
+          "v": -6.507771763192481
         },
         {
-          "t": "2026-12-28T22:43:00Z",
+          "t": "2026-12-28T23:58:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-12-28T22:43:00Z",
-          "v": -6.507306243395409
+          "t": "2026-12-28T23:58:00Z",
+          "v": -6.498535851203573
         }
       ],
       "live": true,
-      "ts": "2026-12-28T22:46:21Z"
+      "ts": "2026-12-29T00:01:03Z"
     },
     "pulsemesh_openmeteo": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 6.9,
+      "latest": 3.9,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -154,101 +154,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-12-27T00:00",
-          "v": 5.7
+          "t": "2026-12-28T00:00",
+          "v": 5.6
         },
         {
-          "t": "2026-12-27T01:00",
-          "v": 4.9
+          "t": "2026-12-28T01:00",
+          "v": 5.5
         },
         {
-          "t": "2026-12-27T02:00",
-          "v": 4.4
+          "t": "2026-12-28T02:00",
+          "v": 5.6
         },
         {
-          "t": "2026-12-27T03:00",
-          "v": 4.1
+          "t": "2026-12-28T03:00",
+          "v": 6.0
         },
         {
-          "t": "2026-12-27T04:00",
-          "v": 3.8
+          "t": "2026-12-28T04:00",
+          "v": 6.6
         },
         {
-          "t": "2026-12-27T05:00",
-          "v": 3.3
+          "t": "2026-12-28T05:00",
+          "v": 6.3
         },
         {
-          "t": "2026-12-27T06:00",
-          "v": 2.9
+          "t": "2026-12-28T06:00",
+          "v": 6.9
         },
         {
-          "t": "2026-12-27T07:00",
-          "v": 2.9
+          "t": "2026-12-28T07:00",
+          "v": 6.4
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-28T22:46:21Z"
+      "ts": "2026-12-29T00:01:03Z"
     },
     "pulsemesh_usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 2.97,
+      "latest": 4.2,
       "items": [
         {
-          "mag": 2.97,
-          "place": "3 km S of Guánica, Puerto Rico",
-          "time": 1798414693550,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.9,
-          "place": "31 km WNW of Fry, Greece",
-          "time": 1798410636739,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.0,
-          "place": "31 km SW of Ashkāsham, Afghanistan",
-          "time": 1798409498834,
+          "mag": 4.2,
+          "place": "29 km SE of Jurm, Afghanistan",
+          "time": 1798494134206,
           "source": "usgs"
         },
         {
           "mag": 5.3,
-          "place": "43 km NW of Fry, Greece",
-          "time": 1798409046382,
+          "place": "86 km SSW of Acajutla, El Salvador",
+          "time": 1798487294766,
           "source": "usgs"
         },
         {
-          "mag": 2.7,
-          "place": "2 km SW of Walker, California",
-          "time": 1798408351402,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.7,
-          "place": "234 km WSW of Kavieng, Papua New Guinea",
-          "time": 1798407813640,
+          "mag": 4.7,
+          "place": "153 km NNW of Caluula, Somalia",
+          "time": 1798486101711,
           "source": "usgs"
         },
         {
           "mag": 5.1,
-          "place": "133 km SW of Merizo Village, Guam",
-          "time": 1798407607858,
+          "place": "61 km WSW of Ternate, Indonesia",
+          "time": 1798483533494,
           "source": "usgs"
         },
         {
-          "mag": 4.8,
-          "place": "90 km SE of Georgetown, Saint Helena",
-          "time": 1798407243242,
+          "mag": 3.43,
+          "place": "99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+          "time": 1798480504220,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.5,
+          "place": "18 km ESE of Jurm, Afghanistan",
+          "time": 1798480027498,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.97,
+          "place": "17 km NE of Milford, Utah",
+          "time": 1798472389100,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.9,
+          "place": "Fiji region",
+          "time": 1798467923613,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21&endtime=2026-12-28&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-28T22:46:21Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22&endtime=2026-12-29&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-12-29T00:01:03Z"
     },
     "pulsemesh_system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -257,48 +257,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.62158203125,
-          "disk_free_percent": 59.42661269803383,
-          "process_count": 180,
-          "uptime_hours": 0.6935944444444445,
+          "load1": 0.20263671875,
+          "disk_free_percent": 59.416594265809856,
+          "process_count": 181,
+          "uptime_hours": 0.7854527777777778,
           "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
-          "node": "ip-10-0-138-241",
+          "node": "ip-10-0-141-53",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.62158203125,
+      "latest_load1": 0.20263671875,
       "live": true,
-      "ts": "2026-12-28T22:46:21Z"
+      "ts": "2026-12-29T00:01:03Z"
     },
     "pulsemesh_tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 6.145431000277313,
-      "mean_ms": 6.291294000106973,
+      "latest_ms": 7.5433510000948445,
+      "mean_ms": 6.828136499962056,
       "items": [
         {
           "probe": 0,
-          "ms": 6.352052000238473
+          "ms": 6.8557780000446655
         },
         {
           "probe": 1,
-          "ms": 6.365058000028512
+          "ms": 6.544136999764305
         },
         {
           "probe": 2,
-          "ms": 6.302634999883594
+          "ms": 6.3692799999444105
         },
         {
           "probe": 3,
-          "ms": 6.145431000277313
+          "ms": 7.5433510000948445
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-28T22:46:21Z"
+      "ts": "2026-12-29T00:01:03Z"
     }
   },
   "pulsemesh_health": {
@@ -331,24 +331,24 @@
   "cross_domain_patterns": [
     {
       "kind": "global_weather_spread",
-      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 6.9), ('London', 8.2), ('Tokyo', 4.1), ('Sydney', 25.4)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
+      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 6.8), ('London', 7.5), ('Tokyo', 5.4), ('Sydney', 27.2)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
       "signals": {
         "cities": [
           [
             "NYC",
-            6.9
+            6.8
           ],
           [
             "London",
-            8.2
+            7.5
           ],
           [
             "Tokyo",
-            4.1
+            5.4
           ],
           [
             "Sydney",
-            25.4
+            27.2
           ]
         ],
         "kp": null
@@ -363,9 +363,9 @@
     },
     {
       "kind": "pulsemesh_goes_live",
-      "summary": "PulseMesh GOES X-ray live latest=-6.507306243395409. Space-weather debate input — not novel physics.",
+      "summary": "PulseMesh GOES X-ray live latest=-6.498535851203573. Space-weather debate input — not novel physics.",
       "signals": {
-        "goes_latest": -6.507306243395409
+        "goes_latest": -6.498535851203573
       },
       "domains": [
         "cosmos",
@@ -376,10 +376,10 @@
     },
     {
       "kind": "pulsemesh_ops_health",
-      "summary": "PulseMesh system_stat/tcp_probe: load1=0.62158203125 probe_ms=6.291294000106973. Ops health for actuation — not consciousness.",
+      "summary": "PulseMesh system_stat/tcp_probe: load1=0.20263671875 probe_ms=6.828136499962056. Ops health for actuation — not consciousness.",
       "signals": {
-        "load1": 0.62158203125,
-        "probe_ms": 6.291294000106973
+        "load1": 0.20263671875,
+        "probe_ms": 6.828136499962056
       },
       "domains": [
         "government",
