@@ -1,19 +1,19 @@
 {
-  "last_attempt_at": "2026-12-29T08:59:43Z",
+  "last_attempt_at": "2026-12-29T10:21:25Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-29T08:59:43Z",
+  "last_ok_at": "2026-12-29T10:21:25Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
-      "abstract_snippet": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (",
-      "url": "https://arxiv.org/abs/2612.45210",
-      "arxiv_id": "2612.45210",
+      "title": "The distribution of Julia Robinson numbers",
+      "abstract_snippet": "We answer the 1959 question of Julia Robinson.",
+      "url": "https://arxiv.org/abs/2612.45390",
+      "arxiv_id": "2612.45390",
       "doi": "",
       "authors": [
-        "Raviraj Joshi"
+        "Masao Okazaki"
       ],
       "year": 2026,
       "tags": [
@@ -23,19 +23,22 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:59:43Z"
+      "fetched_at": "2026-12-29T10:21:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
-      "abstract_snippet": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a convolutional low-degree Hermite predictor, in which Hermite polynomials act on the principal componen",
-      "url": "https://arxiv.org/abs/2612.45204",
-      "arxiv_id": "2612.45204",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "abstract_snippet": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this pape",
+      "url": "https://arxiv.org/abs/2612.45387",
+      "arxiv_id": "2612.45387",
       "doi": "",
       "authors": [
-        "A. Constantin",
-        "A. Lukas",
-        "L. A. Nutricati"
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang",
+        "Chi-Pin Huang"
       ],
       "year": 2026,
       "tags": [
@@ -45,18 +48,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:59:43Z"
+      "fetched_at": "2026-12-29T10:21:26Z"
     },
     {
       "source": "arxiv",
-      "title": "$1324$-avoiding is not P-recursive",
-      "abstract_snippet": "Let $a_n$ denote the number of permutations of length $n$ avoiding the pattern $1324$. We prove that the sequence $(a_n)_{n\\ge0}$ is not P-recursive. Equivalently, its ordinary generating function $A(x)=\\sum_{n\\ge0}a_nx^n$ is not D-finite. Bóna's injection bounds $a_n$ by the number of skew indecomposable $1324$-avoiders of length $n+1$. We encode these permutations as walks carrying an ordered li",
-      "url": "https://arxiv.org/abs/2612.45201",
-      "arxiv_id": "2612.45201",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "abstract_snippet": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down ",
+      "url": "https://arxiv.org/abs/2612.45376",
+      "arxiv_id": "2612.45376",
       "doi": "",
       "authors": [
-        "Rong-Hua Wang",
-        "Michael X. X. Zhong"
+        "Ely Sheikh"
       ],
       "year": 2026,
       "tags": [
@@ -66,19 +68,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:59:43Z"
+      "fetched_at": "2026-12-29T10:21:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
-      "abstract_snippet": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extreme from a regression with a generalised Pareto tail, rescales the signal by that severity, and genera",
-      "url": "https://arxiv.org/abs/2612.45194",
-      "arxiv_id": "2612.45194",
+      "title": "On the Cubic Moment of Hardy's Function",
+      "abstract_snippet": "We show that the cubic moment of Hardy's function $Z(t)$ satisfies the bound $\\int_1^T Z(t)^3\\,\\mathrm d t\\ll T^{1-1/800}$.",
+      "url": "https://arxiv.org/abs/2612.45375",
+      "arxiv_id": "2612.45375",
       "doi": "",
       "authors": [
-        "Jayabrata Bhaduri",
-        "Emre Yusuf",
-        "Soham Santra"
+        "Jesse Jääsaari"
       ],
       "year": 2026,
       "tags": [
@@ -88,17 +88,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:59:43Z"
+      "fetched_at": "2026-12-29T10:21:26Z"
     },
     {
       "source": "arxiv",
-      "title": "Self-quotients of complex elliptic curves of square-free degree and the distribution of class-number corrections",
-      "abstract_snippet": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime. The Kronecker-Hurwitz sum counts kernels with multiplicity. We recover the number of distinct curves by separating conjugation-fixed ideals and repeated classes of ideals of norm $m$. The latter correction uses only orders of absolute discriminant at most $4m^2-1$, and ",
-      "url": "https://arxiv.org/abs/2612.45192",
-      "arxiv_id": "2612.45192",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "abstract_snippet": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary sy",
+      "url": "https://arxiv.org/abs/2612.45373",
+      "arxiv_id": "2612.45373",
       "doi": "",
       "authors": [
-        "Radu Gaba"
+        "Yilun Hua",
+        "Yoav Artzi"
       ],
       "year": 2026,
       "tags": [
@@ -108,7 +109,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T08:59:43Z"
+      "fetched_at": "2026-12-29T10:21:26Z"
     }
   ]
 }
