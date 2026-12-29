@@ -61,11 +61,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1806 papers across 14/14 fields, 892 concepts, 402 cards formed, 4 tested, 3 kept.
+knowledge: 1829 papers across 14/14 fields, 906 concepts, 408 cards formed, 4 tested, 3 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| automated_reasoning | 191 | 30 | 5 | 0 | 0 |
+| automated_reasoning | 199 | 30 | 5 | 0 | 0 |
 | cognitive_science | 32 | 15 | 13 | 1 | 1 |
 | consciousness_self_models | 48 | 33 | 4 | 0 | 0 |
 | learning_theory | 85 | 91 | 4 | 0 | 0 |
@@ -73,8 +73,8 @@ knowledge: 1806 papers across 14/14 fields, 892 concepts, 402 cards formed, 4 te
 | meta_learning | 94 | 65 | 22 | 0 | 0 |
 | multi_agent_systems | 49 | 18 | 5 | 0 | 0 |
 | neural_architecture | 230 | 166 | 22 | 0 | 0 |
-| open_endedness | 177 | 179 | 180 | 0 | 0 |
-| optimization_search | 152 | 163 | 71 | 1 | 0 |
+| open_endedness | 185 | 186 | 182 | 0 | 0 |
+| optimization_search | 159 | 170 | 75 | 1 | 0 |
 | physics_complex_systems | 105 | 31 | 8 | 0 | 0 |
 | recursive_self_improvement | 164 | 14 | 16 | 0 | 0 |
 | self_learning_loops | 92 | 52 | 21 | 2 | 2 |
@@ -82,7 +82,7 @@ knowledge: 1806 papers across 14/14 fields, 892 concepts, 402 cards formed, 4 te
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
 
-- `novelty_archive` — 183 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
+- `novelty_archive` — 190 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
 - `specialist_routing` — 140 papers (automated_reasoning, neural_architecture, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 49 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, open_endedness, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 47 papers (open_endedness, recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
