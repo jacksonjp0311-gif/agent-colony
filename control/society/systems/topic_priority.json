@@ -26,6 +26,11 @@
       "from_topic": "compute-useful-math"
     },
     {
+      "topic": "$1324$-avoiding",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "$2$-approximation",
       "priority": 1.0,
       "reason": "inbox_gap"
@@ -61,17 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "$k$-inducible",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "ai-guided",
+      "topic": "a(n)=9^(-1)",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-29T07:48:34Z",
-  "updated_cycle": "20261229T074456Z_408560",
+  "updated_at": "2026-12-29T09:12:25Z",
+  "updated_cycle": "20261229T090859Z_53b13d",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
