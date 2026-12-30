@@ -26,21 +26,21 @@
       "status": "closed"
     },
     {
-      "bytes": 2981594,
+      "bytes": 3109178,
       "id": 3,
       "kind": "file",
-      "last_line_sha256": "c081a947fbd8f21554381c1ada1a765de41eca82b9834b5f4c6a82b775fc2861",
-      "lines": 3851,
+      "last_line_sha256": "e9e5b1fb5166e05ad3a22628488f105adc2d87c0948f14700d7b4a7b95d55713",
+      "lines": 4016,
       "path": "communications/communications-0003.jsonl",
       "prev_sha256": "059070470a1e04033430da33ebdabedf0db443c6096bf465386cf0b2260252d2",
-      "sha256": "94be46e91bbda2e8d2e2dd11d3d7f8a50abc1dea4097dd529879bb4592d7ec91",
+      "sha256": "79df655e0f6501591b029e14cd428ced766d4403c2070acf08c2055888d2d6a7",
       "status": "active"
     }
   ],
   "threshold_bytes": 41943040,
   "total": {
-    "bytes": 86867674,
-    "lines": 112855,
+    "bytes": 86995258,
+    "lines": 113020,
     "segments": 3
   },
   "version": 2

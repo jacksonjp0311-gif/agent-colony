@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "3-colorable",
+      "topic": "$r$-distance",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-30T10:08:19Z",
-  "updated_cycle": "20261230T100247Z_d967d9",
+  "updated_at": "2026-12-30T11:21:48Z",
+  "updated_cycle": "20261230T111608Z_80d330",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
