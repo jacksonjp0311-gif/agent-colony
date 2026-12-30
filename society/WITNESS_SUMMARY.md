@@ -14,7 +14,7 @@
 **Checker proposals awaiting human review:** checker proposals awaiting human review: 0; last cycle mined 1, accepted 0, rejected 1
 **Self-heal:** self_changes_adopted 52; self_changes_reverted 51; self_changes_inconclusive 6; last_self_change adopt perturb_epsilon 0.39→0.42 (baseline 19.0, trial 33.0, flat_passes); trial skipped: self_build_turn (None cycles since None); quarantined steps: none
 **Hive:** library 122 records 125; replay accuracy 986 permille, Wilson lower 926 permille; adopted 8; reverted 7; abstained 1607; time-to-fix mean 899 cycles over 1 kinds; last adopt no_progress_perturb (baseline 15.0, trial 45.0)
-**Treatment vs control:** paired_runs 636; Δpasses +113; Δdepth +1778958; Δhonest_depth +356242; Δadopts +52 (early differences are noise)
+**Treatment vs control:** paired_runs 637; Δpasses +113; Δdepth +1778958; Δhonest_depth +356242; Δadopts +52 (early differences are noise)
 **Method cards tried, kept, reverted:** method cards tried 4, kept 52, reverted 51, voided 28, inconclusive 6; proposed 13; twin-held 0; Hive decision deferred 1 times; Hive shadows resolved 100 (correct 0, accuracy 0‰). Kept only if strictly better than the self-heal baseline and the twin. Not AGI.
 **Bus reply rate:** 0.8
 **Improvement proposals:** 50 (all candidate until human authorize)
