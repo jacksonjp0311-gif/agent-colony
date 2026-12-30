@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 1753,
- "last_refill_index": 1752,
+ "cycle_index": 1756,
+ "last_refill_index": 1755,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -6964,10 +6964,10 @@
   "A083178": "20261121T140403Z_0705a0",
   "A158196": "20261207T163042Z_09bd86"
  },
- "refills": 582,
+ "refills": 583,
  "added": 465,
  "last": {
-  "cycle_id": "20261229T215830Z_bb1999",
+  "cycle_id": "20261230T071504Z_4be35a",
   "open_before": 3,
   "pages_read": 0,
   "pages_skipped_duplicate": 0,
@@ -6985,7 +6985,7 @@
   }
  },
  "run_requests": {
-  "run_id": "52618814911",
+  "run_id": "52698129550",
   "n": 0
  },
  "last_slot_refill_cycle": "20261228T105300Z_c81b47",

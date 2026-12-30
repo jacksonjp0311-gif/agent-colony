@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "when": "2026-12-29T21:48:12+0000",
+  "when": "2026-12-30T07:03:23+0000",
   "checks": [
     {
       "check": "ablation_switches_off",
@@ -11,8 +11,8 @@
       "check": "pytest_full_suite",
       "ok": true,
       "returncode": 0,
-      "summary": "1804 passed, 3 skipped in 343.32s (0:05:43)",
-      "seconds": 345.3,
+      "summary": "1804 passed, 3 skipped in 334.15s (0:05:34)",
+      "seconds": 337.14,
       "failures": []
     },
     {
@@ -23,7 +23,7 @@
       "check": "hard_benches_ok_all",
       "ok": true,
       "returncode": 0,
-      "aggregate_score": 0.9216,
+      "aggregate_score": 0.913,
       "failing": []
     },
     {

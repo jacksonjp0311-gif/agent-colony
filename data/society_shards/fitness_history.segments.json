@@ -76,21 +76,21 @@
       "status": "closed"
     },
     {
-      "bytes": 42661562,
+      "bytes": 43621342,
       "id": 7,
       "kind": "file",
-      "last_line_sha256": "de140d035dbf957a8c67ff60de098ac6c5e83c37305c2847ccfe0ee99fcc1026",
-      "lines": 133,
+      "last_line_sha256": "e91dfbe7c2b0df26853dd415f0ceed6e1ab7201f977dd3298f79c68ec8b7cc2e",
+      "lines": 136,
       "path": "fitness_history/fitness_history-0007.jsonl",
       "prev_sha256": "87da2413565396075a64ea6cb80fd7a9836c140866127c930a09b97f3968584b",
-      "sha256": "032915d8eda9b918d88f5b30152ee8d6dc2164261bd653fb9e44d05664ab39bc",
+      "sha256": "37742817c3638c00ecd544bfdfbe2993ce15cba7c5ef4cc649c63825d2b462b5",
       "status": "active"
     }
   ],
   "threshold_bytes": 47185920,
   "total": {
-    "bytes": 324834357,
-    "lines": 2263,
+    "bytes": 325794137,
+    "lines": 2266,
     "segments": 7
   },
   "version": 2

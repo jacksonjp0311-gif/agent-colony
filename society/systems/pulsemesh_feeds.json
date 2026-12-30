@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-29T22:13:53Z",
+  "ts": "2026-12-30T07:30:23Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.360391176379498,
+      "latest": -6.407422866376201,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-29T22:07:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-30T07:24:00Z",
+          "v": -7.892471099972636
         },
         {
-          "t": "2026-12-29T22:07:00Z",
-          "v": -6.358380526002231
+          "t": "2026-12-30T07:24:00Z",
+          "v": -6.401525708573248
         },
         {
-          "t": "2026-12-29T22:08:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-30T07:25:00Z",
+          "v": -7.90408043329257
         },
         {
-          "t": "2026-12-29T22:08:00Z",
-          "v": -6.358737807191294
+          "t": "2026-12-30T07:25:00Z",
+          "v": -6.404900031478687
         },
         {
-          "t": "2026-12-29T22:09:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-30T07:26:00Z",
+          "v": -7.896067027279003
         },
         {
-          "t": "2026-12-29T22:09:00Z",
-          "v": -6.357327220121146
+          "t": "2026-12-30T07:26:00Z",
+          "v": -6.405764840079597
         },
         {
-          "t": "2026-12-29T22:10:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-30T07:27:00Z",
+          "v": -7.893983511428448
         },
         {
-          "t": "2026-12-29T22:10:00Z",
-          "v": -6.360391176379498
+          "t": "2026-12-30T07:27:00Z",
+          "v": -6.407422866376201
         }
       ],
       "live": true,
-      "ts": "2026-12-29T22:13:53Z"
+      "ts": "2026-12-30T07:30:23Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 3.6,
+      "latest": 1.1,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -61,101 +61,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-12-28T00:00",
-          "v": 5.6
+          "t": "2026-12-29T00:00",
+          "v": 5.7
         },
         {
-          "t": "2026-12-28T01:00",
+          "t": "2026-12-29T01:00",
           "v": 5.5
         },
         {
-          "t": "2026-12-28T02:00",
-          "v": 5.6
+          "t": "2026-12-29T02:00",
+          "v": 5.2
         },
         {
-          "t": "2026-12-28T03:00",
-          "v": 6.0
+          "t": "2026-12-29T03:00",
+          "v": 4.8
         },
         {
-          "t": "2026-12-28T04:00",
-          "v": 6.6
+          "t": "2026-12-29T04:00",
+          "v": 4.5
         },
         {
-          "t": "2026-12-28T05:00",
-          "v": 6.3
+          "t": "2026-12-29T05:00",
+          "v": 4.3
         },
         {
-          "t": "2026-12-28T06:00",
-          "v": 6.9
+          "t": "2026-12-29T06:00",
+          "v": 4.0
         },
         {
-          "t": "2026-12-28T07:00",
-          "v": 6.4
+          "t": "2026-12-29T07:00",
+          "v": 4.8
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-29T22:13:53Z"
+      "ts": "2026-12-30T07:30:23Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 2.61,
+      "latest": 2.5,
       "items": [
         {
-          "mag": 2.61,
-          "place": "2 km WSW of Aguas Buenas, Puerto Rico",
-          "time": 1798502154600,
+          "mag": 2.5,
+          "place": "4 km SSE of Indios, Puerto Rico",
+          "time": 1798588554670,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.86,
+          "place": "0 km NNW of Guánica, Puerto Rico",
+          "time": 1798587591820,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.9,
+          "place": "South Sandwich Islands region",
+          "time": 1798585964433,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.4,
+          "place": "248 km NW of Tobelo, Indonesia",
+          "time": 1798584050903,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.3,
+          "place": "south of the Fiji Islands",
+          "time": 1798572093938,
+          "source": "usgs"
+        },
+        {
+          "mag": 5.0,
+          "place": "103 km W of Lata, Solomon Islands",
+          "time": 1798563713715,
           "source": "usgs"
         },
         {
           "mag": 3.1,
-          "place": "110 km SSE of Sand Point, Alaska",
-          "time": 1798499515788,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.2,
-          "place": "29 km SE of Jurm, Afghanistan",
-          "time": 1798494134206,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.3,
-          "place": "86 km SSW of Acajutla, El Salvador",
-          "time": 1798487294766,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.7,
-          "place": "153 km NNW of Caluula, Somalia",
-          "time": 1798486101711,
-          "source": "usgs"
-        },
-        {
-          "mag": 5.1,
-          "place": "61 km WSW of Ternate, Indonesia",
-          "time": 1798483533494,
-          "source": "usgs"
-        },
-        {
-          "mag": 3.43,
-          "place": "99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
-          "time": 1798480504220,
+          "place": "67 km SE of Yakutat, Alaska",
+          "time": 1798561495899,
           "source": "usgs"
         },
         {
           "mag": 4.5,
-          "place": "18 km ESE of Jurm, Afghanistan",
-          "time": 1798480027498,
+          "place": "Bonin Islands, Japan region",
+          "time": 1798560216896,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-22&endtime=2026-12-29&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-29T22:13:53Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-23&endtime=2026-12-30&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-12-30T07:30:23Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.685546875,
-          "disk_free_percent": 56.961827315526335,
-          "process_count": 152,
-          "uptime_hours": 0.5823916666666668,
+          "load1": 0.744140625,
+          "disk_free_percent": 56.95663707524992,
+          "process_count": 151,
+          "uptime_hours": 0.5991944444444445,
           "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
           "node": "runnervmee2he",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.685546875,
+      "latest_load1": 0.744140625,
       "live": true,
-      "ts": "2026-12-29T22:13:53Z"
+      "ts": "2026-12-30T07:30:23Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 6.096525999964797,
-      "mean_ms": 9.70186950007701,
+      "latest_ms": 10.659478999968997,
+      "mean_ms": 9.233523499801777,
       "items": [
         {
           "probe": 0,
-          "ms": 13.23880600011762
+          "ms": 8.121814999867638
         },
         {
           "probe": 1,
-          "ms": 9.000920000289625
+          "ms": 7.987883999703627
         },
         {
           "probe": 2,
-          "ms": 10.471225999935996
+          "ms": 10.164915999666846
         },
         {
           "probe": 3,
-          "ms": 6.096525999964797
+          "ms": 10.659478999968997
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-29T22:13:53Z"
+      "ts": "2026-12-30T07:30:23Z"
     }
   },
   "feed_health": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.685546875 tcp_probe mean_ms=9.70186950007701 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.744140625 tcp_probe mean_ms=9.233523499801777 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.685546875,
-        "probe_ms": 9.70186950007701,
+        "load1": 0.744140625,
+        "probe_ms": 9.233523499801777,
         "probe_ok": true
       },
       "domains": [
