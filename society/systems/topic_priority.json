@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "athenatts-bench",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "ceiling-aware]",
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-30T14:12:07Z",
-  "updated_cycle": "20261230T140604Z_a26e9d",
+  "updated_at": "2026-12-30T15:30:31Z",
+  "updated_cycle": "20261230T152602Z_3f80ad",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

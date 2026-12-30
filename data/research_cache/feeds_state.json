@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-30T13:27:53Z",
+    "fetched_at": "2026-12-30T15:00:25Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-30T14:54:21Z",
+        "id": 52774709463,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-30T14:57:35Z"
+      },
+      {
+        "conclusion": "cancelled",
         "created_at": "2026-12-30T13:22:24Z",
         "id": 52758861902,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-30T13:24:59Z"
+        "status": "completed",
+        "updated_at": "2026-12-30T14:54:25Z"
       },
       {
         "conclusion": "success",
@@ -90,17 +98,9 @@
         "name": "Colony evolve",
         "status": "completed",
         "updated_at": "2026-12-29T21:35:26Z"
-      },
-      {
-        "conclusion": "success",
-        "created_at": "2026-12-29T15:47:27Z",
-        "id": 52556168494,
-        "name": "Colony new-data deep",
-        "status": "completed",
-        "updated_at": "2026-12-29T15:50:34Z"
       }
     ],
-    "success_rate": 0.4545
+    "success_rate": 0.3636
   },
   "health": {
     "arxiv": {
@@ -139,10 +139,9 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "",
-        "fetched": 8,
-        "new": 6,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "ci_health": {
         "new": 0,
@@ -169,7 +168,7 @@
         "skipped": "ttl"
       }
     },
-    "ts": "2026-12-30T13:27:50Z"
+    "ts": "2026-12-30T15:00:24Z"
   },
-  "runs": 934
+  "runs": 935
 }
