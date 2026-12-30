@@ -71,12 +71,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-centric",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "athenatts-bench",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-30T12:47:22Z",
-  "updated_cycle": "20261230T123832Z_f20f03",
+  "updated_at": "2026-12-30T14:12:07Z",
+  "updated_cycle": "20261230T140604Z_a26e9d",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

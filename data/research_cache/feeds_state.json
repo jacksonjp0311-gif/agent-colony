@@ -1,15 +1,23 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2026-12-30T12:03:17Z",
+    "fetched_at": "2026-12-30T13:27:53Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2026-12-30T13:22:24Z",
+        "id": 52758861902,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2026-12-30T13:24:59Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2026-12-30T11:55:44Z",
         "id": 52744786331,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2026-12-30T11:59:44Z"
+        "status": "completed",
+        "updated_at": "2026-12-30T13:22:27Z"
       },
       {
         "conclusion": "cancelled",
@@ -90,22 +98,14 @@
         "name": "Colony new-data deep",
         "status": "completed",
         "updated_at": "2026-12-29T15:50:34Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-29T08:55:51Z",
-        "id": 52486050473,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-29T11:33:22Z"
       }
     ],
-    "success_rate": 0.3636
+    "success_rate": 0.4545
   },
   "health": {
     "arxiv": {
       "fail": 27,
-      "ok": 234
+      "ok": 235
     },
     "crossref": {
       "fail": 2,
@@ -130,7 +130,7 @@
     "oeis_conj": "TypeError: _item() got multiple values for argument 'query'"
   },
   "last_ok": {
-    "arxiv": "2026-12-30T06:57:31Z",
+    "arxiv": "2026-12-30T13:27:53Z",
     "crossref": "2026-12-30T12:03:15Z",
     "oeis": "2026-12-30T12:03:08Z",
     "oeis_conj": "2026-12-30T12:03:09Z",
@@ -139,41 +139,37 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "math.CO:TimeoutError: The read operation timed out; math.NT:HTTPError: HTTP Error 429: Unknown Error",
-        "fetched": 0,
-        "new": 0,
-        "ok": false
+        "error": "",
+        "fetched": 8,
+        "new": 6,
+        "ok": true
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 5,
-        "new": 1,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 7,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 0,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2026-12-30T12:02:51Z"
+    "ts": "2026-12-30T13:27:50Z"
   },
-  "runs": 933
+  "runs": 934
 }
