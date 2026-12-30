@@ -1,19 +1,21 @@
 {
-  "last_attempt_at": "2026-12-29T21:43:55Z",
+  "last_attempt_at": "2026-12-30T06:58:44Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-29T21:43:55Z",
+  "last_ok_at": "2026-12-30T06:58:44Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "The distribution of Julia Robinson numbers",
-      "abstract_snippet": "We answer the 1959 question of Julia Robinson.",
-      "url": "https://arxiv.org/abs/2612.45390",
-      "arxiv_id": "2612.45390",
+      "title": "Achieving fairness with hard constraints in scheduling, matching, and matroid intersection",
+      "abstract_snippet": "We show that fairness can be achieved in deterministic polynomial time for the following settings: 1. Given an $r \\times s$ matrix whose entries are symbols $u \\in [n]$, permute entries in each row so that symbol $u$ occurs at least $C_{uk}$ times in column $k$, for all $u$ and $k$. If $C_{uk}$ is achievable, our algorithm provides a permutation that meets all requirements within additive error $O",
+      "url": "https://arxiv.org/abs/2612.47190",
+      "arxiv_id": "2612.47190",
       "doi": "",
       "authors": [
-        "Masao Okazaki"
+        "Shankar Balasubramanian",
+        "Bala Kalyanasundaram",
+        "Mahe Velauthapillai"
       ],
       "year": 2026,
       "tags": [
@@ -23,22 +25,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T21:43:55Z"
+      "fetched_at": "2026-12-30T06:58:44Z"
     },
     {
       "source": "arxiv",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "abstract_snippet": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this pape",
-      "url": "https://arxiv.org/abs/2612.45387",
-      "arxiv_id": "2612.45387",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "abstract_snippet": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive function",
+      "url": "https://arxiv.org/abs/2612.47187",
+      "arxiv_id": "2612.47187",
       "doi": "",
       "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
-        "Hung-Kai Chung",
-        "Sheng-Yu Huang",
-        "Chi-Pin Huang"
+        "Yuxuan Wu",
+        "Gus Xia"
       ],
       "year": 2026,
       "tags": [
@@ -48,17 +46,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T21:43:55Z"
+      "fetched_at": "2026-12-30T06:58:44Z"
     },
     {
       "source": "arxiv",
-      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-      "abstract_snippet": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down ",
-      "url": "https://arxiv.org/abs/2612.45376",
-      "arxiv_id": "2612.45376",
+      "title": "Products of Rectangular Macdonald Polynomials",
+      "abstract_snippet": "We present an explicit formula expanding the product of two Macdonald polynomials indexed by arbitrary rectangles in the Macdonald polynomial basis. The sum runs over the same partitions as in the product of the corresponding rectangular Schur functions, and each coefficient is a product of factors of the form $1-q^i t^j$ and their inverses. This settles a special case of Stanley's conjecture for ",
+      "url": "https://arxiv.org/abs/2612.47180",
+      "arxiv_id": "2612.47180",
       "doi": "",
       "authors": [
-        "Ely Sheikh"
+        "Nikita Safonkin"
       ],
       "year": 2026,
       "tags": [
@@ -68,17 +66,20 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T21:43:55Z"
+      "fetched_at": "2026-12-30T06:58:44Z"
     },
     {
       "source": "arxiv",
-      "title": "On the Cubic Moment of Hardy's Function",
-      "abstract_snippet": "We show that the cubic moment of Hardy's function $Z(t)$ satisfies the bound $\\int_1^T Z(t)^3\\,\\mathrm d t\\ll T^{1-1/800}$.",
-      "url": "https://arxiv.org/abs/2612.45375",
-      "arxiv_id": "2612.45375",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "abstract_snippet": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates whe",
+      "url": "https://arxiv.org/abs/2612.47176",
+      "arxiv_id": "2612.47176",
       "doi": "",
       "authors": [
-        "Jesse Jääsaari"
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang",
+        "Zhiyuan Li"
       ],
       "year": 2026,
       "tags": [
@@ -88,18 +89,19 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T21:43:55Z"
+      "fetched_at": "2026-12-30T06:58:44Z"
     },
     {
       "source": "arxiv",
-      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "abstract_snippet": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary sy",
-      "url": "https://arxiv.org/abs/2612.45373",
-      "arxiv_id": "2612.45373",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "abstract_snippet": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under ",
+      "url": "https://arxiv.org/abs/2612.47173",
+      "arxiv_id": "2612.47173",
       "doi": "",
       "authors": [
-        "Yilun Hua",
-        "Yoav Artzi"
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
       ],
       "year": 2026,
       "tags": [
@@ -109,7 +111,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-29T21:43:55Z"
+      "fetched_at": "2026-12-30T06:58:44Z"
     }
   ]
 }
