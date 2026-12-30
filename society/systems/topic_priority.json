@@ -66,17 +66,17 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "3-colorable",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "bollobás-nikiforov",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-30T08:52:32Z",
-  "updated_cycle": "20261230T084603Z_66a7d8",
+  "updated_at": "2026-12-30T10:08:19Z",
+  "updated_cycle": "20261230T100247Z_d967d9",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
