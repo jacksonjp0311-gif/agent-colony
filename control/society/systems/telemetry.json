@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-30T17:59:55Z",
+  "ts": "2026-12-30T19:22:45Z",
   "version": 1,
   "mile": "spark2_telemetry",
   "internal": {
     "fitness_latest": {
-      "ts": "2026-12-30T17:54:08Z",
-      "cycle_id": "20261230T174944Z_ff60ab",
-      "tribute_quality": 0.8,
+      "ts": "2026-12-30T19:17:01Z",
+      "cycle_id": "20261230T191227Z_027ee9",
+      "tribute_quality": 1.0,
       "gather_coverage": 0.6522,
       "build_reuse": 0.84,
       "comm_reply_rate": 0.8,
@@ -20,7 +20,7 @@
       "kill_rate_term": 0.904,
       "novelty": 0.4,
       "lesson_uptake": 0.9,
-      "aggregate": 0.804,
+      "aggregate": 0.84,
       "peer_cite_rate": 1.0,
       "action_changed_from_message": 1.0,
       "self_reject_rate": 0.0,
@@ -150,7 +150,7 @@
       "mean": null,
       "by_kind": {}
     },
-    "fitness_aggregate": 0.804,
+    "fitness_aggregate": 0.84,
     "reply_rate": 0.8,
     "bus_metrics": {
       "reply_rate": 0.8,
@@ -158,15 +158,15 @@
       "peer_cite_rate": 1.0,
       "action_changed_from_message": 1.0,
       "stats": {
-        "posted": 182952,
-        "read": 865342,
-        "replied": 116074,
-        "actions_planned": 59726,
-        "actions_changed_from_message": 59726,
-        "reply_quality_sum": 105746.79999988052,
-        "reply_quality_n": 116022,
-        "peer_cite_opportunities": 119212,
-        "peer_cites": 119212
+        "posted": 183117,
+        "read": 866116,
+        "replied": 116179,
+        "actions_planned": 59780,
+        "actions_changed_from_message": 59780,
+        "reply_quality_sum": 105842.4999998801,
+        "reply_quality_n": 116127,
+        "peer_cite_opportunities": 119320,
+        "peer_cites": 119320
       }
     },
     "oracle": {
@@ -314,41 +314,41 @@
     },
     "cycle_deltas": {
       "n": 30,
-      "delta_aggregate": -0.036,
+      "delta_aggregate": 0.0,
       "before": {
-        "cycle_id": "20261230T174329Z_149f82",
+        "cycle_id": "20261230T190537Z_7922dd",
         "aggregate": 0.84
       },
       "after": {
-        "cycle_id": "20261230T174944Z_ff60ab",
-        "aggregate": 0.804
+        "cycle_id": "20261230T191227Z_027ee9",
+        "aggregate": 0.84
       }
     },
-    "cycle_count": 3332,
+    "cycle_count": 3335,
     "population": {
       "soft_cap": 20,
       "spawns": 10,
       "child_spawns": 8,
       "last_child_cycle": "20260926T221715Z_05fedf"
     },
-    "ts": "2026-12-30T17:59:55Z"
+    "ts": "2026-12-30T19:22:45Z"
   },
   "external": {
     "resource_usage": {
       "loadavg": [
-        0.673828125,
-        0.98779296875,
-        0.78271484375
+        0.759765625,
+        1.009765625,
+        0.78759765625
       ],
-      "rss_kb": 2707416,
-      "user_time_s": 875.122722,
-      "probe_latency_ms": 0.014,
-      "disk_free_mb": 84325.6,
-      "pid": 3124,
-      "ts": "2026-12-30T17:59:55Z"
+      "rss_kb": 2716968,
+      "user_time_s": 914.684442,
+      "probe_latency_ms": 0.017,
+      "disk_free_mb": 84334.7,
+      "pid": 2680,
+      "ts": "2026-12-30T19:22:45Z"
     },
     "external_array": {
-      "ts": "2026-12-30T17:59:55Z",
+      "ts": "2026-12-30T19:22:45Z",
       "feed_ok": {
         "arxiv": true,
         "nasa_donki_solar": false,
@@ -362,24 +362,24 @@
       "patterns": [
         {
           "kind": "global_weather_spread",
-          "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 5.7), ('London', 8.0), ('Tokyo', 3.7), ('Sydney', 20.0)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
+          "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 6.0), ('London', 7.7), ('Tokyo', 3.6), ('Sydney', 19.6)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
           "signals": {
             "cities": [
               [
                 "NYC",
-                5.7
+                6.0
               ],
               [
                 "London",
-                8.0
+                7.7
               ],
               [
                 "Tokyo",
-                3.7
+                3.6
               ],
               [
                 "Sydney",
-                20.0
+                19.6
               ]
             ],
             "kp": null
@@ -394,9 +394,9 @@
         },
         {
           "kind": "pulsemesh_goes_live",
-          "summary": "PulseMesh GOES X-ray live latest=-6.169423691367014. Space-weather debate input — not novel physics.",
+          "summary": "PulseMesh GOES X-ray live latest=-6.230219282555273. Space-weather debate input — not novel physics.",
           "signals": {
-            "goes_latest": -6.169423691367014
+            "goes_latest": -6.230219282555273
           },
           "domains": [
             "cosmos",
@@ -407,10 +407,10 @@
         },
         {
           "kind": "pulsemesh_ops_health",
-          "summary": "PulseMesh system_stat/tcp_probe: load1=0.673828125 probe_ms=2.24171050001587. Ops health for actuation — not consciousness.",
+          "summary": "PulseMesh system_stat/tcp_probe: load1=0.759765625 probe_ms=3.5165387499773715. Ops health for actuation — not consciousness.",
           "signals": {
-            "load1": 0.673828125,
-            "probe_ms": 2.24171050001587
+            "load1": 0.759765625,
+            "probe_ms": 3.5165387499773715
           },
           "domains": [
             "government",
@@ -428,39 +428,39 @@
       "high_residual": [
         [
           "spark",
-          0.59714
+          0.5858
         ],
         [
           "improver",
-          0.3920199999999999
+          0.36519999999999997
         ],
         [
           "pathfinder",
-          0.37121999999999994
+          0.3507
         ]
       ],
       "stats": {
-        "updates": 46275,
-        "conflicts": 158296,
-        "redebatess": 6604
+        "updates": 46317,
+        "conflicts": 158440,
+        "redebatess": 6610
       }
     },
     "time_revision": {
-      "ts": "2026-12-30T17:59:40Z",
+      "ts": "2026-12-30T19:22:29Z",
       "version": 1,
-      "latest_cycle_id": "20261230T175536Z_4aeab5",
+      "latest_cycle_id": "20261230T191831Z_e73d62",
       "latest_revision_count": 0,
       "total_revisions": 4,
       "latest_revisions": [],
       "latest_inputs": {
         "pattern_kinds": [
           "pulsemesh_goes_live",
-          "pulsemesh_ops_health",
-          "global_weather_spread"
+          "global_weather_spread",
+          "pulsemesh_ops_health"
         ],
         "n_residual_conflicts": 24,
         "oracle_easy_pad_kills": 32,
-        "fitness_delta": -0.03599999999999992,
+        "fitness_delta": 0.0,
         "kp": null
       },
       "examples": [
@@ -538,42 +538,42 @@
       ]
     },
     "actuation": {
-      "total_actions": 9926,
-      "successes": 9926,
+      "total_actions": 9935,
+      "successes": 9935,
       "failures": 0,
       "gated_blocked": 0,
       "success_rate": 1.0,
       "by_kind": {
-        "external_api_probe": 3306,
-        "spawn_subdebate": 3306,
-        "controlled_experiment": 3306,
+        "external_api_probe": 3309,
+        "spawn_subdebate": 3309,
+        "controlled_experiment": 3309,
         "adjust_telemetry_weights": 8
       },
       "examples": [
         {
-          "ts": "2026-12-30T17:59:40Z",
+          "ts": "2026-12-30T19:22:29Z",
           "kind": "external_api_probe",
           "hypothesis": "Refreshing EXTERNAL ARRAY will yield ≥1 cross-domain pattern usable as debate input.",
           "success": true,
           "result_snip": "{'feed_ok': {'arxiv': True, 'nasa_donki_solar': False, 'noaa_space_weather': False, 'global_weather': True, 'pulsemesh_goes_xray': True, 'pulsemesh_openmeteo': True, 'pulsemesh_usgs_quakes': True, 'pu",
           "motivating_signal": {
             "kind": "global_weather_spread",
-            "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 5.7), ('London', 8.0), ('Tokyo', 3.7), ('Sydney', 20.0)]. Cross-correlate with solar/space feeds for commons resou"
+            "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 6.0), ('London', 7.7), ('Tokyo', 3.6), ('Sydney', 19.6)]. Cross-correlate with solar/space feeds for commons resou"
           }
         },
         {
-          "ts": "2026-12-30T17:59:55Z",
+          "ts": "2026-12-30T19:22:45Z",
           "kind": "spawn_subdebate",
           "hypothesis": "Targeted sub-debate on `global_weather_spread` will lift load-bear replies / hearing quality.",
           "success": true,
-          "result_snip": "{'msg_id': 'msg_4c32c0fe05', 'topic': 'global_weather_spread'}",
+          "result_snip": "{'msg_id': 'msg_818722ca6a', 'topic': 'global_weather_spread'}",
           "motivating_signal": {
             "kind": "global_weather_spread",
             "from": "external_or_residual"
           }
         },
         {
-          "ts": "2026-12-30T17:59:55Z",
+          "ts": "2026-12-30T19:22:45Z",
           "kind": "controlled_experiment",
           "hypothesis": "Bounded exploration_budget.fp nudge will track Oracle easy_pad pressure / external richness.",
           "success": true,
@@ -589,7 +589,7 @@
       "external_array_errors": 0,
       "feed_fail_count": 1
     },
-    "ts": "2026-12-30T17:59:55Z"
+    "ts": "2026-12-30T19:22:45Z"
   },
   "note": "Agent-queryable telemetry. Internal colony metrics + external env/array/residuals. Query via colony.telemetry.query during debate. Not AGI.",
   "non_claims": [
