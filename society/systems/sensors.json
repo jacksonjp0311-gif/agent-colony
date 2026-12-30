@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-30T11:16:53Z",
-  "cycle_id": "20261230T111608Z_80d330",
+  "ts": "2026-12-30T12:39:33Z",
+  "cycle_id": "20261230T123832Z_f20f03",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,10 +9,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8478,
-      "slope": -4e-06,
+      "last": 0.847,
+      "slope": -1e-06,
       "min": 0.847,
-      "max": 0.8485
+      "max": 0.8483
     },
     "novelty": {
       "last": 0.4667,
@@ -189,33 +189,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.85,
+      "ratio": 1.454,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.855,
+      "ratio": 1.449,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.751,
+      "ratio": 1.372,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.96,
+      "ratio": 1.297,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.914,
+      "ratio": 1.312,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 1196019395,
+      "goldbach_even": 1197619395,
       "collatz_descent": 1439800000,
-      "legendre_square_gap": 7244607,
-      "lehmer_totient": 703000001,
+      "legendre_square_gap": 7260607,
+      "lehmer_totient": 704600001,
       "erdos_straus": 2557275,
       "twin_primes_hl": 1798200000,
       "oeis_A104062_next": 518690000001
@@ -266,34 +266,34 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.4545,
+    "success_rate": 0.3636,
     "completed": 11,
     "last": [
       [
         null,
+        "2026-12-30T11:55:44Z"
+      ],
+      [
+        "cancelled",
         "2026-12-30T10:42:09Z"
       ],
       [
         "cancelled",
         "2026-12-30T08:11:35Z"
-      ],
-      [
-        "success",
-        "2026-12-30T08:08:45Z"
       ]
     ],
-    "fetched_at": "2026-12-30T10:49:38Z"
+    "fetched_at": "2026-12-30T12:03:17Z"
   },
   "feeds": {
     "by_source": {
       "arxiv": 640,
       "oeis": 5,
-      "crossref": 253,
+      "crossref": 254,
       "wikipedia": 23,
       "oeis_conj": 266
     },
     "by_kind": {
-      "paper": 893,
+      "paper": 894,
       "sequence": 5,
       "summary": 23,
       "conj_sequence": 266
@@ -301,64 +301,69 @@
     "last_run": {
       "sources": {
         "arxiv": {
+          "error": "math.CO:TimeoutError: The read operation timed out; math.NT:HTTPError: HTTP Error 429: Unknown Error",
+          "fetched": 0,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": false
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "error": "",
+          "fetched": 5,
+          "new": 1,
+          "ok": true
         },
         "oeis": {
+          "error": "",
+          "fetched": 2,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "oeis_conj": {
+          "error": "",
+          "fetched": 7,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         },
         "wikipedia": {
+          "error": "",
+          "fetched": 0,
           "new": 0,
-          "ok": true,
-          "skipped": "ttl"
+          "ok": true
         }
       },
-      "ts": "2026-12-30T10:49:38Z"
+      "ts": "2026-12-30T12:02:51Z"
     },
     "health": {
       "arxiv": {
-        "fail": 26,
+        "fail": 27,
         "ok": 234
       },
       "crossref": {
         "fail": 2,
-        "ok": 239
+        "ok": 240
       },
       "oeis": {
         "fail": 0,
-        "ok": 239
+        "ok": 240
       },
       "oeis_conj": {
         "fail": 1,
-        "ok": 235
+        "ok": 236
       },
       "wikipedia": {
         "fail": 0,
-        "ok": 239
+        "ok": 240
       }
     }
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.4545 → be conservative"
+    "ci_health: success_rate 0.3636 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
