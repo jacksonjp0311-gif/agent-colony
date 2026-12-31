@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-31T20:39:35Z",
-  "cycle_id": "20261231T203832Z_76b79c",
+  "ts": "2026-12-31T22:01:14Z",
+  "cycle_id": "20261231T220006Z_3d27e2",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,10 +9,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.847,
-      "slope": -0.000657,
+      "last": 0.8468,
+      "slope": 0.000138,
       "min": 0.811,
-      "max": 0.8478
+      "max": 0.8474
     },
     "novelty": {
       "last": 0.4667,
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0364,
+    "aggregate_range": 0.0006,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.832,
+      "ratio": 0.885,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.914,
+      "ratio": 0.968,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.918,
+      "ratio": 0.965,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.926,
+      "ratio": 0.986,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.916,
+      "ratio": 0.968,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1205619395,
-      "collatz_descent": 1455800000,
+      "collatz_descent": 1459000000,
       "legendre_square_gap": 7340607,
       "lehmer_totient": 712600001,
-      "erdos_straus": 2569775,
-      "twin_primes_hl": 1818200000,
+      "erdos_straus": 2572275,
+      "twin_primes_hl": 1822200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -266,23 +266,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.4545,
-    "completed": 11,
+    "success_rate": 0.4,
+    "completed": 10,
     "last": [
       [
         null,
-        "2026-12-31T19:59:30Z"
+        "2026-12-31T21:21:00Z"
       ],
       [
-        "success",
-        "2026-12-31T15:18:39Z"
+        "skipped",
+        "2026-12-31T21:20:57Z"
       ],
       [
-        "success",
-        "2026-12-31T08:29:53Z"
+        null,
+        "2026-12-31T21:20:53Z"
       ]
     ],
-    "fetched_at": "2026-12-31T20:06:31Z"
+    "fetched_at": "2026-12-31T21:27:13Z"
   },
   "feeds": {
     "by_source": {
@@ -301,41 +301,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
-          "new": 2,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 4,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 8,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2026-12-31T20:06:22Z"
+      "ts": "2026-12-31T21:27:13Z"
     },
     "health": {
       "arxiv": {
@@ -363,7 +358,7 @@
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.4545 → be conservative"
+    "ci_health: success_rate 0.4 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
