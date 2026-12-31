@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "\\(p\\)-partition",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-31T09:14:59Z",
-  "updated_cycle": "20261231T090932Z_829679",
+  "updated_at": "2026-12-31T20:43:47Z",
+  "updated_cycle": "20261231T203832Z_76b79c",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
