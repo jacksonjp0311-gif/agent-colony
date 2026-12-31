@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.022,
-   "cycle_id": "20261229T202307Z_35e3ff",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.022,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-29T20:27:42Z"
-  },
-  {
-   "cpu_s": 0.023,
-   "cycle_id": "20261229T202828Z_e1efc7",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.022,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-29T20:33:20Z"
-  },
-  {
-   "cpu_s": 0.047,
-   "cycle_id": "20261229T214241Z_44fd78",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.03,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-29T21:48:32Z"
-  },
-  {
    "cpu_s": 0.03,
    "cycle_id": "20261229T214920Z_e5a836",
    "discovered": [],
@@ -760,29 +706,99 @@
     "searches": []
    },
    "ts": "2026-12-30T22:07:04Z"
+  },
+  {
+   "cpu_s": 0.409,
+   "cycle_id": "20261231T070024Z_06e2ba",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 471,
+    "cpu_s": 0.394,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more trajectory @10",
+     "keyword:more trajectory @20",
+     "keyword:more Collatz @0"
+    ]
+   },
+   "ts": "2026-12-31T07:05:28Z"
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20261231T070614Z_a91a45",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 471,
+    "cpu_s": 0.012,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more Collatz @10",
+     "keyword:more Collatz @20",
+     "keyword:more 3x+1 @0"
+    ]
+   },
+   "ts": "2026-12-31T07:10:46Z"
+  },
+  {
+   "cpu_s": 0.56,
+   "cycle_id": "20261231T071129Z_d7922b",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 472,
+    "cpu_s": 0.559,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more 3x+1 @10",
+     "keyword:more 3x+1 @20",
+     "keyword:hard Collatz @0"
+    ]
+   },
+   "ts": "2026-12-31T07:16:20Z"
   }
  ],
  "last": {
-  "cpu_s": 0.015,
-  "cycle_id": "20261230T220300Z_77c3f9",
+  "cpu_s": 0.56,
+  "cycle_id": "20261231T071129Z_d7922b",
   "discovered": [],
   "mode": "live",
-  "net_requests": 0,
+  "net_requests": 3,
   "oeis_index": "available",
   "pushed": [],
   "sparse": {
-   "candidates_seen": 470,
-   "cpu_s": 0.014,
+   "candidates_seen": 472,
+   "cpu_s": 0.559,
    "matched": [],
    "pushed": [],
    "queue": 0,
-   "searches": []
+   "searches": [
+    "keyword:more 3x+1 @10",
+    "keyword:more 3x+1 @20",
+    "keyword:hard Collatz @0"
+   ]
   },
-  "ts": "2026-12-30T22:07:04Z"
+  "ts": "2026-12-31T07:16:20Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 73,
+  "cursor": 7,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
@@ -3596,6 +3612,12 @@
     "query": "keyword:more Collatz",
     "status": "no family item reproduces all published terms"
    },
+   "A401957": {
+    "n_pub": 33,
+    "name": "Record dropping time values, reached at integers x>=2 by repeatedly applying the map x -> (3x+1)/2 i",
+    "query": "keyword:more 3x+1",
+    "status": "no family item reproduces all published terms"
+   },
    "A401990": {
     "n_pub": 18,
     "name": "Position of records in A401489: integers m whose number of divisors d that are brilliant sets a new ",
@@ -3612,6 +3634,12 @@
     "n_pub": 28,
     "name": "Largest prime whose tree of most central Goldbach partitions has height n.",
     "query": "keyword:more Goldbach",
+    "status": "beyond engine reach to verify"
+   },
+   "A402213": {
+    "n_pub": 14,
+    "name": "Number of integers k in 1..10^n that do not occur in the Collatz trajectory of any smaller positive ",
+    "query": "keyword:more Collatz",
     "status": "beyond engine reach to verify"
    },
    "A402406": {
