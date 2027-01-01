@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.03,
-   "cycle_id": "20261230T174944Z_ff60ab",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T17:54:46Z"
-  },
-  {
-   "cpu_s": 0.03,
-   "cycle_id": "20261230T175536Z_4aeab5",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T18:00:54Z"
-  },
-  {
-   "cpu_s": 0.046,
-   "cycle_id": "20261230T190537Z_7922dd",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.029,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T19:11:36Z"
-  },
-  {
    "cpu_s": 0.029,
    "cycle_id": "20261230T191227Z_027ee9",
    "discovered": [],
@@ -856,33 +802,91 @@
     ]
    },
    "ts": "2027-01-01T14:43:12Z"
+  },
+  {
+   "cpu_s": 0.036,
+   "cycle_id": "20270101T154226Z_5f2f7d",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.018,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more subsets sum square @0",
+     "keyword:hard \"number of divisors\" @0",
+     "keyword:hard \"number of divisors\" @10"
+    ]
+   },
+   "ts": "2027-01-01T15:48:14Z"
+  },
+  {
+   "cpu_s": 0.019,
+   "cycle_id": "20270101T154903Z_b95b15",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.018,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:hard \"number of divisors\" @20",
+     "keyword:hard Goldbach @0",
+     "keyword:more \"no twin primes\" @0"
+    ]
+   },
+   "ts": "2027-01-01T15:54:07Z"
+  },
+  {
+   "cpu_s": 0.029,
+   "cycle_id": "20270101T155455Z_7d4256",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 0,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.028,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": []
+   },
+   "ts": "2027-01-01T16:00:10Z"
   }
  ],
  "last": {
-  "cpu_s": 0.028,
-  "cycle_id": "20270101T143758Z_4f2a9a",
+  "cpu_s": 0.029,
+  "cycle_id": "20270101T155455Z_7d4256",
   "discovered": [],
   "mode": "live",
-  "net_requests": 3,
+  "net_requests": 0,
   "oeis_index": "available",
   "pushed": [],
   "sparse": {
    "candidates_seen": 480,
-   "cpu_s": 0.027,
+   "cpu_s": 0.028,
    "matched": [],
    "pushed": [],
    "queue": 0,
-   "searches": [
-    "keyword:more subsets sum prime @0",
-    "keyword:more subsets sum prime @10",
-    "keyword:more subsets sum prime @20"
-   ]
+   "searches": []
   },
-  "ts": "2027-01-01T14:43:12Z"
+  "ts": "2027-01-01T16:00:10Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 51,
+  "cursor": 61,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
