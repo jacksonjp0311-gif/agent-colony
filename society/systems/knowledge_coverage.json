@@ -64,13 +64,13 @@
       "reads": 121
     },
     "neural_architecture": {
-      "cards_formed": 27,
+      "cards_formed": 28,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 183,
+      "concepts": 187,
       "distinct_concepts": 12,
-      "papers": 253,
-      "reads": 121
+      "papers": 261,
+      "reads": 122
     },
     "open_endedness": {
       "cards_formed": 205,
@@ -112,19 +112,19 @@
       "cards_formed": 24,
       "cards_kept": 2,
       "cards_tested": 2,
-      "concepts": 58,
+      "concepts": 59,
       "distinct_concepts": 8,
-      "papers": 105,
-      "reads": 121
+      "papers": 108,
+      "reads": 122
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 31,
+      "cards_formed": 33,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 35,
+      "concepts": 37,
       "distinct_concepts": 4,
-      "papers": 41,
-      "reads": 121
+      "papers": 43,
+      "reads": 122
     }
   },
   "fields_with_papers": 14,
@@ -187,7 +187,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 155
+      "n_papers": 158
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -221,7 +221,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 55
+      "n_papers": 58
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -248,7 +248,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 53
+      "n_papers": 54
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -280,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 448,
+    "cards_formed": 451,
     "cards_kept": 3,
     "cards_tested": 4,
-    "concepts": 984,
-    "papers": 2020,
-    "reads": 1816
+    "concepts": 991,
+    "papers": 2033,
+    "reads": 1819
   }
 }
