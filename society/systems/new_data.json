@@ -24,105 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.018,
-   "cycle_id": "20261230T110614Z_9f39e4",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.018,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T11:14:19Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
-   "cpu_s": 0.018,
-   "cycle_id": "20261230T111608Z_80d330",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.017,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T11:24:41Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
-   "cpu_s": 0.027,
-   "cycle_id": "20261230T121121Z_39e46c",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.025,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T12:22:52Z",
-   "work_sched": {
-    "done": 12,
-    "eligible": 0,
-    "entries": 17,
-    "intractable": [
-     "A006877",
-     "A006884",
-     "A033958",
-     "A053033",
-     "A155765"
-    ],
-    "mode": "shadow",
-    "sparse_eligible": 0,
-    "sparse_entries": 6
-   }
-  },
-  {
    "cpu_s": 0.024,
    "cycle_id": "20261230T122519Z_1f5a84",
    "discovered": [],
@@ -1411,29 +1312,140 @@
     "sparse_eligible": 0,
     "sparse_entries": 6
    }
+  },
+  {
+   "cpu_s": 0.014,
+   "cycle_id": "20270101T085239Z_efec1e",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 475,
+    "cpu_s": 0.012,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"number of divisors\" records @0",
+     "keyword:more \"number of divisors\" records @10",
+     "keyword:more \"number of divisors\" records @20"
+    ]
+   },
+   "ts": "2027-01-01T09:05:09Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20270101T090755Z_86d7d5",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 476,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more sigma records @0",
+     "keyword:more sigma records @10",
+     "keyword:more sigma records @20"
+    ]
+   },
+   "ts": "2027-01-01T09:14:50Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20270101T091736Z_63d501",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 477,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more \"d(k)\" @0",
+     "keyword:more \"d(k)\" @10",
+     "keyword:more \"d(k)\" @20"
+    ]
+   },
+   "ts": "2027-01-01T09:24:36Z",
+   "work_sched": {
+    "done": 12,
+    "eligible": 0,
+    "entries": 17,
+    "intractable": [
+     "A006877",
+     "A006884",
+     "A033958",
+     "A053033",
+     "A155765"
+    ],
+    "mode": "shadow",
+    "sparse_eligible": 0,
+    "sparse_entries": 6
+   }
   }
  ],
  "last": {
-  "cpu_s": 0.016,
-  "cycle_id": "20270101T075753Z_a2a4ce",
+  "cpu_s": 0.013,
+  "cycle_id": "20270101T091736Z_63d501",
   "discovered": [],
   "mode": "live",
   "net_requests": 3,
   "oeis_index": "available",
   "pushed": [],
   "sparse": {
-   "candidates_seen": 475,
-   "cpu_s": 0.015,
+   "candidates_seen": 477,
+   "cpu_s": 0.013,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": [
-    "keyword:more \"number of divisors\" @0",
-    "keyword:more \"number of divisors\" @10",
-    "keyword:more \"number of divisors\" @20"
+    "keyword:more \"d(k)\" @0",
+    "keyword:more \"d(k)\" @10",
+    "keyword:more \"d(k)\" @20"
    ]
   },
-  "ts": "2027-01-01T08:06:54Z",
+  "ts": "2027-01-01T09:24:36Z",
   "work_sched": {
    "done": 12,
    "eligible": 0,
@@ -1452,7 +1464,7 @@
  },
  "mode": "live",
  "sparse": {
-  "cursor": 39,
+  "cursor": 48,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
@@ -2679,6 +2691,12 @@
    "A236429": {
     "n_pub": 25,
     "name": "Number of representations of 0 as a sum of numbers d*k with d in {-1,1} and k in {1,2,...,n}, where ",
+    "query": "keyword:more \"d(k)\"",
+    "status": "no engine family for its definition"
+   },
+   "A236430": {
+    "n_pub": 25,
+    "name": "Number of representations of 1 as a sum of numbers d*k with d in {-1,1} and k in {1,2,...,n}, where ",
     "query": "keyword:more \"d(k)\"",
     "status": "no engine family for its definition"
    },
@@ -4181,6 +4199,12 @@
     "name": "Numbers == 2 (mod 6) that are not the sum of two distinct upper twin primes.",
     "query": "keyword:more subsets sum prime",
     "status": "no family item reproduces all published terms"
+   },
+   "A397137": {
+    "n_pub": 15,
+    "name": "Sum of excess shadings of all permutations of [n] using a reflected interval shading.",
+    "query": "keyword:more sigma records",
+    "status": "no engine family for its definition"
    },
    "A397705": {
     "n_pub": 6,
