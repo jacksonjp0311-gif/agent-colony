@@ -1,15 +1,31 @@
 {
   "ci_health": {
     "completed": 11,
-    "fetched_at": "2027-01-01T15:42:15Z",
+    "fetched_at": "2027-01-01T17:13:50Z",
     "runs": [
       {
         "conclusion": null,
+        "created_at": "2027-01-01T17:07:27Z",
+        "id": 53170731014,
+        "name": "Colony evolve",
+        "status": "in_progress",
+        "updated_at": "2027-01-01T17:10:36Z"
+      },
+      {
+        "conclusion": "cancelled",
+        "created_at": "2027-01-01T15:50:22Z",
+        "id": 53161419408,
+        "name": "Colony new-data deep",
+        "status": "completed",
+        "updated_at": "2027-01-01T17:07:30Z"
+      },
+      {
+        "conclusion": "success",
         "created_at": "2027-01-01T15:36:15Z",
         "id": 53159755143,
         "name": "Colony evolve",
-        "status": "in_progress",
-        "updated_at": "2027-01-01T15:39:02Z"
+        "status": "completed",
+        "updated_at": "2027-01-01T17:07:30Z"
       },
       {
         "conclusion": "cancelled",
@@ -82,25 +98,9 @@
         "name": "Colony watch",
         "status": "completed",
         "updated_at": "2026-12-31T21:20:58Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-31T21:20:53Z",
-        "id": 53040216188,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-31T22:44:19Z"
-      },
-      {
-        "conclusion": "cancelled",
-        "created_at": "2026-12-31T19:59:30Z",
-        "id": 53029524489,
-        "name": "Colony evolve",
-        "status": "completed",
-        "updated_at": "2026-12-31T21:20:55Z"
       }
     ],
-    "success_rate": 0.4545
+    "success_rate": 0.5455
   },
   "health": {
     "arxiv": {
@@ -139,41 +139,36 @@
   "last_run": {
     "sources": {
       "arxiv": {
-        "error": "",
-        "fetched": 8,
-        "new": 2,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "ci_health": {
         "new": 0,
         "ok": true
       },
       "crossref": {
-        "error": "",
-        "fetched": 3,
-        "new": 3,
-        "ok": true
+        "new": 0,
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis": {
-        "error": "",
-        "fetched": 2,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "oeis_conj": {
-        "error": "",
-        "fetched": 9,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       },
       "wikipedia": {
-        "error": "",
-        "fetched": 1,
         "new": 0,
-        "ok": true
+        "ok": true,
+        "skipped": "ttl"
       }
     },
-    "ts": "2027-01-01T15:42:04Z"
+    "ts": "2027-01-01T17:13:49Z"
   },
-  "runs": 951
+  "runs": 952
 }
