@@ -66,22 +66,22 @@
       "reason": "inbox_gap"
     },
     {
+      "topic": "(12-4*sqrt(7))a(n-2)",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "(6-sqrt(7))a(n-1)",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "(8-3*sqrt(",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
       "topic": "`meta-learning`",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "artifact-first",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "ceiling-aware]",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
-      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2027-01-01T18:47:07Z",
-  "updated_cycle": "20270101T184401Z_1a6630",
+  "updated_at": "2027-01-01T20:10:57Z",
+  "updated_cycle": "20270101T200713Z_c9d192",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

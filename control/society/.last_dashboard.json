@@ -1,11 +1,11 @@
 {
-  "cycle_count": 3381,
-  "witness_events": 283397,
-  "posted_at": "2027-01-01 18:49 UTC",
-  "comms": 185592,
+  "cycle_count": 3384,
+  "witness_events": 283649,
+  "posted_at": "2027-01-01 20:13 UTC",
+  "comms": 185757,
   "fitness": {
-    "ts": "2027-01-01T18:48:15Z",
-    "cycle_id": "20270101T184401Z_1a6630",
+    "ts": "2027-01-01T20:11:33Z",
+    "cycle_id": "20270101T200713Z_c9d192",
     "tribute_quality": 1.0,
     "gather_coverage": 0.6522,
     "build_reuse": 0.84,
