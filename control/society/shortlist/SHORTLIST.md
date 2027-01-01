@@ -1,4 +1,4 @@
-# Proposal shortlist — 2027-01-01 02:42 AM ET
+# Proposal shortlist — 2027-01-01 04:01 AM ET
 
 View only: nothing here is authorized. Only James authorizes.
 
@@ -25,7 +25,7 @@ None this cycle.
 
 ## Hunt shadow (view only — would-be ranking if the unknown were rewarded)
 
-Rules in colony/hunt_shadow.py. Would meet the bar: 14 (actual 32). Unknown claims (Oracle-surviving, not textbook, not in OEIS): 33 (31 with OEIS unchecked). Would drop out of the bar: 18; would enter: 0.
+Rules in colony/hunt_shadow.py. Would meet the bar: 14 (actual 32). Unknown claims (Oracle-surviving, not textbook, not in OEIS): 33 (0 with OEIS unchecked). Would drop out of the bar: 18; would enter: 0.
 
 | Shadow # | Proposal | Target | P → P_shadow | Shadow bar | Unknown | Expected | Actual # |
 |---:|---|---|---|---|---|---:|---:|
@@ -45,9 +45,9 @@ Excluded (reason: count): hearing: 2, no_oracle_pass_in_own_cycle: 17, novelty_k
 
 ## Frontier conjectures (self-chosen; LIVE)
 
-Mode `live`. Last cycle: 15 tested, 6 survived held-out, 9 falsified, 4 machine-checked, 0 surprises; dropped 9 duplicates, 47 trivial rewrites. OEIS index: absent (OEIS unchecked). Pre-registration Brier: 0.0747.
-Totals: tested 47152, survived 16096, surprises 281, false surprises (failed later re-test) 0.
-Reference check (Stage 2, `live`): last cycle 0 explained by a reference, 0 with no reference found.
+Mode `live`. Last cycle: 12 tested, 1 survived held-out, 11 falsified, 0 machine-checked, 0 surprises; dropped 19 duplicates, 64 trivial rewrites. OEIS index: available. Pre-registration Brier: 0.0747.
+Totals: tested 47198, survived 16107, surprises 281, false surprises (failed later re-test) 0.
+Reference check (Stage 2, `live`): last cycle 1 explained by a reference, 0 with no reference found.
 
 | Statement | Label | Reference check | OEIS | Hunt v |
 |---|---|---|---|---|
