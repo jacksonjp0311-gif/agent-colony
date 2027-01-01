@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T21:40:29Z",
+  "ts": "2027-01-01T07:41:05Z",
   "version": 2,
   "mile": "spark3-port",
   "feeds": {
@@ -7,17 +7,24 @@
       "feed": "arxiv",
       "ok": true,
       "note": "ok_text",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-          "id": "http://arxiv.org/abs/2612.49157v1",
-          "published": "2026-12-30T18:59:49Z",
-          "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spati",
+          "title": "(Don't) Mind the Gap II",
+          "id": "http://arxiv.org/abs/2612.51194v1",
+          "published": "2026-12-31T18:59:14Z",
+          "summary": "We investigate behaviors of a specific family of gapped digit substitutions, such as the existence of fixed points and patches of consecutive digits. We also look at predicting the location of patches in the integers and the length of the longest patch of consecutive digits, whic",
+          "source": "arxiv"
+        },
+        {
+          "title": "Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport",
+          "id": "http://arxiv.org/abs/2612.51191v1",
+          "published": "2026-12-31T18:58:38Z",
+          "summary": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This second part of a two-part study considers the with-the-flux hypothesis, where each membran",
           "source": "arxiv"
         }
       ],
-      "ts": "2026-12-31T21:40:13Z"
+      "ts": "2027-01-01T07:40:49Z"
     },
     "nasa_donki_solar": {
       "feed": "nasa_donki_solar",
@@ -25,7 +32,7 @@
       "note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "count": 0,
       "items": [],
-      "ts": "2026-12-31T21:40:25Z"
+      "ts": "2027-01-01T07:41:01Z"
     },
     "noaa_space_weather": {
       "feed": "noaa_space_weather",
@@ -36,7 +43,7 @@
       "count": 0,
       "latest_kp": null,
       "items": [],
-      "ts": "2026-12-31T21:40:25Z"
+      "ts": "2027-01-01T07:41:01Z"
     },
     "global_weather": {
       "feed": "global_weather",
@@ -48,98 +55,98 @@
           "city": "NYC",
           "lat": 40.71,
           "lon": -74.01,
-          "temperature_2m": 5.6,
-          "wind_speed_10m": 5.3,
+          "temperature_2m": -0.4,
+          "wind_speed_10m": 5.6,
           "weather_code": 0,
-          "time": "2026-12-31T21:30",
+          "time": "2027-01-01T07:30",
           "source": "open_meteo"
         },
         {
           "city": "London",
           "lat": 51.51,
           "lon": -0.13,
-          "temperature_2m": 5.1,
-          "wind_speed_10m": 14.8,
-          "weather_code": 1,
-          "time": "2026-12-31T21:30",
+          "temperature_2m": 4.1,
+          "wind_speed_10m": 15.8,
+          "weather_code": 61,
+          "time": "2027-01-01T07:30",
           "source": "open_meteo"
         },
         {
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.76,
-          "temperature_2m": 4.7,
-          "wind_speed_10m": 3.8,
-          "weather_code": 1,
-          "time": "2026-12-31T21:30",
+          "temperature_2m": 6.3,
+          "wind_speed_10m": 17.8,
+          "weather_code": 0,
+          "time": "2027-01-01T07:30",
           "source": "open_meteo"
         },
         {
           "city": "Sydney",
           "lat": -33.87,
           "lon": 151.21,
-          "temperature_2m": 18.1,
-          "wind_speed_10m": 16.3,
+          "temperature_2m": 20.5,
+          "wind_speed_10m": 22.2,
           "weather_code": 0,
-          "time": "2026-12-31T21:30",
+          "time": "2027-01-01T07:30",
           "source": "open_meteo"
         }
       ],
       "live": true,
       "cached": false,
-      "ts": "2026-12-31T21:40:29Z"
+      "ts": "2027-01-01T07:41:05Z"
     },
     "pulsemesh_goes_xray": {
       "feed": "pulsemesh_goes_xray",
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.208330894082292,
+      "latest": -6.061999960469639,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-31T21:34:00Z",
-          "v": -9.000000012282687
+          "t": "2027-01-01T07:34:00Z",
+          "v": -7.319926681902826
         },
         {
-          "t": "2026-12-31T21:34:00Z",
-          "v": -6.189651216885343
+          "t": "2027-01-01T07:34:00Z",
+          "v": -6.003191654151422
         },
         {
-          "t": "2026-12-31T21:35:00Z",
-          "v": -9.000000012282687
+          "t": "2027-01-01T07:35:00Z",
+          "v": -7.336366065648003
         },
         {
-          "t": "2026-12-31T21:35:00Z",
-          "v": -6.197480258870569
+          "t": "2027-01-01T07:35:00Z",
+          "v": -6.003855513675958
         },
         {
-          "t": "2026-12-31T21:36:00Z",
-          "v": -9.000000012282687
+          "t": "2027-01-01T07:36:00Z",
+          "v": -7.412402141596389
         },
         {
-          "t": "2026-12-31T21:36:00Z",
-          "v": -6.203380494053259
+          "t": "2027-01-01T07:36:00Z",
+          "v": -6.032530418022375
         },
         {
-          "t": "2026-12-31T21:37:00Z",
-          "v": -9.000000012282687
+          "t": "2027-01-01T07:37:00Z",
+          "v": -7.4778618980132014
         },
         {
-          "t": "2026-12-31T21:37:00Z",
-          "v": -6.208330894082292
+          "t": "2027-01-01T07:37:00Z",
+          "v": -6.061999960469639
         }
       ],
       "live": true,
-      "ts": "2026-12-31T21:40:29Z"
+      "ts": "2027-01-01T07:41:05Z"
     },
     "pulsemesh_openmeteo": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
       "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 2.5,
+      "latest": 2.3,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -147,101 +154,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-12-30T00:00",
-          "v": 4.6
+          "t": "2026-12-31T00:00",
+          "v": 2.4
         },
         {
-          "t": "2026-12-30T01:00",
-          "v": 5.0
+          "t": "2026-12-31T01:00",
+          "v": 1.6
         },
         {
-          "t": "2026-12-30T02:00",
-          "v": 4.7
+          "t": "2026-12-31T02:00",
+          "v": 1.1
         },
         {
-          "t": "2026-12-30T03:00",
-          "v": 4.3
+          "t": "2026-12-31T03:00",
+          "v": 0.5
         },
         {
-          "t": "2026-12-30T04:00",
-          "v": 4.2
+          "t": "2026-12-31T04:00",
+          "v": 0.1
         },
         {
-          "t": "2026-12-30T05:00",
-          "v": 3.1
+          "t": "2026-12-31T05:00",
+          "v": -0.1
         },
         {
-          "t": "2026-12-30T06:00",
-          "v": 3.6
+          "t": "2026-12-31T06:00",
+          "v": -0.1
         },
         {
-          "t": "2026-12-30T07:00",
-          "v": 3.0
+          "t": "2026-12-31T07:00",
+          "v": -0.4
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-31T21:40:29Z"
+      "ts": "2027-01-01T07:41:05Z"
     },
     "pulsemesh_usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 2.9,
+      "latest": 4.3,
       "items": [
         {
-          "mag": 2.9,
-          "place": "210 km WSW of Adak, Alaska",
-          "time": 1798673200225,
+          "mag": 4.3,
+          "place": "48 km SE of Kastrí, Greece",
+          "time": 1798760913061,
           "source": "usgs"
         },
         {
-          "mag": 3.9,
-          "place": "Rat Islands, Aleutian Islands, Alaska",
-          "time": 1798670965566,
+          "mag": 4.8,
+          "place": "92 km SSE of Lakatoro, Vanuatu",
+          "time": 1798757262370,
           "source": "usgs"
         },
         {
-          "mag": 2.8,
-          "place": "79 km S of False Pass, Alaska",
-          "time": 1798670170529,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.6,
-          "place": "75 km SSE of Unalaska, Alaska",
-          "time": 1798668098279,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.8,
-          "place": "239 km WSW of Adak, Alaska",
-          "time": 1798667975421,
+          "mag": 3.08,
+          "place": "73 km NW of San Antonio, Puerto Rico",
+          "time": 1798755127690,
           "source": "usgs"
         },
         {
           "mag": 3.3,
-          "place": "107 km SE of Akutan, Alaska",
-          "time": 1798667894183,
+          "place": "78 km SE of Perryville, Alaska",
+          "time": 1798750690883,
           "source": "usgs"
         },
         {
-          "mag": 3.04,
-          "place": "11 km NW of Rincón, Puerto Rico",
-          "time": 1798667708490,
+          "mag": 2.5,
+          "place": "52 km SSE of Denali National Park, Alaska",
+          "time": 1798749636470,
           "source": "usgs"
         },
         {
-          "mag": 2.7,
-          "place": "91 km SSE of Akutan, Alaska",
-          "time": 1798667651256,
+          "mag": 2.6,
+          "place": "36 km E of Pedro Bay, Alaska",
+          "time": 1798746364151,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.8,
+          "place": "84 km SSW of Cordova, Alaska",
+          "time": 1798742122967,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.5,
+          "place": "56 km S of Ivanof Bay, Alaska",
+          "time": 1798742084009,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24&endtime=2026-12-31&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-31T21:40:29Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-25&endtime=2027-01-01&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2027-01-01T07:41:05Z"
     },
     "pulsemesh_system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -250,48 +257,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.66162109375,
-          "disk_free_percent": 56.83472456790193,
-          "process_count": 151,
-          "uptime_hours": 0.313975,
+          "load1": 0.685546875,
+          "disk_free_percent": 56.95830461171347,
+          "process_count": 161,
+          "uptime_hours": 0.34671388888888893,
           "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
           "node": "runnervmtxfie",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.66162109375,
+      "latest_load1": 0.685546875,
       "live": true,
-      "ts": "2026-12-31T21:40:29Z"
+      "ts": "2027-01-01T07:41:05Z"
     },
     "pulsemesh_tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 15.078767999966658,
-      "mean_ms": 14.864241750046858,
+      "latest_ms": 1.8960859999879176,
+      "mean_ms": 1.9614652499626573,
       "items": [
         {
           "probe": 0,
-          "ms": 13.960888999918097
+          "ms": 2.3009129999991274
         },
         {
           "probe": 1,
-          "ms": 18.476409000186322
+          "ms": 1.9838929999878019
         },
         {
           "probe": 2,
-          "ms": 11.940901000116355
+          "ms": 1.6649689998757822
         },
         {
           "probe": 3,
-          "ms": 15.078767999966658
+          "ms": 1.8960859999879176
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-31T21:40:29Z"
+      "ts": "2027-01-01T07:41:05Z"
     }
   },
   "pulsemesh_health": {
@@ -324,24 +331,24 @@
   "cross_domain_patterns": [
     {
       "kind": "global_weather_spread",
-      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', 5.6), ('London', 5.1), ('Tokyo', 4.7), ('Sydney', 18.1)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
+      "summary": "Open-Meteo snapshot across 4 cities: [('NYC', -0.4), ('London', 4.1), ('Tokyo', 6.3), ('Sydney', 20.5)]. Cross-correlate with solar/space feeds for commons resource planning debate — kinematics of environment signals, not prophecy.",
       "signals": {
         "cities": [
           [
             "NYC",
-            5.6
+            -0.4
           ],
           [
             "London",
-            5.1
+            4.1
           ],
           [
             "Tokyo",
-            4.7
+            6.3
           ],
           [
             "Sydney",
-            18.1
+            20.5
           ]
         ],
         "kp": null
@@ -356,9 +363,9 @@
     },
     {
       "kind": "pulsemesh_goes_live",
-      "summary": "PulseMesh GOES X-ray live latest=-6.208330894082292. Space-weather debate input — not novel physics.",
+      "summary": "PulseMesh GOES X-ray live latest=-6.061999960469639. Space-weather debate input — not novel physics.",
       "signals": {
-        "goes_latest": -6.208330894082292
+        "goes_latest": -6.061999960469639
       },
       "domains": [
         "cosmos",
@@ -369,10 +376,10 @@
     },
     {
       "kind": "pulsemesh_ops_health",
-      "summary": "PulseMesh system_stat/tcp_probe: load1=0.66162109375 probe_ms=14.864241750046858. Ops health for actuation — not consciousness.",
+      "summary": "PulseMesh system_stat/tcp_probe: load1=0.685546875 probe_ms=1.9614652499626573. Ops health for actuation — not consciousness.",
       "signals": {
-        "load1": 0.66162109375,
-        "probe_ms": 14.864241750046858
+        "load1": 0.685546875,
+        "probe_ms": 1.9614652499626573
       },
       "domains": [
         "government",

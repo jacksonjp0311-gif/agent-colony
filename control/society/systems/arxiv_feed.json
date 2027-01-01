@@ -1,24 +1,19 @@
 {
-  "last_attempt_at": "2026-12-31T21:28:09Z",
+  "last_attempt_at": "2027-01-01T07:25:27Z",
   "last_status": 200,
   "retry_after_until": null,
   "last_error": "",
-  "last_ok_at": "2026-12-31T21:28:09Z",
+  "last_ok_at": "2027-01-01T07:25:27Z",
   "hits": [
     {
       "source": "arxiv",
-      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-      "abstract_snippet": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species wit",
-      "url": "https://arxiv.org/abs/2612.49156",
-      "arxiv_id": "2612.49156",
+      "title": "Infinitely many primes of basic reduction for some abelian six-folds",
+      "abstract_snippet": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding. Elkies proved, by a Euclid-style argument, that $E$ has infinitely many primes of supersingular reduction. Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves with affine equation $C_t: y^m=x(x-1)(x-t)$ for $m=5$, showing that the Jacobians of these curves have ",
+      "url": "https://arxiv.org/abs/2612.51196",
+      "arxiv_id": "2612.51196",
       "doi": "",
       "authors": [
-        "Mu Nan",
-        "Changmin Chen",
-        "Chenghan Xie",
-        "Yujie Sun",
-        "Yiheng Zhang",
-        "Chunfeng Song"
+        "Enoch Guo"
       ],
       "year": 2026,
       "tags": [
@@ -28,18 +23,18 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-31T21:28:10Z"
+      "fetched_at": "2027-01-01T07:25:27Z"
     },
     {
       "source": "arxiv",
-      "title": "An individual bound towards the Ramanujan conjecture",
-      "abstract_snippet": "Assuming Artin holomorphy over $\\mathbb Q$, we obtain the bound $1/2-1/m^2$ towards the generalized Ramanujan conjecture at every place for unitary cuspidal automorphic representations of $\\mathrm{GL}_m$ over $\\mathbb Q$ with $m\\ge5$. We deduce this from the entireness of twisted adjoint $L$-functions for $m\\ge2$ under a suitable ramification hypothesis on the twisting character. Our proof combine",
-      "url": "https://arxiv.org/abs/2612.49154",
-      "arxiv_id": "2612.49154",
+      "title": "(Don't) Mind the Gap II",
+      "abstract_snippet": "We investigate behaviors of a specific family of gapped digit substitutions, such as the existence of fixed points and patches of consecutive digits. We also look at predicting the location of patches in the integers and the length of the longest patch of consecutive digits, which we will refer to as the \\emph{central patch}. Having established a sufficient condition to discuss arbitrarily long se",
+      "url": "https://arxiv.org/abs/2612.51194",
+      "arxiv_id": "2612.51194",
       "doi": "",
       "authors": [
-        "Yujiao Jiang",
-        "Zihao Wang"
+        "Enya McCarthy",
+        "May Mei"
       ],
       "year": 2026,
       "tags": [
@@ -49,19 +44,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-31T21:28:10Z"
+      "fetched_at": "2027-01-01T07:25:27Z"
     },
     {
       "source": "arxiv",
-      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-      "abstract_snippet": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neura",
-      "url": "https://arxiv.org/abs/2612.49149",
-      "arxiv_id": "2612.49149",
+      "title": "Strong fixed points of random permutations",
+      "abstract_snippet": "Let $I_n$ count the strong fixed points of a uniformly chosen permutation of $[n]$. We give two approximations to the distribution of $I_n$. First we expand its probability generating polynomial in reciprocal falling factorials. Numbering the terms from zero, we show that the partial sum through index $J$ is itself a probability generating polynomial for $0\\le J&lt;n$. The choice $J=\\lfloor n/2\\rf",
+      "url": "https://arxiv.org/abs/2612.51193",
+      "arxiv_id": "2612.51193",
       "doi": "",
       "authors": [
-        "Azeez Abdikarim",
-        "Simon Matern",
-        "Olaf Hellwich"
+        "Charles Burnette"
       ],
       "year": 2026,
       "tags": [
@@ -71,17 +64,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-31T21:28:10Z"
+      "fetched_at": "2027-01-01T07:25:27Z"
     },
     {
       "source": "arxiv",
-      "title": "Steering and certified editing with nearest prototypes",
-      "abstract_snippet": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the ",
-      "url": "https://arxiv.org/abs/2612.49148",
-      "arxiv_id": "2612.49148",
+      "title": "A counterexample to the Heppes-Lenz conjecture on coverings of the plane",
+      "abstract_snippet": "We disprove the planar Heppes-Lenz conjecture, posed by Heppes in 1998 following work of Lenz in 1956. It asserts that disks minimize the number of convex bodies of diameter at most one needed per unit area to cover the plane. We construct a periodic tiling by convex pentagons, hexagons and heptagons of diameter one. The mean tile area is $13/20$, which exceeds the area $3\\sqrt{3}/8$ of a regular ",
+      "url": "https://arxiv.org/abs/2612.51190",
+      "arxiv_id": "2612.51190",
       "doi": "",
       "authors": [
-        "Akshay Balsubramani"
+        "Alexander Tolmachev"
       ],
       "year": 2026,
       "tags": [
@@ -91,18 +84,17 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-31T21:28:10Z"
+      "fetched_at": "2027-01-01T07:25:27Z"
     },
     {
       "source": "arxiv",
-      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-      "abstract_snippet": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state",
-      "url": "https://arxiv.org/abs/2612.49145",
-      "arxiv_id": "2612.49145",
+      "title": "Duality and exact reduction for twisted Burnside processes",
+      "abstract_snippet": "We extend the primal-dual framework for Burnside processes to finite two-component Gibbs samplers. We characterize when a partition reduces a Gibbs sampler without losing information. A partition preserves the dual kernel if and only if it preserves the one-step total variation distance to stationarity for every initial law. Under either condition, the block chain and the stationary law determine ",
+      "url": "https://arxiv.org/abs/2612.51183",
+      "arxiv_id": "2612.51183",
       "doi": "",
       "authors": [
-        "Zhanxiang Hua",
-        "Chengqian Ma"
+        "Ivan Z. Feng"
       ],
       "year": 2026,
       "tags": [
@@ -112,7 +104,7 @@
         "research_gather"
       ],
       "topic_id": "compute-useful-math",
-      "fetched_at": "2026-12-31T21:28:10Z"
+      "fetched_at": "2027-01-01T07:25:27Z"
     }
   ]
 }
