@@ -1,6 +1,6 @@
 {
-  "ts": "2027-01-01T20:09:55Z",
-  "cycle_id": "20270101T200713Z_c9d192",
+  "ts": "2027-01-01T21:39:43Z",
+  "cycle_id": "20270101T213729Z_761c42",
   "roles": {
     "A": "geometer",
     "B": "legislator",
@@ -8,12 +8,12 @@
     "D": "legislator"
   },
   "msg_ids": [
-    "msg_05c31d5e0a",
-    "msg_f40b24a762",
-    "msg_bced25c109",
-    "msg_7305a67c93"
+    "msg_29bfa232d1",
+    "msg_51429c6e9d",
+    "msg_8a2439230d",
+    "msg_5013ca7103"
   ],
-  "finding_id": "fnd_2d3548c39ce3",
+  "finding_id": "fnd_7cadf0cc97f8",
   "code_touched": true,
   "action_changed": true,
   "load_bear_closed": 1,
@@ -23,8 +23,8 @@
     "action_changed_from_message": 1.0,
     "reply_quality": 0.9114
   },
-  "seed_id": "seed_gov_authorize_threshold",
-  "telemetry_ts": "2027-01-01T20:05:27Z",
+  "seed_id": "seed_solar_ops_gather",
+  "telemetry_ts": "2027-01-01T21:36:01Z",
   "external_patterns": [
     "global_weather_spread",
     "pulsemesh_goes_live",
@@ -53,7 +53,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "pathfinder",
@@ -62,7 +62,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "improver",
@@ -71,7 +71,7 @@
         "arousal_gap": 0.1,
         "score": 0.376,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "improver",
@@ -80,7 +80,7 @@
         "arousal_gap": 0.1,
         "score": 0.376,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "spark",
@@ -89,7 +89,7 @@
         "arousal_gap": 0.7,
         "score": 0.676,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "spark",
@@ -98,7 +98,7 @@
         "arousal_gap": 0.7,
         "score": 0.676,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "tribute_keeper",
@@ -107,7 +107,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "tribute_keeper",
@@ -116,7 +116,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "memory_weaver",
@@ -125,7 +125,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "memory_weaver",
@@ -134,7 +134,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "builder",
@@ -143,7 +143,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "builder",
@@ -152,7 +152,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "herald",
@@ -161,7 +161,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "herald",
@@ -170,7 +170,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "courier",
@@ -179,7 +179,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "courier",
@@ -188,7 +188,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "scribe",
@@ -197,7 +197,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "scribe",
@@ -206,7 +206,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "surveyor",
@@ -215,7 +215,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "surveyor",
@@ -224,7 +224,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "oracle_scribe",
@@ -233,7 +233,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "oracle_scribe",
@@ -242,7 +242,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "stem_checker",
@@ -251,7 +251,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       },
       {
         "a": "stem_checker",
@@ -260,7 +260,7 @@
         "arousal_gap": 0.13,
         "score": 0.391,
         "trigger_redebate": true,
-        "ts": "2027-01-01T20:09:55Z"
+        "ts": "2027-01-01T21:39:43Z"
       }
     ]
   },
@@ -270,7 +270,7 @@
     "inform_only": true,
     "distribution": {
       "APPROVE": 73,
-      "REFINE": 3348,
+      "REFINE": 3351,
       "REJECT": 0
     }
   },
