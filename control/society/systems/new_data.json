@@ -24,60 +24,6 @@
  ],
  "history": [
   {
-   "cpu_s": 0.019,
-   "cycle_id": "20261230T150623Z_aa39b6",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.018,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T15:10:06Z"
-  },
-  {
-   "cpu_s": 0.019,
-   "cycle_id": "20261230T151041Z_4ebae4",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.018,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T15:14:35Z"
-  },
-  {
-   "cpu_s": 0.038,
-   "cycle_id": "20261230T161143Z_bcca05",
-   "discovered": [],
-   "mode": "live",
-   "net_requests": 0,
-   "oeis_index": "available",
-   "pushed": [],
-   "sparse": {
-    "candidates_seen": 470,
-    "cpu_s": 0.023,
-    "matched": [],
-    "pushed": [],
-    "queue": 0,
-    "searches": []
-   },
-   "ts": "2026-12-30T16:16:47Z"
-  },
-  {
    "cpu_s": 0.023,
    "cycle_id": "20261230T161731Z_ddf2d8",
    "discovered": [],
@@ -832,11 +778,77 @@
     ]
    },
    "ts": "2027-01-01T11:55:16Z"
+  },
+  {
+   "cpu_s": 0.025,
+   "cycle_id": "20270101T130154Z_8ad057",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.014,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more Collatz @10",
+     "keyword:more Collatz @20",
+     "keyword:more 3x+1 @0"
+    ]
+   },
+   "ts": "2027-01-01T13:06:19Z"
+  },
+  {
+   "cpu_s": 0.013,
+   "cycle_id": "20270101T130657Z_980dd3",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more 3x+1 @10",
+     "keyword:more 3x+1 @20",
+     "keyword:hard Collatz @0"
+    ]
+   },
+   "ts": "2027-01-01T13:10:51Z"
+  },
+  {
+   "cpu_s": 0.014,
+   "cycle_id": "20270101T131128Z_a34537",
+   "discovered": [],
+   "mode": "live",
+   "net_requests": 3,
+   "oeis_index": "available",
+   "pushed": [],
+   "sparse": {
+    "candidates_seen": 480,
+    "cpu_s": 0.013,
+    "matched": [],
+    "pushed": [],
+    "queue": 0,
+    "searches": [
+     "keyword:more Goldbach @0",
+     "keyword:more Goldbach @10",
+     "keyword:more Goldbach @20"
+    ]
+   },
+   "ts": "2027-01-01T13:15:38Z"
   }
  ],
  "last": {
-  "cpu_s": 0.016,
-  "cycle_id": "20270101T115037Z_5f4197",
+  "cpu_s": 0.014,
+  "cycle_id": "20270101T131128Z_a34537",
   "discovered": [],
   "mode": "live",
   "net_requests": 3,
@@ -844,21 +856,21 @@
   "pushed": [],
   "sparse": {
    "candidates_seen": 480,
-   "cpu_s": 0.015,
+   "cpu_s": 0.013,
    "matched": [],
    "pushed": [],
    "queue": 0,
    "searches": [
-    "keyword:more trajectory @10",
-    "keyword:more trajectory @20",
-    "keyword:more Collatz @0"
+    "keyword:more Goldbach @0",
+    "keyword:more Goldbach @10",
+    "keyword:more Goldbach @20"
    ]
   },
-  "ts": "2027-01-01T11:55:16Z"
+  "ts": "2027-01-01T13:15:38Z"
  },
  "mode": "live",
  "sparse": {
-  "cursor": 1,
+  "cursor": 12,
   "exhausted": [
    "keyword:hard Collatz",
    "keyword:hard Goldbach",
