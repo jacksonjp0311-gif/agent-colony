@@ -66,17 +66,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s11139-026-01361-1>",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "artifact-first",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "black-box",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2027-01-01T20:42:36Z",
-  "updated_cycle": "20270101T203506Z_97bd62",
+  "updated_at": "2027-01-01T22:02:12Z",
+  "updated_cycle": "20270101T215553Z_3b5da7",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

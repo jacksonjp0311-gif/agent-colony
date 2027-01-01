@@ -9,21 +9,21 @@ decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **4**
-- Kept: **54**
+- Kept: **55**
 - Reverted (including twin-not-better): **51**
 - Voided (environment changed mid-trial): **28**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **13**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **1** times (`add_skip_rule:cycles=8:target_kind=already_held_range`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 100, correct 0, pending 63, accuracy 0‰
+- Hive shadow picks: resolved 100, correct 0, pending 62, accuracy 0‰
 
 ## Per method card
 
 | Card | Method | Tried | Kept | Reverted | Keep rate |
 | --- | --- | ---: | ---: | ---: | ---: |
 | `mc_407ba78c887c` | Spend a bounded share of attention on less-used desks and targets. | 1 | 0 | 1 | 0‰ |
-| `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 7 | 6 | 1 | 857‰ |
+| `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 8 | 7 | 1 | 875‰ |
 | `mc_ce948e178945` | Stop a perturbation run sooner when it stops paying (early stopping). | 6 | 6 | 0 | 1000‰ |
 | `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 10 | 9 | 1 | 900‰ |
 
@@ -38,7 +38,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:gf_term_cap` | 41 | 14 | 20 | 341‰ |
 | `set_knob:park_cycles` | 21 | 4 | 9 | 190‰ |
 | `set_knob:perturb_cooldown_cycles` | 3 | 0 | 2 | 0‰ |
-| `set_knob:perturb_epsilon` | 8 | 6 | 1 | 750‰ |
+| `set_knob:perturb_epsilon` | 9 | 7 | 1 | 777‰ |
 | `set_knob:perturb_max_cycles` | 6 | 6 | 0 | 1000‰ |
 | `set_knob:routing_explore_weight` | 1 | 0 | 1 | 0‰ |
 | `set_knob:step_size` | 15 | 3 | 7 | 200‰ |
@@ -46,7 +46,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261222T143506Z_30330d` (baseline 22.0, trial 25.0)
 - `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261223T005646Z_b0ea82` (baseline 17.0, trial 40.0)
 - `kept` · card `—` · family `set_knob:gf_term_cap` · cycle `20261223T131745Z_46fd12` (baseline 24.0, trial 25.0)
 - `kept` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261224T073507Z_709850` (baseline 17.0, trial 34.0)
@@ -58,6 +57,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `kept` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20261230T111608Z_80d330` (baseline 19.0, trial 33.0)
 - `kept` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20261230T194129Z_bb4742` (baseline 21.0, trial 38.0)
 - `kept` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20270101T143129Z_bb6d77` (baseline 19.0, trial 21.0)
+- `kept` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20270101T214447Z_12c507` (baseline 21.0, trial 42.0)
 
 ## Reading breadth (knowledge library)
 
