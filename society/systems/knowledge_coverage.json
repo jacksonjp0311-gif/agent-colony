@@ -31,10 +31,10 @@
       "cards_formed": 4,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 92,
+      "concepts": 94,
       "distinct_concepts": 7,
-      "papers": 86,
-      "reads": 120
+      "papers": 88,
+      "reads": 121
     },
     "mathematics": {
       "cards_formed": 1,
@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 2,
       "distinct_concepts": 2,
-      "papers": 378,
-      "reads": 240
+      "papers": 386,
+      "reads": 241
     },
     "meta_learning": {
       "cards_formed": 22,
@@ -91,13 +91,13 @@
       "reads": 120
     },
     "physics_complex_systems": {
-      "cards_formed": 8,
+      "cards_formed": 9,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 31,
+      "concepts": 34,
       "distinct_concepts": 7,
-      "papers": 105,
-      "reads": 120
+      "papers": 113,
+      "reads": 121
     },
     "recursive_self_improvement": {
       "cards_formed": 16,
@@ -221,7 +221,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 54
+      "n_papers": 55
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -280,11 +280,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 441,
+    "cards_formed": 442,
     "cards_kept": 3,
     "cards_tested": 4,
-    "concepts": 967,
-    "papers": 1973,
-    "reads": 1807
+    "concepts": 972,
+    "papers": 1991,
+    "reads": 1810
   }
 }
