@@ -1,6 +1,6 @@
 {
-  "ts": "2027-01-02T19:09:45Z",
-  "cycle_id": "20270102T190857Z_1cec8a",
+  "ts": "2027-01-02T20:16:25Z",
+  "cycle_id": "20270102T201535Z_04fdd9",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,10 +9,10 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8482,
-      "slope": 5.1e-05,
-      "min": 0.8466,
-      "max": 0.8493
+      "last": 0.849,
+      "slope": 0.000127,
+      "min": 0.8469,
+      "max": 0.8498
     },
     "novelty": {
       "last": 0.4667,
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0024,
+    "aggregate_range": 0.0028,
     "novelty_max": 0.4667,
     "window": 6,
     "reason": "moving"
@@ -189,23 +189,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.78,
+      "ratio": 0.791,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.769,
+      "ratio": 0.771,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.917,
+      "ratio": 0.858,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 0.81,
+      "ratio": 0.848,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.754,
+      "ratio": 0.829,
       "drift": false
     }
   },
@@ -213,11 +213,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 1223219395,
-      "collatz_descent": 1491000000,
+      "collatz_descent": 1494200000,
       "legendre_square_gap": 7516607,
       "lehmer_totient": 730200001,
-      "erdos_straus": 2597275,
-      "twin_primes_hl": 1862200000,
+      "erdos_straus": 2599775,
+      "twin_primes_hl": 1866200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],
@@ -266,23 +266,23 @@
     "method": "forecast (Hardy-Littlewood) -> count -> confirm with an independent counter"
   },
   "ci_health": {
-    "success_rate": 0.6364,
-    "completed": 11,
+    "success_rate": 0.7,
+    "completed": 10,
     "last": [
       [
         null,
-        "2027-01-02T18:36:02Z"
+        "2027-01-02T19:47:14Z"
       ],
       [
         "success",
-        "2027-01-02T14:29:59Z"
+        "2027-01-02T19:44:14Z"
       ],
       [
-        "success",
-        "2027-01-02T09:17:11Z"
+        null,
+        "2027-01-02T19:44:09Z"
       ]
     ],
-    "fetched_at": "2027-01-02T18:42:26Z"
+    "fetched_at": "2027-01-02T19:49:44Z"
   },
   "feeds": {
     "by_source": {
@@ -301,41 +301,36 @@
     "last_run": {
       "sources": {
         "arxiv": {
-          "error": "",
-          "fetched": 8,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "ci_health": {
           "new": 0,
           "ok": true
         },
         "crossref": {
-          "error": "",
-          "fetched": 3,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis": {
-          "error": "",
-          "fetched": 2,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         },
         "oeis_conj": {
-          "error": "",
-          "fetched": 3,
-          "new": 1,
-          "ok": true
+          "new": 0,
+          "ok": true,
+          "skipped": "ttl"
         },
         "wikipedia": {
-          "error": "",
-          "fetched": 0,
           "new": 0,
-          "ok": true
+          "ok": true,
+          "skipped": "ttl"
         }
       },
-      "ts": "2027-01-02T18:42:19Z"
+      "ts": "2027-01-02T19:49:43Z"
     },
     "health": {
       "arxiv": {
@@ -363,7 +358,7 @@
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge",
-    "ci_health: success_rate 0.6364 → be conservative"
+    "ci_health: success_rate 0.7 → be conservative"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
 }
