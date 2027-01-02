@@ -71,12 +71,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "action-conditioned",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "black-box",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2027-01-02T03:09:53Z",
-  "updated_cycle": "20270102T030427Z_112802",
+  "updated_at": "2027-01-02T04:35:18Z",
+  "updated_cycle": "20270102T042946Z_be6185",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
