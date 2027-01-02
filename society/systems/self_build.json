@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 1861,
+ "cycle_index": 1864,
  "active": {
   "id": "bp_c67ed2dbddb00356",
   "signature": "c67ed2dbddb00356",
@@ -500,7 +500,7 @@
   }
  },
  "last_run": {
-  "cycle_id": "20270102T083701Z_7dbb18",
+  "cycle_id": "20270102T095559Z_874bfe",
   "blueprint": "bp_c67ed2dbddb00356",
   "ran": [
    {
@@ -509,34 +509,35 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 159,
-     "duplicate": 9,
+     "fitted": 157,
+     "duplicate": 10,
      "trivial_formal": 0,
-     "trivial_shuffle_null": 1,
-     "trivial_idle_part": 5,
-     "trivial_implied_parts": 55,
-     "trivial_shared_operand": 0,
+     "trivial_shuffle_null": 0,
+     "trivial_idle_part": 10,
+     "trivial_implied_parts": 50,
+     "trivial_shared_operand": 1,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
-     "trivial_parity_rules": 1,
+     "trivial_parity_rules": 0,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 4,
+     "expected_by_closure": 6,
      "loose_inequality": 0,
      "tested": 19,
      "survived": 7,
      "falsified": 12,
-     "machine_checked": 4,
+     "machine_checked": 6,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 3,
+     "oeis_known": 1,
      "oeis_unchecked": 0,
      "retested": 0,
      "false_surprises": 0,
-     "trivial_confirmed on range": 6,
-     "trivial_known_in_principle(definition_parity)": 2
+     "trivial_confirmed on range": 3,
+     "trivial_known_in_principle(compositional)": 1,
+     "trivial_known_in_principle(definition_parity)": 1
     }
    },
    {
@@ -550,7 +551,7 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A290745_0"
+     "oc_A321775_0"
     ]
    },
    {
@@ -558,15 +559,15 @@
     "n": 1,
     "actions": 1,
     "ids": [
-     "oc_A290744_0"
+     "oc_A208598_0"
     ]
    }
   ],
   "actions": 3,
-  "cpu_s": 54.658
+  "cpu_s": 72.564
  },
  "last_skip": {
-  "cycle_id": "20270102T083701Z_7dbb18",
+  "cycle_id": "20270102T095559Z_874bfe",
   "reason": "self_heal_trial_open"
  },
  "kept_count": 4,
