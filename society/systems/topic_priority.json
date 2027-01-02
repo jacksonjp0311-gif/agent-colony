@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "ceiling-aware]",
+      "topic": "black-box",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "compute-useful",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2027-01-02T01:50:31Z",
-  "updated_cycle": "20270102T014554Z_07808e",
+  "updated_at": "2027-01-02T03:09:53Z",
+  "updated_cycle": "20270102T030427Z_112802",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
