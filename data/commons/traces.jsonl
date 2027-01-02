@@ -3170,3 +3170,5 @@
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "score": -72}
 {"fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.54", "score": -72}
 {"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "score": -72}
+{"fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.57", "score": -72}
+{"fingerprint": "set_knob:direction=up:name=park_cycles:value=13", "score": -72}
