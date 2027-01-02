@@ -1027,7 +1027,7 @@
    "credit": 0.0
   },
   "oc_A126931_0": {
-   "attempts": 1217,
+   "attempts": 1220,
    "status": "holds_on_range",
    "tested_hi": 299,
    "credit": 0.0
@@ -1303,7 +1303,7 @@
    "credit": 0.0
   },
   "oc_A176479_0": {
-   "attempts": 1173,
+   "attempts": 1175,
    "status": "holds_on_range",
    "tested_hi": 1026,
    "credit": 0.0006
@@ -1909,7 +1909,7 @@
    "credit": 0.0
   },
   "oc_A131607_0": {
-   "attempts": 22,
+   "attempts": 23,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -2029,7 +2029,7 @@
    "credit": 0.0
   },
   "oc_A187169_0": {
-   "attempts": 25,
+   "attempts": 26,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -2083,7 +2083,7 @@
    "credit": 0.05
   },
   "oc_A187164_0": {
-   "attempts": 27,
+   "attempts": 28,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -2749,7 +2749,7 @@
    "credit": 0.05
   },
   "oc_A162533_0": {
-   "attempts": 1218,
+   "attempts": 1219,
    "status": "holds_on_range",
    "tested_hi": 1000,
    "credit": 0.0
@@ -2839,7 +2839,7 @@
    "credit": 0.0
   },
   "oc_A245088_0": {
-   "attempts": 1170,
+   "attempts": 1172,
    "status": "holds_on_range",
    "tested_hi": 201,
    "credit": 0.0001
@@ -3043,13 +3043,13 @@
    "credit": 0.05
   },
   "oc_A290745_0": {
-   "attempts": 24,
+   "attempts": 25,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
   },
   "oc_A290744_0": {
-   "attempts": 27,
+   "attempts": 28,
    "status": "holds_on_range",
    "tested_hi": 19999,
    "credit": 0.05
@@ -3273,11 +3273,11 @@
  },
  "families": {
   "relation": {
-   "attempts": 6112,
+   "attempts": 6120,
    "credit": 25.5275
   },
   "gf": {
-   "attempts": 2970,
+   "attempts": 2975,
    "credit": 5.0834
   },
   "only_prime": {
