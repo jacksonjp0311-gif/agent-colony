@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "a(n)=9^(-1)",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2027-01-02T02:45:54Z",
-  "updated_cycle": "20270102T024208Z_e5d8d7",
+  "updated_at": "2027-01-02T04:10:23Z",
+  "updated_cycle": "20270102T040655Z_707e98",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
