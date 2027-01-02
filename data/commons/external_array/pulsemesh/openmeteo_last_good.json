@@ -3,7 +3,7 @@
   "ok": true,
   "note": "ok",
   "count": 48,
-  "latest": -0.2,
+  "latest": 0.0,
   "unit": "°C",
   "variable": "temperature_2m",
   "lat": 40.71,
@@ -45,5 +45,5 @@
   ],
   "live": true,
   "cached": false,
-  "ts": "2027-01-02T10:01:31Z"
+  "ts": "2027-01-02T19:13:36Z"
 }
